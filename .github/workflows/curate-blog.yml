@@ -3,7 +3,7 @@ name: Curate editorial blog
 on:
   push:
     branches:
-      - "seo/editorial-blog-curation"
+      - main
   pull_request:
     branches:
       - main
@@ -24,11 +24,13 @@ jobs:
           node-version: 22
       - name: Curate blog articles and indexation
         run: node scripts/curate-blog-editorial.mjs
+      - name: Regenerate complete blog catalog
+        run: node scripts/generate-blog-catalog.mjs
       - name: Validate catalog and indexation
         run: |
           node --input-type=module <<'NODE'
           import fs from 'node:fs';
-          const catalog = JSON.parse(fs.readFileSync('blog/artigos.json', 'utf8'));
+          const catalog = JSON.parse(fs.readFileSync('blog/all-articles.json', 'utf8'));
           const slugs = fs.readdirSync('blog', { withFileTypes: true })
             .filter(entry => entry.isDirectory() && fs.existsSync('blog/' + entry.name + '/index.html'))
             .map(entry => entry.name);
