@@ -1,0 +1,50 @@
+name: Generate complete blog catalog
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "blog/**/index.html"
+      - "scripts/generate-blog-catalog.mjs"
+      - "blog/blog-catalog.js"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    if: github.actor != 'github-actions[bot]'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Generate catalog from published article pages
+        run: node scripts/generate-blog-catalog.mjs
+      - name: Validate catalog
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          const articles = JSON.parse(fs.readFileSync('blog/all-articles.json', 'utf8'));
+          const paths = fs.readdirSync('blog', { withFileTypes: true })
+            .filter(entry => entry.isDirectory() && fs.existsSync('blog/' + entry.name + '/index.html'));
+          if (articles.length !== paths.length) throw new Error('Catalog count does not match article pages');
+          const urls = new Set(articles.map(article => article.url));
+          if (urls.size !== articles.length) throw new Error('Duplicate article URL in catalog');
+          for (const article of articles) {
+            if (!article.title || !article.description) throw new Error('Missing title/description: ' + article.url);
+          }
+          console.log('Validated ' + articles.length + ' article pages.');
+          NODE
+      - name: Commit generated catalog
+        run: |
+          if [[ -n "$(git status --porcelain)" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add blog/all-articles.json
+            git commit -m "build(blog): publish complete article catalog"
+            git push
+          fi
