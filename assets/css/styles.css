@@ -39,3 +39,10 @@ h1,h2,h3,p{margin-top:0}h1,h2{font-family:Manrope,'DM Sans',sans-serif;letter-sp
 .article-aside a{display:block;padding:9px 0;border-top:1px solid var(--line);color:var(--brand);font-size:11px;font-weight:700}
 .article-meta{display:flex;gap:13px;flex-wrap:wrap;color:var(--muted);font-size:11px;margin:14px 0 25px}
 @media(max-width:760px){.blog-grid{grid-template-columns:1fr;padding-bottom:55px}.article-layout{grid-template-columns:1fr;gap:24px}.article-aside{position:static;order:-1}.article-content{font-size:14px}.article-content h2{font-size:24px}}
+
+/* Imagens editoriais dos guias de ARK */
+.article-content .ark-article-image{margin:0 0 30px;overflow:hidden;border:1px solid var(--border);border-radius:16px;background:var(--surface-2)}
+.article-content .ark-article-image img{display:block;width:100%;height:auto;max-height:480px;object-fit:cover}
+.article-content .ark-article-image figcaption{padding:11px 14px;color:var(--muted);font-size:12px;line-height:1.6}
+.article-content .ark-article-image figcaption span{display:block;margin-top:4px}
+.article-content .ark-article-image figcaption a{font-weight:700}
