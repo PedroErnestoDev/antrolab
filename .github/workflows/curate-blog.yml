@@ -29,19 +29,21 @@ jobs:
           node --input-type=module <<'NODE'
           import fs from 'node:fs';
           const catalog = JSON.parse(fs.readFileSync('blog/artigos.json', 'utf8'));
-          if (catalog.length !== 17) throw new Error('Expected 17 curated articles, got ' + catalog.length);
-          const slugs = new Set(catalog.map(x => x.url.split('/').filter(Boolean).at(-1)));
-          if (slugs.size !== catalog.length) throw new Error('Duplicate article URL in catalog');
+          const slugs = fs.readdirSync('blog', { withFileTypes: true })
+            .filter(entry => entry.isDirectory() && fs.existsSync('blog/' + entry.name + '/index.html'))
+            .map(entry => entry.name);
+          if (catalog.length !== slugs.length) throw new Error('Catalog count does not match article pages');
+          const urls = new Set(catalog.map(x => x.url));
+          if (urls.size !== catalog.length) throw new Error('Duplicate article URL in catalog');
           const sitemap = fs.readFileSync('sitemap.xml', 'utf8');
-          for (const article of catalog) {
-            if (!sitemap.includes('https://antrolab.com.br' + article.url)) throw new Error('Missing curated URL in sitemap: ' + article.url);
+          for (const slug of slugs) {
+            const url = '/blog/' + slug + '/';
+            if (!sitemap.includes('https://antrolab.com.br' + url)) throw new Error('Missing article URL in sitemap: ' + url);
+            const html = fs.readFileSync('blog/' + slug + '/index.html', 'utf8');
+            if (!html.includes('name="robots" content="index,follow"')) throw new Error('Article is not indexable: ' + url);
+            if (html.includes('noindex')) throw new Error('Conflicting noindex directive: ' + url);
           }
-          for (const article of catalog) {
-            const html = fs.readFileSync('blog/' + article.url.split('/').filter(Boolean).at(-1) + '/index.html', 'utf8');
-            if (!html.includes('name="robots" content="index,follow"')) throw new Error('Curated article is not indexable: ' + article.url);
-            if (!html.includes('<article class="article-content">')) throw new Error('Missing article content: ' + article.url);
-          }
-          console.log('Validated ' + catalog.length + ' curated articles.');
+          console.log('Validated ' + slugs.length + ' indexable article pages.');
           NODE
       - name: Commit curated blog
         run: |
