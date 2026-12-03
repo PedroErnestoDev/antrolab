@@ -75,7 +75,7 @@ const editorial={
 ["Quando remover","Remova caracteres invisíveis somente quando souber que são indesejados naquele contexto. Em um campo de busca ou identificador técnico, pode ser adequado normalizar espaços e eliminar controles não permitidos. Em textos multilíngues, documentos formatados e conteúdo bidirecional, a remoção indiscriminada pode quebrar a apresentação ou alterar o sentido."],
 ["Limpeza segura","Guarde uma cópia original, identifique quais caracteres causam o problema, defina uma regra específica e aplique a limpeza em uma cópia. Compare o resultado e revise acentos, pontuação, quebras e idiomas mistos. Um caractere invisível não é necessariamente malicioso: pode fazer parte legítima de um idioma ou de uma regra de formatação."]]}
 };
-const keep=new Set(["como-comprimir-imagem-online","webp-jpg-png-diferencas","como-redimensionar-imagem","como-criar-qr-code","como-contar-palavras-caracteres",...Object.keys(editorial)]);
+const keep=new Set(fs.readdirSync(path.join(ROOT,"blog"),{withFileTypes:true}).filter(e=>e.isDirectory()&&fs.existsSync(path.join(ROOT,"blog",e.name,"index.html"))).map(e=>e.name));
 function walk(dir,out=[]){for(const e of fs.readdirSync(dir,{withFileTypes:true})){if([".git","node_modules"].includes(e.name))continue;const p=path.join(dir,e.name);if(e.isDirectory())walk(p,out);else out.push(p)}return out}
 const supplement={
 "avif-ou-webp":[
@@ -180,9 +180,8 @@ for(const file of articleFiles){
   const sm=html.match(/<script type=["']application\/ld\+json["']>([\s\S]*?)<\/script>/i);
   if(sm){const schema=JSON.parse(sm[1]);schema.headline=d.title;schema.description=d.description;schema.dateModified=TODAY;html=html.replace(sm[0],'<script type="application/ld+json">'+JSON.stringify(schema)+'</script>')}
   rewritten++;
- }else if(!keep.has(slug)){
-  html=setTag(html,/<meta\s+name=["']robots["'][^>]*>/i,'<meta name="robots" content="noindex,follow">');noindex++;
  }
+ html=setTag(html,/<meta\s+name=["']robots["'][^>]*>/i,'<meta name="robots" content="index,follow">');
  fs.writeFileSync(file,html);
 }
 const catalogPath=path.join(ROOT,"blog","artigos.json");
