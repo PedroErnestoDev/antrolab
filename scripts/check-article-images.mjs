@@ -43,6 +43,17 @@ function imageUrls(html) {
 }
 
 async function checkUrl(url) {
+  if (url.startsWith("/") && !url.startsWith("//")) {
+    const localPath = path.resolve(root, "." + url);
+    const relative = path.relative(root, localPath);
+    if (relative.startsWith("..") || path.isAbsolute(relative)) return { ok: false, error: "caminho local fora do repositório" };
+    if (!fs.existsSync(localPath) || !fs.statSync(localPath).isFile()) return { ok: false, error: "arquivo local inexistente" };
+    const extension = path.extname(localPath).toLowerCase();
+    const allowed = new Set([".svg", ".png", ".jpg", ".jpeg", ".webp", ".avif", ".gif"]);
+    if (!allowed.has(extension)) return { ok: false, error: "extensão de imagem não suportada" };
+    if (extension === ".svg" && !fs.readFileSync(localPath, "utf8").includes("<svg")) return { ok: false, error: "SVG inválido" };
+    return { ok: true, status: "local", type: extension === ".svg" ? "image/svg+xml" : "local image asset" };
+  }
   let lastError;
   for (let attempt = 1; attempt <= 3; attempt++) {
     try {
@@ -55,7 +66,7 @@ async function checkUrl(url) {
       const ok = (response.status === 200 || response.status === 206) && type.startsWith("image/");
       await response.body?.cancel();
       if (ok) return { ok: true, status: response.status, type };
-      lastError = \`HTTP \${response.status}, content-type=\${type || "ausente"}\`;
+      lastError = `HTTP ${response.status}, content-type=${type || "ausente"}`;
     } catch (error) {
       lastError = error.message;
     }
