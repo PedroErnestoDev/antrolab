@@ -1,22 +1,8 @@
 [
   {
-    "url": "/blog/ark-como-domar-criaturas-guia-iniciante/",
-    "title": "ARK: como domar criaturas — guia para iniciantes",
-    "description": "Aprenda a preparar recursos, escolher o método de domesticação e manter uma criatura segura até concluir o tame.",
-    "category": "Games",
-    "franchise": "ARK",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Tutorial",
-    "tags": "domar dinos tame iniciante"
-  },
-  {
-    "url": "/blog/ark-torpor-narcoticos-como-funciona/",
-    "title": "ARK: como funciona o torpor e quando usar narcóticos",
-    "description": "Entenda a barra de torpor, a inconsciência e como manter uma criatura desacordada durante a domesticação.",
+    "url": "/blog/ark-domar-karkinos-catapult-cannon-aberration/",
+    "title": "ARK Aberration: como domar Karkinos com catapulta sem matar a criatura",
+    "description": "Aprenda por que flechas tranquilizantes não funcionam, onde mirar com catapulta ou canhão e como preparar a captura do Karkinos.",
     "category": "Games",
     "franchise": "ARK",
     "platform": [
@@ -25,544 +11,7 @@
       "Xbox"
     ],
     "contentType": "Guia",
-    "tags": "torpor narcótico narcoberry"
-  },
-  {
-    "url": "/blog/ark-melhor-comida-domar-kibble/",
-    "title": "ARK: qual é a melhor comida para domar cada criatura?",
-    "description": "Entenda como escolher kibble, carne, peixe e vegetais para domesticar criaturas sem desperdiçar recursos.",
-    "category": "Games",
-    "franchise": "ARK",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Guia",
-    "tags": "kibble comida tame"
-  },
-  {
-    "url": "/blog/ark-bolas-armadilhas-domesticar/",
-    "title": "ARK: como usar bolas e armadilhas para facilitar a domesticação",
-    "description": "Aprenda quando bolas e estruturas de contenção ajudam a imobilizar criaturas e como preparar uma captura segura.",
-    "category": "Games",
-    "franchise": "ARK",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Tutorial",
-    "tags": "bola armadilha captura"
-  },
-  {
-    "url": "/blog/ark-domar-argentavis-guia/",
-    "title": "ARK: como domar um Argentavis e usar a ave no transporte",
-    "description": "Guia de preparação, captura e domesticação do Argentavis, com dicas para aproveitar sua capacidade de transporte.",
-    "category": "Games",
-    "franchise": "ARK",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Guia de criatura",
-    "tags": "argentavis ave transporte"
-  },
-  {
-    "url": "/blog/ark-domar-rex-guia/",
-    "title": "ARK: como domar um Rex e preparar a criatura para combate",
-    "description": "Saiba como planejar a captura, nocautear um Rex e escolher atributos para combate em ARK.",
-    "category": "Games",
-    "franchise": "ARK",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Guia de criatura",
-    "tags": "rex combate tame"
-  },
-  {
-    "url": "/blog/gta-online-comecar-do-zero/",
-    "title": "GTA Online: como começar do zero e evoluir sem desperdiçar dinheiro",
-    "description": "Roteiro para novos jogadores: atividades iniciais, compras prioritárias, segurança e progressão no GTA Online.",
-    "category": "Games",
-    "franchise": "GTA",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Guia",
-    "tags": "gta online iniciante"
-  },
-  {
-    "url": "/blog/gta-online-ganhar-dinheiro-sem-glitches/",
-    "title": "GTA Online: formas de ganhar dinheiro sem usar glitches",
-    "description": "Conheça atividades legítimas para acumular dinheiro e compare retorno, tempo e investimento no GTA Online.",
-    "category": "Games",
-    "franchise": "GTA",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Dicas",
-    "tags": "gta online dinheiro farm"
-  },
-  {
-    "url": "/blog/gta-online-propriedades-negocios/",
-    "title": "GTA Online: como escolher propriedades e negócios para comprar",
-    "description": "Entenda a função de apartamentos, garagens e negócios e escolha compras de acordo com sua rotina no GTA Online.",
-    "category": "Games",
-    "franchise": "GTA",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Guia",
-    "tags": "gta online propriedades"
-  },
-  {
-    "url": "/blog/gta-5-tres-protagonistas-trocar-personagem/",
-    "title": "GTA 5: como funcionam os três protagonistas e a troca de personagens",
-    "description": "Entenda as habilidades e a troca entre Michael, Franklin e Trevor no modo história de GTA 5.",
-    "category": "Games",
-    "franchise": "GTA",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Guia",
-    "tags": "gta 5 michael franklin trevor"
-  },
-  {
-    "url": "/blog/gta-6-informacoes-oficiais-como-verificar/",
-    "title": "GTA 6: como verificar informações oficiais e separar rumores",
-    "description": "Aprenda a distinguir anúncios da Rockstar, reportagens, rumores e teorias sobre Grand Theft Auto VI.",
-    "category": "Games",
-    "franchise": "GTA",
-    "platform": [
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Checagem de informações",
-    "tags": "gta 6 rockstar confirmado rumores"
-  },
-  {
-    "url": "/blog/ps5-liberar-espaco-armazenamento/",
-    "title": "PS5: como liberar espaço de armazenamento com segurança",
-    "description": "Veja como identificar jogos pesados, remover capturas e gerenciar o armazenamento do PS5 sem apagar dados importantes.",
-    "category": "Games",
-    "franchise": "PlayStation",
-    "platform": [
-      "PlayStation"
-    ],
-    "contentType": "Tutorial",
-    "tags": "ps5 armazenamento SSD"
-  },
-  {
-    "url": "/blog/xbox-series-x-vs-series-s/",
-    "title": "Xbox Series X vs Series S: quais são as diferenças na prática?",
-    "description": "Compare desempenho, resolução, armazenamento, leitor de discos e perfil de uso dos Xbox Series X e Series S.",
-    "category": "Games",
-    "franchise": "Xbox",
-    "platform": [
-      "Xbox"
-    ],
-    "contentType": "Comparativo",
-    "tags": "xbox series x series s"
-  },
-  {
-    "url": "/blog/pc-gamer-identificar-gargalo-cpu-gpu/",
-    "title": "PC gamer: como identificar se o gargalo está na CPU ou na GPU",
-    "description": "Use métricas de uso, temperatura e frametime para encontrar o componente que limita seus jogos.",
-    "category": "Games",
-    "franchise": "PC Gamer",
-    "platform": [
-      "PC"
-    ],
-    "contentType": "Tutorial",
-    "tags": "pc gamer gargalo cpu gpu"
-  },
-  {
-    "url": "/blog/ps6-rumores-confirmacoes-guia/",
-    "title": "PS6: como separar informações confirmadas de rumores sobre a próxima geração",
-    "description": "Guia para acompanhar a próxima geração PlayStation sem confundir patentes, especulações e anúncios oficiais.",
-    "category": "Games",
-    "franchise": "PlayStation",
-    "platform": [
-      "PlayStation"
-    ],
-    "contentType": "Checagem de informações",
-    "tags": "ps6 rumores próxima geração"
-  },
-  {
-    "url": "/blog/ark-domar-triceratops-guia/",
-    "title": "ARK: como domar um Triceratops e usar suas investidas",
-    "description": "Guia de captura do Trike, alimentação, defesa e coleta eficiente de berries e palha.",
-    "category": "Games",
-    "franchise": "ARK",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Guia",
-    "tags": "ark: como domar um triceratops e usar suas investidas ark survival evolved ascended"
-  },
-  {
-    "url": "/blog/ark-ankylosaurus-farmar-metal/",
-    "title": "ARK: como usar o Ankylosaurus para farmar metal",
-    "description": "Aprenda a capturar, transportar e otimizar a coleta de metal com o Ankylo.",
-    "category": "Games",
-    "franchise": "ARK",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Guia",
-    "tags": "ark: como usar o ankylosaurus para farmar metal ark survival evolved ascended"
-  },
-  {
-    "url": "/blog/ark-doedicurus-coletar-pedra/",
-    "title": "ARK: Doedicurus — como domar e coletar pedra rapidamente",
-    "description": "Guia para domesticar o Doedicurus e organizar uma rota eficiente de coleta de pedra.",
-    "category": "Games",
-    "franchise": "ARK",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Guia",
-    "tags": "ark: doedicurus — como domar e coletar pedra rapidamente ark survival evolved ascended"
-  },
-  {
-    "url": "/blog/ark-therizinosaurus-domar-guia/",
-    "title": "ARK: como domar um Therizinosaurus sem perder sua equipe",
-    "description": "Estratégia de captura, armadilha, alimentação e uso do Therizino como coletor versátil.",
-    "category": "Games",
-    "franchise": "ARK",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Guia",
-    "tags": "ark: como domar um therizinosaurus sem perder sua equipe ark survival evolved ascended"
-  },
-  {
-    "url": "/blog/ark-giganotosaurus-domar-risco/",
-    "title": "ARK: como capturar um Giganotosaurus e reduzir o risco",
-    "description": "Planejamento de armadilha, nocaute, alimentação e cuidados com um dos predadores mais perigosos.",
-    "category": "Games",
-    "franchise": "ARK",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Guia",
-    "tags": "ark: como capturar um giganotosaurus e reduzir o risco ark survival evolved ascended"
-  },
-  {
-    "url": "/blog/ark-spinosaurus-domar-utilizar/",
-    "title": "ARK: como domar um Spinosaurus e aproveitar seu potencial",
-    "description": "Guia de localização, captura e uso do Spino em rios, combate e exploração.",
-    "category": "Games",
-    "franchise": "ARK",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Guia",
-    "tags": "ark: como domar um spinosaurus e aproveitar seu potencial ark survival evolved ascended"
-  },
-  {
-    "url": "/blog/ark-baryonyx-domar-cavernas/",
-    "title": "ARK: Baryonyx — domesticação e exploração de cavernas",
-    "description": "Como capturar o Baryonyx e avaliar suas vantagens em rios e cavernas.",
-    "category": "Games",
-    "franchise": "ARK",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Guia",
-    "tags": "ark: baryonyx — domesticação e exploração de cavernas ark survival evolved ascended"
-  },
-  {
-    "url": "/blog/ark-pteranodon-domar-primeiro-voo/",
-    "title": "ARK: como domar um Pteranodon e preparar o primeiro voo",
-    "description": "Guia de captura, sela, stamina e rotas seguras para começar a explorar pelo ar.",
-    "category": "Games",
-    "franchise": "ARK",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Guia",
-    "tags": "ark: como domar um pteranodon e preparar o primeiro voo ark survival evolved ascended"
-  },
-  {
-    "url": "/blog/ark-reproducao-criaturas-guia/",
-    "title": "ARK: guia completo de reprodução de criaturas",
-    "description": "Acasalamento, ovos, gestação, herança de atributos e planejamento de linhagens.",
-    "category": "Games",
-    "franchise": "ARK",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Guia",
-    "tags": "ark: guia completo de reprodução de criaturas ark survival evolved ascended"
-  },
-  {
-    "url": "/blog/ark-mutacoes-criaturas-entender/",
-    "title": "ARK: como funcionam mutações e linhagens de criaturas",
-    "description": "Entenda mutações, contadores, herança de atributos e como organizar projetos de breeding.",
-    "category": "Games",
-    "franchise": "ARK",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Guia",
-    "tags": "ark: como funcionam mutações e linhagens de criaturas ark survival evolved ascended"
-  },
-  {
-    "url": "/blog/ark-imprinting-filhotes-guia/",
-    "title": "ARK: imprinting — como cuidar de filhotes e maximizar vínculo",
-    "description": "Solicitações de cuidado, intervalos, bônus de vínculo e rotina para criar filhotes.",
-    "category": "Games",
-    "franchise": "ARK",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Guia",
-    "tags": "ark: imprinting — como cuidar de filhotes e maximizar vínculo ark survival evolved ascended"
-  },
-  {
-    "url": "/blog/ark-incubar-ovos-temperatura/",
-    "title": "ARK: como incubar ovos e controlar a temperatura",
-    "description": "Temperatura, incubação, chocadeiras e cuidados essenciais com ovos fertilizados.",
-    "category": "Games",
-    "franchise": "ARK",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Guia",
-    "tags": "ark: como incubar ovos e controlar a temperatura ark survival evolved ascended"
-  },
-  {
-    "url": "/blog/ark-cryopods-como-usar/",
-    "title": "ARK: cryopods — como guardar, transportar e liberar criaturas",
-    "description": "Armazenamento, transporte, liberação segura e restrições de cryopods.",
-    "category": "Games",
-    "franchise": "ARK",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Guia",
-    "tags": "ark: cryopods — como guardar, transportar e liberar criaturas ark survival evolved ascended"
-  },
-  {
-    "url": "/blog/ark-estufa-plantacoes-farm/",
-    "title": "ARK: como montar uma estufa e organizar plantações",
-    "description": "Irrigação, fertilizante, sementes e produção agrícola para receitas e consumo.",
-    "category": "Games",
-    "franchise": "ARK",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Guia",
-    "tags": "ark: como montar uma estufa e organizar plantações ark survival evolved ascended"
-  },
-  {
-    "url": "/blog/ark-farmar-metal-rotas-recursos/",
-    "title": "ARK: melhores práticas para farmar metal com segurança",
-    "description": "Escolha regiões, organize rotas, transporte minério e reduza perdas durante a mineração.",
-    "category": "Games",
-    "franchise": "ARK",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Guia",
-    "tags": "ark: melhores práticas para farmar metal com segurança ark survival evolved ascended"
-  },
-  {
-    "url": "/blog/ark-polimero-organico-farmar/",
-    "title": "ARK: polímero — como obter, armazenar e planejar a produção",
-    "description": "Compare polímero comum e orgânico, entenda usos e evite perder materiais perecíveis.",
-    "category": "Games",
-    "franchise": "ARK",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Guia",
-    "tags": "ark: polímero — como obter, armazenar e planejar a produção ark survival evolved ascended"
-  },
-  {
-    "url": "/blog/ark-cavernas-artefatos-preparacao/",
-    "title": "ARK: como se preparar para cavernas e coletar artefatos",
-    "description": "Equipamento, montarias, rotas, perigos ambientais e organização de expedições.",
-    "category": "Games",
-    "franchise": "ARK",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Guia",
-    "tags": "ark: como se preparar para cavernas e coletar artefatos ark survival evolved ascended"
-  },
-  {
-    "url": "/blog/ark-sobrevivencia-oceano-mergulho/",
-    "title": "ARK: sobrevivência no oceano — mergulho, oxigênio e predadores",
-    "description": "Preparação para exploração subaquática, equipamento, montarias e rotas de retorno.",
-    "category": "Games",
-    "franchise": "ARK",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Guia",
-    "tags": "ark: sobrevivência no oceano — mergulho, oxigênio e predadores ark survival evolved ascended"
-  },
-  {
-    "url": "/blog/ark-ovos-wyvern-roubar-seguro/",
-    "title": "ARK: ovos de Wyvern — preparação, coleta e fuga segura",
-    "description": "Planeje a coleta de ovos, prepare a montaria, proteja a fuga e cuide do filhote.",
-    "category": "Games",
-    "franchise": "ARK",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Guia",
-    "tags": "ark: ovos de wyvern — preparação, coleta e fuga segura ark survival evolved ascended"
-  },
-  {
-    "url": "/blog/ark-chefes-preparar-equipe-arena/",
-    "title": "ARK: como preparar uma equipe para enfrentar chefes",
-    "description": "Seleção de criaturas, selas, artefatos, consumíveis e estratégia antes das arenas.",
-    "category": "Games",
-    "franchise": "ARK",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Guia",
-    "tags": "ark: como preparar uma equipe para enfrentar chefes ark survival evolved ascended"
-  },
-  {
-    "url": "/blog/ark-broodmother-como-derrotar/",
-    "title": "ARK: estratégia para derrotar a Broodmother Lysrix",
-    "description": "Preparação de arena, montarias, selas e execução da luta contra a Broodmother.",
-    "category": "Games",
-    "franchise": "ARK",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Guia",
-    "tags": "ark: estratégia para derrotar a broodmother lysrix ark survival evolved ascended"
-  },
-  {
-    "url": "/blog/ark-megapithecus-estrategia-chefe/",
-    "title": "ARK: como enfrentar o Megapithecus e evitar quedas na arena",
-    "description": "Preparação para o Megapithecus, leitura do cenário e organização da equipe.",
-    "category": "Games",
-    "franchise": "ARK",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Guia",
-    "tags": "ark: como enfrentar o megapithecus e evitar quedas na arena ark survival evolved ascended"
-  },
-  {
-    "url": "/blog/ark-dragon-chefe-estrategia/",
-    "title": "ARK: preparação e estratégia para derrotar o Dragon",
-    "description": "Como montar equipe, lidar com ataques perigosos e preparar a arena do Dragon.",
-    "category": "Games",
-    "franchise": "ARK",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Guia",
-    "tags": "ark: preparação e estratégia para derrotar o dragon ark survival evolved ascended"
-  },
-  {
-    "url": "/blog/ark-base-defesa-pvp-pve/",
-    "title": "ARK: como planejar uma base defensiva em PvP e PvE",
-    "description": "Localização, camadas de defesa, armazenamento e boas práticas para proteger uma base.",
-    "category": "Games",
-    "franchise": "ARK",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Guia",
-    "tags": "ark: como planejar uma base defensiva em pvp e pve ark survival evolved ascended"
-  },
-  {
-    "url": "/blog/ark-the-island-progredir-iniciante/",
-    "title": "ARK The Island: roteiro de progressão do início ao endgame",
-    "description": "Prioridades para sobreviver, evoluir, explorar cavernas e preparar os primeiros chefes.",
-    "category": "Games",
-    "franchise": "ARK",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Guia",
-    "tags": "ark the island: roteiro de progressão do início ao endgame ark survival evolved ascended"
-  },
-  {
-    "url": "/blog/ark-ragnarok-mapa-guia-iniciante/",
-    "title": "ARK Ragnarok: guia de exploração, regiões e progressão",
-    "description": "Escolha região inicial, explore biomas e organize recursos no mapa Ragnarok.",
-    "category": "Games",
-    "franchise": "ARK",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Guia",
-    "tags": "ark ragnarok: guia de exploração, regiões e progressão ark survival evolved ascended"
+    "tags": "karkinos catapulta canhao aberration ark survival evolved ascended"
   },
   {
     "url": "/blog/ark-aberration-sobreviver-guia/",
@@ -579,20 +28,6 @@
     "tags": "ark aberration: como sobreviver no mapa subterrâneo ark survival evolved ascended"
   },
   {
-    "url": "/blog/ark-scorched-earth-calor-agua/",
-    "title": "ARK Scorched Earth: sobreviver ao calor e administrar água",
-    "description": "Estratégias para calor extremo, hidratação, tempestades e coleta em Scorched Earth.",
-    "category": "Games",
-    "franchise": "ARK",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Guia",
-    "tags": "ark scorched earth: sobreviver ao calor e administrar água ark survival evolved ascended"
-  },
-  {
     "url": "/blog/ark-extinction-corrupted-zonas/",
     "title": "ARK Extinction: como explorar a cidade e enfrentar zonas corrompidas",
     "description": "Roteiro para explorar Extinction, gerenciar perigos e organizar recursos no mapa.",
@@ -607,9 +42,9 @@
     "tags": "ark extinction: como explorar a cidade e enfrentar zonas corrompidas ark survival evolved ascended"
   },
   {
-    "url": "/blog/ark-criaturas-coletar-cada-recurso/",
-    "title": "ARK: quais criaturas usar para coletar cada recurso",
-    "description": "Compare Ankylosaurus, Doedicurus, Mammoth, Castoroides e outras montarias de coleta.",
+    "url": "/blog/ark-ragnarok-mapa-guia-iniciante/",
+    "title": "ARK Ragnarok: guia de exploração, regiões e progressão",
+    "description": "Escolha região inicial, explore biomas e organize recursos no mapa Ragnarok.",
     "category": "Games",
     "franchise": "ARK",
     "platform": [
@@ -618,12 +53,12 @@
       "Xbox"
     ],
     "contentType": "Guia",
-    "tags": "ark: quais criaturas usar para coletar cada recurso ark survival evolved ascended"
+    "tags": "ark ragnarok: guia de exploração, regiões e progressão ark survival evolved ascended"
   },
   {
-    "url": "/blog/ark-domar-daeodon-guia-curandeiro/",
-    "title": "ARK: como domar um Daeodon e usar sua cura em equipe",
-    "description": "Guia do Daeodon: preparação para o nocaute, domesticação, consumo de comida, cura em grupo e uso em chefes e expedições.",
+    "url": "/blog/ark-scorched-earth-calor-agua/",
+    "title": "ARK Scorched Earth: sobreviver ao calor e administrar água",
+    "description": "Estratégias para calor extremo, hidratação, tempestades e coleta em Scorched Earth.",
     "category": "Games",
     "franchise": "ARK",
     "platform": [
@@ -631,13 +66,13 @@
       "PlayStation",
       "Xbox"
     ],
-    "contentType": "Guia de criatura",
-    "tags": "ARK Daeodon domesticar tame criatura guia Survival Evolved Ascended"
+    "contentType": "Guia",
+    "tags": "ark scorched earth: sobreviver ao calor e administrar água ark survival evolved ascended"
   },
   {
-    "url": "/blog/ark-domar-yutyrannus-guia-suporte-chefes/",
-    "title": "ARK: como domar um Yutyrannus e fortalecer sua equipe",
-    "description": "Aprenda a capturar o Yutyrannus, usar os rugidos de Coragem e Medo e posicionar a criatura como suporte em combates.",
+    "url": "/blog/ark-the-island-progredir-iniciante/",
+    "title": "ARK The Island: roteiro de progressão do início ao endgame",
+    "description": "Prioridades para sobreviver, evoluir, explorar cavernas e preparar os primeiros chefes.",
     "category": "Games",
     "franchise": "ARK",
     "platform": [
@@ -645,13 +80,13 @@
       "PlayStation",
       "Xbox"
     ],
-    "contentType": "Guia de criatura",
-    "tags": "ARK Yutyrannus domesticar tame criatura guia Survival Evolved Ascended"
+    "contentType": "Guia",
+    "tags": "ark the island: roteiro de progressão do início ao endgame ark survival evolved ascended"
   },
   {
-    "url": "/blog/ark-domar-megatherium-guia-broodmother/",
-    "title": "ARK: como domar um Megatherium para cavernas e Broodmother",
-    "description": "Guia de captura do Megatherium, preparação de cavernas, bônus contra insetos e função na luta contra a Broodmother.",
+    "url": "/blog/ark-baryonyx-domar-cavernas/",
+    "title": "ARK: Baryonyx — domesticação e exploração de cavernas",
+    "description": "Como capturar o Baryonyx e avaliar suas vantagens em rios e cavernas.",
     "category": "Games",
     "franchise": "ARK",
     "platform": [
@@ -659,13 +94,13 @@
       "PlayStation",
       "Xbox"
     ],
-    "contentType": "Guia de criatura",
-    "tags": "ARK Megatherium domesticar tame criatura guia Survival Evolved Ascended"
+    "contentType": "Guia",
+    "tags": "ark: baryonyx — domesticação e exploração de cavernas ark survival evolved ascended"
   },
   {
-    "url": "/blog/ark-domar-thylacoleo-guia-redwoods/",
-    "title": "ARK: como domar um Thylacoleo e sobreviver aos ataques nas Redwoods",
-    "description": "Veja como reconhecer o perigo nas Redwoods, capturar o Thylacoleo e aproveitar sua mobilidade para exploração terrestre.",
+    "url": "/blog/ark-giganotosaurus-domar-risco/",
+    "title": "ARK: como capturar um Giganotosaurus e reduzir o risco",
+    "description": "Planejamento de armadilha, nocaute, alimentação e cuidados com um dos predadores mais perigosos.",
     "category": "Games",
     "franchise": "ARK",
     "platform": [
@@ -673,36 +108,8 @@
       "PlayStation",
       "Xbox"
     ],
-    "contentType": "Guia de criatura",
-    "tags": "ARK Thylacoleo domesticar tame criatura guia Survival Evolved Ascended"
-  },
-  {
-    "url": "/blog/ark-domar-basilosaurus-guia-oceano/",
-    "title": "ARK: como domar um Basilosaurus e explorar o oceano com segurança",
-    "description": "Guia para encontrar e domesticar o Basilosaurus, lidar com criaturas hostis ao redor e aproveitar sua resistência no oceano.",
-    "category": "Games",
-    "franchise": "ARK",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Guia de criatura",
-    "tags": "ARK Basilosaurus domesticar tame criatura guia Survival Evolved Ascended"
-  },
-  {
-    "url": "/blog/ark-domar-mosasaurus-guia-oceano-profundo/",
-    "title": "ARK: como domar um Mosasaurus e preparar uma expedição no oceano profundo",
-    "description": "Entenda a captura do Mosasaurus, os riscos de águas profundas e como organizar uma montaria para exploração submarina.",
-    "category": "Games",
-    "franchise": "ARK",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Guia de criatura",
-    "tags": "ARK Mosasaurus domesticar tame criatura guia Survival Evolved Ascended"
+    "contentType": "Guia",
+    "tags": "ark: como capturar um giganotosaurus e reduzir o risco ark survival evolved ascended"
   },
   {
     "url": "/blog/ark-rock-drake-ovos-aberration-guia/",
@@ -719,136 +126,6 @@
     "tags": "ARK Rock Drake domesticar tame criatura guia Survival Evolved Ascended"
   },
   {
-    "url": "/blog/ark-domar-managarmr-guia-mobilidade/",
-    "title": "ARK: como domar um Managarmr e controlar seus saltos e investidas",
-    "description": "Guia de captura do Managarmr, uso do sopro congelante e gerenciamento de stamina para mobilidade aérea.",
-    "category": "Games",
-    "franchise": "ARK",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Guia de criatura",
-    "tags": "ARK Managarmr domesticar tame criatura guia Survival Evolved Ascended"
-  },
-  {
-    "url": "/blog/gta-6-guia-inicial-leonida-personagens/",
-    "title": "GTA 6: guia inicial de Leonida, Jason, Lucia e estrutura do jogo",
-    "description": "Conheça a proposta de GTA 6, seus protagonistas, Leonida, plataformas confirmadas e como começar sem depender de rumores.",
-    "category": "Games",
-    "franchise": "Grand Theft Auto",
-    "platform": [
-      "PlayStation 5",
-      "Xbox Series X|S"
-    ],
-    "contentType": "Guia",
-    "tags": "gta 6 grand theft auto vi leonida jason lucia guia iniciante"
-  },
-  {
-    "url": "/blog/gta-6-como-explorar-leonida-sem-spoilers/",
-    "title": "GTA 6: como explorar Leonida e organizar suas primeiras atividades",
-    "description": "Estratégias práticas para explorar o mapa de GTA 6, planejar deslocamentos e aproveitar atividades sem spoilers.",
-    "category": "Games",
-    "franchise": "Grand Theft Auto",
-    "platform": [
-      "PlayStation 5",
-      "Xbox Series X|S"
-    ],
-    "contentType": "Dicas",
-    "tags": "gta 6 leonida exploração mapa atividades"
-  },
-  {
-    "url": "/blog/gta-5-modo-historia-guia-tres-protagonistas/",
-    "title": "GTA 5: como funciona o modo história e os três protagonistas",
-    "description": "Entenda a estrutura da campanha de GTA V, a alternância entre Michael, Franklin e Trevor e como aproveitar Los Santos.",
-    "category": "Games",
-    "franchise": "Grand Theft Auto",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Guia",
-    "tags": "gta 5 modo história michael franklin trevor los santos"
-  },
-  {
-    "url": "/blog/gta-online-iniciantes-primeiros-negocios/",
-    "title": "GTA Online para iniciantes: primeiros passos, negócios e segurança",
-    "description": "Um roteiro para começar em GTA Online, escolher atividades, administrar dinheiro virtual e proteger sua conta.",
-    "category": "Games",
-    "franchise": "Grand Theft Auto",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Tutorial",
-    "tags": "gta online iniciante dinheiro negócios golpes segurança"
-  },
-  {
-    "url": "/blog/ps5-vs-ps5-pro-diferencas-vale-a-pena/",
-    "title": "PS5 vs PS5 Pro: diferenças gráficas, desempenho e como decidir",
-    "description": "Compare PS5 e PS5 Pro considerando resolução, taxa de quadros, armazenamento, tela e custo total.",
-    "category": "Games",
-    "franchise": "PlayStation",
-    "platform": [
-      "PlayStation 5"
-    ],
-    "contentType": "Comparativo",
-    "tags": "ps5 ps5 pro comparação console sony desempenho"
-  },
-  {
-    "url": "/blog/xbox-series-x-vs-series-s-qual-escolher/",
-    "title": "Xbox Series X vs Series S: qual console combina com seu perfil?",
-    "description": "Entenda as diferenças de proposta entre Xbox Series X e Series S, armazenamento, mídia física e experiência em jogos.",
-    "category": "Games",
-    "franchise": "Xbox",
-    "platform": [
-      "Xbox Series X|S"
-    ],
-    "contentType": "Comparativo",
-    "tags": "xbox series x series s comparação console microsoft"
-  },
-  {
-    "url": "/blog/pc-gamer-como-escolher-processador-placa-video/",
-    "title": "PC gamer: como equilibrar processador e placa de vídeo",
-    "description": "Aprenda a combinar CPU e GPU, identificar gargalos e montar uma configuração equilibrada para jogos.",
-    "category": "Games",
-    "franchise": "PC Gaming",
-    "platform": [
-      "PC"
-    ],
-    "contentType": "Hardware",
-    "tags": "pc gamer processador cpu placa de vídeo gpu gargalo"
-  },
-  {
-    "url": "/blog/placa-de-video-como-escolher-vram-rtx-radeon/",
-    "title": "Como escolher uma placa de vídeo: VRAM, desempenho e consumo",
-    "description": "Guia para avaliar GPU por resolução, VRAM, benchmarks, consumo, tecnologias e compatibilidade com seu PC.",
-    "category": "Games",
-    "franchise": "PC Gaming",
-    "platform": [
-      "PC"
-    ],
-    "contentType": "Hardware",
-    "tags": "placa de vídeo gpu vram ray tracing consumo desempenho"
-  },
-  {
-    "url": "/blog/monitor-gamer-hz-resolucao-painel-como-escolher/",
-    "title": "Monitor gamer: como escolher resolução, Hz, painel e tamanho",
-    "description": "Entenda 1080p, 1440p, 4K, 144 Hz, IPS, VA e VRR para escolher um monitor equilibrado.",
-    "category": "Games",
-    "franchise": "PC Gaming",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Periféricos",
-    "tags": "monitor gamer hz resolução ips va freesync gsync"
-  },
-  {
     "url": "/blog/ark-domar-otter-lontra-perolas-isolamento/",
     "title": "ARK: como domar a Lontra (Otter), coletar pérolas e ganhar isolamento",
     "description": "Guia da Lontra em ARK: domesticação passiva com peixes, transporte no ombro, coleta de pérolas e proteção térmica.",
@@ -863,9 +140,9 @@
     "tags": "lontra otter perolas isolamento ark survival evolved ascended"
   },
   {
-    "url": "/blog/ark-domar-castoroides-beaver-madeira/",
-    "title": "ARK: como domar Castoroides e farmar madeira com eficiência",
-    "description": "Aprenda a nocautear o Castoroides, usar sua redução de peso, coletar madeira e aproveitar o saddle de bancada.",
+    "url": "/blog/ark-domar-mantis-chifre-deathworm/",
+    "title": "ARK: como domar a Mantis com chifres de Deathworm e usá-la como ferramenta",
+    "description": "Aprenda a domesticar a Mantis passivamente com chifres, evitar sua agressividade e aproveitar a criatura para coletar recursos com ferramentas.",
     "category": "Games",
     "franchise": "ARK",
     "platform": [
@@ -873,13 +150,13 @@
       "PlayStation",
       "Xbox"
     ],
-    "contentType": "Guia",
-    "tags": "castoroides beaver madeira coleta ark survival evolved ascended"
+    "contentType": "Guia de domesticação",
+    "tags": "ark survival evolved ark survival ascended domesticação tame criaturas"
   },
   {
-    "url": "/blog/ark-domar-allosaurus-alcateia-sangramento/",
-    "title": "ARK: como domar Allosaurus e usar o bônus de alcateia",
-    "description": "Guia do Allosaurus: nocaute, alimentação, comportamento em grupo, bônus do líder e uso em exploração e combate.",
+    "url": "/blog/ark-domar-snow-owl-guia-cura/",
+    "title": "ARK: como domar a Snow Owl e aproveitar cura, visão térmica e mergulho",
+    "description": "Guia da Snow Owl: nocaute seguro, alimento preferido, armadilha e uso das habilidades de suporte e mobilidade.",
     "category": "Games",
     "franchise": "ARK",
     "platform": [
@@ -887,22 +164,8 @@
       "PlayStation",
       "Xbox"
     ],
-    "contentType": "Guia",
-    "tags": "allosaurus alcateia sangramento ark survival evolved ascended"
-  },
-  {
-    "url": "/blog/ark-domar-direwolf-lobo-caverna-alcateia/",
-    "title": "ARK: como domar Direwolf e explorar cavernas em alcateia",
-    "description": "Veja como capturar Direwolves, aproveitar o bônus de matilha, explorar cavernas e escolher atributos para sobrevivência.",
-    "category": "Games",
-    "franchise": "ARK",
-    "platform": [
-      "PC",
-      "PlayStation",
-      "Xbox"
-    ],
-    "contentType": "Guia",
-    "tags": "direwolf lobo caverna matilha ark survival evolved ascended"
+    "contentType": "Guia de domesticação",
+    "tags": "ark survival evolved ark survival ascended domesticação tame criaturas"
   },
   {
     "url": "/blog/ark-domar-achatina-pasta-cimentante/",
@@ -919,6 +182,62 @@
     "tags": "achatina pasta cimentante cake ark survival evolved ascended"
   },
   {
+    "url": "/blog/ark-domar-allosaurus-alcateia-sangramento/",
+    "title": "ARK: como domar Allosaurus e usar o bônus de alcateia",
+    "description": "Guia do Allosaurus: nocaute, alimentação, comportamento em grupo, bônus do líder e uso em exploração e combate.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia",
+    "tags": "allosaurus alcateia sangramento ark survival evolved ascended"
+  },
+  {
+    "url": "/blog/ark-domar-castoroides-beaver-madeira/",
+    "title": "ARK: como domar Castoroides e farmar madeira com eficiência",
+    "description": "Aprenda a nocautear o Castoroides, usar sua redução de peso, coletar madeira e aproveitar o saddle de bancada.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia",
+    "tags": "castoroides beaver madeira coleta ark survival evolved ascended"
+  },
+  {
+    "url": "/blog/ark-como-domar-criaturas-guia-iniciante/",
+    "title": "ARK: como domar criaturas — guia para iniciantes",
+    "description": "Aprenda a preparar recursos, escolher o método de domesticação e manter uma criatura segura até concluir o tame.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Tutorial",
+    "tags": "domar dinos tame iniciante"
+  },
+  {
+    "url": "/blog/ark-domar-direwolf-lobo-caverna-alcateia/",
+    "title": "ARK: como domar Direwolf e explorar cavernas em alcateia",
+    "description": "Veja como capturar Direwolves, aproveitar o bônus de matilha, explorar cavernas e escolher atributos para sobrevivência.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia",
+    "tags": "direwolf lobo caverna matilha ark survival evolved ascended"
+  },
+  {
     "url": "/blog/ark-domar-equus-cavalo-laco-rocarrout/",
     "title": "ARK: como domar Equus, usar o laço e aproveitar o coice",
     "description": "Guia do Equus: domesticação passiva montada, Rockarrot, controle do susto, laço e sela de almofariz.",
@@ -933,9 +252,9 @@
     "tags": "equus cavalo laco rockarrot ark survival evolved ascended"
   },
   {
-    "url": "/blog/ark-domar-karkinos-catapult-cannon-aberration/",
-    "title": "ARK Aberration: como domar Karkinos com catapulta sem matar a criatura",
-    "description": "Aprenda por que flechas tranquilizantes não funcionam, onde mirar com catapulta ou canhão e como preparar a captura do Karkinos.",
+    "url": "/blog/ark-domar-gasbags-guia-transporte/",
+    "title": "ARK: como domar Gasbags e usar sua capacidade de transporte",
+    "description": "Aprenda a capturar Gasbags por nocaute, lidar com sua inflação defensiva e transformar a criatura em transporte de carga.",
     "category": "Games",
     "franchise": "ARK",
     "platform": [
@@ -943,8 +262,8 @@
       "PlayStation",
       "Xbox"
     ],
-    "contentType": "Guia",
-    "tags": "karkinos catapulta canhao aberration ark survival evolved ascended"
+    "contentType": "Guia de domesticação",
+    "tags": "ark survival evolved ark survival ascended domesticação tame criaturas"
   },
   {
     "url": "/blog/ark-domar-moschops-passivo-recursos/",
@@ -959,5 +278,798 @@
     ],
     "contentType": "Guia",
     "tags": "moschops tame passivo recursos ark survival evolved ascended"
+  },
+  {
+    "url": "/blog/ark-domar-ferox-element-mutacao/",
+    "title": "ARK: como domar o Ferox usando Element sem perder o controle",
+    "description": "Guia do Ferox: alimentação passiva com Element, transformação, controle da agressividade e cuidados com sua forma pequena e grande.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia de domesticação",
+    "tags": "ark survival evolved ark survival ascended domesticação tame criaturas"
+  },
+  {
+    "url": "/blog/ark-domar-maewing-guia-babysitter/",
+    "title": "ARK: como domar o Maewing e usar sua função de cuidador de filhotes",
+    "description": "Guia do Maewing: nocaute, alimento, armadilha para impedir a fuga e uso da função de amamentação para apoiar a criação.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia de domesticação",
+    "tags": "ark survival evolved ark survival ascended domesticação tame criaturas"
+  },
+  {
+    "url": "/blog/ark-domar-megalosaurus-noite/",
+    "title": "ARK: como domar o Megalosaurus e lidar com seu ciclo noturno",
+    "description": "Entenda o tame por nocaute do Megalosaurus, seu comportamento durante o dia e à noite e como evitar perder o controle da domesticação.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia de domesticação",
+    "tags": "ark survival evolved ark survival ascended domesticação tame criaturas"
+  },
+  {
+    "url": "/blog/ark-domar-roll-rat-mel-abelha/",
+    "title": "ARK: como domar o Roll Rat com mel de abelha em Aberration",
+    "description": "Guia do Roll Rat em ARK: aprenda a usar mel de abelha gigante no momento certo, evitar falhas na domesticação e aproveitar sua mobilidade.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia de domesticação",
+    "tags": "ark survival evolved ark survival ascended domesticação tame criaturas"
+  },
+  {
+    "url": "/blog/ark-domar-sinomacrops-chitin-mochila/",
+    "title": "ARK: como domar o Sinomacrops com quitina e usar sua mochila voadora",
+    "description": "Aprenda a domesticar o Sinomacrops passivamente com quitina, evitar que ele fuja e aproveitar o voo, o espaço de inventário e a redução de peso.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia de domesticação",
+    "tags": "ark survival evolved ark survival ascended domesticação tame criaturas"
+  },
+  {
+    "url": "/blog/ark-domar-argentavis-guia/",
+    "title": "ARK: como domar um Argentavis e usar a ave no transporte",
+    "description": "Guia de preparação, captura e domesticação do Argentavis, com dicas para aproveitar sua capacidade de transporte.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia de criatura",
+    "tags": "argentavis ave transporte"
+  },
+  {
+    "url": "/blog/ark-domar-basilosaurus-guia-oceano/",
+    "title": "ARK: como domar um Basilosaurus e explorar o oceano com segurança",
+    "description": "Guia para encontrar e domesticar o Basilosaurus, lidar com criaturas hostis ao redor e aproveitar sua resistência no oceano.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia de criatura",
+    "tags": "ARK Basilosaurus domesticar tame criatura guia Survival Evolved Ascended"
+  },
+  {
+    "url": "/blog/ark-domar-daeodon-guia-curandeiro/",
+    "title": "ARK: como domar um Daeodon e usar sua cura em equipe",
+    "description": "Guia do Daeodon: preparação para o nocaute, domesticação, consumo de comida, cura em grupo e uso em chefes e expedições.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia de criatura",
+    "tags": "ARK Daeodon domesticar tame criatura guia Survival Evolved Ascended"
+  },
+  {
+    "url": "/blog/ark-domar-managarmr-guia-mobilidade/",
+    "title": "ARK: como domar um Managarmr e controlar seus saltos e investidas",
+    "description": "Guia de captura do Managarmr, uso do sopro congelante e gerenciamento de stamina para mobilidade aérea.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia de criatura",
+    "tags": "ARK Managarmr domesticar tame criatura guia Survival Evolved Ascended"
+  },
+  {
+    "url": "/blog/ark-domar-megatherium-guia-broodmother/",
+    "title": "ARK: como domar um Megatherium para cavernas e Broodmother",
+    "description": "Guia de captura do Megatherium, preparação de cavernas, bônus contra insetos e função na luta contra a Broodmother.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia de criatura",
+    "tags": "ARK Megatherium domesticar tame criatura guia Survival Evolved Ascended"
+  },
+  {
+    "url": "/blog/ark-domar-mosasaurus-guia-oceano-profundo/",
+    "title": "ARK: como domar um Mosasaurus e preparar uma expedição no oceano profundo",
+    "description": "Entenda a captura do Mosasaurus, os riscos de águas profundas e como organizar uma montaria para exploração submarina.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia de criatura",
+    "tags": "ARK Mosasaurus domesticar tame criatura guia Survival Evolved Ascended"
+  },
+  {
+    "url": "/blog/ark-pteranodon-domar-primeiro-voo/",
+    "title": "ARK: como domar um Pteranodon e preparar o primeiro voo",
+    "description": "Guia de captura, sela, stamina e rotas seguras para começar a explorar pelo ar.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia",
+    "tags": "ark: como domar um pteranodon e preparar o primeiro voo ark survival evolved ascended"
+  },
+  {
+    "url": "/blog/ark-domar-rex-guia/",
+    "title": "ARK: como domar um Rex e preparar a criatura para combate",
+    "description": "Saiba como planejar a captura, nocautear um Rex e escolher atributos para combate em ARK.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia de criatura",
+    "tags": "rex combate tame"
+  },
+  {
+    "url": "/blog/ark-spinosaurus-domar-utilizar/",
+    "title": "ARK: como domar um Spinosaurus e aproveitar seu potencial",
+    "description": "Guia de localização, captura e uso do Spino em rios, combate e exploração.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia",
+    "tags": "ark: como domar um spinosaurus e aproveitar seu potencial ark survival evolved ascended"
+  },
+  {
+    "url": "/blog/ark-therizinosaurus-domar-guia/",
+    "title": "ARK: como domar um Therizinosaurus sem perder sua equipe",
+    "description": "Estratégia de captura, armadilha, alimentação e uso do Therizino como coletor versátil.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia",
+    "tags": "ark: como domar um therizinosaurus sem perder sua equipe ark survival evolved ascended"
+  },
+  {
+    "url": "/blog/ark-domar-thylacoleo-guia-redwoods/",
+    "title": "ARK: como domar um Thylacoleo e sobreviver aos ataques nas Redwoods",
+    "description": "Veja como reconhecer o perigo nas Redwoods, capturar o Thylacoleo e aproveitar sua mobilidade para exploração terrestre.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia de criatura",
+    "tags": "ARK Thylacoleo domesticar tame criatura guia Survival Evolved Ascended"
+  },
+  {
+    "url": "/blog/ark-domar-triceratops-guia/",
+    "title": "ARK: como domar um Triceratops e usar suas investidas",
+    "description": "Guia de captura do Trike, alimentação, defesa e coleta eficiente de berries e palha.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia",
+    "tags": "ark: como domar um triceratops e usar suas investidas ark survival evolved ascended"
+  },
+  {
+    "url": "/blog/ark-domar-yutyrannus-guia-suporte-chefes/",
+    "title": "ARK: como domar um Yutyrannus e fortalecer sua equipe",
+    "description": "Aprenda a capturar o Yutyrannus, usar os rugidos de Coragem e Medo e posicionar a criatura como suporte em combates.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia de criatura",
+    "tags": "ARK Yutyrannus domesticar tame criatura guia Survival Evolved Ascended"
+  },
+  {
+    "url": "/blog/ark-megapithecus-estrategia-chefe/",
+    "title": "ARK: como enfrentar o Megapithecus e evitar quedas na arena",
+    "description": "Preparação para o Megapithecus, leitura do cenário e organização da equipe.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia",
+    "tags": "ark: como enfrentar o megapithecus e evitar quedas na arena ark survival evolved ascended"
+  },
+  {
+    "url": "/blog/ark-torpor-narcoticos-como-funciona/",
+    "title": "ARK: como funciona o torpor e quando usar narcóticos",
+    "description": "Entenda a barra de torpor, a inconsciência e como manter uma criatura desacordada durante a domesticação.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia",
+    "tags": "torpor narcótico narcoberry"
+  },
+  {
+    "url": "/blog/ark-mutacoes-criaturas-entender/",
+    "title": "ARK: como funcionam mutações e linhagens de criaturas",
+    "description": "Entenda mutações, contadores, herança de atributos e como organizar projetos de breeding.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia",
+    "tags": "ark: como funcionam mutações e linhagens de criaturas ark survival evolved ascended"
+  },
+  {
+    "url": "/blog/ark-incubar-ovos-temperatura/",
+    "title": "ARK: como incubar ovos e controlar a temperatura",
+    "description": "Temperatura, incubação, chocadeiras e cuidados essenciais com ovos fertilizados.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia",
+    "tags": "ark: como incubar ovos e controlar a temperatura ark survival evolved ascended"
+  },
+  {
+    "url": "/blog/ark-estufa-plantacoes-farm/",
+    "title": "ARK: como montar uma estufa e organizar plantações",
+    "description": "Irrigação, fertilizante, sementes e produção agrícola para receitas e consumo.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia",
+    "tags": "ark: como montar uma estufa e organizar plantações ark survival evolved ascended"
+  },
+  {
+    "url": "/blog/ark-base-defesa-pvp-pve/",
+    "title": "ARK: como planejar uma base defensiva em PvP e PvE",
+    "description": "Localização, camadas de defesa, armazenamento e boas práticas para proteger uma base.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia",
+    "tags": "ark: como planejar uma base defensiva em pvp e pve ark survival evolved ascended"
+  },
+  {
+    "url": "/blog/ark-chefes-preparar-equipe-arena/",
+    "title": "ARK: como preparar uma equipe para enfrentar chefes",
+    "description": "Seleção de criaturas, selas, artefatos, consumíveis e estratégia antes das arenas.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia",
+    "tags": "ark: como preparar uma equipe para enfrentar chefes ark survival evolved ascended"
+  },
+  {
+    "url": "/blog/ark-cavernas-artefatos-preparacao/",
+    "title": "ARK: como se preparar para cavernas e coletar artefatos",
+    "description": "Equipamento, montarias, rotas, perigos ambientais e organização de expedições.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia",
+    "tags": "ark: como se preparar para cavernas e coletar artefatos ark survival evolved ascended"
+  },
+  {
+    "url": "/blog/ark-bolas-armadilhas-domesticar/",
+    "title": "ARK: como usar bolas e armadilhas para facilitar a domesticação",
+    "description": "Aprenda quando bolas e estruturas de contenção ajudam a imobilizar criaturas e como preparar uma captura segura.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Tutorial",
+    "tags": "bola armadilha captura"
+  },
+  {
+    "url": "/blog/ark-ankylosaurus-farmar-metal/",
+    "title": "ARK: como usar o Ankylosaurus para farmar metal",
+    "description": "Aprenda a capturar, transportar e otimizar a coleta de metal com o Ankylo.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia",
+    "tags": "ark: como usar o ankylosaurus para farmar metal ark survival evolved ascended"
+  },
+  {
+    "url": "/blog/ark-cryopods-como-usar/",
+    "title": "ARK: cryopods — como guardar, transportar e liberar criaturas",
+    "description": "Armazenamento, transporte, liberação segura e restrições de cryopods.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia",
+    "tags": "ark: cryopods — como guardar, transportar e liberar criaturas ark survival evolved ascended"
+  },
+  {
+    "url": "/blog/ark-doedicurus-coletar-pedra/",
+    "title": "ARK: Doedicurus — como domar e coletar pedra rapidamente",
+    "description": "Guia para domesticar o Doedicurus e organizar uma rota eficiente de coleta de pedra.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia",
+    "tags": "ark: doedicurus — como domar e coletar pedra rapidamente ark survival evolved ascended"
+  },
+  {
+    "url": "/blog/ark-broodmother-como-derrotar/",
+    "title": "ARK: estratégia para derrotar a Broodmother Lysrix",
+    "description": "Preparação de arena, montarias, selas e execução da luta contra a Broodmother.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia",
+    "tags": "ark: estratégia para derrotar a broodmother lysrix ark survival evolved ascended"
+  },
+  {
+    "url": "/blog/ark-reproducao-criaturas-guia/",
+    "title": "ARK: guia completo de reprodução de criaturas",
+    "description": "Acasalamento, ovos, gestação, herança de atributos e planejamento de linhagens.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia",
+    "tags": "ark: guia completo de reprodução de criaturas ark survival evolved ascended"
+  },
+  {
+    "url": "/blog/ark-imprinting-filhotes-guia/",
+    "title": "ARK: imprinting — como cuidar de filhotes e maximizar vínculo",
+    "description": "Solicitações de cuidado, intervalos, bônus de vínculo e rotina para criar filhotes.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia",
+    "tags": "ark: imprinting — como cuidar de filhotes e maximizar vínculo ark survival evolved ascended"
+  },
+  {
+    "url": "/blog/ark-farmar-metal-rotas-recursos/",
+    "title": "ARK: melhores práticas para farmar metal com segurança",
+    "description": "Escolha regiões, organize rotas, transporte minério e reduza perdas durante a mineração.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia",
+    "tags": "ark: melhores práticas para farmar metal com segurança ark survival evolved ascended"
+  },
+  {
+    "url": "/blog/ark-ovos-wyvern-roubar-seguro/",
+    "title": "ARK: ovos de Wyvern — preparação, coleta e fuga segura",
+    "description": "Planeje a coleta de ovos, prepare a montaria, proteja a fuga e cuide do filhote.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia",
+    "tags": "ark: ovos de wyvern — preparação, coleta e fuga segura ark survival evolved ascended"
+  },
+  {
+    "url": "/blog/ark-polimero-organico-farmar/",
+    "title": "ARK: polímero — como obter, armazenar e planejar a produção",
+    "description": "Compare polímero comum e orgânico, entenda usos e evite perder materiais perecíveis.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia",
+    "tags": "ark: polímero — como obter, armazenar e planejar a produção ark survival evolved ascended"
+  },
+  {
+    "url": "/blog/ark-dragon-chefe-estrategia/",
+    "title": "ARK: preparação e estratégia para derrotar o Dragon",
+    "description": "Como montar equipe, lidar com ataques perigosos e preparar a arena do Dragon.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia",
+    "tags": "ark: preparação e estratégia para derrotar o dragon ark survival evolved ascended"
+  },
+  {
+    "url": "/blog/ark-criaturas-coletar-cada-recurso/",
+    "title": "ARK: quais criaturas usar para coletar cada recurso",
+    "description": "Compare Ankylosaurus, Doedicurus, Mammoth, Castoroides e outras montarias de coleta.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia",
+    "tags": "ark: quais criaturas usar para coletar cada recurso ark survival evolved ascended"
+  },
+  {
+    "url": "/blog/ark-melhor-comida-domar-kibble/",
+    "title": "ARK: qual é a melhor comida para domar cada criatura?",
+    "description": "Entenda como escolher kibble, carne, peixe e vegetais para domesticar criaturas sem desperdiçar recursos.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia",
+    "tags": "kibble comida tame"
+  },
+  {
+    "url": "/blog/ark-sobrevivencia-oceano-mergulho/",
+    "title": "ARK: sobrevivência no oceano — mergulho, oxigênio e predadores",
+    "description": "Preparação para exploração subaquática, equipamento, montarias e rotas de retorno.",
+    "category": "Games",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia",
+    "tags": "ark: sobrevivência no oceano — mergulho, oxigênio e predadores ark survival evolved ascended"
+  },
+  {
+    "url": "/blog/placa-de-video-como-escolher-vram-rtx-radeon/",
+    "title": "Como escolher uma placa de vídeo: VRAM, desempenho e consumo",
+    "description": "Guia para avaliar GPU por resolução, VRAM, benchmarks, consumo, tecnologias e compatibilidade com seu PC.",
+    "category": "Games",
+    "franchise": "PC Gaming",
+    "platform": [
+      "PC"
+    ],
+    "contentType": "Hardware",
+    "tags": "placa de vídeo gpu vram ray tracing consumo desempenho"
+  },
+  {
+    "url": "/blog/gta-5-modo-historia-guia-tres-protagonistas/",
+    "title": "GTA 5: como funciona o modo história e os três protagonistas",
+    "description": "Entenda a estrutura da campanha de GTA V, a alternância entre Michael, Franklin e Trevor e como aproveitar Los Santos.",
+    "category": "Games",
+    "franchise": "Grand Theft Auto",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia",
+    "tags": "gta 5 modo história michael franklin trevor los santos"
+  },
+  {
+    "url": "/blog/gta-5-tres-protagonistas-trocar-personagem/",
+    "title": "GTA 5: como funcionam os três protagonistas e a troca de personagens",
+    "description": "Entenda as habilidades e a troca entre Michael, Franklin e Trevor no modo história de GTA 5.",
+    "category": "Games",
+    "franchise": "GTA",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia",
+    "tags": "gta 5 michael franklin trevor"
+  },
+  {
+    "url": "/blog/gta-6-como-explorar-leonida-sem-spoilers/",
+    "title": "GTA 6: como explorar Leonida e organizar suas primeiras atividades",
+    "description": "Estratégias práticas para explorar o mapa de GTA 6, planejar deslocamentos e aproveitar atividades sem spoilers.",
+    "category": "Games",
+    "franchise": "Grand Theft Auto",
+    "platform": [
+      "PlayStation 5",
+      "Xbox Series X|S"
+    ],
+    "contentType": "Dicas",
+    "tags": "gta 6 leonida exploração mapa atividades"
+  },
+  {
+    "url": "/blog/gta-6-informacoes-oficiais-como-verificar/",
+    "title": "GTA 6: como verificar informações oficiais e separar rumores",
+    "description": "Aprenda a distinguir anúncios da Rockstar, reportagens, rumores e teorias sobre Grand Theft Auto VI.",
+    "category": "Games",
+    "franchise": "GTA",
+    "platform": [
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Checagem de informações",
+    "tags": "gta 6 rockstar confirmado rumores"
+  },
+  {
+    "url": "/blog/gta-6-guia-inicial-leonida-personagens/",
+    "title": "GTA 6: guia inicial de Leonida, Jason, Lucia e estrutura do jogo",
+    "description": "Conheça a proposta de GTA 6, seus protagonistas, Leonida, plataformas confirmadas e como começar sem depender de rumores.",
+    "category": "Games",
+    "franchise": "Grand Theft Auto",
+    "platform": [
+      "PlayStation 5",
+      "Xbox Series X|S"
+    ],
+    "contentType": "Guia",
+    "tags": "gta 6 grand theft auto vi leonida jason lucia guia iniciante"
+  },
+  {
+    "url": "/blog/gta-online-iniciantes-primeiros-negocios/",
+    "title": "GTA Online para iniciantes: primeiros passos, negócios e segurança",
+    "description": "Um roteiro para começar em GTA Online, escolher atividades, administrar dinheiro virtual e proteger sua conta.",
+    "category": "Games",
+    "franchise": "Grand Theft Auto",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Tutorial",
+    "tags": "gta online iniciante dinheiro negócios golpes segurança"
+  },
+  {
+    "url": "/blog/gta-online-comecar-do-zero/",
+    "title": "GTA Online: como começar do zero e evoluir sem desperdiçar dinheiro",
+    "description": "Roteiro para novos jogadores: atividades iniciais, compras prioritárias, segurança e progressão no GTA Online.",
+    "category": "Games",
+    "franchise": "GTA",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia",
+    "tags": "gta online iniciante"
+  },
+  {
+    "url": "/blog/gta-online-propriedades-negocios/",
+    "title": "GTA Online: como escolher propriedades e negócios para comprar",
+    "description": "Entenda a função de apartamentos, garagens e negócios e escolha compras de acordo com sua rotina no GTA Online.",
+    "category": "Games",
+    "franchise": "GTA",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Guia",
+    "tags": "gta online propriedades"
+  },
+  {
+    "url": "/blog/gta-online-ganhar-dinheiro-sem-glitches/",
+    "title": "GTA Online: formas de ganhar dinheiro sem usar glitches",
+    "description": "Conheça atividades legítimas para acumular dinheiro e compare retorno, tempo e investimento no GTA Online.",
+    "category": "Games",
+    "franchise": "GTA",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Dicas",
+    "tags": "gta online dinheiro farm"
+  },
+  {
+    "url": "/blog/monitor-gamer-hz-resolucao-painel-como-escolher/",
+    "title": "Monitor gamer: como escolher resolução, Hz, painel e tamanho",
+    "description": "Entenda 1080p, 1440p, 4K, 144 Hz, IPS, VA e VRR para escolher um monitor equilibrado.",
+    "category": "Games",
+    "franchise": "PC Gaming",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Periféricos",
+    "tags": "monitor gamer hz resolução ips va freesync gsync"
+  },
+  {
+    "url": "/blog/pc-gamer-como-escolher-processador-placa-video/",
+    "title": "PC gamer: como equilibrar processador e placa de vídeo",
+    "description": "Aprenda a combinar CPU e GPU, identificar gargalos e montar uma configuração equilibrada para jogos.",
+    "category": "Games",
+    "franchise": "PC Gaming",
+    "platform": [
+      "PC"
+    ],
+    "contentType": "Hardware",
+    "tags": "pc gamer processador cpu placa de vídeo gpu gargalo"
+  },
+  {
+    "url": "/blog/pc-gamer-identificar-gargalo-cpu-gpu/",
+    "title": "PC gamer: como identificar se o gargalo está na CPU ou na GPU",
+    "description": "Use métricas de uso, temperatura e frametime para encontrar o componente que limita seus jogos.",
+    "category": "Games",
+    "franchise": "PC Gamer",
+    "platform": [
+      "PC"
+    ],
+    "contentType": "Tutorial",
+    "tags": "pc gamer gargalo cpu gpu"
+  },
+  {
+    "url": "/blog/ps5-vs-ps5-pro-diferencas-vale-a-pena/",
+    "title": "PS5 vs PS5 Pro: diferenças gráficas, desempenho e como decidir",
+    "description": "Compare PS5 e PS5 Pro considerando resolução, taxa de quadros, armazenamento, tela e custo total.",
+    "category": "Games",
+    "franchise": "PlayStation",
+    "platform": [
+      "PlayStation 5"
+    ],
+    "contentType": "Comparativo",
+    "tags": "ps5 ps5 pro comparação console sony desempenho"
+  },
+  {
+    "url": "/blog/ps5-liberar-espaco-armazenamento/",
+    "title": "PS5: como liberar espaço de armazenamento com segurança",
+    "description": "Veja como identificar jogos pesados, remover capturas e gerenciar o armazenamento do PS5 sem apagar dados importantes.",
+    "category": "Games",
+    "franchise": "PlayStation",
+    "platform": [
+      "PlayStation"
+    ],
+    "contentType": "Tutorial",
+    "tags": "ps5 armazenamento SSD"
+  },
+  {
+    "url": "/blog/ps6-rumores-confirmacoes-guia/",
+    "title": "PS6: como separar informações confirmadas de rumores sobre a próxima geração",
+    "description": "Guia para acompanhar a próxima geração PlayStation sem confundir patentes, especulações e anúncios oficiais.",
+    "category": "Games",
+    "franchise": "PlayStation",
+    "platform": [
+      "PlayStation"
+    ],
+    "contentType": "Checagem de informações",
+    "tags": "ps6 rumores próxima geração"
+  },
+  {
+    "url": "/blog/xbox-series-x-vs-series-s/",
+    "title": "Xbox Series X vs Series S: quais são as diferenças na prática?",
+    "description": "Compare desempenho, resolução, armazenamento, leitor de discos e perfil de uso dos Xbox Series X e Series S.",
+    "category": "Games",
+    "franchise": "Xbox",
+    "platform": [
+      "Xbox"
+    ],
+    "contentType": "Comparativo",
+    "tags": "xbox series x series s"
+  },
+  {
+    "url": "/blog/xbox-series-x-vs-series-s-qual-escolher/",
+    "title": "Xbox Series X vs Series S: qual console combina com seu perfil?",
+    "description": "Entenda as diferenças de proposta entre Xbox Series X e Series S, armazenamento, mídia física e experiência em jogos.",
+    "category": "Games",
+    "franchise": "Xbox",
+    "platform": [
+      "Xbox Series X|S"
+    ],
+    "contentType": "Comparativo",
+    "tags": "xbox series x series s comparação console microsoft"
   }
 ]
