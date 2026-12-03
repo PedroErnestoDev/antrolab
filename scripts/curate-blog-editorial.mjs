@@ -191,6 +191,12 @@ catalog.sort((a,b)=>a.title.localeCompare(b.title,"pt-BR"));
 fs.writeFileSync(catalogPath,JSON.stringify(catalog,null,2)+"\n");
 const smPath=path.join(ROOT,"sitemap.xml");let sitemap=fs.readFileSync(smPath,"utf8");
 sitemap=sitemap.replace(/<url>\s*<loc>https:\/\/antrolab\.com\.br\/blog\/([^<]+)<\/loc>\s*<\/url>/g,(entry,part)=>keep.has(part.replace(/\/$/,""))?entry:"");
+const sitemapUrls=new Set([...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match=>match[1]));
+for(const file of articleFiles){
+ const slug=path.relative(ROOT,file).split(path.sep).join("/").split("/")[1];
+ const url=ORIGIN+"/blog/"+slug+"/";
+ if(!sitemapUrls.has(url)){sitemap=sitemap.replace("</urlset>", "  <url><loc>"+url+"</loc></url>\n</urlset>");sitemapUrls.add(url)}
+}
 fs.writeFileSync(smPath,sitemap);
 const blogPath=path.join(ROOT,"blog","index.html");let blog=fs.readFileSync(blogPath,"utf8");
 blog=blog.replace(/<title>[\s\S]*?<\/title>/i,"<title>Blog AntroLab: guias práticos sobre ferramentas digitais</title>");
