@@ -1,0 +1,101 @@
+import fs from "node:fs";
+import path from "node:path";
+
+const root = process.cwd();
+const blogDir = path.join(root, "blog");
+const origin = "https://antrolab.com.br";
+
+const readJson = (name) => {
+  const file = path.join(blogDir, name);
+  return fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")) : [];
+};
+const curated = new Map(
+  [...readJson("artigos.json"), ...readJson("games-catalog.json")].map((item) => [item.url, item])
+);
+const decode = (value = "") => value
+  .replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'")
+  .replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&nbsp;/g, " ")
+  .replace(/\s+/g, " ").trim();
+const meta = (html, name) => {
+  const escaped = name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const patterns = [
+    new RegExp('<meta\\s+name="' + escaped + '"\\s+content="([^"]*)"', "i"),
+    new RegExp('<meta\\s+property="' + escaped + '"\\s+content="([^"]*)"', "i")
+  ];
+  for (const pattern of patterns) {
+    const match = html.match(pattern);
+    if (match) return decode(match[1]);
+  }
+  return "";
+};
+const stripTags = (value = "") => decode(value.replace(/<[^>]*>/g, " "));
+const getText = (html, pattern) => {
+  const match = html.match(pattern);
+  return match ? stripTags(match[1]) : "";
+};
+const classify = (slug, title, html) => {
+  const text = (slug + " " + title + " " + html.slice(0, 5000)).toLowerCase();
+  const game = /\b(ark|gta|playstation|\bps[456]\b|xbox|minecraft|fortnite|nintendo|pc gamer|steam|the sims|valorant|counter-strike)\b/.test(text);
+  const franchise = /ark/.test(text) ? "ARK"
+    : /gta/.test(text) ? "GTA"
+    : /playstation|\bps[456]\b/.test(text) ? "PlayStation"
+    : /xbox/.test(text) ? "Xbox"
+    : /minecraft/.test(text) ? "Minecraft"
+    : /fortnite/.test(text) ? "Fortnite"
+    : /nintendo/.test(text) ? "Nintendo"
+    : "";
+  let category = game ? "Games" : "";
+  if (!category) {
+    const eyebrow = getText(html, /<span class="eyebrow">([\s\S]*?)<\/span>/i);
+    const candidate = eyebrow.split(/[\/·]/)[0].trim();
+    if (candidate && !/antrolab|conhecimento/i.test(candidate)) category = candidate;
+  }
+  if (!category) {
+    category = /pdf|documento/.test(text) ? "PDF e documentos"
+      : /qr.?code/.test(text) ? "QR Code"
+      : /imagem|foto|webp|jpg|png|avif/.test(text) ? "Imagens"
+      : /seguran|privacidade|senha|backup/.test(text) ? "Privacidade e segurança"
+      : /desenvolvimento|javascript|html|css|api|programa|c[oó]digo/.test(text) ? "Desenvolvimento web"
+      : "Tecnologia";
+  }
+  const platforms = [];
+  if (game) {
+    for (const [pattern, label] of [
+      [/\bpc\b|computador|windows/, "PC"],
+      [/playstation|\bps[456]\b/, "PlayStation"],
+      [/xbox/, "Xbox"],
+      [/nintendo|switch/, "Nintendo"]
+    ]) if (pattern.test(text)) platforms.push(label);
+    if (!platforms.length) platforms.push("PC", "PlayStation", "Xbox");
+  }
+  const contentType = /tutorial|passo a passo|como fazer|como criar|como configurar/.test(text) ? "Tutorial"
+    : /comparativo|vs\b|diferenças|qual escolher/.test(text) ? "Comparativo"
+    : /guia|estratégia|dicas/.test(text) ? "Guia"
+    : "Artigo";
+  return { category, franchise, platform: platforms, contentType };
+};
+
+const slugs = fs.readdirSync(blogDir, { withFileTypes: true })
+  .filter((entry) => entry.isDirectory() && fs.existsSync(path.join(blogDir, entry.name, "index.html")))
+  .map((entry) => entry.name)
+  .sort((a, b) => a.localeCompare(b, "pt-BR"));
+
+const articles = [];
+for (const slug of slugs) {
+  const html = fs.readFileSync(path.join(blogDir, slug, "index.html"), "utf8");
+  const url = `/blog/${slug}/`;
+  const saved = curated.get(url) || {};
+  const title = saved.title || meta(html, "og:title") || getText(html, /<title>([\s\S]*?)<\/title>/i).replace(/\\s*\\|\\s*AntroLab(?: Games)?$/i, "") || getText(html, /<h1[^>]*>([\s\S]*?)<\/h1>/i) || slug.replace(/-/g, " ");
+  const description = saved.description || meta(html, "description") || meta(html, "og:description");
+  const inferred = classify(slug, title, html);
+  articles.push({
+    url, title, description,
+    category: saved.category || inferred.category,
+    ...(saved.franchise || inferred.franchise ? { franchise: saved.franchise || inferred.franchise } : {}),
+    ...(saved.platform?.length || inferred.platform.length ? { platform: saved.platform?.length ? saved.platform : inferred.platform } : {}),
+    contentType: saved.contentType || inferred.contentType,
+    tags: saved.tags || ""
+  });
+}
+fs.writeFileSync(path.join(blogDir, "all-articles.json"), JSON.stringify(articles, null, 2) + "\n");
+console.log(`Generated blog/all-articles.json with ${articles.length} unique article pages.`);
