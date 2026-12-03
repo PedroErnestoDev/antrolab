@@ -1,0 +1,29 @@
+name: Validate article images
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "blog/**/index.html"
+      - "scripts/check-article-images.mjs"
+      - ".github/workflows/validate-article-images.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-images:
+    name: Check article image URLs
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate article images and fallbacks
+        run: node scripts/check-article-images.mjs
