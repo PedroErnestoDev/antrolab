@@ -1,0 +1,54 @@
+name: Curate editorial blog
+
+on:
+  push:
+    branches:
+      - "seo/editorial-blog-curation"
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  curate:
+    runs-on: ubuntu-latest
+    if: github.actor != 'github-actions[bot]'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.head_ref || github.ref_name }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Curate blog articles and indexation
+        run: node scripts/curate-blog-editorial.mjs
+      - name: Validate catalog and indexation
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          const catalog = JSON.parse(fs.readFileSync('blog/artigos.json', 'utf8'));
+          if (catalog.length !== 17) throw new Error('Expected 17 curated articles, got ' + catalog.length);
+          const slugs = new Set(catalog.map(x => x.url.split('/').filter(Boolean).at(-1)));
+          if (slugs.size !== catalog.length) throw new Error('Duplicate article URL in catalog');
+          const sitemap = fs.readFileSync('sitemap.xml', 'utf8');
+          for (const article of catalog) {
+            if (!sitemap.includes('https://antrolab.com.br' + article.url)) throw new Error('Missing curated URL in sitemap: ' + article.url);
+          }
+          for (const article of catalog) {
+            const html = fs.readFileSync('blog/' + article.url.split('/').filter(Boolean).at(-1) + '/index.html', 'utf8');
+            if (!html.includes('name="robots" content="index,follow"')) throw new Error('Curated article is not indexable: ' + article.url);
+            if (!html.includes('<article class="article-content">')) throw new Error('Missing article content: ' + article.url);
+          }
+          console.log('Validated ' + catalog.length + ' curated articles.');
+          NODE
+      - name: Commit curated blog
+        run: |
+          if [[ -n "$(git status --porcelain)" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add blog sitemap.xml scripts/curate-blog-editorial.mjs
+            git commit -m "content(blog): curate articles and remove thin pages from index"
+            git push
+          fi
