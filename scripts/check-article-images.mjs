@@ -39,7 +39,7 @@ function imageUrls(html) {
   }
   const og = html.match(/<meta\s+property=["']og:image["']\s+content=["']([^"']+)["']/i);
   if (og?.[1]) found.push({ url: og[1].trim(), role: "og:image" });
-  return found.filter(({ url }) => /^https?:\/\//i.test(url));
+  return found.filter(({ url }) => /^https?:\/\//i.test(url) || (url.startsWith("/") && !url.startsWith("//")));
 }
 
 async function checkUrl(url) {
