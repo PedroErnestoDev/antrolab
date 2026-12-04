@@ -48,7 +48,14 @@ h1,h2,h3,p{margin-top:0}h1,h2{font-family:Manrope,'DM Sans',sans-serif;letter-sp
 .article-content .ark-article-image figcaption a{font-weight:700}
 
 
-/* Capas dos artigos no catálogo */
-.blog-card.has-cover{padding-top:0;overflow:hidden}
-.blog-card-cover{display:block;width:calc(100% + 46px);height:190px;margin:0 -23px 18px;object-fit:cover;object-position:center;border-radius:17px 17px 0 0;background:var(--surface-2)}
-@media(max-width:680px){.blog-card-cover{width:calc(100% + 36px);height:190px;margin:0 -18px 16px}}
+
+
+/* Cards uniformes e capas editoriais verificadas */
+.blog-grid{grid-auto-rows:1fr;align-items:stretch}
+.blog-card{height:100%;min-height:340px;box-sizing:border-box;overflow:hidden}
+.blog-card h2{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;min-height:75px}
+.blog-card p:not(.blog-read){display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.blog-card.has-cover{padding-top:0}
+.blog-card-cover{display:block;flex:0 0 auto;width:calc(100% + 46px);height:auto;aspect-ratio:16/9;margin:0 -23px 18px;object-fit:cover;object-position:center;background:var(--surface-2);border-radius:17px 17px 0 0}
+@media(max-width:760px){.blog-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.blog-grid{grid-template-columns:1fr}.blog-card{min-height:0}.blog-card h2{min-height:0}}
