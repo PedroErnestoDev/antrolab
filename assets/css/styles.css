@@ -46,3 +46,9 @@ h1,h2,h3,p{margin-top:0}h1,h2{font-family:Manrope,'DM Sans',sans-serif;letter-sp
 .article-content .ark-article-image figcaption{padding:11px 14px;color:var(--muted);font-size:12px;line-height:1.6}
 .article-content .ark-article-image figcaption span{display:block;margin-top:4px}
 .article-content .ark-article-image figcaption a{font-weight:700}
+
+
+/* Capas dos artigos no catálogo */
+.blog-card.has-cover{padding-top:0;overflow:hidden}
+.blog-card-cover{display:block;width:calc(100% + 46px);height:190px;margin:0 -23px 18px;object-fit:cover;object-position:center;border-radius:17px 17px 0 0;background:var(--surface-2)}
+@media(max-width:680px){.blog-card-cover{width:calc(100% + 36px);height:190px;margin:0 -18px 16px}}
