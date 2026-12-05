@@ -1219,8 +1219,8 @@
   },
   {
     "url": "/blog/ark-farm-de-xp-matando-filhotes/",
-    "title": "ARK: por que matar filhotes do próprio dinossauro dá XP?",
-    "description": "Entenda por que filhotes podem conceder XP como adultos, como funciona o farm de experiência, quais dinos rendem mais e as diferenças entre ASE e ASA.",
+    "title": "ARK: por que matar filhotes dá XP? Farm de experiência explicado",
+    "description": "Entenda por que matar filhotes no ARK pode render XP como se fossem adultos, quais dinos compensam, como funciona o farm e o que muda entre Survival Evolved e Ascended.",
     "category": "Games",
     "franchise": "ARK",
     "platform": [
@@ -1228,8 +1228,8 @@
       "PlayStation",
       "Xbox"
     ],
-    "contentType": "Guia",
-    "tags": "ark matar filhotes da xp farm de xp ark como ganhar xp ark filhotes dão xp matar filhote com o próprio dinossauro carcharodontosaurus carcha 3000 xp ark survival evolved ark survival ascended xp pve pvp breeding"
+    "contentType": "Comparativo",
+    "tags": ""
   },
   {
     "url": "/blog/ark-farmar-metal-rotas-recursos/",
@@ -11491,18 +11491,6 @@
     "tags": ""
   },
   {
-    "url": "/blog/xbox-series-x-vs-series-s-qual-escolher/",
-    "title": "Xbox Series X vs Series S: qual console combina com seu perfil?",
-    "description": "Entenda as diferenças de proposta entre Xbox Series X e Series S, armazenamento, mídia física e experiência em jogos.",
-    "category": "Games",
-    "franchise": "Xbox",
-    "platform": [
-      "Xbox Series X|S"
-    ],
-    "contentType": "Comparativo",
-    "tags": "xbox series x series s comparação console microsoft"
-  },
-  {
     "url": "/blog/xbox-series-x-vs-series-s/",
     "title": "Xbox Series X vs Series S: quais são as diferenças na prática?",
     "description": "Compare desempenho, resolução, armazenamento, leitor de discos e perfil de uso dos Xbox Series X e Series S.",
@@ -11513,6 +11501,18 @@
     ],
     "contentType": "Comparativo",
     "tags": "xbox series x series s"
+  },
+  {
+    "url": "/blog/xbox-series-x-vs-series-s-qual-escolher/",
+    "title": "Xbox Series X vs Series S: qual console combina com seu perfil?",
+    "description": "Entenda as diferenças de proposta entre Xbox Series X e Series S, armazenamento, mídia física e experiência em jogos.",
+    "category": "Games",
+    "franchise": "Xbox",
+    "platform": [
+      "Xbox Series X|S"
+    ],
+    "contentType": "Comparativo",
+    "tags": "xbox series x series s comparação console microsoft"
   },
   {
     "url": "/blog/zip-e-rar-diferencas/",
