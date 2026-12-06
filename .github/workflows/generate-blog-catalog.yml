@@ -13,6 +13,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: generate-blog-catalog-main
+  cancel-in-progress: false
+
 jobs:
   generate:
     runs-on: ubuntu-latest
@@ -39,12 +43,51 @@ jobs:
           }
           console.log('Validated ' + articles.length + ' article pages.');
           NODE
-      - name: Commit generated catalog
+      - name: Commit generated catalog safely
+        shell: bash
         run: |
-          if [[ -n "$(git status --porcelain)" ]]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # A different commit may reach main while this job is generating the
+          # catalog. Always start from the newest remote state and regenerate.
+          for attempt in 1 2 3 4 5; do
+            echo "Catalog publish attempt ${attempt}/5"
+            git fetch origin main
+            git reset --hard origin/main
+
+            node scripts/generate-blog-catalog.mjs
+
+            node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          const articles = JSON.parse(fs.readFileSync('blog/all-articles.json', 'utf8'));
+          const paths = fs.readdirSync('blog', { withFileTypes: true })
+            .filter(entry => entry.isDirectory() && fs.existsSync('blog/' + entry.name + '/index.html'));
+          if (articles.length !== paths.length) throw new Error('Catalog count does not match article pages');
+          const urls = new Set(articles.map(article => article.url));
+          if (urls.size !== articles.length) throw new Error('Duplicate article URL in catalog');
+          for (const article of articles) {
+            if (!article.title || !article.description) throw new Error('Missing title/description: ' + article.url);
+          }
+          console.log('Validated ' + articles.length + ' article pages.');
+          NODE
+
             git add blog/all-articles.json
+            if git diff --cached --quiet; then
+              echo "Catalog is already up to date."
+              exit 0
+            fi
+
             git commit -m "build(blog): publish complete article catalog"
-            git push
-          fi
+            if git push origin HEAD:main; then
+              echo "Catalog published successfully."
+              exit 0
+            fi
+
+            echo "main changed during push; retrying from the latest main."
+            sleep 2
+          done
+
+          echo "Could not publish catalog after 5 attempts."
+          exit 1
