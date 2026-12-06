@@ -11,6 +11,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: antrolab-main-content-pipelines
+  cancel-in-progress: false
+
 jobs:
   curate:
     runs-on: ubuntu-latest
