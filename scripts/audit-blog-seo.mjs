@@ -85,3 +85,5 @@ const report = { summary, issues, pages }, outputDir = path.join(ROOT, "reports"
 fs.mkdirSync(outputDir, { recursive: true });
 fs.writeFileSync(path.join(outputDir, "blog-seo-audit.json"), JSON.stringify(report, null, 2) + "\n");
 console.log(JSON.stringify(summary, null, 2));
+console.log("BROKEN_INTERNAL_LINK_DETAILS=" + JSON.stringify(issues.filter((issue) => issue.type === "broken-internal-blog-links")));
+console.log("DUPLICATE_BODY_DETAILS=" + JSON.stringify(issues.filter((issue) => issue.type === "duplicate-body")));
