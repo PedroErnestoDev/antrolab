@@ -3,6 +3,7 @@ import { execFileSync } from "node:child_process";
 import path from "node:path";
 
 const root = process.cwd();
+const siteOrigin = "https://antrolab.com.br";
 const event = process.env.GITHUB_EVENT_NAME || "manual";
 const base = process.env.GITHUB_BASE_REF || "main";
 
@@ -43,6 +44,10 @@ function imageUrls(html) {
 }
 
 async function checkUrl(url) {
+  if (/^https?:\\/\\//i.test(url)) {
+    const parsed = new URL(url);
+    if (parsed.origin === siteOrigin) url = parsed.pathname;
+  }
   if (url.startsWith("/") && !url.startsWith("//")) {
     const localPath = path.resolve(root, "." + url);
     const relative = path.relative(root, localPath);
