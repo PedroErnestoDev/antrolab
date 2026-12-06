@@ -58,11 +58,12 @@ const classify = (slug, title, html) => {
     if (candidate && !/antrolab|conhecimento/i.test(candidate)) category = candidate;
   }
   if (!category) {
-    category = /pdf|documento/.test(text) ? "PDF e documentos"
-      : /qr.?code/.test(text) ? "QR Code"
-      : /seguran|privacidade|senha|backup/.test(text) ? "Privacidade e segurança"
-      : /desenvolvimento|javascript|html|css|api|programa|c[oó]digo/.test(text) ? "Desenvolvimento web"
-      : /imagem|foto|webp|jpg|png|avif/.test(text) ? "Imagens"
+    const topic = (slug + " " + title).toLowerCase();
+    category = /pdf|documento/.test(topic) ? "PDF e documentos"
+      : /qr.?code/.test(topic) ? "QR Code"
+      : /privacidade|politica-de-privacidade|seguranca-digital|gerenciador-de-senhas|backup/.test(topic) ? "Privacidade e segurança"
+      : /desenvolvimento|javascript|html|css|api|programa|c[oó]digo/.test(topic) ? "Desenvolvimento web"
+      : /imagem|foto|webp|jpg|png|avif/.test(topic) ? "Imagens"
       : "Tecnologia";
   }
   const platforms = [];
