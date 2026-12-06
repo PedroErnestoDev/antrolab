@@ -4,9 +4,9 @@
     "issueCounts": {
       "no-images-review": 1286
     },
-    "noindexPages": 136,
+    "noindexPages": 134,
     "pagesMissingFromSitemap": 0,
-    "noindexPagesCorrectlyExcludedFromSitemap": 136,
+    "noindexPagesCorrectlyExcludedFromSitemap": 134,
     "pagesWithImages": 16,
     "pagesBelow250Words": 0,
     "duplicateTitleGroups": 0,
@@ -5706,13 +5706,13 @@
       "h1": "ARK: Doedicurus — como domar e coletar pedra rapidamente",
       "description": "Guia para domesticar o Doedicurus e organizar uma rota eficiente de coleta de pedra.",
       "canonical": "https://antrolab.com.br/blog/ark-doedicurus-coletar-pedra/",
-      "robots": "noindex,follow",
+      "robots": "index,follow",
       "words": 510,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
-      "inSitemap": false,
+      "inSitemap": true,
       "bodyFingerprint": "201ff576"
     },
     {
@@ -6171,13 +6171,13 @@
       "h1": "ARK: como domar o Tapejara e aproveitar sua montaria aérea versátil",
       "description": "Guia do Tapejara: como imobilizar um voador arisco, aplicar torpor com segurança e usar sua sela para transporte e combate.",
       "canonical": "https://antrolab.com.br/blog/ark-domar-tapejara-bola-montaria-aerea/",
-      "robots": "noindex,follow",
+      "robots": "index,follow",
       "words": 506,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 2,
       "brokenInternalLinks": [],
-      "inSitemap": false,
+      "inSitemap": true,
       "bodyFingerprint": "876364a2"
     },
     {
