@@ -1,0 +1,102 @@
+import fs from "node:fs";
+import path from "node:path";
+
+const ROOT = process.cwd();
+const BLOG = path.join(ROOT, "blog");
+const ORIGIN = "https://antrolab.com.br";
+const SITEMAP = fs.readFileSync(path.join(ROOT, "sitemap.xml"), "utf8");
+const sitemapUrls = new Set([...SITEMAP.matchAll(/<loc>([^<]+)<\\/loc>/g)].map((m) => m[1]));
+
+const decode = (s = "") => s
+  .replace(/&amp;/g, "&").replace(/&quot;/g, '"')
+  .replace(/&#39;|&apos;/g, "'").replace(/&lt;/g, "<")
+  .replace(/&gt;/g, ">").replace(/&nbsp;/g, " ");
+const strip = (s = "") => decode(s
+  .replace(/<script\\b[\\s\\S]*?<\\/script>/gi, " ")
+  .replace(/<style\\b[\\s\\S]*?<\\/style>/gi, " ")
+  .replace(/<[^>]+>/g, " ")).replace(/\\s+/g, " ").trim();
+const tag = (html, re) => html.match(re)?.[1] || "";
+const meta = (html, name) => {
+  const re = new RegExp('<meta\\\\b(?=[^>]*\\\\bname=["\\\\\\']' + name + '["\\\\\\'])[^>]*content=["\\\\\\']([^"\\\\\\']*)', "i");
+  return html.match(re)?.[1] || "";
+};
+const hashText = (s) => {
+  let h = 2166136261;
+  for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619);
+  return (h >>> 0).toString(16);
+};
+const articleFiles = fs.readdirSync(BLOG, { withFileTypes: true })
+  .filter((e) => e.isDirectory() && fs.existsSync(path.join(BLOG, e.name, "index.html")))
+  .map((e) => ({ slug: e.name, file: path.join(BLOG, e.name, "index.html") }))
+  .sort((a, b) => a.slug.localeCompare(b.slug));
+
+const knownUrls = new Set(articleFiles.map(({ slug }) => "/blog/" + slug + "/"));
+const issues = [];
+const pages = [];
+const titleMap = new Map();
+const descriptionMap = new Map();
+const bodyMap = new Map();
+
+for (const { slug, file } of articleFiles) {
+  const html = fs.readFileSync(file, "utf8");
+  const url = "/blog/" + slug + "/";
+  const title = strip(tag(html, /<title\\b[^>]*>([\\s\\S]*?)<\\/title>/i));
+  const h1 = strip(tag(html, /<h1\\b[^>]*>([\\s\\S]*?)<\\/h1>/i));
+  const description = meta(html, "description").trim();
+  const canonical = html.match(/<link\\b[^>]*rel=["']canonical["'][^>]*href=["']([^"']+)["']/i)?.[1] || "";
+  const robots = meta(html, "robots").toLowerCase();
+  const article = html.match(/<article\\b[^>]*class=["'][^"']*article-content[^"']*["'][\\s\\S]*?<\\/article>/i)?.[0] || "";
+  const visible = strip(article);
+  const words = visible ? visible.split(/\\s+/).length : 0;
+  const internalBlogLinks = [...article.matchAll(/href=["'](\\/blog\\/[^"'#?]+)["']/gi)].map((m) => m[1]);
+  const images = [...article.matchAll(/<img\\b[^>]*>/gi)].map((m) => m[0]);
+  const missingAlt = images.filter((img) => !/\\balt=["'][^"']+["']/i.test(img)).length;
+  const brokenInternalLinks = internalBlogLinks.filter((href) => {
+    const normalized = href.endsWith("/") ? href : href + "/";
+    const slugPart = normalized.split("/").filter(Boolean).at(-1);
+    return normalized !== "/blog/" && !knownUrls.has(normalized) && !fs.existsSync(path.join(BLOG, slugPart || "", "index.html"));
+  });
+  const bodyFingerprint = hashText(visible.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim());
+  const page = { url, title, h1, description, canonical, robots, words, images: images.length, missingAlt, internalBlogLinks: internalBlogLinks.length, brokenInternalLinks, inSitemap: sitemapUrls.has(ORIGIN + url), bodyFingerprint };
+  pages.push(page);
+
+  if (!title) issues.push({ type: "missing-title", url });
+  if (!h1) issues.push({ type: "missing-h1", url });
+  if (!description) issues.push({ type: "missing-description", url });
+  else if (description.length < 70 || description.length > 165) issues.push({ type: "description-length", url, length: description.length });
+  if (canonical !== ORIGIN + url) issues.push({ type: "canonical-mismatch", url, canonical });
+  if (robots.includes("noindex")) issues.push({ type: "noindex", url });
+  if (!robots || !robots.includes("index")) issues.push({ type: "robots-directive-review", url, robots });
+  if (!article) issues.push({ type: "article-content-missing", url });
+  if (words < 250) issues.push({ type: "thin-content-review", url, words });
+  if (internalBlogLinks.length === 0) issues.push({ type: "no-internal-blog-links", url });
+  if (missingAlt) issues.push({ type: "images-missing-alt", url, count: missingAlt });
+  if (brokenInternalLinks.length) issues.push({ type: "broken-internal-blog-links", url, links: brokenInternalLinks });
+  if (!sitemapUrls.has(ORIGIN + url)) issues.push({ type: "missing-from-sitemap", url });
+
+  for (const [value, map] of [[title.toLowerCase(), titleMap], [description.toLowerCase(), descriptionMap], [bodyFingerprint, bodyMap]]) {
+    if (!value) continue;
+    if (!map.has(value)) map.set(value, []);
+    map.get(value).push(url);
+  }
+}
+
+for (const [type, map] of [["duplicate-title", titleMap], ["duplicate-description", descriptionMap], ["duplicate-body", bodyMap]]) {
+  for (const urls of map.values()) if (urls.length > 1) issues.push({ type, urls });
+}
+const summary = {
+  generatedAt: new Date().toISOString(),
+  articlePagesScanned: pages.length,
+  issueCounts: issues.reduce((acc, issue) => (acc[issue.type] = (acc[issue.type] || 0) + 1, acc), {}),
+  noindexPages: pages.filter((p) => p.robots.includes("noindex")).length,
+  pagesMissingFromSitemap: pages.filter((p) => !p.inSitemap).length,
+  pagesBelow250Words: pages.filter((p) => p.words < 250).length,
+  duplicateTitleGroups: [...titleMap.values()].filter((x) => x.length > 1).length,
+  duplicateDescriptionGroups: [...descriptionMap.values()].filter((x) => x.length > 1).length,
+  duplicateBodyGroups: [...bodyMap.values()].filter((x) => x.length > 1).length
+};
+const report = { summary, issues, pages };
+const outputDir = path.join(ROOT, "reports");
+fs.mkdirSync(outputDir, { recursive: true });
+fs.writeFileSync(path.join(outputDir, "blog-seo-audit.json"), JSON.stringify(report, null, 2) + "\\n");
+console.log(JSON.stringify(summary, null, 2));
