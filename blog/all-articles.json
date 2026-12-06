@@ -42,10 +42,12 @@
     "category": "Games",
     "franchise": "ARK",
     "platform": [
-      "PC"
+      "PC",
+      "PlayStation",
+      "Xbox"
     ],
-    "contentType": "Solução de problemas",
-    "tags": "ark ase colmeia vazia abelha rainha bee hive single player the island bug"
+    "contentType": "Guia",
+    "tags": "ark colmeias vazias abelha rainha single player ark survival evolved ascended"
   },
   {
     "url": "/blog/ark-como-derrotar-todos-os-chefes/",
