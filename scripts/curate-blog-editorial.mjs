@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-const ROOT=process.cwd(), ORIGIN="https://antrolab.com.br", TODAY="2026-12-03";
+const ROOT=process.cwd(), ORIGIN="https://antrolab.com.br", TODAY="2026-12-06";
 const editorial={
 "avif-ou-webp":{title:"AVIF ou WebP: qual formato escolher para imagens na web",description:"Compare AVIF e WebP em compressão, transparência, compatibilidade e desempenho. Veja como escolher e testar o formato adequado para seu site.",category:"Imagens",sections:[
 ["Diferenças entre AVIF e WebP","WebP oferece compressão com e sem perdas, transparência e animação, com suporte amplo nos navegadores atuais. AVIF utiliza a tecnologia de codificação AV1 e pode produzir arquivos ainda menores em determinadas imagens. O resultado depende do conteúdo, dos parâmetros de codificação e das ferramentas utilizadas."],
@@ -199,14 +199,14 @@ for(const file of articleFiles){
 }
 fs.writeFileSync(smPath,sitemap);
 const blogPath=path.join(ROOT,"blog","index.html");let blog=fs.readFileSync(blogPath,"utf8");
-blog=blog.replace(/<title>[\s\S]*?<\/title>/i,"<title>Blog AntroLab: guias práticos sobre ferramentas digitais</title>");
-blog=blog.replace(/<meta name="description" content="[^"]*">/i,'<meta name="description" content="Guias aprofundados sobre imagens, PDF, QR Codes, texto, segurança e desenvolvimento web. Tutoriais objetivos com exemplos e ferramentas gratuitas.">');
-blog=blog.replace(/<meta property="og:title" content="[^"]*">/i,'<meta property="og:title" content="Blog AntroLab: guias práticos sobre ferramentas digitais">');
-blog=blog.replace(/<meta property="og:description" content="[^"]*">/i,'<meta property="og:description" content="Guias aprofundados sobre imagens, PDF, QR Codes, texto, segurança e desenvolvimento web.">');
-blog=blog.replace(/<meta name="twitter:title" content="[^"]*">/i,'<meta name="twitter:title" content="Blog AntroLab: guias práticos sobre ferramentas digitais">');
-blog=blog.replace(/<meta name="twitter:description" content="[^"]*">/i,'<meta name="twitter:description" content="Guias aprofundados sobre imagens, PDF, QR Codes, texto, segurança e desenvolvimento web.">');
+blog=blog.replace(/<title>[\s\S]*?<\/title>/i,"<title>AntroLab Games: guias de ARK, GTA e tecnologia</title>");
+blog=blog.replace(/<meta name="description" content="[^"]*">/i,'<meta name="description" content="Guias completos de ARK, GTA, PC gamer, PlayStation, Xbox e tecnologia. Tutoriais práticos, comparativos e soluções para dúvidas reais dos jogadores.">');
+blog=blog.replace(/<meta property="og:title" content="[^"]*">/i,'<meta property="og:title" content="AntroLab Games: guias de ARK, GTA e tecnologia">');
+blog=blog.replace(/<meta property="og:description" content="[^"]*">/i,'<meta property="og:description" content="Guias completos de ARK, GTA, PC gamer, PlayStation, Xbox e tecnologia.">');
+blog=blog.replace(/<meta name="twitter:title" content="[^"]*">/i,'<meta name="twitter:title" content="AntroLab Games: guias de ARK, GTA e tecnologia">');
+blog=blog.replace(/<meta name="twitter:description" content="[^"]*">/i,'<meta name="twitter:description" content="Guias completos de ARK, GTA, PC gamer, PlayStation, Xbox e tecnologia.">');
 blog=blog.replace(/<h1>Guias para resolver tarefas <span>digitais\.<\/span><\/h1>/,'<h1>Guias práticos para resolver tarefas <span>digitais.</span></h1>');
 blog=blog.replace(/<p>Mais de mil guias práticos para aprender, comparar opções e resolver tarefas digitais com segurança e autonomia\.<\/p>/,'<p>Conteúdo revisado e aprofundado sobre imagens, documentos, QR Codes, texto, segurança e desenvolvimento web.</p>');
-blog=blog.replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/i,(m,j)=>{const schema=JSON.parse(j);schema.name="Blog AntroLab — Guias práticos sobre ferramentas digitais";schema.description="Guias aprofundados sobre imagens, PDF, QR Codes, texto, segurança e desenvolvimento web.";return '<script type="application/ld+json">'+JSON.stringify(schema)+'</script>'});
+blog=blog.replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/i,(m,j)=>{const schema=JSON.parse(j);schema.name="AntroLab Games — guias de ARK, GTA e tecnologia";schema.description="Guias completos de ARK, GTA, PC gamer, PlayStation, Xbox e tecnologia.";return '<script type="application/ld+json">'+JSON.stringify(schema)+'</script>'});
 fs.writeFileSync(blogPath,blog);
 console.log(JSON.stringify({articlePagesScanned:articleFiles.length,rewrittenWithUniqueContent:rewritten,pagesSetNoindex:noindex,indexableArticles:catalog.length,sitemapUrls:(sitemap.match(/<url>/g)||[]).length},null,2));
