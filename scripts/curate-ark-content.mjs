@@ -118,7 +118,7 @@ for (const name of ["artigos.json"]) {
 }
 const gamesCatalogPath = path.join(BLOG, "games-catalog.json");
 if (fs.existsSync(gamesCatalogPath)) {
-  const games = filterCatalog(readJson("games-catalog.json")).filter((item) => !/^\\/blog\\/ark-[^/]+\\/$/.test(item.url || ""));
+  const games = filterCatalog(readJson("games-catalog.json")).filter((item) => !/^\/blog\/ark-[^/]+\/$/.test(item.url || ""));
   const byUrl = new Map(games.map((item) => [item.url, item]));
   for (const item of eligible) {
     byUrl.set(item.url, {
