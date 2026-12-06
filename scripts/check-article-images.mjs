@@ -44,7 +44,7 @@ function imageUrls(html) {
 }
 
 async function checkUrl(url) {
-  if (/^https?:\\/\\//i.test(url)) {
+  if (url.startsWith("https://") || url.startsWith("http://")) {
     const parsed = new URL(url);
     if (parsed.origin === siteOrigin) url = parsed.pathname;
   }
