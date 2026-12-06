@@ -38,6 +38,8 @@ jobs:
         run: node scripts/repair-ark-image-references.mjs
       - name: Optimize technical SEO across all article pages
         run: node scripts/optimize-blog-seo.mjs
+      - name: Curate ARK articles, remove vector artwork and filter indexation
+        run: node scripts/curate-ark-content.mjs
       - name: Run full SEO and editorial quality audit
         run: node scripts/audit-blog-seo.mjs
       - name: Validate catalog and indexation
@@ -48,25 +50,34 @@ jobs:
           const slugs = fs.readdirSync('blog', { withFileTypes: true })
             .filter(entry => entry.isDirectory() && fs.existsSync('blog/' + entry.name + '/index.html'))
             .map(entry => entry.name);
-          if (catalog.length !== slugs.length) throw new Error('Catalog count does not match article pages');
-          const urls = new Set(catalog.map(x => x.url));
-          if (urls.size !== catalog.length) throw new Error('Duplicate article URL in catalog');
           const sitemap = fs.readFileSync('sitemap.xml', 'utf8');
+          const indexable = [];
           for (const slug of slugs) {
             const url = '/blog/' + slug + '/';
-            if (!sitemap.includes('https://antrolab.com.br' + url)) throw new Error('Missing article URL in sitemap: ' + url);
             const html = fs.readFileSync('blog/' + slug + '/index.html', 'utf8');
-            if (!html.includes('name="robots" content="index,follow"')) throw new Error('Article is not indexable: ' + url);
-            if (html.includes('noindex')) throw new Error('Conflicting noindex directive: ' + url);
+            const robots = html.match(/<meta\\s+name="robots"\\s+content="([^"]+)"/i)?.[1] || '';
+            const isNoindex = /noindex/i.test(robots);
+            const inSitemap = sitemap.includes('https://antrolab.com.br' + url);
+            if (isNoindex) {
+              if (inSitemap) throw new Error('Noindex page must not be in sitemap: ' + url);
+              continue;
+            }
+            if (!/index,follow/i.test(robots)) throw new Error('Unexpected robots directive: ' + url);
+            if (!inSitemap) throw new Error('Missing indexable article URL in sitemap: ' + url);
+            indexable.push(url);
           }
-          console.log('Validated ' + slugs.length + ' indexable article pages.');
+          if (catalog.length !== indexable.length) throw new Error('Catalog count does not match indexable article pages');
+          const urls = new Set(catalog.map(x => x.url));
+          if (urls.size !== catalog.length) throw new Error('Duplicate article URL in catalog');
+          for (const url of urls) if (!indexable.includes(url)) throw new Error('Catalog contains a non-indexable page: ' + url);
+          console.log('Validated ' + indexable.length + ' indexable article pages and ' + (slugs.length - indexable.length) + ' noindex pages.');
           NODE
       - name: Commit curated blog
         run: |
           if [[ -n "$(git status --porcelain)" ]]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add blog sitemap.xml scripts/curate-blog-editorial.mjs scripts/generate-blog-catalog.mjs scripts/optimize-blog-seo.mjs scripts/add-related-articles.mjs scripts/repair-ark-image-references.mjs scripts/repair-adsense-readiness.mjs scripts/audit-blog-seo.mjs reports/blog-seo-audit.json
+            git add -A
             git commit -m "content(blog): curate articles and remove thin pages from index"
             git push
           fi
