@@ -2,8 +2,7 @@
   "summary": {
     "articlePagesScanned": 1302,
     "issueCounts": {
-      "no-images-review": 1114,
-      "duplicate-body": 2
+      "no-images-review": 1114
     },
     "noindexPages": 0,
     "pagesMissingFromSitemap": 0,
@@ -11,7 +10,7 @@
     "pagesBelow250Words": 0,
     "duplicateTitleGroups": 0,
     "duplicateDescriptionGroups": 0,
-    "duplicateBodyGroups": 2
+    "duplicateBodyGroups": 0
   },
   "issues": [
     {
@@ -4469,27 +4468,6 @@
     {
       "type": "no-images-review",
       "url": "/blog/zip-e-rar-diferencas/"
-    },
-    {
-      "type": "duplicate-body",
-      "urls": [
-        "/blog/fontes-incorporadas-pdf/",
-        "/blog/o-que-e-pdfa/",
-        "/blog/pdf-digitalizado/",
-        "/blog/pdf-pronto-para-impressao/",
-        "/blog/preparar-curriculo-pdf/",
-        "/blog/proteger-pdf-com-senha/"
-      ]
-    },
-    {
-      "type": "duplicate-body",
-      "urls": [
-        "/blog/qr-code-cardapios/",
-        "/blog/qr-code-nao-le/",
-        "/blog/qr-code-pode-expirar/",
-        "/blog/seguranca-ao-escanear-qr-code/",
-        "/blog/testar-qr-code/"
-      ]
     }
   ],
   "pages": [
@@ -22635,13 +22613,13 @@
       "description": "Guia prático do AntroLab: fontes incorporadas em pdf: por que são importantes. Entenda os conceitos, siga recomendações e evite erros comuns.",
       "canonical": "https://antrolab.com.br/blog/fontes-incorporadas-pdf/",
       "robots": "index,follow",
-      "words": 270,
+      "words": 379,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "22eace93"
+      "bodyFingerprint": "3b3f5e71"
     },
     {
       "url": "/blog/formato-ideal-logotipos/",
@@ -23190,13 +23168,13 @@
       "description": "Guia prático do AntroLab: o que é pdf/a e quando utilizar. Entenda os conceitos, siga recomendações e evite erros comuns.",
       "canonical": "https://antrolab.com.br/blog/o-que-e-pdfa/",
       "robots": "index,follow",
-      "words": 270,
+      "words": 378,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "22eace93"
+      "bodyFingerprint": "fb89802d"
     },
     {
       "url": "/blog/ocr-em-pdf/",
@@ -23370,13 +23348,13 @@
       "description": "Guia prático do AntroLab: como reconhecer um pdf digitalizado. Entenda os conceitos, siga recomendações e evite erros comuns.",
       "canonical": "https://antrolab.com.br/blog/pdf-digitalizado/",
       "robots": "index,follow",
-      "words": 270,
+      "words": 375,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "22eace93"
+      "bodyFingerprint": "6e730dae"
     },
     {
       "url": "/blog/pdf-ou-docx/",
@@ -23400,13 +23378,13 @@
       "description": "Guia prático do AntroLab: como verificar se um pdf está pronto para impressão. Entenda os conceitos, siga recomendações e evite erros comuns.",
       "canonical": "https://antrolab.com.br/blog/pdf-pronto-para-impressao/",
       "robots": "index,follow",
-      "words": 270,
+      "words": 375,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "22eace93"
+      "bodyFingerprint": "1693dc87"
     },
     {
       "url": "/blog/pixels-centimetros-resolucao/",
@@ -23475,13 +23453,13 @@
       "description": "Guia prático do AntroLab: como preparar um currículo em pdf. Entenda os conceitos, siga recomendações e evite erros comuns.",
       "canonical": "https://antrolab.com.br/blog/preparar-curriculo-pdf/",
       "robots": "index,follow",
-      "words": 270,
+      "words": 371,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "22eace93"
+      "bodyFingerprint": "c11b1f7c"
     },
     {
       "url": "/blog/preparar-imagens-apresentacoes/",
@@ -23550,13 +23528,13 @@
       "description": "Guia prático do AntroLab: como proteger um pdf com senha. Entenda os conceitos, siga recomendações e evite erros comuns.",
       "canonical": "https://antrolab.com.br/blog/proteger-pdf-com-senha/",
       "robots": "index,follow",
-      "words": 270,
+      "words": 381,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "22eace93"
+      "bodyFingerprint": "63c43306"
     },
     {
       "url": "/blog/ps5-liberar-espaco-armazenamento/",
@@ -23610,13 +23588,13 @@
       "description": "Guia prático do AntroLab: como usar qr code em cardápios. Entenda os conceitos, siga recomendações e evite erros comuns.",
       "canonical": "https://antrolab.com.br/blog/qr-code-cardapios/",
       "robots": "index,follow",
-      "words": 268,
+      "words": 372,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "399072c2"
+      "bodyFingerprint": "44871901"
     },
     {
       "url": "/blog/qr-code-cartao-visita/",
@@ -23655,13 +23633,13 @@
       "description": "Guia prático do AntroLab: por que um qr code não está sendo lido. Entenda os conceitos, siga recomendações e evite erros comuns.",
       "canonical": "https://antrolab.com.br/blog/qr-code-nao-le/",
       "robots": "index,follow",
-      "words": 268,
+      "words": 372,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "399072c2"
+      "bodyFingerprint": "327bbc9"
     },
     {
       "url": "/blog/qr-code-para-wifi/",
@@ -23685,13 +23663,13 @@
       "description": "Guia prático do AntroLab: qr code pode expirar? entenda os tipos. Entenda os conceitos, siga recomendações e evite erros comuns.",
       "canonical": "https://antrolab.com.br/blog/qr-code-pode-expirar/",
       "robots": "index,follow",
-      "words": 268,
+      "words": 379,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "399072c2"
+      "bodyFingerprint": "3d2fa78c"
     },
     {
       "url": "/blog/qr-estatico-dinamico/",
@@ -23850,13 +23828,13 @@
       "description": "Guia prático do AntroLab: boas práticas de segurança ao escanear qr codes. Entenda os conceitos, siga recomendações e evite erros comuns.",
       "canonical": "https://antrolab.com.br/blog/seguranca-ao-escanear-qr-code/",
       "robots": "index,follow",
-      "words": 268,
+      "words": 376,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "399072c2"
+      "bodyFingerprint": "50057fb3"
     },
     {
       "url": "/blog/svg-ou-png/",
@@ -23895,13 +23873,13 @@
       "description": "Guia prático do AntroLab: como testar um qr code antes de imprimir. Entenda os conceitos, siga recomendações e evite erros comuns.",
       "canonical": "https://antrolab.com.br/blog/testar-qr-code/",
       "robots": "index,follow",
-      "words": 268,
+      "words": 373,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "399072c2"
+      "bodyFingerprint": "7d53fdbf"
     },
     {
       "url": "/blog/texto-alternativo-imagens/",
