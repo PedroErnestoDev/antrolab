@@ -8,6 +8,7 @@ on:
       - "blog/**/index.html"
       - "scripts/generate-blog-catalog.mjs"
       - "blog/blog-catalog.js"
+      - ".github/workflows/generate-blog-catalog.yml"
   workflow_dispatch:
 
 permissions:
