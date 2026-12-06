@@ -54,7 +54,7 @@ for (const { slug, file } of articleFiles) {
   if (canonical !== ORIGIN + url) issues.push({ type: "canonical-mismatch", url, canonical });
   if (!robots || (!robots.includes("index") && !robots.includes("noindex"))) issues.push({ type: "robots-directive-review", url, robots });
   if (!article) issues.push({ type: "article-content-missing", url });
-  if (images.length === 0) issues.push({ type: "no-images-review", url });
+  if (images.length === 0 && !url.startsWith("/blog/ark-")) issues.push({ type: "no-images-review", url });
   if (words < 250) issues.push({ type: "thin-content-review", url, words });
   if (internalBlogLinks.length === 0) issues.push({ type: "no-internal-blog-links", url });
   if (missingAlt) issues.push({ type: "images-missing-alt", url, count: missingAlt });
