@@ -7,7 +7,17 @@ const SITEMAP = fs.readFileSync(path.join(ROOT, "sitemap.xml"), "utf8");
 const sitemapUrls = new Set([...SITEMAP.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]));
 const decode = (s = "") => s.replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&nbsp;/g, " ");
 const strip = (s = "") => decode(s.replace(/<script\b[\s\S]*?<\/script>/gi, " ").replace(/<style\b[\s\S]*?<\/style>/gi, " ").replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim();
-const attr = (tag, name) => tag.match(new RegExp("\\b" + name + "=[\\"']([^\\"']*)", "i"))?.[1] || "";
+const attr = (tag, name) => {
+  const index = tag.toLowerCase().indexOf(name.toLowerCase() + "=");
+  if (index < 0) return "";
+  const value = tag.slice(index + name.length + 1).trim();
+  const quote = value[0];
+  if (quote === '"' || quote === "'") {
+    const end = value.indexOf(quote, 1);
+    return end >= 0 ? value.slice(1, end) : "";
+  }
+  return value.split(/[ >]/, 1)[0] || "";
+};
 const meta = (html, name) => {
   const tags = html.match(/<meta\b[^>]*>/gi) || [];
   const found = tags.find((item) => attr(item, "name").toLowerCase() === name.toLowerCase());
