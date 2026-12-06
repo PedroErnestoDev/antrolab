@@ -31,7 +31,9 @@ jobs:
       - name: Regenerate complete blog catalog
         run: node scripts/generate-blog-catalog.mjs
       - name: Add contextual internal links to articles without related links
-        run: node scripts/add-related-articles.mjs
+        run: node scripts/add-related-articles.mjs scripts/repair-ark-image-references.mjs
+      - name: Repair reused and mismatched ARK image references
+        run: node scripts/repair-ark-image-references.mjs
       - name: Optimize technical SEO across all article pages
         run: node scripts/optimize-blog-seo.mjs
       - name: Validate catalog and indexation
