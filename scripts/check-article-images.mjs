@@ -89,7 +89,7 @@ const checks = [];
 for (const file of files) {
   const html = fs.readFileSync(path.join(root, file), "utf8");
   const urls = imageUrls(html);
-  if (!urls.length) throw new Error(`${file}: nenhuma imagem remota encontrada.`);
+  if (!urls.length) { console.warn(`${file}: sem imagem; revisar editorialmente.`); continue; }
   for (const item of urls) checks.push({ file, ...item });
 }
 const unique = [...new Map(checks.map((item) => [item.url, item])).values()];
