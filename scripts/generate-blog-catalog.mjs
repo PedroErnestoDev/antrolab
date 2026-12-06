@@ -34,7 +34,13 @@ const getText = (html, pattern) => {
   return match ? stripTags(match[1]) : "";
 };
 const classify = (slug, title, html) => {
-  const text = (slug + " " + title + " " + html.slice(0, 5000)).toLowerCase();
+  const visible = html
+    .replace(/<script\\b[\\s\\S]*?<\\/script>/gi, " ")
+    .replace(/<style\\b[\\s\\S]*?<\\/style>/gi, " ")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/&amp;/g, "&").replace(/&nbsp;/g, " ")
+    .replace(/\\s+/g, " ");
+  const text = (slug + " " + title + " " + visible.slice(0, 5000)).toLowerCase();
   const game = /\b(ark|gta|playstation|\bps[456]\b|xbox|minecraft|fortnite|nintendo|pc gamer|steam|the sims|valorant|counter-strike)\b/.test(text);
   const franchise = /ark/.test(text) ? "ARK"
     : /gta/.test(text) ? "GTA"
@@ -53,9 +59,9 @@ const classify = (slug, title, html) => {
   if (!category) {
     category = /pdf|documento/.test(text) ? "PDF e documentos"
       : /qr.?code/.test(text) ? "QR Code"
-      : /imagem|foto|webp|jpg|png|avif/.test(text) ? "Imagens"
       : /seguran|privacidade|senha|backup/.test(text) ? "Privacidade e segurança"
       : /desenvolvimento|javascript|html|css|api|programa|c[oó]digo/.test(text) ? "Desenvolvimento web"
+      : /imagem|foto|webp|jpg|png|avif/.test(text) ? "Imagens"
       : "Tecnologia";
   }
   const platforms = [];
