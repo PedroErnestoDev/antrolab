@@ -1,0 +1,192 @@
+import fs from "node:fs";
+import path from "node:path";
+
+const ROOT = process.cwd();
+const BLOG = path.join(ROOT, "blog");
+const ORIGIN = "https://antrolab.com.br";
+const TODAY = "2026-12-06";
+const readJson = (file) => JSON.parse(fs.readFileSync(path.join(BLOG, file), "utf8"));
+const writeJson = (file, value) => fs.writeFileSync(path.join(BLOG, file), JSON.stringify(value, null, 2) + "\n");
+const strip = (html = "") => html
+  .replace(/<script\\b[\\s\\S]*?<\\/script>/gi, " ")
+  .replace(/<style\\b[\\s\\S]*?<\\/style>/gi, " ")
+  .replace(/<[^>]+>/g, " ")
+  .replace(/&nbsp;|&#160;/gi, " ")
+  .replace(/&amp;/gi, "&")
+  .replace(/&quot;/gi, '"')
+  .replace(/&#39;|&apos;/gi, "'")
+  .replace(/&lt;/gi, "<")
+  .replace(/&gt;/gi, ">")
+  .replace(/\\s+/g, " ")
+  .trim();
+const attr = (tag, name) => {
+  const m = tag.match(new RegExp("\\b" + name + "=[\\\"']([^\\\"']*)", "i"));
+  return m ? m[1] : "";
+};
+const setMeta = (html, name, content) => {
+  const re = new RegExp('<meta\\s+name=["\\']' + name + '["\\'][^>]*>', "i");
+  const tag = '<meta name="' + name + '" content="' + content + '">';
+  return re.test(html) ? html.replace(re, tag) : html.replace(/<\\/head>/i, tag + "</head>");
+};
+const setCanonical = (html, url) => {
+  const re = /<link\\s+rel=["']canonical["'][^>]*>/i;
+  const tag = '<link rel="canonical" href="' + url + '">';
+  return re.test(html) ? html.replace(re, tag) : html.replace(/<\\/head>/i, tag + "</head>");
+};
+const duplicateTargets = {
+  "ark-ankylosaurus-mineracao-de-metal": "ark-ankylosaurus-farmar-metal",
+  "ark-broodmother-equipe-e-megatherium": "ark-como-derrotar-todos-os-chefes",
+  "ark-dragon-fogo-e-estrategia-de-sobrevivencia": "ark-como-derrotar-todos-os-chefes",
+  "ark-doedicurus-rotas-de-pedra": "ark-doedicurus-coletar-pedra",
+  "ark-megapithecus-terreno-e-posicionamento": "ark-como-derrotar-todos-os-chefes",
+  "ark-oviraptor-automacao-de-ovos": "ark-oviraptor-para-que-serve-como-domar-e-usar-na-base",
+  "ark-domar-oviraptor-aumentar-ovos": "ark-oviraptor-para-que-serve-como-domar-e-usar-na-base"
+};
+const articles = readJson("all-articles.json");
+const arkArticles = articles.filter((item) => /^\\/blog\\/ark-[^/]+\\/$/.test(item.url));
+const eligible = [];
+const rejected = [];
+for (const item of arkArticles) {
+  const slug = item.url.split("/").filter(Boolean).at(-1);
+  const file = path.join(BLOG, slug, "index.html");
+  if (!fs.existsSync(file)) { rejected.push({ slug, reason: "arquivo ausente" }); continue; }
+  const html = fs.readFileSync(file, "utf8");
+  const article = html.match(/<article\\b[^>]*class=["'][^"']*article-content[^"']*["'][\\s\\S]*?<\\/article>/i)?.[0] || "";
+  const words = strip(article).split(/\\s+/).filter(Boolean).length;
+  const genericDescription = /^Guia aprofundado de /i.test(item.description || "");
+  const duplicate = Object.hasOwn(duplicateTargets, slug);
+  if (!genericDescription && words >= 500 && !duplicate) eligible.push({ ...item, slug, words });
+  else rejected.push({ slug, words, reason: duplicate ? "tema redundante; consolidado em guia principal" : genericDescription ? "descrição editorial padronizada" : "conteúdo curto; precisa ser ampliado antes de voltar à indexação" });
+}
+const keep = new Set(eligible.map((item) => item.slug));
+const disclaimer = '<p class="article-disclaimer"><strong>Conteúdo independente:</strong> este guia não é afiliado, patrocinado nem endossado pela Studio Wildcard. ARK e seus elementos pertencem aos respectivos titulares.</p>';
+let noindexCount = 0;
+let removedImageCount = 0;
+let removedVectorCount = 0;
+const pageSlugs = fs.readdirSync(BLOG, { withFileTypes: true })
+  .filter((entry) => entry.isDirectory() && fs.existsSync(path.join(BLOG, entry.name, "index.html")))
+  .map((entry) => entry.name);
+for (const slug of pageSlugs.filter((name) => name.startsWith("ark-"))) {
+  const file = path.join(BLOG, slug, "index.html");
+  let html = fs.readFileSync(file, "utf8");
+  const url = ORIGIN + "/blog/" + slug + "/";
+  const indexable = keep.has(slug);
+  const target = duplicateTargets[slug];
+  html = setMeta(html, "robots", indexable ? "index,follow" : "noindex,follow");
+  html = setCanonical(html, target && keep.has(target) ? ORIGIN + "/blog/" + target + "/" : url);
+  const articleMatch = html.match(/<article\\b[^>]*class=["'][^"']*article-content[^"']*["'][\\s\\S]*?<\\/article>/i);
+  if (articleMatch) {
+    let article = articleMatch[0];
+    const beforeImages = (article.match(/<img\\b/gi) || []).length;
+    const vectors = (article.match(/<img\\b[^>]*src=["'][^"']*\\.svg(?:[?#][^"']*)?["'][^>]*>/gi) || []).length;
+    article = article.replace(/<figure\\b[^>]*>[\\s\\S]*?<img\\b[\\s\\S]*?<\\/figure>/gi, "");
+    article = article.replace(/<img\\b[^>]*>/gi, "");
+    removedImageCount += beforeImages;
+    removedVectorCount += vectors;
+    if (!article.includes("article-disclaimer")) {
+      const firstHeading = article.search(/<h2\\b/i);
+      article = firstHeading >= 0 ? article.slice(0, firstHeading) + disclaimer + article.slice(firstHeading) : article.replace(/<\\/article>/i, disclaimer + "</article>");
+    }
+    html = html.replace(articleMatch[0], article);
+  }
+  html = html.replace(/<meta\\s+(?:property=["']og:image(?::[^"']+)?["']|name=["']twitter:image["'])[^>]*>\\s*/gi, "");
+  html = html.replace(/<meta\\s+name=["']twitter:card["'][^>]*>/i, '<meta name="twitter:card" content="summary">');
+  html = html.replace(/<script\\s+type=["']application\\/ld\\+json["']>([\\s\\S]*?)<\\/script>/gi, (full, raw) => {
+    try {
+      const data = JSON.parse(raw);
+      const clean = (node) => {
+        if (!node || typeof node !== "object") return;
+        if (Array.isArray(node)) { node.forEach(clean); return; }
+        delete node.image;
+        Object.values(node).forEach(clean);
+      };
+      clean(data);
+      if (data.dateModified) data.dateModified = TODAY;
+      return '<script type="application/ld+json">' + JSON.stringify(data) + "</script>";
+    } catch { return full; }
+  });
+  fs.writeFileSync(file, html);
+  if (!indexable) noindexCount++;
+}
+const filterCatalog = (items) => items.filter((item) => {
+  const match = item.url?.match(/^\\/blog\\/(ark-[^/]+)\\/$/);
+  return !match || keep.has(match[1]);
+});
+writeJson("all-articles.json", filterCatalog(readJson("all-articles.json")));
+for (const name of ["artigos.json", "games-catalog.json"]) {
+  const file = path.join(BLOG, name);
+  if (fs.existsSync(file)) writeJson(name, filterCatalog(readJson(name)));
+}
+const sitemapPath = path.join(ROOT, "sitemap.xml");
+let sitemap = fs.readFileSync(sitemapPath, "utf8");
+sitemap = sitemap.replace(/<url>\\s*<loc>https:\\/\\/antrolab\\.com\\.br\\/blog\\/(ark-[^<]+)\\/\\s*<\\/loc>[\\s\\S]*?<\\/url>/g, (entry, slug) => keep.has(slug) ? entry.replace(/<lastmod>[^<]*<\\/lastmod>/, "<lastmod>" + TODAY + "</lastmod>") : "");
+fs.writeFileSync(sitemapPath, sitemap);
+const hubPath = path.join(ROOT, "guias", "ark", "index.html");
+let hub = fs.readFileSync(hubPath, "utf8");
+hub = hub.replace(/<section[^>]*id=["']guias-selecionados["'][\\s\\S]*?<\\/section>/i, "");
+const groups = [
+  { title: "Domesticação e criaturas", test: (a) => !/chefes|boss|farm-de-xp/.test(a.slug) && !/ankylosaurus|doedicurus/.test(a.slug) },
+  { title: "Recursos e produção", test: (a) => /ankylosaurus|doedicurus/.test(a.slug) },
+  { title: "Chefes e progressão", test: (a) => /chefes|boss|farm-de-xp/.test(a.slug) }
+];
+const groupHtml = groups.map((group) => {
+  const items = eligible.filter(group.test).sort((a, b) => a.title.localeCompare(b.title, "pt-BR"));
+  if (!items.length) return "";
+  return '<section class="section"><h3>' + group.title + '</h3><ul class="ark-guide-links">' + items.map((item) => '<li><a href="' + item.url + '">' + item.title.replace(/&/g, "&amp;").replace(/</g, "&lt;") + '</a><p>' + (item.description || "").replace(/&/g, "&amp;").replace(/</g, "&lt;") + '</p></li>').join("") + "</ul></section>";
+}).join("");
+const hubSection = '<section class="section" id="guias-selecionados" aria-labelledby="guias-selecionados-title"><div class="section-heading"><div><span class="eyebrow">CURADORIA EDITORIAL</span><h2 id="guias-selecionados-title">Guias de ARK <span>selecionados.</span></h2><p>Índice dos guias com conteúdo específico e desenvolvimento editorial suficiente. Páginas em revisão permanecem acessíveis por seus endereços, mas não são promovidas neste catálogo.</p></div></div>' + groupHtml + disclaimer + '</section>';
+hub = hub.replace(/<\\/main>/i, hubSection + "</main>");
+hub = hub.replace(/<script type=["']application\\/ld\\+json["']>([\\s\\S]*?)<\\/script>/i, (full, raw) => {
+  try {
+    const schema = JSON.parse(raw);
+    schema.hasPart = { "@type": "ItemList", "numberOfItems": eligible.length, "itemListElement": eligible.map((item, index) => ({ "@type": "ListItem", "position": index + 1, "url": ORIGIN + item.url, "name": item.title })) };
+    return '<script type="application/ld+json">' + JSON.stringify(schema) + "</script>";
+  } catch { return full; }
+});
+fs.writeFileSync(hubPath, hub);
+const llmsPath = path.join(ROOT, "llms.txt");
+if (fs.existsSync(llmsPath)) {
+  let llms = fs.readFileSync(llmsPath, "utf8");
+  llms = llms.replace(/## Guias selecionados de ARK[\\s\\S]*?(?=\\n## |$)/, "");
+  llms += "\\n## Guias selecionados de ARK\\n\\n" + eligible.sort((a, b) => a.title.localeCompare(b.title, "pt-BR")).map((item) => "- [" + item.title + "](" + ORIGIN + item.url + ")").join("\\n") + "\\n";
+  fs.writeFileSync(llmsPath, llms);
+}
+const imageDir = path.join(ROOT, "assets", "img", "blog");
+const textFiles = [];
+const walk = (dir) => {
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    if ([".git", "node_modules"].includes(entry.name)) continue;
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) walk(full);
+    else if (/\\.(html|css|js|json|xml|md|txt)$/i.test(entry.name) && !full.includes(path.sep + "scripts" + path.sep)) textFiles.push(full);
+  }
+};
+walk(ROOT);
+const sources = textFiles.map((file) => fs.readFileSync(file, "utf8"));
+for (const name of fs.existsSync(imageDir) ? fs.readdirSync(imageDir).filter((name) => /^ark-.*\\.svg$/i.test(name)) : []) {
+  const reference = "/assets/img/blog/" + name;
+  if (!sources.some((source) => source.includes(reference))) {
+    fs.unlinkSync(path.join(imageDir, name));
+  }
+}
+const sourceManifest = path.join(BLOG, "ark-gameplay-image-sources.json");
+if (fs.existsSync(sourceManifest)) fs.unlinkSync(sourceManifest);
+const report = {
+  generatedAt: TODAY,
+  originalArkPages: arkArticles.length,
+  indexableArkPages: eligible.length,
+  noindexArkPages: noindexCount,
+  removedArticleImages: removedImageCount,
+  removedVectorImages: removedVectorCount,
+  retainedArticles: eligible.map(({ slug, title, words }) => ({ slug, title, words })),
+  excludedArticles: rejected,
+  imagePolicy: "No third-party ARK screenshots were added: the current Studio Wildcard fan-content rules do not authorize commercial website use by default. Obtain written permission before restoring game screenshots to an ad-monetized site."
+};
+fs.writeFileSync(path.join(ROOT, "reports", "ark-editorial-curation.json"), JSON.stringify(report, null, 2) + "\\n");
+console.log(JSON.stringify({
+  originalArkPages: arkArticles.length,
+  retainedIndexable: eligible.length,
+  noindex: noindexCount,
+  removedArticleImages: removedImageCount,
+  removedVectorImages: removedVectorCount
+}, null, 2));
