@@ -75,11 +75,19 @@ function prepareAdSlots(){
  if(!main)return;
  const article=main.querySelector(".article-content");
  if(article){
-  const paragraphs=article.querySelectorAll(":scope > p");
+  const paragraphs=[...article.querySelectorAll(":scope > p")];
   if(!hasSlot("rectangle")){
    const anchor=paragraphs.length>=2?paragraphs[1]:article.firstElementChild;
    if(anchor)anchor.after(makeAdSlot("rectangle"));
    else article.append(makeAdSlot("rectangle"));
+  }
+  // A second in-article placement is reserved for genuinely long guides.
+  // This avoids adding another ad to short posts or interrupting every section.
+  if(paragraphs.length>=10&&article.textContent.trim().length>=5000&&!article.querySelector('[data-ad-placement="mid-article"]')){
+   const anchor=paragraphs[Math.min(8,paragraphs.length-1)];
+   const slot=makeAdSlot("rectangle");
+   slot.dataset.adPlacement="mid-article";
+   if(anchor)anchor.after(slot);
   }
   return;
  }
@@ -91,11 +99,10 @@ function prepareAdSlots(){
  }
 }
 function appendAdScript(src,container,async=true){return new Promise((resolve,reject)=>{const s=document.createElement("script");let settled=false;const finish=(error)=>{if(settled)return;settled=true;clearTimeout(timer);s.onload=null;s.onerror=null;if(error){s.remove();reject(error)}else resolve(s)};const timer=setTimeout(()=>finish(new Error("Tempo esgotado ao carregar anúncio: "+src)),15000);s.src=src;s.async=async;s.setAttribute("data-cfasync","false");s.onload=()=>finish();s.onerror=()=>finish(new Error("Falha ao carregar anúncio: "+src));container.append(s)})}
-async function loadSitewideAd(){if(window.__antrolabSitewideAdPromise)return window.__antrolabSitewideAdPromise;window.__antrolabSitewideAdPromise=appendAdScript("https://bauval.org/14/9519046f7b519689f0f0d58c508f2422",document.head,true).catch(error=>{window.__antrolabSitewideAdPromise=null;throw error});return window.__antrolabSitewideAdPromise}
 function showAdError(slot,retry){slot.dataset.adError="true";let notice=slot.querySelector(".ad-error");if(!notice){notice=document.createElement("div");notice.className="ad-error";notice.setAttribute("role","status");notice.textContent="Não foi possível carregar este anúncio. Verifique sua conexão ou tente novamente.";const button=document.createElement("button");button.type="button";button.className="button button-outline";button.textContent="Tentar novamente";button.addEventListener("click",()=>{button.disabled=true;retry().finally(()=>{button.disabled=false})});notice.append(button);slot.querySelector(".ad-content")?.append(notice)}}
 async function loadIframeAd(target,{key,height,width}){const options=document.createElement("script");options.textContent="window.atOptions = "+JSON.stringify({key,format:"iframe",height,width,params:{}})+";";target.append(options);return appendAdScript("https://bauval.org/22/"+key,target,false)}
 async function loadAds(){if(window.__antrolabAdsLoading||window.__antrolabAdsLoaded)return;window.__antrolabAdsLoading=true;prepareAdSlots();const slots=[...document.querySelectorAll(".ad-slot")];const tasks=slots.map(async slot=>{if(slot.dataset.loaded==="true"||slot.dataset.loading==="true")return;const target=slot.querySelector(".ad-content");if(!target)return;slot.dataset.enabled="true";slot.dataset.loading="true";slot.querySelector(".ad-error")?.remove();slot.dataset.adError="false";try{if(slot.dataset.adKind==="native"){target.id="container-bd66deb3de0d53db0";await appendAdScript("https://bauval.org/21/bd4504a95cb4c70bd66deb3de0d53db0",target,true)}else if(slot.dataset.adKind==="rectangle"){await loadIframeAd(target,{key:"6764fe749db049f75a1761b1a7223cd8",height:250,width:300})}else if(slot.dataset.adKind==="leaderboard"){const mobile=window.matchMedia("(max-width: 760px)").matches;if(mobile)await loadIframeAd(target,{key:"6764fe749db049f75a1761b1a7223cd8",height:250,width:300});else await loadIframeAd(target,{key:"8d2522e9c4af6cef77ec4e422b507b50",height:90,width:728})}slot.dataset.loaded="true"}catch(error){console.error("[AntroLab Ads]",error);showAdError(slot,()=>loadAds())}finally{slot.dataset.loading="false"}});
-try{await loadSitewideAd()}catch(error){console.error("[AntroLab Ads] Script global:",error)}await Promise.allSettled(tasks);window.__antrolabAdsLoaded=slots.length>0&&slots.every(slot=>slot.dataset.loaded==="true");window.__antrolabAdsLoading=false}
+await Promise.allSettled(tasks);window.__antrolabAdsLoaded=slots.length>0&&slots.every(slot=>slot.dataset.loaded==="true");window.__antrolabAdsLoading=false}
 function applyConsent({analytics=false,ads=false}){try{localStorage.setItem(CONSENT_KEY,analytics?"accepted":"rejected");localStorage.setItem(ADS_CONSENT_KEY,ads?"accepted":"rejected")}catch{}window.location.reload()}
 function showConsent(){const analytics=safe(CONSENT_KEY,null),ads=safe(ADS_CONSENT_KEY,null);if(analytics==="accepted")loadAnalytics();if(ads==="accepted")loadAds();if(analytics!==null&&ads!==null)return;const banner=document.createElement("section");banner.id="cookie-consent";banner.className="cookie-consent";banner.setAttribute("role","region");banner.setAttribute("aria-label","Preferências de privacidade");banner.innerHTML='<div><strong>Privacidade, cookies e publicidade</strong><p>A Adsterra exibe publicidade e o Google Analytics mede audiência. Os anúncios são carregados após sua autorização para publicidade; as estatísticas dependem de autorização separada. Você pode continuar usando o AntroLab mesmo se recusar.</p><a href="/privacidade/">Privacidade</a> · <a href="/cookies/">Política de cookies</a></div><div class="cookie-actions"><button type="button" class="button button-outline" id="cookie-reject">Somente necessários</button><button type="button" class="button button-outline" id="cookie-ads">Aceitar anúncios</button><button type="button" class="button button-primary" id="cookie-accept">Aceitar tudo</button></div>';document.body.append(banner);banner.querySelector("#cookie-reject").addEventListener("click",()=>applyConsent({}));banner.querySelector("#cookie-ads").addEventListener("click",()=>applyConsent({ads:true}));banner.querySelector("#cookie-accept").addEventListener("click",()=>applyConsent({analytics:true,ads:true}))}
 function manageConsent(){try{localStorage.removeItem(CONSENT_KEY);localStorage.removeItem(ADS_CONSENT_KEY)}catch{}window.location.reload()}
