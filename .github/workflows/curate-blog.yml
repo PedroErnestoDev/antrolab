@@ -30,8 +30,10 @@ jobs:
         run: node scripts/curate-blog-editorial.mjs
       - name: Regenerate complete blog catalog
         run: node scripts/generate-blog-catalog.mjs
+      - name: Add contextual internal links to articles without related links
+        run: node scripts/add-related-articles.mjs
       - name: Optimize technical SEO across all article pages
-        run: node scripts/optimize-blog-seo.mjs
+        run: node scripts/optimize-blog-seo.mjs scripts/add-related-articles.mjs
       - name: Validate catalog and indexation
         run: |
           node --input-type=module <<'NODE'
