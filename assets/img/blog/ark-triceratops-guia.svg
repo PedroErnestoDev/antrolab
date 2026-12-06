@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">Triceratops em ambiente pré-histórico</title><desc id="desc">Ilustração vetorial original de um Triceratops com três chifres diante de uma paisagem pré-histórica.</desc>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#d9e9df"/><stop offset="1" stop-color="#f3e8cb"/></linearGradient><linearGradient id="ground" x2="0" y2="1"><stop stop-color="#829b68"/><stop offset="1" stop-color="#344d3b"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#sky)"/><circle cx="930" cy="135" r="64" fill="#f8d99a" opacity=".8"/>
+<path d="M0 410 150 300l125 110 140-180 170 180 150-130 170 130 140-190 155 190v265H0Z" fill="#819b84" opacity=".7"/>
+<path d="M0 480q160-90 330 0t330 0 330 0 210 0v195H0Z" fill="url(#ground)"/>
+<g fill="#3f6048"><path d="M90 460q-8-100 20-170 20 68 15 170z"/><path d="M70 335q40-55 82-4-44 18-82 4M65 375q42-48 88-5-48 22-88 5"/><path d="M1060 465q-8-115 20-190 20 75 15 190z"/><path d="M1035 320q48-58 90-3-48 20-90 3M1035 365q45-50 92-5-48 23-92 5"/></g>
+<g transform="translate(180 165)">
+<ellipse cx="455" cy="315" rx="270" ry="112" fill="#526e4d"/><path d="M250 340q-30 95-22 160h62l38-150M570 365q-6 75 18 135h60l-5-155M690 345q30 70 44 155h62l-38-180" fill="#435c43"/>
+<path d="M630 260q80-95 155-65 45 18 70 80l-18 90q-55 40-130 0l-70-35z" fill="#66865a"/>
+<path d="M690 205q-18-105 40-155 22 83 13 148M755 205q15-112 80-142-5 95-45 165M815 245q90-30 126 15-76 30-130 20" fill="#e2d7ad" stroke="#526e4d" stroke-width="15" stroke-linejoin="round"/>
+<path d="M670 205q-10-120 35-165 15 90 5 160" fill="#f5edcf" stroke="#526e4d" stroke-width="10"/>
+<path d="M685 270q65-55 125-20 25 22 30 62-55 55-125 32z" fill="#d2bd8d"/><circle cx="760" cy="250" r="13" fill="#1e2b22"/><path d="M820 330q30 20 55 5" fill="none" stroke="#263c2b" stroke-width="9" stroke-linecap="round"/>
+<path d="M180 300q-100-45-145-8 60 10 112 55" fill="none" stroke="#526e4d" stroke-width="18" stroke-linecap="round"/>
+<path d="M250 380h48l-8 120h-55zM430 390h52l-4 110h-60zM610 390h50l18 110h-60z" fill="#3c5540"/><path d="M225 500h72m120 0h66m-52 0h65m-6 0h64m-50 0h62" stroke="#243b2c" stroke-width="12" stroke-linecap="round"/>
+</g><g fill="#d6e1c5" opacity=".75"><circle cx="250" cy="120" r="6"/><circle cx="290" cy="150" r="4"/><circle cx="1020" cy="220" r="5"/><circle cx="950" cy="270" r="4"/></g>
+<path d="M0 590q180-45 360 0t360 0 360 0 120 0v85H0Z" fill="#263f32" opacity=".55"/></svg>
