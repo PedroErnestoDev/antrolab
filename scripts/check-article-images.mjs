@@ -14,13 +14,13 @@ function articleFiles() {
       .filter((file) => fs.existsSync(path.join(root, file)));
   }
   execFileSync("git", ["fetch", "origin", base, "--depth=1"], { stdio: "inherit" });
-  return execFileSync("git", ["diff", "--name-only", \`origin/\${base}...HEAD\`], { encoding: "utf8" })
+  return execFileSync("git", ["diff", "--name-only", `origin/${base}...HEAD`], { encoding: "utf8" })
     .split("\n").map((file) => file.trim())
     .filter((file) => /^blog\/[^/]+\/index\.html$/.test(file) && fs.existsSync(path.join(root, file)));
 }
 
 function attr(tag, name) {
-  const match = tag.match(new RegExp(\`\\b\${name}\\s*=\\s*(?:"([^"]*)"|'([^']*)'|([^\\s>]+))\`, "i"));
+  const match = tag.match(new RegExp(`\\b${name}\\s*=\\s*(?:"([^"]*)"|'([^']*)'|([^\\s>]+))`, "i"));
   return match ? (match[1] ?? match[2] ?? match[3] ?? "").trim() : "";
 }
 
@@ -84,18 +84,18 @@ const checks = [];
 for (const file of files) {
   const html = fs.readFileSync(path.join(root, file), "utf8");
   const urls = imageUrls(html);
-  if (!urls.length) throw new Error(\`\${file}: nenhuma imagem remota encontrada.\`);
+  if (!urls.length) throw new Error(`${file}: nenhuma imagem remota encontrada.`);
   for (const item of urls) checks.push({ file, ...item });
 }
 const unique = [...new Map(checks.map((item) => [item.url, item])).values()];
-console.log(\`Validando \${unique.length} URLs de imagem em \${files.length} artigo(s)...\`);
+console.log(`Validando ${unique.length} URLs de imagem em ${files.length} artigo(s)...`);
 const results = await Promise.all(unique.map(async (item) => ({ ...item, ...(await checkUrl(item.url)) })));
 for (const result of results) {
-  console.log(\`\${result.ok ? "OK" : "FALHA"} \${result.file} [\${result.role}] \${result.url} \${result.ok ? result.type : result.error}\`);
+  console.log(`${result.ok ? "OK" : "FALHA"} ${result.file} [${result.role}] ${result.url} ${result.ok ? result.type : result.error}`);
 }
 const failed = results.filter((result) => !result.ok);
 if (failed.length) {
-  console.error(\`\n\${failed.length} imagem(ns) não passaram na validação. Corrija ou substitua antes do merge.\`);
+  console.error(`\n${failed.length} imagem(ns) não passaram na validação. Corrija ou substitua antes do merge.`);
   process.exit(1);
 }
 console.log("Todas as imagens e alternativas passaram na validação HTTP e de tipo de conteúdo.");
