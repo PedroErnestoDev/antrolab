@@ -52,15 +52,14 @@ for (const { slug, file } of articleFiles) {
   if (!description) issues.push({ type: "missing-description", url });
   else if (description.length < 70 || description.length > 165) issues.push({ type: "description-length", url, length: description.length });
   if (canonical !== ORIGIN + url) issues.push({ type: "canonical-mismatch", url, canonical });
-  if (robots.includes("noindex")) issues.push({ type: "noindex", url });
-  if (!robots || !robots.includes("index")) issues.push({ type: "robots-directive-review", url, robots });
+  if (!robots || (!robots.includes("index") && !robots.includes("noindex"))) issues.push({ type: "robots-directive-review", url, robots });
   if (!article) issues.push({ type: "article-content-missing", url });
   if (images.length === 0) issues.push({ type: "no-images-review", url });
   if (words < 250) issues.push({ type: "thin-content-review", url, words });
   if (internalBlogLinks.length === 0) issues.push({ type: "no-internal-blog-links", url });
   if (missingAlt) issues.push({ type: "images-missing-alt", url, count: missingAlt });
   if (brokenInternalLinks.length) issues.push({ type: "broken-internal-blog-links", url, links: brokenInternalLinks });
-  if (!sitemapUrls.has(ORIGIN + url)) issues.push({ type: "missing-from-sitemap", url });
+  if (!robots.includes("noindex") && !sitemapUrls.has(ORIGIN + url)) issues.push({ type: "missing-from-sitemap", url });
   for (const [value, map] of [[title.toLowerCase(), titleMap], [description.toLowerCase(), descriptionMap], [bodyFingerprint, bodyMap]]) {
     if (!value) continue;
     if (!map.has(value)) map.set(value, []);
@@ -74,7 +73,8 @@ const summary = {
   articlePagesScanned: pages.length,
   issueCounts: issues.reduce((acc, issue) => (acc[issue.type] = (acc[issue.type] || 0) + 1, acc), {}),
   noindexPages: pages.filter((p) => p.robots.includes("noindex")).length,
-  pagesMissingFromSitemap: pages.filter((p) => !p.inSitemap).length,
+  pagesMissingFromSitemap: pages.filter((p) => !p.robots.includes("noindex") && !p.inSitemap).length,
+  noindexPagesCorrectlyExcludedFromSitemap: pages.filter((p) => p.robots.includes("noindex") && !p.inSitemap).length,
   pagesWithImages: pages.filter((p) => p.images > 0).length,
   pagesBelow250Words: pages.filter((p) => p.words < 250).length,
   duplicateTitleGroups: [...titleMap.values()].filter((x) => x.length > 1).length,
