@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f8fa">
+<title>ARK ASE: colmeias vazias e Abelha-Rainha não aparece? Veja como corrigir | AntroLab</title>
+<meta name="description" content="Entenda por que as colmeias do ARK Survival Evolved ficam vazias no The Island Single Player e veja como renovar os spawns sem perder seu progresso.">
+<link rel="canonical" href="https://antrolab.com.br/blog/ark-colmeias-vazias-abelha-rainha-single-player/"><meta name="robots" content="index,follow">
+<meta property="og:type" content="article"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="AntroLab"><meta property="og:title" content="ARK ASE: colmeias vazias e Abelha-Rainha não aparece? Veja como corrigir"><meta property="og:description" content="Entenda o bug das Abelhas-Rainhas no Single Player do The Island e como renovar as colmeias vazias com segurança."><meta property="og:url" content="https://antrolab.com.br/blog/ark-colmeias-vazias-abelha-rainha-single-player/">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="ARK ASE: colmeias vazias e Abelha-Rainha não aparece?"><meta name="twitter:description" content="Causas, comandos de diagnóstico e procedimento para renovar colmeias vazias no The Island Single Player.">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/css/styles.css"><script defer src="https://unpkg.com/lucide@latest"></script><script defer src="/assets/js/app.js"></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Article","headline":"ARK ASE: colmeias vazias e Abelha-Rainha não aparece? Veja como corrigir","description":"Entenda por que as colmeias do ARK Survival Evolved ficam vazias no The Island Single Player e veja como renovar os spawns sem perder seu progresso.","datePublished":"2026-12-06","dateModified":"2026-12-06","inLanguage":"pt-BR","mainEntityOfPage":{"@type":"WebPage","@id":"https://antrolab.com.br/blog/ark-colmeias-vazias-abelha-rainha-single-player/"},"author":{"@type":"Organization","name":"Equipe AntroLab","url":"https://antrolab.com.br/sobre/"},"publisher":{"@type":"Organization","name":"AntroLab","url":"https://antrolab.com.br/"}},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Por que todas as colmeias do ARK ASE ficam vazias no Single Player?","acceptedAnswer":{"@type":"Answer","text":"Existe um bug no ARK Survival Evolved em que as Abelhas-Rainhas selvagens são removidas quando o save é recarregado. As estruturas das colmeias permanecem, mas ficam sem rainha, e ela não volta a aparecer normalmente no Single Player."}},
+{"@type":"Question","name":"DestroyWildDinos resolve colmeias vazias?","acceptedAnswer":{"@type":"Answer","text":"Não é uma correção específica. O comando remove criaturas selvagens, mas não remove as estruturas das colmeias. Elas podem continuar no mapa sem rainha."}},
+{"@type":"Question","name":"Como remover todas as colmeias vazias no ARK?","acceptedAnswer":{"@type":"Answer","text":"No console, o comando cheat DestroyAll BeeHive_C 1 remove as estruturas de colmeia do mapa, incluindo colmeias de jogadores. Depois, é necessário aguardar a geração de novos spawns; o resultado não é garantido."}},
+{"@type":"Question","name":"O bug das Abelhas-Rainhas é corrigido definitivamente ao apagar as colmeias?","acceptedAnswer":{"@type":"Answer","text":"Não. Remover colmeias vazias pode permitir novas tentativas de spawn, mas não corrige o bug de persistência das Abelhas-Rainhas no Single Player. O problema pode voltar após sair e carregar o mundo."}}
+]}]}
+</script>
+</head>
+<body><div id="site-header"></div>
+<main class="wrap">
+<nav class="breadcrumbs" aria-label="Você está aqui"><a href="/">Início</a><span>/</span><a href="/blog/">Blog</a><span>/</span><a href="/guias/ark/">ARK</a><span>/</span><span>Colmeias vazias</span></nav>
+<section class="page-hero"><span class="eyebrow">ANTROLAB GAMES / ARK SURVIVAL EVOLVED</span><h1>ARK ASE: colmeias vazias e Abelha-Rainha não aparece? Veja como corrigir</h1><p>Entenda o bug das Abelhas-Rainhas no The Island Single Player, saiba por que as colmeias continuam no mapa e veja como renovar os spawns sem confundir o procedimento com uma correção definitiva.</p><div class="article-meta"><span>Equipe AntroLab</span><span>Publicado em 06/12/2026</span><span>Leitura: 8–10 min</span></div></section>
+<div class="article-layout"><article class="article-content">
+<p class="article-disclaimer"><strong>Conteúdo independente:</strong> este guia não é afiliado, patrocinado nem endossado pela Studio Wildcard. ARK e seus elementos pertencem aos respectivos titulares. Os comandos descritos são para ARK: Survival Evolved (ASE) no PC; não confunda com ARK: Survival Ascended (ASA).</p>
+<p>Encontrar uma colmeia gigante no The Island e descobrir que ela está completamente vazia é frustrante, principalmente quando o objetivo é conseguir uma Abelha-Rainha para produzir Mel de Abelha Gigante. No <strong>ARK: Survival Evolved em Single Player</strong>, isso pode acontecer por um bug conhecido: as rainhas selvagens são removidas quando o mundo é salvo e carregado novamente, enquanto as estruturas das colmeias permanecem no cenário.</p>
+<p>Este guia explica a causa, como confirmar se existe alguma rainha carregada, o que os comandos realmente fazem e como tentar renovar as colmeias. A orientação mais importante é não confundir a remoção das estruturas vazias com uma solução permanente para o bug.</p>
+<h2 id="secao-1">Por que as colmeias do ARK ASE ficam vazias?</h2>
+<p>Na versão Survival Evolved, há um problema de persistência no modo Single Player relacionado à entidade <code>Bee_Queen_Character_BP_C</code>. Quando o jogador encerra a sessão e carrega o save novamente, as Abelhas-Rainhas selvagens podem ser eliminadas. As colmeias (<code>BeeHive_C</code>) continuam visíveis, mas deixam de ter uma rainha dentro.</p>
+<p>O comportamento é especialmente confuso porque a estrutura continua parecendo uma colmeia normal. Porém, quebrá-la não garante que uma rainha apareça: se a estrutura já está vazia, não há uma rainha armazenada para sair dela. A documentação comunitária da ARK também registra que as rainhas não voltam a surgir normalmente no Single Player depois desse ciclo de salvamento.</p>
+<p>Isso não significa necessariamente que seu mapa esteja corrompido ou que você tenha configurado algo errado. É um defeito conhecido do ASE. Também não deve ser confundido com o comportamento do ARK: Survival Ascended, que possui diferenças e outros relatos de spawn.</p>
+<h2 id="secao-2">Como confirmar se existem colmeias e Abelhas-Rainhas?</h2>
+<p>Abra o console de comandos do jogo e use os comandos abaixo. No PC, a tecla padrão para abrir o console pode variar conforme a configuração; em algumas instalações é necessário habilitar o acesso ao console nas opções.</p>
+<h3>Verificar estruturas de colmeia</h3>
+<pre><code>cheat GetAllState BeeHive_C</code></pre>
+<p>Esse comando procura instâncias da estrutura de colmeia. A saída pode ser registrada no log do jogo, e não aparecer como uma mensagem comum na tela.</p>
+<h3>Verificar Abelhas-Rainhas carregadas</h3>
+<pre><code>cheat GetAllState Bee_Queen_Character_BP_C</code></pre>
+<p>Se nenhuma rainha for listada, isso indica que o comando não encontrou uma entidade carregada naquele momento. Em Single Player, os spawns podem depender de a região estar carregada; portanto, repita a verificação depois de visitar a área onde as colmeias costumam aparecer. A ausência de resultado, isoladamente, não prova que todo o mapa esteja sem rainhas.</p>
+<p>Para acompanhar a saída no PC, é possível iniciar o ARK pela Steam com a opção de inicialização <code>-log</code>. Isso abre uma janela de log que pode mostrar as linhas retornadas pelos comandos. Remova essa opção depois se não precisar mais dela.</p>
+<h2 id="secao-3">Como remover colmeias vazias e tentar gerar novas?</h2>
+<p>Se você confirmou que as colmeias existentes estão vazias, a comunidade usa um procedimento de limpeza das estruturas para permitir que o mapa tente gerar outras. Antes de começar, feche o jogo e copie a pasta do save se quiser uma possibilidade de restauração. A cópia é uma precaução: os comandos abaixo alteram o estado salvo do mundo.</p>
+<ol>
+<li>Entre no seu mundo The Island em Single Player e abra o console.</li>
+<li>Execute o comando de remoção das colmeias:</li>
+</ol>
+<pre><code>cheat DestroyAll BeeHive_C 1</code></pre>
+<p><strong>Atenção:</strong> esse comando remove todas as estruturas <code>BeeHive_C</code> encontradas, incluindo colmeias colocadas por jogadores. Se houver uma colmeia domesticada ou construída que você queira preservar, não execute o comando sem considerar essa perda. O parâmetro final amplia a remoção para incluir estruturas de jogadores.</p>
+<ol start="3"><li>Não é necessário executar <code>DestroyWildDinos</code> como parte obrigatória dessa limpeza. Esse outro comando elimina criaturas selvagens, mas não apaga as estruturas das colmeias; por isso, pode deixar colmeias vazias no mapa.</li><li>Afaste-se das regiões de spawn, aguarde o jogo processar a área e volte para verificar se novas colmeias foram geradas.</li><li>Quando encontrar uma nova colmeia, confirme se há atividade de abelhas antes de preparar a domesticação.</li></ol>
+<p>O comando remove estruturas existentes; ele não cria uma rainha instantaneamente e não garante que o próximo spawn venha ocupado. A taxa e o momento de reaparecimento dependem do sistema de spawn do mapa e do carregamento das regiões.</p>
+<h2 id="secao-4">Por que não usar apenas DestroyWildDinos?</h2>
+<p>O comando <code>cheat DestroyWildDinos</code> remove as criaturas selvagens do mapa para que a população seja gerada novamente. Ele não foi criado para apagar estruturas de ambiente, como colmeias e represas de Castoroides.</p>
+<p>Na prática, se uma Abelha-Rainha for removida e a colmeia permanecer, a limpeza de dinossauros não transforma aquela estrutura vazia em uma colmeia ocupada. Por isso, para o problema específico de colmeias sem rainha, a comunidade recomenda limpar as estruturas de colmeia depois de qualquer tentativa de renovação que tenha deixado as estruturas antigas no mapa.</p>
+<p>Use <code>DestroyWildDinos</code> somente quando também quiser renovar a população geral de criaturas selvagens. Ele não é necessário para o procedimento específico deste artigo e pode afetar a fauna selvagem que você já estava acompanhando.</p>
+<h2 id="secao-5">Como domesticar a Abelha-Rainha quando encontrar uma colmeia ocupada?</h2>
+<p>A Abelha-Rainha Gigante não é domesticada por nocaute. O processo é passivo e exige cuidado para não matar a rainha ou deixá-la agressiva. No ASE, a Rare Flower é um alimento de domesticação conhecido; a Simple Kibble também aparece como alimento preferido nas referências da criatura. Confira sempre as informações da versão e das configurações do seu mundo.</p>
+<ul>
+<li><strong>Prepare proteção:</strong> armadura Ghillie e repelente de insetos ajudam a reduzir o risco durante a aproximação.</li>
+<li><strong>Prepare a captura:</strong> uma gaiola de madeira pode ajudar a conter a rainha depois que ela sair da colmeia. Tenha cuidado com as abelhas operárias que defendem o ninho.</li>
+<li><strong>Quebre a colmeia ocupada:</strong> a rainha pode sair voando e gerar drones. Não ataque a rainha diretamente.</li>
+<li><strong>Alimente passivamente:</strong> aproxime-se com cautela e use o alimento de domesticação adequado quando a interação estiver disponível. Evite encostar nela ou provocar agressividade.</li>
+<li><strong>Recolha a rainha domesticada:</strong> depois do tame, ela pode ser convertida em uma colmeia colocável, que produz Mel de Abelha Gigante e precisa de Rare Flowers para manutenção/produção.</li>
+</ul>
+<p>O método pode exigir uma armadilha e posicionamento cuidadoso. Se a rainha não aceitar alimento, afaste-se e verifique se ela ficou agressiva antes de insistir. Não presuma que uma colmeia silenciosa esteja ocupada apenas porque a estrutura está visível.</p>
+<h2 id="secao-6">O bug pode ser corrigido definitivamente no Single Player?</h2>
+<p>Apagar as colmeias vazias é uma tentativa de renovar os pontos de spawn, não uma correção do defeito de persistência. Se uma nova rainha aparecer, ela ainda poderá desaparecer quando você sair do mundo e carregar o save novamente. Por isso, conseguir domesticar uma rainha antes de encerrar a sessão pode não resolver o problema a longo prazo no Single Player vanilla.</p>
+<p>Se a prioridade for manter uma rainha de forma persistente, as alternativas são usar um servidor dedicado/local hospedado em vez do modo Single Player, ou recorrer a comandos para gerar a criatura. Essas opções mudam a experiência de jogo; não são necessárias para testar a limpeza das colmeias e devem ser escolhidas conscientemente.</p>
+<h2 id="secao-7">Resumo dos comandos</h2>
+<table><thead><tr><th>Comando</th><th>O que faz</th><th>Serve para este bug?</th></tr></thead><tbody>
+<tr><td><code>cheat GetAllState BeeHive_C</code></td><td>Lista estruturas de colmeia encontradas.</td><td>Diagnóstico.</td></tr>
+<tr><td><code>cheat GetAllState Bee_Queen_Character_BP_C</code></td><td>Lista Abelhas-Rainhas encontradas/carregadas.</td><td>Diagnóstico.</td></tr>
+<tr><td><code>cheat DestroyAll BeeHive_C 1</code></td><td>Remove as estruturas de colmeia, inclusive as colocadas por jogadores.</td><td>Sim, como tentativa de renovar os spawns.</td></tr>
+<tr><td><code>cheat DestroyWildDinos</code></td><td>Remove criaturas selvagens, não as estruturas das colmeias.</td><td>Não é uma correção específica.</td></tr>
+</tbody></table>
+<h2>FAQ: dúvidas sobre colmeias vazias no ARK</h2>
+<h3>Por que todas as colmeias do The Island estão vazias?</h3><p>No ASE Single Player, as Abelhas-Rainhas podem ser removidas ao recarregar o save. As estruturas ficam no mapa, mas sem a rainha.</p>
+<h3>Se eu destruir todas as colmeias, elas voltam?</h3><p>O mapa pode gerar novas estruturas nos pontos de spawn, mas isso não é instantâneo nem garantido. O bug de persistência da rainha pode continuar existindo.</p>
+<h3>DestroyWildDinos apaga as colmeias?</h3><p>Não. Ele remove criaturas selvagens, enquanto as estruturas das colmeias podem permanecer no mapa vazias.</p>
+<h3>Esse problema também acontece no ARK: Survival Ascended?</h3><p>O bug descrito neste artigo é documentado para ARK: Survival Evolved. O Ascended tem comportamento e relatos de spawn próprios; não aplique automaticamente os mesmos diagnósticos às duas versões.</p>
+<h2>Referências e atualização</h2>
+<ul>
+<li><a href="https://ark.wiki.gg/wiki/Queen_Bee" target="_blank" rel="noopener noreferrer">ARK Official Community Wiki — Queen Bee</a>: comportamento, domesticação e bug de Single Player.</li>
+<li><a href="https://ark.wiki.gg/wiki/Hive" target="_blank" rel="noopener noreferrer">ARK Official Community Wiki — Bee Hive</a>: entidade da colmeia e comandos de diagnóstico/remoção.</li>
+<li><a href="https://steamcommunity.com/app/346110/discussions/0/3200370144980648473/" target="_blank" rel="noopener noreferrer">Steam Community — Empty bee hives</a>: discussão de jogadores sobre a limpeza das estruturas e o respawn.</li>
+</ul>
+<p>As mecânicas podem variar conforme atualização, mapa, mod e configuração. Este artigo trata especificamente de ARK: Survival Evolved no The Island em Single Player e foi atualizado em 06/12/2026.</p>
+<h2>Continue lendo</h2>
+<ul>
+<li><a href="/guias/ark/">Guia central de ARK: criaturas, mapas, recursos e progressão</a></li>
+<li><a href="/blog/ark-domar-triceratops-guia/">ARK: como domar um Triceratops e usar suas investidas</a></li>
+<li><a href="/blog/ark-domar-roll-rat-mel-abelha/">ARK: como domar o Roll Rat com mel de abelha em Aberration</a></li>
+<li><a href="/blog/">Ver todos os guias do AntroLab Games</a></li>
+</ul>
+</article>
+<aside class="article-aside"><h2>Neste artigo</h2><a href="#secao-1">Por que as colmeias ficam vazias?</a><a href="#secao-2">Como confirmar colmeias e rainhas</a><a href="#secao-3">Como renovar as colmeias</a><a href="#secao-4">Por que não usar apenas DestroyWildDinos?</a><a href="#secao-5">Como domesticar a Abelha-Rainha</a><a href="#secao-6">O bug pode ser corrigido?</a><a href="#secao-7">Resumo dos comandos</a><a href="/guias/ark/">Guia central de ARK</a></aside>
+</div></main><div id="site-footer"></div></body></html>
