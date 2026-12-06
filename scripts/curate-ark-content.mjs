@@ -73,9 +73,13 @@ for (const slug of pageSlugs.filter((name) => name.startsWith("ark-"))) {
   const articleMatch = html.match(/<article\b[^>]*class=["'][^"']*article-content[^"']*["'][\s\S]*?<\/article>/i);
   if (articleMatch) {
     let article = articleMatch[0];
-    const beforeImages = (article.match(/<img\b/gi) || []).length;
-    const vectors = (article.match(/<img\b[^>]*src=["'][^"']*\.svg(?:[?#][^"']*)?["'][^>]*>/gi) || []).length;
-    article = article.replace(/<figure\b[^>]*>[\s\S]*?<img\b[\s\S]*?<\/figure>/gi, "");
+    const beforeImages = (html.match(/<img\b/gi) || []).length;
+    const vectors = (html.match(/<img\b[^>]*src=["'][^"']*\.svg(?:[?#][^"']*)?["'][^>]*>/gi) || []).length;
+    html = html.replace(/<figure\b[^>]*>[\s\S]*?<(?:img|picture)\b[\s\S]*?<\/figure>/gi, "");
+    html = html.replace(/<picture\b[^>]*>[\s\S]*?<\/picture>/gi, "");
+    html = html.replace(/<img\b[^>]*>/gi, "");
+    article = article.replace(/<figure\b[^>]*>[\s\S]*?<(?:img|picture)\b[\s\S]*?<\/figure>/gi, "");
+    article = article.replace(/<picture\b[^>]*>[\s\S]*?<\/picture>/gi, "");
     article = article.replace(/<img\b[^>]*>/gi, "");
     removedImageCount += beforeImages;
     removedVectorCount += vectors;
