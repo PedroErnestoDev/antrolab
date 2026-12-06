@@ -28,14 +28,18 @@ jobs:
           node-version: 22
       - name: Curate blog articles and indexation
         run: node scripts/curate-blog-editorial.mjs
+      - name: Expand thin articles and differentiate duplicated editorial bodies
+        run: node scripts/repair-adsense-readiness.mjs
       - name: Regenerate complete blog catalog
         run: node scripts/generate-blog-catalog.mjs
       - name: Add contextual internal links to articles without related links
-        run: node scripts/add-related-articles.mjs scripts/repair-ark-image-references.mjs
+        run: node scripts/add-related-articles.mjs scripts/repair-ark-image-references.mjs scripts/repair-adsense-readiness.mjs scripts/audit-blog-seo.mjs reports/blog-seo-audit.json
       - name: Repair reused and mismatched ARK image references
         run: node scripts/repair-ark-image-references.mjs
       - name: Optimize technical SEO across all article pages
         run: node scripts/optimize-blog-seo.mjs
+      - name: Run full SEO and editorial quality audit
+        run: node scripts/audit-blog-seo.mjs
       - name: Validate catalog and indexation
         run: |
           node --input-type=module <<'NODE'
