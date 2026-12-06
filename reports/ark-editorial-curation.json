@@ -1,0 +1,873 @@
+{
+  "generatedAt": "2026-12-06",
+  "originalArkPages": 172,
+  "indexableArkPages": 37,
+  "noindexArkPages": 135,
+  "removedArticleImages": 175,
+  "removedVectorImages": 55,
+  "retainedArticles": [
+    {
+      "slug": "ark-domar-karkinos-catapult-cannon-aberration",
+      "title": "ARK Aberration: como domar Karkinos com catapulta sem matar a criatura",
+      "words": 682
+    },
+    {
+      "slug": "ark-rock-drake-ovos-aberration-guia",
+      "title": "ARK: como conseguir um Rock Drake em Aberration e criar o filhote",
+      "words": 1103
+    },
+    {
+      "slug": "ark-domar-otter-lontra-perolas-isolamento",
+      "title": "ARK: como domar a Lontra (Otter), coletar pérolas e ganhar isolamento",
+      "words": 730
+    },
+    {
+      "slug": "ark-domar-mantis-chifre-deathworm",
+      "title": "ARK: como domar a Mantis com chifres de Deathworm e usá-la como ferramenta",
+      "words": 631
+    },
+    {
+      "slug": "ark-domar-snow-owl-guia-cura",
+      "title": "ARK: como domar a Snow Owl e aproveitar cura, visão térmica e mergulho",
+      "words": 571
+    },
+    {
+      "slug": "ark-domar-achatina-pasta-cimentante",
+      "title": "ARK: como domar Achatina e produzir pasta cimentante na base",
+      "words": 686
+    },
+    {
+      "slug": "ark-domar-allosaurus-alcateia-sangramento",
+      "title": "ARK: como domar Allosaurus e usar o bônus de alcateia",
+      "words": 709
+    },
+    {
+      "slug": "ark-domar-castoroides-beaver-madeira",
+      "title": "ARK: como domar Castoroides e farmar madeira com eficiência",
+      "words": 723
+    },
+    {
+      "slug": "ark-domar-direwolf-lobo-caverna-alcateia",
+      "title": "ARK: como domar Direwolf e explorar cavernas em alcateia",
+      "words": 698
+    },
+    {
+      "slug": "ark-domar-equus-cavalo-laco-rocarrout",
+      "title": "ARK: como domar Equus, usar o laço e aproveitar o coice",
+      "words": 682
+    },
+    {
+      "slug": "ark-domar-gasbags-guia-transporte",
+      "title": "ARK: como domar Gasbags e usar sua capacidade de transporte",
+      "words": 549
+    },
+    {
+      "slug": "ark-domar-hyaenodon-carne-mochila",
+      "title": "ARK: como domar Hyaenodon e montar uma matilha de carniceiros",
+      "words": 543
+    },
+    {
+      "slug": "ark-domar-moschops-passivo-recursos",
+      "title": "ARK: como domar Moschops e especializar a coleta de recursos",
+      "words": 714
+    },
+    {
+      "slug": "ark-domar-basilisk-ovos-rock-drake",
+      "title": "ARK: como domar o Basilisk usando ovos fertilizados em Aberration",
+      "words": 552
+    },
+    {
+      "slug": "ark-domar-beelzebufo-pasta-cimentante",
+      "title": "ARK: como domar o Beelzebufo e farmar pasta cimentante",
+      "words": 557
+    },
+    {
+      "slug": "ark-domar-ferox-element-mutacao",
+      "title": "ARK: como domar o Ferox usando Element sem perder o controle",
+      "words": 559
+    },
+    {
+      "slug": "ark-domar-gacha-cristais-recursos",
+      "title": "ARK: como domar o Gacha e configurar a produção de recursos",
+      "words": 530
+    },
+    {
+      "slug": "ark-domar-maewing-guia-babysitter",
+      "title": "ARK: como domar o Maewing e usar sua função de cuidador de filhotes",
+      "words": 596
+    },
+    {
+      "slug": "ark-domar-megalosaurus-noite",
+      "title": "ARK: como domar o Megalosaurus e lidar com seu ciclo noturno",
+      "words": 602
+    },
+    {
+      "slug": "ark-domar-procoptodon-bolsa-filhotes",
+      "title": "ARK: como domar o Procoptodon e usar a bolsa para criar filhotes",
+      "words": 557
+    },
+    {
+      "slug": "ark-domar-roll-rat-mel-abelha",
+      "title": "ARK: como domar o Roll Rat com mel de abelha em Aberration",
+      "words": 594
+    },
+    {
+      "slug": "ark-domar-sinomacrops-chitin-mochila",
+      "title": "ARK: como domar o Sinomacrops com quitina e usar sua mochila voadora",
+      "words": 574
+    },
+    {
+      "slug": "ark-domar-tapejara-bola-montaria-aerea",
+      "title": "ARK: como domar o Tapejara e aproveitar sua montaria aérea versátil",
+      "words": 501
+    },
+    {
+      "slug": "ark-domar-velonasaur-torreta-defesa",
+      "title": "ARK: como domar o Velonasaur e usar o modo torreta na defesa",
+      "words": 549
+    },
+    {
+      "slug": "ark-domar-basilosaurus-guia-oceano",
+      "title": "ARK: como domar um Basilosaurus e explorar o oceano com segurança",
+      "words": 1106
+    },
+    {
+      "slug": "ark-domar-daeodon-guia-curandeiro",
+      "title": "ARK: como domar um Daeodon e usar sua cura em equipe",
+      "words": 1273
+    },
+    {
+      "slug": "ark-domar-managarmr-guia-mobilidade",
+      "title": "ARK: como domar um Managarmr e controlar seus saltos e investidas",
+      "words": 1111
+    },
+    {
+      "slug": "ark-domar-megatherium-guia-broodmother",
+      "title": "ARK: como domar um Megatherium para cavernas e Broodmother",
+      "words": 1164
+    },
+    {
+      "slug": "ark-domar-mosasaurus-guia-oceano-profundo",
+      "title": "ARK: como domar um Mosasaurus e preparar uma expedição no oceano profundo",
+      "words": 1077
+    },
+    {
+      "slug": "ark-domar-thylacoleo-guia-redwoods",
+      "title": "ARK: como domar um Thylacoleo e sobreviver aos ataques nas Redwoods",
+      "words": 1118
+    },
+    {
+      "slug": "ark-domar-triceratops-guia",
+      "title": "ARK: como domar um Triceratops e usar suas investidas",
+      "words": 540
+    },
+    {
+      "slug": "ark-domar-yutyrannus-guia-suporte-chefes",
+      "title": "ARK: como domar um Yutyrannus e fortalecer sua equipe",
+      "words": 1197
+    },
+    {
+      "slug": "ark-ankylosaurus-farmar-metal",
+      "title": "ARK: como usar o Ankylosaurus para farmar metal",
+      "words": 540
+    },
+    {
+      "slug": "ark-doedicurus-coletar-pedra",
+      "title": "ARK: Doedicurus — como domar e coletar pedra rapidamente",
+      "words": 510
+    },
+    {
+      "slug": "ark-farm-de-xp-matando-filhotes",
+      "title": "ARK: por que matar filhotes do próprio dinossauro dá XP?",
+      "words": 2198
+    },
+    {
+      "slug": "ark-como-derrotar-todos-os-chefes",
+      "title": "Como derrotar todos os chefes de ARK Survival Evolved: guia completo por mapa",
+      "words": 3675
+    },
+    {
+      "slug": "ark-oviraptor-para-que-serve-como-domar-e-usar-na-base",
+      "title": "Oviraptor no ARK: para que serve, como domar e usar na base",
+      "words": 1677
+    }
+  ],
+  "excludedArticles": [
+    {
+      "slug": "ark-aberration-luz-e-radiacao",
+      "words": 1276,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-aberration-sobreviver-guia",
+      "words": 323,
+      "reason": "conteúdo curto; precisa ser ampliado antes de voltar à indexação"
+    },
+    {
+      "slug": "ark-achatina-pasta-cimentante",
+      "words": 1292,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-ankylosaurus-mineracao-de-metal",
+      "words": 1411,
+      "reason": "tema redundante; consolidado em guia principal"
+    },
+    {
+      "slug": "ark-argentavis-reducao-de-peso-e-logistica",
+      "words": 1426,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-armadilhas-portoes-fundacoes-e-contencao",
+      "words": 1348,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-atributos-do-sobrevivente-peso-e-stamina",
+      "words": 1255,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-baryonyx-controle-aquatico-e-cavernas",
+      "words": 1422,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-baryonyx-domar-cavernas",
+      "words": 461,
+      "reason": "conteúdo curto; precisa ser ampliado antes de voltar à indexação"
+    },
+    {
+      "slug": "ark-base-defesa-pvp-pve",
+      "words": 335,
+      "reason": "conteúdo curto; precisa ser ampliado antes de voltar à indexação"
+    },
+    {
+      "slug": "ark-bolas-armadilhas-domesticar",
+      "words": 317,
+      "reason": "conteúdo curto; precisa ser ampliado antes de voltar à indexação"
+    },
+    {
+      "slug": "ark-bolas-e-redes-qual-contencao-usar",
+      "words": 1354,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-broodmother-como-derrotar",
+      "words": 341,
+      "reason": "conteúdo curto; precisa ser ampliado antes de voltar à indexação"
+    },
+    {
+      "slug": "ark-broodmother-equipe-e-megatherium",
+      "words": 1305,
+      "reason": "tema redundante; consolidado em guia principal"
+    },
+    {
+      "slug": "ark-calculadora-de-tame-nivel-alimento-e-taxas",
+      "words": 1366,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-camas-e-respawn-pontos-de-retorno",
+      "words": 1251,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-carcharodontosaurus-domesticacao-e-combate",
+      "words": 1413,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-castoroides-madeira-e-barragens",
+      "words": 1407,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-cavernas-artefatos-preparacao",
+      "words": 363,
+      "reason": "conteúdo curto; precisa ser ampliado antes de voltar à indexação"
+    },
+    {
+      "slug": "ark-checklist-antes-de-entrar-em-uma-arena",
+      "words": 1341,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-chefes-preparar-equipe-arena",
+      "words": 363,
+      "reason": "conteúdo curto; precisa ser ampliado antes de voltar à indexação"
+    },
+    {
+      "slug": "ark-clima-e-eventos-ambientais",
+      "words": 1263,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-como-domar-criaturas-guia-iniciante",
+      "words": 323,
+      "reason": "conteúdo curto; precisa ser ampliado antes de voltar à indexação"
+    },
+    {
+      "slug": "ark-criaturas-alpha-recompensa-e-risco",
+      "words": 1306,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-criaturas-coletar-cada-recurso",
+      "words": 324,
+      "reason": "conteúdo curto; precisa ser ampliado antes de voltar à indexação"
+    },
+    {
+      "slug": "ark-cristal-e-obsidiana-mineracao",
+      "words": 1296,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-cryopods-armazenamento-e-regras-de-liberacao",
+      "words": 1419,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-cryopods-como-usar",
+      "words": 321,
+      "reason": "conteúdo curto; precisa ser ampliado antes de voltar à indexação"
+    },
+    {
+      "slug": "ark-crystal-isles-wyverns-e-cristais",
+      "words": 1281,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-daeodon-cura-e-gestao-de-alimento",
+      "words": 1428,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-deinonychus-ninhos-e-ovos-em-valguero",
+      "words": 1427,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-desmodus-exploracao-noturna",
+      "words": 1398,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-diplomacia-e-tribe-log",
+      "words": 1321,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-doedicurus-rotas-de-pedra",
+      "words": 1412,
+      "reason": "tema redundante; consolidado em guia principal"
+    },
+    {
+      "slug": "ark-domar-argentavis-guia",
+      "words": 323,
+      "reason": "conteúdo curto; precisa ser ampliado antes de voltar à indexação"
+    },
+    {
+      "slug": "ark-domar-oviraptor-aumentar-ovos",
+      "words": 571,
+      "reason": "tema redundante; consolidado em guia principal"
+    },
+    {
+      "slug": "ark-domar-rex-guia",
+      "words": 324,
+      "reason": "conteúdo curto; precisa ser ampliado antes de voltar à indexação"
+    },
+    {
+      "slug": "ark-domesticacao-passiva-aproximacao-e-seguranca",
+      "words": 1351,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-domesticacao-por-nocaute-torpor-e-eficiencia",
+      "words": 1357,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-dragon-chefe-estrategia",
+      "words": 348,
+      "reason": "conteúdo curto; precisa ser ampliado antes de voltar à indexação"
+    },
+    {
+      "slug": "ark-dragon-fogo-e-estrategia-de-sobrevivencia",
+      "words": 1314,
+      "reason": "tema redundante; consolidado em guia principal"
+    },
+    {
+      "slug": "ark-dung-beetle-fertilizante-e-automacao",
+      "words": 1303,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-dunkleosteus-mineracao-submarina",
+      "words": 1403,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-eficiencia-de-domesticacao-fatores-do-bonus",
+      "words": 1357,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-element-fontes-custos-e-planejamento",
+      "words": 1311,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-endgame-tecnologia-tek",
+      "words": 1235,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-energia-tek-geradores-e-alcance",
+      "words": 1304,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-engramas-priorizar-desbloqueios",
+      "words": 1230,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-escolher-local-de-base-agua-metal-e-defesa",
+      "words": 1328,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-estufa-irrigacao-e-producao-agricola",
+      "words": 1307,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-estufa-plantacoes-farm",
+      "words": 340,
+      "reason": "conteúdo curto; precisa ser ampliado antes de voltar à indexação"
+    },
+    {
+      "slug": "ark-extinction-corrupted-zonas",
+      "words": 310,
+      "reason": "conteúdo curto; precisa ser ampliado antes de voltar à indexação"
+    },
+    {
+      "slug": "ark-extinction-element-veins",
+      "words": 1271,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-fabricator-e-chemistry-bench-producao",
+      "words": 1307,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-farmar-metal-rotas-recursos",
+      "words": 323,
+      "reason": "conteúdo curto; precisa ser ampliado antes de voltar à indexação"
+    },
+    {
+      "slug": "ark-fire-wyvern-sopro-e-combate-aereo",
+      "words": 1424,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-fjordur-reinos-e-portais",
+      "words": 1272,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-genesis-missoes-e-biomas",
+      "words": 1273,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-giganotosaurus-captura-e-controle-de-risco",
+      "words": 1424,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-giganotosaurus-domar-risco",
+      "words": 494,
+      "reason": "conteúdo curto; precisa ser ampliado antes de voltar à indexação"
+    },
+    {
+      "slug": "ark-gigantoraptor-criacao-e-cuidado-de-filhotes",
+      "words": 1429,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-hyaenodon-mochila-de-carne-e-matilha",
+      "words": 1419,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-ice-wyvern-ovos-e-criacao",
+      "words": 1421,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-imprinting-filhotes-guia",
+      "words": 365,
+      "reason": "conteúdo curto; precisa ser ampliado antes de voltar à indexação"
+    },
+    {
+      "slug": "ark-imprinting-vinculo-e-bonus-de-filhotes",
+      "words": 1428,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-incubacao-de-ovos-temperatura-e-estabilidade",
+      "words": 1427,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-incubar-ovos-temperatura",
+      "words": 348,
+      "reason": "conteúdo curto; precisa ser ampliado antes de voltar à indexação"
+    },
+    {
+      "slug": "ark-kibble-fabricacao-e-escolha-da-racao",
+      "words": 1357,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-lightning-wyvern-precisao-de-combate",
+      "words": 1418,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-lost-island-criaturas-e-regioes",
+      "words": 1282,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-mammoth-madeira-e-suporte-de-equipe",
+      "words": 1422,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-mantis-ferramentas-e-coleta",
+      "words": 1409,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-megalodon-alcateia-para-o-oceano",
+      "words": 1416,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-megapithecus-estrategia-chefe",
+      "words": 331,
+      "reason": "conteúdo curto; precisa ser ampliado antes de voltar à indexação"
+    },
+    {
+      "slug": "ark-megapithecus-terreno-e-posicionamento",
+      "words": 1301,
+      "reason": "tema redundante; consolidado em guia principal"
+    },
+    {
+      "slug": "ark-megatherium-bonus-contra-insetos",
+      "words": 1410,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-melhor-comida-domar-kibble",
+      "words": 317,
+      "reason": "conteúdo curto; precisa ser ampliado antes de voltar à indexação"
+    },
+    {
+      "slug": "ark-mergulho-equipamento-e-oxigenio",
+      "words": 1240,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-metal-forja-comum-e-industrial",
+      "words": 1309,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-midgame-da-pedra-ao-metal",
+      "words": 1251,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-mods-compatibilidade-e-conflitos",
+      "words": 1297,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-mosasaurus-transporte-e-base-submarina",
+      "words": 1419,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-mutacoes-criaturas-entender",
+      "words": 372,
+      "reason": "conteúdo curto; precisa ser ampliado antes de voltar à indexação"
+    },
+    {
+      "slug": "ark-mutacoes-linhagens-e-atributos-herdados",
+      "words": 1415,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-otter-artefatos-e-protecao-contra-frio",
+      "words": 1422,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-overseer-tek-cave-e-ascensao",
+      "words": 1308,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-oviraptor-automacao-de-ovos",
+      "words": 1414,
+      "reason": "tema redundante; consolidado em guia principal"
+    },
+    {
+      "slug": "ark-ovos-wyvern-roubar-seguro",
+      "words": 359,
+      "reason": "conteúdo curto; precisa ser ampliado antes de voltar à indexação"
+    },
+    {
+      "slug": "ark-perolas-de-silica-e-negras-rotas",
+      "words": 1312,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-petroleo-e-gasolina-extracao-e-refino",
+      "words": 1310,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-poison-wyvern-uso-em-pvp-e-pve",
+      "words": 1433,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-polimero-organico-farmar",
+      "words": 334,
+      "reason": "conteúdo curto; precisa ser ampliado antes de voltar à indexação"
+    },
+    {
+      "slug": "ark-polimero-organico-ou-comum-comparacao",
+      "words": 1302,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-primeiras-horas-do-spawn-ao-abrigo",
+      "words": 1251,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-projetos-e-caixas-de-suprimento-qualidade-e-custo",
+      "words": 1367,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-pteranodon-domar-primeiro-voo",
+      "words": 451,
+      "reason": "conteúdo curto; precisa ser ampliado antes de voltar à indexação"
+    },
+    {
+      "slug": "ark-pve-layout-de-criacao-e-producao",
+      "words": 1314,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-pvp-bases-ocultas-e-evacuacao",
+      "words": 1308,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-pvp-defesa-em-camadas",
+      "words": 1306,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-pvp-linhagens-e-atributos",
+      "words": 1246,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-pvp-preparacao-contra-raid",
+      "words": 1303,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-quetzal-base-movel-aerea",
+      "words": 1413,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-quetzal-domar-transporte",
+      "words": 431,
+      "reason": "conteúdo curto; precisa ser ampliado antes de voltar à indexação"
+    },
+    {
+      "slug": "ark-ragnarok-highlands-deserto-e-rotas",
+      "words": 1284,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-ragnarok-mapa-guia-iniciante",
+      "words": 332,
+      "reason": "conteúdo curto; precisa ser ampliado antes de voltar à indexação"
+    },
+    {
+      "slug": "ark-reproducao-criaturas-guia",
+      "words": 402,
+      "reason": "conteúdo curto; precisa ser ampliado antes de voltar à indexação"
+    },
+    {
+      "slug": "ark-reproducao-intervalo-e-gestao-de-casais",
+      "words": 1425,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-rock-drake-planar-e-escalar-aberration",
+      "words": 1421,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-scorched-earth-agua-e-calor",
+      "words": 1288,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-scorched-earth-calor-agua",
+      "words": 311,
+      "reason": "conteúdo curto; precisa ser ampliado antes de voltar à indexação"
+    },
+    {
+      "slug": "ark-selas-armadura-e-projetos",
+      "words": 1343,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-servidor-dedicado-backup-e-recuperacao",
+      "words": 1307,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-shadowmane-domesticacao-e-furtividade",
+      "words": 1409,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-single-player-configuracoes-equilibradas",
+      "words": 1288,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-snow-owl-cura-e-reconhecimento",
+      "words": 1416,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-sobrevivencia-oceano-mergulho",
+      "words": 373,
+      "reason": "conteúdo curto; precisa ser ampliado antes de voltar à indexação"
+    },
+    {
+      "slug": "ark-spinosaurus-bonus-na-agua-e-combate",
+      "words": 1429,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-spinosaurus-domar-utilizar",
+      "words": 462,
+      "reason": "conteúdo curto; precisa ser ampliado antes de voltar à indexação"
+    },
+    {
+      "slug": "ark-tapejara-controle-de-voo-em-equipe",
+      "words": 1428,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-taxas-de-servidor-xp-coleta-e-tame",
+      "words": 1323,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-the-center-ilhas-e-oceano",
+      "words": 1283,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-the-island-progredir-iniciante",
+      "words": 348,
+      "reason": "conteúdo curto; precisa ser ampliado antes de voltar à indexação"
+    },
+    {
+      "slug": "ark-the-island-progressao-por-biomas",
+      "words": 1304,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-therizinosaurus-domar-guia",
+      "words": 459,
+      "reason": "conteúdo curto; precisa ser ampliado antes de voltar à indexação"
+    },
+    {
+      "slug": "ark-therizinosaurus-especializacoes-de-coleta",
+      "words": 1409,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-thylacoleo-captura-nas-redwoods",
+      "words": 1412,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-tipos-de-wyvern-elementos-e-funcoes",
+      "words": 1426,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-titas-de-extinction-controle-e-uso",
+      "words": 1315,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-torpor-narcoticos-como-funciona",
+      "words": 326,
+      "reason": "conteúdo curto; precisa ser ampliado antes de voltar à indexação"
+    },
+    {
+      "slug": "ark-torpor-narcoticos-e-monitoramento",
+      "words": 1341,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-torretas-municao-e-configuracao",
+      "words": 1297,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-tribos-cargos-e-permissoes",
+      "words": 1297,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-tusoteuthis-captura-no-fundo-do-mar",
+      "words": 1425,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-valguero-zonas-subterraneas",
+      "words": 1267,
+      "reason": "descrição editorial padronizada"
+    },
+    {
+      "slug": "ark-yutyrannus-coragem-e-rugido-de-medo",
+      "words": 1421,
+      "reason": "descrição editorial padronizada"
+    }
+  ],
+  "imagePolicy": "No third-party ARK screenshots were added: the current Studio Wildcard fan-content rules do not authorize commercial website use by default. Obtain written permission before restoring game screenshots to an ad-monetized site."
+}
