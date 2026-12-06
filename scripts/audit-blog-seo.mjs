@@ -71,7 +71,6 @@ for (const [type, map] of [["duplicate-title", titleMap], ["duplicate-descriptio
   for (const urls of map.values()) if (urls.length > 1) issues.push({ type, urls });
 }
 const summary = {
-  generatedAt: new Date().toISOString(),
   articlePagesScanned: pages.length,
   issueCounts: issues.reduce((acc, issue) => (acc[issue.type] = (acc[issue.type] || 0) + 1, acc), {}),
   noindexPages: pages.filter((p) => p.robots.includes("noindex")).length,
