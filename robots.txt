@@ -1,3 +1,18 @@
+# AntroLab — regras de rastreamento
+# Permite descoberta e indexação para pesquisa do ChatGPT.
+User-agent: OAI-SearchBot
+Allow: /
+
+# Permite visitas iniciadas por usuários do ChatGPT.
+User-agent: ChatGPT-User
+Allow: /
+
+# Não autoriza rastreamento para treinamento de modelos da OpenAI.
+User-agent: GPTBot
+Disallow: /
+
+# Demais mecanismos de busca e crawlers públicos.
 User-agent: *
 Allow: /
+
 Sitemap: https://antrolab.com.br/sitemap.xml
