@@ -35,11 +35,11 @@ const getText = (html, pattern) => {
 };
 const classify = (slug, title, html) => {
   const visible = html
-    .replace(/<script\\b[\\s\\S]*?<\\/script>/gi, " ")
-    .replace(/<style\\b[\\s\\S]*?<\\/style>/gi, " ")
+    .replace(/<script\b[\s\S]*?<\/script>/gi, " ")
+    .replace(/<style\b[\s\S]*?<\/style>/gi, " ")
     .replace(/<[^>]+>/g, " ")
     .replace(/&amp;/g, "&").replace(/&nbsp;/g, " ")
-    .replace(/\\s+/g, " ");
+    .replace(/\s+/g, " ");
   const text = (slug + " " + title + " " + visible.slice(0, 5000)).toLowerCase();
   const game = /\b(ark|gta|playstation|\bps[456]\b|xbox|minecraft|fortnite|nintendo|pc gamer|steam|the sims|valorant|counter-strike)\b/.test(text);
   const franchise = /ark/.test(text) ? "ARK"
