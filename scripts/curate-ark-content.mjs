@@ -112,9 +112,27 @@ const filterCatalog = (items) => items.filter((item) => {
   return !match || keep.has(match[1]);
 });
 writeJson("all-articles.json", filterCatalog(readJson("all-articles.json")));
-for (const name of ["artigos.json", "games-catalog.json"]) {
+for (const name of ["artigos.json"]) {
   const file = path.join(BLOG, name);
   if (fs.existsSync(file)) writeJson(name, filterCatalog(readJson(name)));
+}
+const gamesCatalogPath = path.join(BLOG, "games-catalog.json");
+if (fs.existsSync(gamesCatalogPath)) {
+  const games = filterCatalog(readJson("games-catalog.json")).filter((item) => !/^\\/blog\\/ark-[^/]+\\/$/.test(item.url || ""));
+  const byUrl = new Map(games.map((item) => [item.url, item]));
+  for (const item of eligible) {
+    byUrl.set(item.url, {
+      url: item.url,
+      title: item.title,
+      description: item.description,
+      category: "Games",
+      franchise: "ARK",
+      platform: ["PC", "PlayStation", "Xbox"],
+      contentType: "Guia",
+      tags: (item.slug + " ark survival evolved ascended").replace(/-/g, " ")
+    });
+  }
+  writeJson("games-catalog.json", [...byUrl.values()].sort((a, b) => a.title.localeCompare(b.title, "pt-BR")));
 }
 const sitemapPath = path.join(ROOT, "sitemap.xml");
 let sitemap = fs.readFileSync(sitemapPath, "utf8");
