@@ -20,7 +20,7 @@ const strip = (html = "") => html
   .replace(/\s+/g, " ")
   .trim();
 const setMeta = (html, name, content) => {
-  const re = new RegExp('<meta\\s+name=["\\']' + name + '["\\'][^>]*>', "i");
+  const re = new RegExp(`<meta\\s+name=["']${name}["'][^>]*>`, "i");
   const tag = '<meta name="' + name + '" content="' + content + '">';
   return re.test(html) ? html.replace(re, tag) : html.replace(/<\/head>/i, tag + "</head>");
 };
