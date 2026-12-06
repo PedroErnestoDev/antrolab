@@ -78,3 +78,6 @@ h1,h2,h3,p{margin-top:0}h1,h2{font-family:Manrope,'DM Sans',sans-serif;letter-sp
  .ad-slot{width:calc(100% - 40px)}
  .ad-slot[data-ad-kind="leaderboard"] .ad-content iframe{max-width:100%}
 }
+/* In-article inventory: keep ad units centered and separated from editorial content. */
+.article-content>.ad-slot{margin:30px auto 34px;padding:12px 0;border-block:1px solid var(--line)}
+.article-content>.ad-slot .ad-label{font-size:10px}
