@@ -33,7 +33,7 @@ jobs:
       - name: Add contextual internal links to articles without related links
         run: node scripts/add-related-articles.mjs
       - name: Optimize technical SEO across all article pages
-        run: node scripts/optimize-blog-seo.mjs scripts/add-related-articles.mjs
+        run: node scripts/optimize-blog-seo.mjs
       - name: Validate catalog and indexation
         run: |
           node --input-type=module <<'NODE'
@@ -60,7 +60,7 @@ jobs:
           if [[ -n "$(git status --porcelain)" ]]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add blog sitemap.xml scripts/curate-blog-editorial.mjs scripts/generate-blog-catalog.mjs scripts/optimize-blog-seo.mjs
+            git add blog sitemap.xml scripts/curate-blog-editorial.mjs scripts/generate-blog-catalog.mjs scripts/optimize-blog-seo.mjs scripts/add-related-articles.mjs
             git commit -m "content(blog): curate articles and remove thin pages from index"
             git push
           fi
