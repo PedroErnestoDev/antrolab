@@ -55,6 +55,7 @@ for (const { slug, file } of articleFiles) {
   if (robots.includes("noindex")) issues.push({ type: "noindex", url });
   if (!robots || !robots.includes("index")) issues.push({ type: "robots-directive-review", url, robots });
   if (!article) issues.push({ type: "article-content-missing", url });
+  if (images.length === 0) issues.push({ type: "no-images-review", url });
   if (words < 250) issues.push({ type: "thin-content-review", url, words });
   if (internalBlogLinks.length === 0) issues.push({ type: "no-internal-blog-links", url });
   if (missingAlt) issues.push({ type: "images-missing-alt", url, count: missingAlt });
