@@ -2,12 +2,11 @@
   "summary": {
     "articlePagesScanned": 1302,
     "issueCounts": {
-      "noindex": 135,
-      "no-images-review": 1286,
-      "missing-from-sitemap": 135
+      "no-images-review": 1286
     },
-    "noindexPages": 135,
-    "pagesMissingFromSitemap": 135,
+    "noindexPages": 136,
+    "pagesMissingFromSitemap": 0,
+    "noindexPagesCorrectlyExcludedFromSitemap": 136,
     "pagesWithImages": 16,
     "pagesBelow250Words": 0,
     "duplicateTitleGroups": 0,
@@ -16,39 +15,15 @@
   },
   "issues": [
     {
-      "type": "noindex",
-      "url": "/blog/ark-aberration-luz-e-radiacao/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-aberration-luz-e-radiacao/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-aberration-luz-e-radiacao/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-aberration-sobreviver-guia/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-aberration-sobreviver-guia/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-aberration-sobreviver-guia/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-achatina-pasta-cimentante/"
-    },
-    {
       "type": "no-images-review",
-      "url": "/blog/ark-achatina-pasta-cimentante/"
-    },
-    {
-      "type": "missing-from-sitemap",
       "url": "/blog/ark-achatina-pasta-cimentante/"
     },
     {
@@ -56,231 +31,79 @@
       "url": "/blog/ark-ankylosaurus-farmar-metal/"
     },
     {
-      "type": "noindex",
-      "url": "/blog/ark-ankylosaurus-mineracao-de-metal/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-ankylosaurus-mineracao-de-metal/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-ankylosaurus-mineracao-de-metal/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-argentavis-reducao-de-peso-e-logistica/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-argentavis-reducao-de-peso-e-logistica/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-argentavis-reducao-de-peso-e-logistica/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-armadilhas-portoes-fundacoes-e-contencao/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-armadilhas-portoes-fundacoes-e-contencao/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-armadilhas-portoes-fundacoes-e-contencao/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-atributos-do-sobrevivente-peso-e-stamina/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-atributos-do-sobrevivente-peso-e-stamina/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-atributos-do-sobrevivente-peso-e-stamina/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-baryonyx-controle-aquatico-e-cavernas/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-baryonyx-controle-aquatico-e-cavernas/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-baryonyx-controle-aquatico-e-cavernas/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-baryonyx-domar-cavernas/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-baryonyx-domar-cavernas/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-baryonyx-domar-cavernas/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-base-defesa-pvp-pve/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-base-defesa-pvp-pve/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-base-defesa-pvp-pve/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-bolas-armadilhas-domesticar/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-bolas-armadilhas-domesticar/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-bolas-armadilhas-domesticar/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-bolas-e-redes-qual-contencao-usar/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-bolas-e-redes-qual-contencao-usar/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-bolas-e-redes-qual-contencao-usar/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-broodmother-como-derrotar/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-broodmother-como-derrotar/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-broodmother-como-derrotar/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-broodmother-equipe-e-megatherium/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-broodmother-equipe-e-megatherium/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-broodmother-equipe-e-megatherium/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-calculadora-de-tame-nivel-alimento-e-taxas/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-calculadora-de-tame-nivel-alimento-e-taxas/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-calculadora-de-tame-nivel-alimento-e-taxas/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-camas-e-respawn-pontos-de-retorno/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-camas-e-respawn-pontos-de-retorno/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-camas-e-respawn-pontos-de-retorno/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-carcharodontosaurus-domesticacao-e-combate/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-carcharodontosaurus-domesticacao-e-combate/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-carcharodontosaurus-domesticacao-e-combate/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-castoroides-madeira-e-barragens/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-castoroides-madeira-e-barragens/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-castoroides-madeira-e-barragens/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-cavernas-artefatos-preparacao/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-cavernas-artefatos-preparacao/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-cavernas-artefatos-preparacao/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-checklist-antes-de-entrar-em-uma-arena/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-checklist-antes-de-entrar-em-uma-arena/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-checklist-antes-de-entrar-em-uma-arena/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-chefes-preparar-equipe-arena/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-chefes-preparar-equipe-arena/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-chefes-preparar-equipe-arena/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-clima-e-eventos-ambientais/"
-    },
-    {
       "type": "no-images-review",
-      "url": "/blog/ark-clima-e-eventos-ambientais/"
-    },
-    {
-      "type": "missing-from-sitemap",
       "url": "/blog/ark-clima-e-eventos-ambientais/"
     },
     {
@@ -288,135 +111,47 @@
       "url": "/blog/ark-como-derrotar-todos-os-chefes/"
     },
     {
-      "type": "noindex",
-      "url": "/blog/ark-como-domar-criaturas-guia-iniciante/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-como-domar-criaturas-guia-iniciante/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-como-domar-criaturas-guia-iniciante/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-criaturas-alpha-recompensa-e-risco/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-criaturas-alpha-recompensa-e-risco/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-criaturas-alpha-recompensa-e-risco/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-criaturas-coletar-cada-recurso/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-criaturas-coletar-cada-recurso/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-criaturas-coletar-cada-recurso/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-cristal-e-obsidiana-mineracao/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-cristal-e-obsidiana-mineracao/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-cristal-e-obsidiana-mineracao/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-cryopods-armazenamento-e-regras-de-liberacao/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-cryopods-armazenamento-e-regras-de-liberacao/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-cryopods-armazenamento-e-regras-de-liberacao/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-cryopods-como-usar/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-cryopods-como-usar/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-cryopods-como-usar/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-crystal-isles-wyverns-e-cristais/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-crystal-isles-wyverns-e-cristais/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-crystal-isles-wyverns-e-cristais/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-daeodon-cura-e-gestao-de-alimento/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-daeodon-cura-e-gestao-de-alimento/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-daeodon-cura-e-gestao-de-alimento/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-deinonychus-ninhos-e-ovos-em-valguero/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-deinonychus-ninhos-e-ovos-em-valguero/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-deinonychus-ninhos-e-ovos-em-valguero/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-desmodus-exploracao-noturna/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-desmodus-exploracao-noturna/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-desmodus-exploracao-noturna/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-diplomacia-e-tribe-log/"
-    },
-    {
       "type": "no-images-review",
-      "url": "/blog/ark-diplomacia-e-tribe-log/"
-    },
-    {
-      "type": "missing-from-sitemap",
       "url": "/blog/ark-diplomacia-e-tribe-log/"
     },
     {
@@ -424,15 +159,7 @@
       "url": "/blog/ark-doedicurus-coletar-pedra/"
     },
     {
-      "type": "noindex",
-      "url": "/blog/ark-doedicurus-rotas-de-pedra/"
-    },
-    {
       "type": "no-images-review",
-      "url": "/blog/ark-doedicurus-rotas-de-pedra/"
-    },
-    {
-      "type": "missing-from-sitemap",
       "url": "/blog/ark-doedicurus-rotas-de-pedra/"
     },
     {
@@ -444,15 +171,7 @@
       "url": "/blog/ark-domar-allosaurus-alcateia-sangramento/"
     },
     {
-      "type": "noindex",
-      "url": "/blog/ark-domar-argentavis-guia/"
-    },
-    {
       "type": "no-images-review",
-      "url": "/blog/ark-domar-argentavis-guia/"
-    },
-    {
-      "type": "missing-from-sitemap",
       "url": "/blog/ark-domar-argentavis-guia/"
     },
     {
@@ -536,15 +255,7 @@
       "url": "/blog/ark-domar-otter-lontra-perolas-isolamento/"
     },
     {
-      "type": "noindex",
-      "url": "/blog/ark-domar-oviraptor-aumentar-ovos/"
-    },
-    {
       "type": "no-images-review",
-      "url": "/blog/ark-domar-oviraptor-aumentar-ovos/"
-    },
-    {
-      "type": "missing-from-sitemap",
       "url": "/blog/ark-domar-oviraptor-aumentar-ovos/"
     },
     {
@@ -552,15 +263,7 @@
       "url": "/blog/ark-domar-procoptodon-bolsa-filhotes/"
     },
     {
-      "type": "noindex",
-      "url": "/blog/ark-domar-rex-guia/"
-    },
-    {
       "type": "no-images-review",
-      "url": "/blog/ark-domar-rex-guia/"
-    },
-    {
-      "type": "missing-from-sitemap",
       "url": "/blog/ark-domar-rex-guia/"
     },
     {
@@ -596,207 +299,71 @@
       "url": "/blog/ark-domar-yutyrannus-guia-suporte-chefes/"
     },
     {
-      "type": "noindex",
-      "url": "/blog/ark-domesticacao-passiva-aproximacao-e-seguranca/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-domesticacao-passiva-aproximacao-e-seguranca/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-domesticacao-passiva-aproximacao-e-seguranca/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-domesticacao-por-nocaute-torpor-e-eficiencia/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-domesticacao-por-nocaute-torpor-e-eficiencia/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-domesticacao-por-nocaute-torpor-e-eficiencia/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-dragon-chefe-estrategia/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-dragon-chefe-estrategia/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-dragon-chefe-estrategia/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-dragon-fogo-e-estrategia-de-sobrevivencia/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-dragon-fogo-e-estrategia-de-sobrevivencia/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-dragon-fogo-e-estrategia-de-sobrevivencia/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-dung-beetle-fertilizante-e-automacao/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-dung-beetle-fertilizante-e-automacao/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-dung-beetle-fertilizante-e-automacao/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-dunkleosteus-mineracao-submarina/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-dunkleosteus-mineracao-submarina/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-dunkleosteus-mineracao-submarina/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-eficiencia-de-domesticacao-fatores-do-bonus/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-eficiencia-de-domesticacao-fatores-do-bonus/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-eficiencia-de-domesticacao-fatores-do-bonus/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-element-fontes-custos-e-planejamento/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-element-fontes-custos-e-planejamento/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-element-fontes-custos-e-planejamento/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-endgame-tecnologia-tek/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-endgame-tecnologia-tek/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-endgame-tecnologia-tek/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-energia-tek-geradores-e-alcance/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-energia-tek-geradores-e-alcance/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-energia-tek-geradores-e-alcance/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-engramas-priorizar-desbloqueios/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-engramas-priorizar-desbloqueios/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-engramas-priorizar-desbloqueios/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-escolher-local-de-base-agua-metal-e-defesa/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-escolher-local-de-base-agua-metal-e-defesa/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-escolher-local-de-base-agua-metal-e-defesa/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-estufa-irrigacao-e-producao-agricola/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-estufa-irrigacao-e-producao-agricola/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-estufa-irrigacao-e-producao-agricola/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-estufa-plantacoes-farm/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-estufa-plantacoes-farm/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-estufa-plantacoes-farm/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-extinction-corrupted-zonas/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-extinction-corrupted-zonas/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-extinction-corrupted-zonas/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-extinction-element-veins/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-extinction-element-veins/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-extinction-element-veins/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-fabricator-e-chemistry-bench-producao/"
-    },
-    {
       "type": "no-images-review",
-      "url": "/blog/ark-fabricator-e-chemistry-bench-producao/"
-    },
-    {
-      "type": "missing-from-sitemap",
       "url": "/blog/ark-fabricator-e-chemistry-bench-producao/"
     },
     {
@@ -804,399 +371,135 @@
       "url": "/blog/ark-farm-de-xp-matando-filhotes/"
     },
     {
-      "type": "noindex",
-      "url": "/blog/ark-farmar-metal-rotas-recursos/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-farmar-metal-rotas-recursos/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-farmar-metal-rotas-recursos/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-fire-wyvern-sopro-e-combate-aereo/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-fire-wyvern-sopro-e-combate-aereo/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-fire-wyvern-sopro-e-combate-aereo/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-fjordur-reinos-e-portais/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-fjordur-reinos-e-portais/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-fjordur-reinos-e-portais/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-genesis-missoes-e-biomas/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-genesis-missoes-e-biomas/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-genesis-missoes-e-biomas/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-giganotosaurus-captura-e-controle-de-risco/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-giganotosaurus-captura-e-controle-de-risco/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-giganotosaurus-captura-e-controle-de-risco/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-giganotosaurus-domar-risco/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-giganotosaurus-domar-risco/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-giganotosaurus-domar-risco/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-gigantoraptor-criacao-e-cuidado-de-filhotes/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-gigantoraptor-criacao-e-cuidado-de-filhotes/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-gigantoraptor-criacao-e-cuidado-de-filhotes/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-hyaenodon-mochila-de-carne-e-matilha/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-hyaenodon-mochila-de-carne-e-matilha/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-hyaenodon-mochila-de-carne-e-matilha/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-ice-wyvern-ovos-e-criacao/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-ice-wyvern-ovos-e-criacao/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-ice-wyvern-ovos-e-criacao/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-imprinting-filhotes-guia/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-imprinting-filhotes-guia/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-imprinting-filhotes-guia/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-imprinting-vinculo-e-bonus-de-filhotes/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-imprinting-vinculo-e-bonus-de-filhotes/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-imprinting-vinculo-e-bonus-de-filhotes/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-incubacao-de-ovos-temperatura-e-estabilidade/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-incubacao-de-ovos-temperatura-e-estabilidade/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-incubacao-de-ovos-temperatura-e-estabilidade/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-incubar-ovos-temperatura/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-incubar-ovos-temperatura/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-incubar-ovos-temperatura/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-kibble-fabricacao-e-escolha-da-racao/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-kibble-fabricacao-e-escolha-da-racao/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-kibble-fabricacao-e-escolha-da-racao/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-lightning-wyvern-precisao-de-combate/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-lightning-wyvern-precisao-de-combate/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-lightning-wyvern-precisao-de-combate/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-lost-island-criaturas-e-regioes/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-lost-island-criaturas-e-regioes/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-lost-island-criaturas-e-regioes/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-mammoth-madeira-e-suporte-de-equipe/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-mammoth-madeira-e-suporte-de-equipe/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-mammoth-madeira-e-suporte-de-equipe/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-mantis-ferramentas-e-coleta/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-mantis-ferramentas-e-coleta/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-mantis-ferramentas-e-coleta/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-megalodon-alcateia-para-o-oceano/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-megalodon-alcateia-para-o-oceano/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-megalodon-alcateia-para-o-oceano/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-megapithecus-estrategia-chefe/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-megapithecus-estrategia-chefe/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-megapithecus-estrategia-chefe/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-megapithecus-terreno-e-posicionamento/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-megapithecus-terreno-e-posicionamento/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-megapithecus-terreno-e-posicionamento/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-megatherium-bonus-contra-insetos/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-megatherium-bonus-contra-insetos/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-megatherium-bonus-contra-insetos/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-melhor-comida-domar-kibble/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-melhor-comida-domar-kibble/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-melhor-comida-domar-kibble/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-mergulho-equipamento-e-oxigenio/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-mergulho-equipamento-e-oxigenio/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-mergulho-equipamento-e-oxigenio/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-metal-forja-comum-e-industrial/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-metal-forja-comum-e-industrial/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-metal-forja-comum-e-industrial/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-midgame-da-pedra-ao-metal/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-midgame-da-pedra-ao-metal/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-midgame-da-pedra-ao-metal/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-mods-compatibilidade-e-conflitos/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-mods-compatibilidade-e-conflitos/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-mods-compatibilidade-e-conflitos/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-mosasaurus-transporte-e-base-submarina/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-mosasaurus-transporte-e-base-submarina/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-mosasaurus-transporte-e-base-submarina/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-mutacoes-criaturas-entender/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-mutacoes-criaturas-entender/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-mutacoes-criaturas-entender/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-mutacoes-linhagens-e-atributos-herdados/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-mutacoes-linhagens-e-atributos-herdados/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-mutacoes-linhagens-e-atributos-herdados/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-otter-artefatos-e-protecao-contra-frio/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-otter-artefatos-e-protecao-contra-frio/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-otter-artefatos-e-protecao-contra-frio/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-overseer-tek-cave-e-ascensao/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-overseer-tek-cave-e-ascensao/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-overseer-tek-cave-e-ascensao/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-oviraptor-automacao-de-ovos/"
-    },
-    {
       "type": "no-images-review",
-      "url": "/blog/ark-oviraptor-automacao-de-ovos/"
-    },
-    {
-      "type": "missing-from-sitemap",
       "url": "/blog/ark-oviraptor-automacao-de-ovos/"
     },
     {
@@ -1204,243 +507,83 @@
       "url": "/blog/ark-oviraptor-para-que-serve-como-domar-e-usar-na-base/"
     },
     {
-      "type": "noindex",
-      "url": "/blog/ark-ovos-wyvern-roubar-seguro/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-ovos-wyvern-roubar-seguro/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-ovos-wyvern-roubar-seguro/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-perolas-de-silica-e-negras-rotas/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-perolas-de-silica-e-negras-rotas/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-perolas-de-silica-e-negras-rotas/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-petroleo-e-gasolina-extracao-e-refino/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-petroleo-e-gasolina-extracao-e-refino/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-petroleo-e-gasolina-extracao-e-refino/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-poison-wyvern-uso-em-pvp-e-pve/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-poison-wyvern-uso-em-pvp-e-pve/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-poison-wyvern-uso-em-pvp-e-pve/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-polimero-organico-farmar/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-polimero-organico-farmar/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-polimero-organico-farmar/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-polimero-organico-ou-comum-comparacao/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-polimero-organico-ou-comum-comparacao/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-polimero-organico-ou-comum-comparacao/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-primeiras-horas-do-spawn-ao-abrigo/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-primeiras-horas-do-spawn-ao-abrigo/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-primeiras-horas-do-spawn-ao-abrigo/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-projetos-e-caixas-de-suprimento-qualidade-e-custo/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-projetos-e-caixas-de-suprimento-qualidade-e-custo/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-projetos-e-caixas-de-suprimento-qualidade-e-custo/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-pteranodon-domar-primeiro-voo/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-pteranodon-domar-primeiro-voo/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-pteranodon-domar-primeiro-voo/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-pve-layout-de-criacao-e-producao/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-pve-layout-de-criacao-e-producao/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-pve-layout-de-criacao-e-producao/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-pvp-bases-ocultas-e-evacuacao/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-pvp-bases-ocultas-e-evacuacao/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-pvp-bases-ocultas-e-evacuacao/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-pvp-defesa-em-camadas/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-pvp-defesa-em-camadas/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-pvp-defesa-em-camadas/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-pvp-linhagens-e-atributos/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-pvp-linhagens-e-atributos/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-pvp-linhagens-e-atributos/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-pvp-preparacao-contra-raid/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-pvp-preparacao-contra-raid/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-pvp-preparacao-contra-raid/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-quetzal-base-movel-aerea/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-quetzal-base-movel-aerea/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-quetzal-base-movel-aerea/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-quetzal-domar-transporte/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-quetzal-domar-transporte/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-quetzal-domar-transporte/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-ragnarok-highlands-deserto-e-rotas/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-ragnarok-highlands-deserto-e-rotas/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-ragnarok-highlands-deserto-e-rotas/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-ragnarok-mapa-guia-iniciante/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-ragnarok-mapa-guia-iniciante/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-ragnarok-mapa-guia-iniciante/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-reproducao-criaturas-guia/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-reproducao-criaturas-guia/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-reproducao-criaturas-guia/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-reproducao-intervalo-e-gestao-de-casais/"
-    },
-    {
       "type": "no-images-review",
-      "url": "/blog/ark-reproducao-intervalo-e-gestao-de-casais/"
-    },
-    {
-      "type": "missing-from-sitemap",
       "url": "/blog/ark-reproducao-intervalo-e-gestao-de-casais/"
     },
     {
@@ -1448,339 +591,115 @@
       "url": "/blog/ark-rock-drake-ovos-aberration-guia/"
     },
     {
-      "type": "noindex",
-      "url": "/blog/ark-rock-drake-planar-e-escalar-aberration/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-rock-drake-planar-e-escalar-aberration/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-rock-drake-planar-e-escalar-aberration/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-scorched-earth-agua-e-calor/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-scorched-earth-agua-e-calor/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-scorched-earth-agua-e-calor/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-scorched-earth-calor-agua/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-scorched-earth-calor-agua/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-scorched-earth-calor-agua/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-selas-armadura-e-projetos/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-selas-armadura-e-projetos/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-selas-armadura-e-projetos/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-servidor-dedicado-backup-e-recuperacao/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-servidor-dedicado-backup-e-recuperacao/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-servidor-dedicado-backup-e-recuperacao/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-shadowmane-domesticacao-e-furtividade/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-shadowmane-domesticacao-e-furtividade/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-shadowmane-domesticacao-e-furtividade/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-single-player-configuracoes-equilibradas/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-single-player-configuracoes-equilibradas/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-single-player-configuracoes-equilibradas/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-snow-owl-cura-e-reconhecimento/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-snow-owl-cura-e-reconhecimento/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-snow-owl-cura-e-reconhecimento/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-sobrevivencia-oceano-mergulho/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-sobrevivencia-oceano-mergulho/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-sobrevivencia-oceano-mergulho/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-spinosaurus-bonus-na-agua-e-combate/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-spinosaurus-bonus-na-agua-e-combate/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-spinosaurus-bonus-na-agua-e-combate/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-spinosaurus-domar-utilizar/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-spinosaurus-domar-utilizar/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-spinosaurus-domar-utilizar/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-tapejara-controle-de-voo-em-equipe/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-tapejara-controle-de-voo-em-equipe/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-tapejara-controle-de-voo-em-equipe/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-taxas-de-servidor-xp-coleta-e-tame/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-taxas-de-servidor-xp-coleta-e-tame/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-taxas-de-servidor-xp-coleta-e-tame/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-the-center-ilhas-e-oceano/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-the-center-ilhas-e-oceano/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-the-center-ilhas-e-oceano/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-the-island-progredir-iniciante/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-the-island-progredir-iniciante/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-the-island-progredir-iniciante/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-the-island-progressao-por-biomas/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-the-island-progressao-por-biomas/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-the-island-progressao-por-biomas/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-therizinosaurus-domar-guia/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-therizinosaurus-domar-guia/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-therizinosaurus-domar-guia/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-therizinosaurus-especializacoes-de-coleta/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-therizinosaurus-especializacoes-de-coleta/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-therizinosaurus-especializacoes-de-coleta/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-thylacoleo-captura-nas-redwoods/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-thylacoleo-captura-nas-redwoods/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-thylacoleo-captura-nas-redwoods/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-tipos-de-wyvern-elementos-e-funcoes/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-tipos-de-wyvern-elementos-e-funcoes/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-tipos-de-wyvern-elementos-e-funcoes/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-titas-de-extinction-controle-e-uso/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-titas-de-extinction-controle-e-uso/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-titas-de-extinction-controle-e-uso/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-torpor-narcoticos-como-funciona/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-torpor-narcoticos-como-funciona/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-torpor-narcoticos-como-funciona/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-torpor-narcoticos-e-monitoramento/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-torpor-narcoticos-e-monitoramento/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-torpor-narcoticos-e-monitoramento/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-torretas-municao-e-configuracao/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-torretas-municao-e-configuracao/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-torretas-municao-e-configuracao/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-tribos-cargos-e-permissoes/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-tribos-cargos-e-permissoes/"
-    },
-    {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-tribos-cargos-e-permissoes/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-tusoteuthis-captura-no-fundo-do-mar/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/ark-tusoteuthis-captura-no-fundo-do-mar/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-tusoteuthis-captura-no-fundo-do-mar/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-valguero-zonas-subterraneas/"
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/ark-valguero-zonas-subterraneas/"
     },
     {
-      "type": "missing-from-sitemap",
-      "url": "/blog/ark-valguero-zonas-subterraneas/"
-    },
-    {
-      "type": "noindex",
-      "url": "/blog/ark-yutyrannus-coragem-e-rugido-de-medo/"
-    },
-    {
       "type": "no-images-review",
-      "url": "/blog/ark-yutyrannus-coragem-e-rugido-de-medo/"
-    },
-    {
-      "type": "missing-from-sitemap",
       "url": "/blog/ark-yutyrannus-coragem-e-rugido-de-medo/"
     },
     {
@@ -6263,13 +5182,13 @@
       "description": "Guia aprofundado de Aberration: luz e radiação. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-aberration-luz-e-radiacao/",
       "robots": "noindex,follow",
-      "words": 1265,
+      "words": 1286,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "91b0dbea"
+      "bodyFingerprint": "954bee7b"
     },
     {
       "url": "/blog/ark-aberration-sobreviver-guia/",
@@ -6278,13 +5197,13 @@
       "description": "Aberration apresenta progressão marcada por zonas e perigos ambientais. A ausência de voo convencional em várias áreas e a presença de riscos específicos...",
       "canonical": "https://antrolab.com.br/blog/ark-aberration-sobreviver-guia/",
       "robots": "noindex,follow",
-      "words": 307,
+      "words": 328,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "49b99907"
+      "bodyFingerprint": "5176d9d8"
     },
     {
       "url": "/blog/ark-achatina-pasta-cimentante/",
@@ -6293,13 +5212,13 @@
       "description": "Guia aprofundado de Achatina: pasta cimentante. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-achatina-pasta-cimentante/",
       "robots": "noindex,follow",
-      "words": 1281,
+      "words": 1302,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "8e4bc917"
+      "bodyFingerprint": "88a186f2"
     },
     {
       "url": "/blog/ark-ankylosaurus-farmar-metal/",
@@ -6308,13 +5227,13 @@
       "description": "Aprenda a capturar, transportar e otimizar a coleta de metal com o Ankylo.",
       "canonical": "https://antrolab.com.br/blog/ark-ankylosaurus-farmar-metal/",
       "robots": "index,follow",
-      "words": 519,
+      "words": 540,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "64f21055"
+      "bodyFingerprint": "8fb9d30a"
     },
     {
       "url": "/blog/ark-ankylosaurus-mineracao-de-metal/",
@@ -6323,13 +5242,13 @@
       "description": "Guia aprofundado de Ankylosaurus: mineração de metal. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-ankylosaurus-mineracao-de-metal/",
       "robots": "noindex,follow",
-      "words": 1400,
+      "words": 1421,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "238a4a4a"
+      "bodyFingerprint": "bd440429"
     },
     {
       "url": "/blog/ark-argentavis-reducao-de-peso-e-logistica/",
@@ -6338,13 +5257,13 @@
       "description": "Guia aprofundado de Argentavis: redução de peso e logística. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-argentavis-reducao-de-peso-e-logistica/",
       "robots": "noindex,follow",
-      "words": 1412,
+      "words": 1433,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "45e684f4"
+      "bodyFingerprint": "7c3aa997"
     },
     {
       "url": "/blog/ark-armadilhas-portoes-fundacoes-e-contencao/",
@@ -6353,13 +5272,13 @@
       "description": "Guia aprofundado de Armadilhas: portões, fundações e contenção. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-armadilhas-portoes-fundacoes-e-contencao/",
       "robots": "noindex,follow",
-      "words": 1339,
+      "words": 1360,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "6bf68d1e"
+      "bodyFingerprint": "c3244425"
     },
     {
       "url": "/blog/ark-atributos-do-sobrevivente-peso-e-stamina/",
@@ -6368,13 +5287,13 @@
       "description": "Guia aprofundado de Atributos do sobrevivente: peso e stamina. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-atributos-do-sobrevivente-peso-e-stamina/",
       "robots": "noindex,follow",
-      "words": 1246,
+      "words": 1267,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "e205065"
+      "bodyFingerprint": "24b43d62"
     },
     {
       "url": "/blog/ark-baryonyx-controle-aquatico-e-cavernas/",
@@ -6383,13 +5302,13 @@
       "description": "Guia aprofundado de Baryonyx: controle aquático e cavernas. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-baryonyx-controle-aquatico-e-cavernas/",
       "robots": "noindex,follow",
-      "words": 1410,
+      "words": 1431,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "202f5305"
+      "bodyFingerprint": "1c505300"
     },
     {
       "url": "/blog/ark-baryonyx-domar-cavernas/",
@@ -6398,13 +5317,13 @@
       "description": "O Baryonyx é uma montaria versátil para ambientes aquáticos e exploração de cavernas em mapas e versões compatíveis. Seu tamanho e mobilidade podem...",
       "canonical": "https://antrolab.com.br/blog/ark-baryonyx-domar-cavernas/",
       "robots": "noindex,follow",
-      "words": 439,
+      "words": 460,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "c6d63a57"
+      "bodyFingerprint": "860ca3cc"
     },
     {
       "url": "/blog/ark-base-defesa-pvp-pve/",
@@ -6413,13 +5332,13 @@
       "description": "Localização, camadas de defesa, armazenamento e boas práticas para proteger uma base.",
       "canonical": "https://antrolab.com.br/blog/ark-base-defesa-pvp-pve/",
       "robots": "noindex,follow",
-      "words": 319,
+      "words": 340,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "3d7c7ffe"
+      "bodyFingerprint": "626e2b5b"
     },
     {
       "url": "/blog/ark-bolas-armadilhas-domesticar/",
@@ -6428,13 +5347,13 @@
       "description": "Aprenda quando bolas e estruturas de contenção ajudam a imobilizar criaturas e como preparar uma captura segura.",
       "canonical": "https://antrolab.com.br/blog/ark-bolas-armadilhas-domesticar/",
       "robots": "noindex,follow",
-      "words": 285,
+      "words": 306,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "566cb6c1"
+      "bodyFingerprint": "881292bc"
     },
     {
       "url": "/blog/ark-bolas-e-redes-qual-contencao-usar/",
@@ -6443,13 +5362,13 @@
       "description": "Guia aprofundado de Bolas e redes: qual contenção usar. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-bolas-e-redes-qual-contencao-usar/",
       "robots": "noindex,follow",
-      "words": 1345,
+      "words": 1366,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "c13c4e30"
+      "bodyFingerprint": "810f4c03"
     },
     {
       "url": "/blog/ark-broodmother-como-derrotar/",
@@ -6458,13 +5377,13 @@
       "description": "Preparação de arena, montarias, selas e execução da luta contra a Broodmother.",
       "canonical": "https://antrolab.com.br/blog/ark-broodmother-como-derrotar/",
       "robots": "noindex,follow",
-      "words": 325,
+      "words": 346,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "30899300"
+      "bodyFingerprint": "7f29240d"
     },
     {
       "url": "/blog/ark-broodmother-equipe-e-megatherium/",
@@ -6473,13 +5392,13 @@
       "description": "Guia aprofundado de Broodmother: equipe e Megatherium. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-broodmother-equipe-e-megatherium/",
       "robots": "noindex,follow",
-      "words": 1294,
+      "words": 1315,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "8ffb9eb3"
+      "bodyFingerprint": "1fb3ca5e"
     },
     {
       "url": "/blog/ark-calculadora-de-tame-nivel-alimento-e-taxas/",
@@ -6488,13 +5407,13 @@
       "description": "Guia aprofundado de Calculadora de tame: nível, alimento e taxas. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-calculadora-de-tame-nivel-alimento-e-taxas/",
       "robots": "noindex,follow",
-      "words": 1357,
+      "words": 1378,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "72a5c562"
+      "bodyFingerprint": "3d0cc4e5"
     },
     {
       "url": "/blog/ark-camas-e-respawn-pontos-de-retorno/",
@@ -6503,13 +5422,13 @@
       "description": "Guia aprofundado de Camas e respawn: pontos de retorno. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-camas-e-respawn-pontos-de-retorno/",
       "robots": "noindex,follow",
-      "words": 1242,
+      "words": 1263,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "3bc409bd"
+      "bodyFingerprint": "b3bc49be"
     },
     {
       "url": "/blog/ark-carcharodontosaurus-domesticacao-e-combate/",
@@ -6518,13 +5437,13 @@
       "description": "Guia aprofundado de Carcharodontosaurus: domesticação e combate. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-carcharodontosaurus-domesticacao-e-combate/",
       "robots": "noindex,follow",
-      "words": 1402,
+      "words": 1423,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "161a789f"
+      "bodyFingerprint": "e361f3cc"
     },
     {
       "url": "/blog/ark-castoroides-madeira-e-barragens/",
@@ -6533,13 +5452,13 @@
       "description": "Guia aprofundado de Castoroides: madeira e barragens. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-castoroides-madeira-e-barragens/",
       "robots": "noindex,follow",
-      "words": 1398,
+      "words": 1419,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "75078713"
+      "bodyFingerprint": "69e57926"
     },
     {
       "url": "/blog/ark-cavernas-artefatos-preparacao/",
@@ -6548,13 +5467,13 @@
       "description": "Equipamento, montarias, rotas, perigos ambientais e organização de expedições.",
       "canonical": "https://antrolab.com.br/blog/ark-cavernas-artefatos-preparacao/",
       "robots": "noindex,follow",
-      "words": 347,
+      "words": 368,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "8100fb40"
+      "bodyFingerprint": "1b409bdb"
     },
     {
       "url": "/blog/ark-checklist-antes-de-entrar-em-uma-arena/",
@@ -6562,14 +5481,14 @@
       "h1": "Checklist antes de entrar em uma arena",
       "description": "Escolha o local com base em água, recursos próximos, terreno, acesso, rotas de fuga e espaço para expansão. Uma base bonita pode ser operacionalmente ruim...",
       "canonical": "https://antrolab.com.br/blog/ark-checklist-antes-de-entrar-em-uma-arena/",
-      "robots": "noindex,follow",
-      "words": 1330,
+      "robots": "index,follow",
+      "words": 1351,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "b829028d"
+      "inSitemap": true,
+      "bodyFingerprint": "d61f6dde"
     },
     {
       "url": "/blog/ark-chefes-preparar-equipe-arena/",
@@ -6578,13 +5497,13 @@
       "description": "Seleção de criaturas, selas, artefatos, consumíveis e estratégia antes das arenas.",
       "canonical": "https://antrolab.com.br/blog/ark-chefes-preparar-equipe-arena/",
       "robots": "noindex,follow",
-      "words": 347,
+      "words": 368,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "c08d6903"
+      "bodyFingerprint": "6905255a"
     },
     {
       "url": "/blog/ark-clima-e-eventos-ambientais/",
@@ -6593,13 +5512,13 @@
       "description": "Guia aprofundado de Clima e eventos ambientais: planejamento e execução. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-clima-e-eventos-ambientais/",
       "robots": "noindex,follow",
-      "words": 1254,
+      "words": 1275,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "c4b8880e"
+      "bodyFingerprint": "dbb1d387"
     },
     {
       "url": "/blog/ark-como-derrotar-todos-os-chefes/",
@@ -6608,13 +5527,13 @@
       "description": "Guia completo para derrotar os chefes de ARK Survival Evolved: Broodmother, Megapithecus, Dragon, Overseer, Manticore, Rockwell, Titãs e chefes de DLC.",
       "canonical": "https://antrolab.com.br/blog/ark-como-derrotar-todos-os-chefes/",
       "robots": "index,follow",
-      "words": 3614,
+      "words": 3635,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 6,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "408ecd88"
+      "bodyFingerprint": "f9ad13eb"
     },
     {
       "url": "/blog/ark-como-domar-criaturas-guia-iniciante/",
@@ -6623,13 +5542,13 @@
       "description": "Aprenda a preparar recursos, escolher o método de domesticação e manter uma criatura segura até concluir o tame.",
       "canonical": "https://antrolab.com.br/blog/ark-como-domar-criaturas-guia-iniciante/",
       "robots": "noindex,follow",
-      "words": 294,
+      "words": 315,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "2ba27c6b"
+      "bodyFingerprint": "6adce8a2"
     },
     {
       "url": "/blog/ark-criaturas-alpha-recompensa-e-risco/",
@@ -6638,13 +5557,13 @@
       "description": "Guia aprofundado de Criaturas Alpha: recompensa e risco. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-criaturas-alpha-recompensa-e-risco/",
       "robots": "noindex,follow",
-      "words": 1297,
+      "words": 1318,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "52ff6bc1"
+      "bodyFingerprint": "fc593282"
     },
     {
       "url": "/blog/ark-criaturas-coletar-cada-recurso/",
@@ -6653,13 +5572,13 @@
       "description": "Compare Ankylosaurus, Doedicurus, Mammoth, Castoroides e outras montarias de coleta.",
       "canonical": "https://antrolab.com.br/blog/ark-criaturas-coletar-cada-recurso/",
       "robots": "noindex,follow",
-      "words": 315,
+      "words": 336,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "5df1689"
+      "bodyFingerprint": "a38361be"
     },
     {
       "url": "/blog/ark-cristal-e-obsidiana-mineracao/",
@@ -6668,13 +5587,13 @@
       "description": "Guia aprofundado de Cristal e obsidiana: mineração. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-cristal-e-obsidiana-mineracao/",
       "robots": "noindex,follow",
-      "words": 1285,
+      "words": 1306,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "9dcb0e7e"
+      "bodyFingerprint": "d36f5619"
     },
     {
       "url": "/blog/ark-cryopods-armazenamento-e-regras-de-liberacao/",
@@ -6683,13 +5602,13 @@
       "description": "Guia aprofundado de Cryopods: armazenamento e regras de liberação. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-cryopods-armazenamento-e-regras-de-liberacao/",
       "robots": "noindex,follow",
-      "words": 1410,
+      "words": 1431,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "f20f94f0"
+      "bodyFingerprint": "69454f5f"
     },
     {
       "url": "/blog/ark-cryopods-como-usar/",
@@ -6698,13 +5617,13 @@
       "description": "Cryopods permitem armazenar criaturas e facilitar transporte e organização, dentro das regras do mapa e do servidor. São úteis quando a base tem espaço...",
       "canonical": "https://antrolab.com.br/blog/ark-cryopods-como-usar/",
       "robots": "noindex,follow",
-      "words": 297,
+      "words": 318,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "276e025f"
+      "bodyFingerprint": "1384c050"
     },
     {
       "url": "/blog/ark-crystal-isles-wyverns-e-cristais/",
@@ -6713,13 +5632,13 @@
       "description": "Guia aprofundado de Crystal Isles: Wyverns e cristais. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-crystal-isles-wyverns-e-cristais/",
       "robots": "noindex,follow",
-      "words": 1270,
+      "words": 1291,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "700ae8aa"
+      "bodyFingerprint": "5d0592f3"
     },
     {
       "url": "/blog/ark-daeodon-cura-e-gestao-de-alimento/",
@@ -6728,13 +5647,13 @@
       "description": "Guia aprofundado de Daeodon: cura e gestão de alimento. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-daeodon-cura-e-gestao-de-alimento/",
       "robots": "noindex,follow",
-      "words": 1417,
+      "words": 1438,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "d25e58d5"
+      "bodyFingerprint": "40072abc"
     },
     {
       "url": "/blog/ark-deinonychus-ninhos-e-ovos-em-valguero/",
@@ -6743,13 +5662,13 @@
       "description": "Guia aprofundado de Deinonychus: ninhos e ovos em Valguero. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-deinonychus-ninhos-e-ovos-em-valguero/",
       "robots": "noindex,follow",
-      "words": 1414,
+      "words": 1435,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "6276a22"
+      "bodyFingerprint": "6b73994d"
     },
     {
       "url": "/blog/ark-desmodus-exploracao-noturna/",
@@ -6758,13 +5677,13 @@
       "description": "Guia aprofundado de Desmodus: exploração noturna. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-desmodus-exploracao-noturna/",
       "robots": "noindex,follow",
-      "words": 1389,
+      "words": 1410,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "58c9634a"
+      "bodyFingerprint": "1e33fe77"
     },
     {
       "url": "/blog/ark-diplomacia-e-tribe-log/",
@@ -6773,13 +5692,13 @@
       "description": "Guia aprofundado de Diplomacia e Tribe Log: planejamento e execução. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-diplomacia-e-tribe-log/",
       "robots": "noindex,follow",
-      "words": 1312,
+      "words": 1333,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "5fa4a2c1"
+      "bodyFingerprint": "6f2b99fa"
     },
     {
       "url": "/blog/ark-doedicurus-coletar-pedra/",
@@ -6787,14 +5706,14 @@
       "h1": "ARK: Doedicurus — como domar e coletar pedra rapidamente",
       "description": "Guia para domesticar o Doedicurus e organizar uma rota eficiente de coleta de pedra.",
       "canonical": "https://antrolab.com.br/blog/ark-doedicurus-coletar-pedra/",
-      "robots": "index,follow",
-      "words": 489,
+      "robots": "noindex,follow",
+      "words": 510,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "2860af6d"
+      "inSitemap": false,
+      "bodyFingerprint": "201ff576"
     },
     {
       "url": "/blog/ark-doedicurus-rotas-de-pedra/",
@@ -6803,13 +5722,13 @@
       "description": "Guia aprofundado de Doedicurus: rotas de pedra. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-doedicurus-rotas-de-pedra/",
       "robots": "noindex,follow",
-      "words": 1401,
+      "words": 1422,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "d95a105c"
+      "bodyFingerprint": "100bd9e7"
     },
     {
       "url": "/blog/ark-domar-achatina-pasta-cimentante/",
@@ -6818,13 +5737,13 @@
       "description": "Entenda a domesticação da Achatina, o uso de Sweet Vegetable Cake e como organizar a produção de pasta e polímero orgânico.",
       "canonical": "https://antrolab.com.br/blog/ark-domar-achatina-pasta-cimentante/",
       "robots": "index,follow",
-      "words": 647,
+      "words": 668,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "d609976f"
+      "bodyFingerprint": "aae8bb98"
     },
     {
       "url": "/blog/ark-domar-allosaurus-alcateia-sangramento/",
@@ -6833,13 +5752,13 @@
       "description": "Guia do Allosaurus: nocaute, alimentação, comportamento em grupo, bônus do líder e uso em exploração e combate.",
       "canonical": "https://antrolab.com.br/blog/ark-domar-allosaurus-alcateia-sangramento/",
       "robots": "index,follow",
-      "words": 671,
+      "words": 692,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "b50816d7"
+      "bodyFingerprint": "bedfa1c4"
     },
     {
       "url": "/blog/ark-domar-argentavis-guia/",
@@ -6848,13 +5767,13 @@
       "description": "Guia de preparação, captura e domesticação do Argentavis, com dicas para aproveitar sua capacidade de transporte.",
       "canonical": "https://antrolab.com.br/blog/ark-domar-argentavis-guia/",
       "robots": "noindex,follow",
-      "words": 300,
+      "words": 321,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "c5524491"
+      "bodyFingerprint": "b57f9516"
     },
     {
       "url": "/blog/ark-domar-basilisk-ovos-rock-drake/",
@@ -6863,13 +5782,13 @@
       "description": "Entenda o tame passivo do Basilisk com ovos fertilizados de Rock Drake, o posicionamento da isca e os riscos da região.",
       "canonical": "https://antrolab.com.br/blog/ark-domar-basilisk-ovos-rock-drake/",
       "robots": "index,follow",
-      "words": 536,
+      "words": 557,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 2,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "8efdc779"
+      "bodyFingerprint": "4ef4e924"
     },
     {
       "url": "/blog/ark-domar-basilosaurus-guia-oceano/",
@@ -6878,13 +5797,13 @@
       "description": "Guia para encontrar e domesticar o Basilosaurus, lidar com criaturas hostis ao redor e aproveitar sua resistência no oceano.",
       "canonical": "https://antrolab.com.br/blog/ark-domar-basilosaurus-guia-oceano/",
       "robots": "index,follow",
-      "words": 1084,
+      "words": 1105,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "fb7b34b9"
+      "bodyFingerprint": "b4f32960"
     },
     {
       "url": "/blog/ark-domar-beelzebufo-pasta-cimentante/",
@@ -6893,13 +5812,13 @@
       "description": "Aprenda a nocautear o Beelzebufo, evitar seu torpor perigoso e aproveitar a coleta de pasta cimentante ao caçar insetos.",
       "canonical": "https://antrolab.com.br/blog/ark-domar-beelzebufo-pasta-cimentante/",
       "robots": "index,follow",
-      "words": 541,
+      "words": 562,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 2,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "85fa6ba"
+      "bodyFingerprint": "498338cf"
     },
     {
       "url": "/blog/ark-domar-castoroides-beaver-madeira/",
@@ -6908,13 +5827,13 @@
       "description": "Aprenda a nocautear o Castoroides, usar sua redução de peso, coletar madeira e aproveitar o saddle de bancada.",
       "canonical": "https://antrolab.com.br/blog/ark-domar-castoroides-beaver-madeira/",
       "robots": "index,follow",
-      "words": 684,
+      "words": 705,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "efd277fb"
+      "bodyFingerprint": "bc0fdce"
     },
     {
       "url": "/blog/ark-domar-daeodon-guia-curandeiro/",
@@ -6923,13 +5842,13 @@
       "description": "Guia do Daeodon: preparação para o nocaute, domesticação, consumo de comida, cura em grupo e uso em chefes e expedições.",
       "canonical": "https://antrolab.com.br/blog/ark-domar-daeodon-guia-curandeiro/",
       "robots": "index,follow",
-      "words": 1251,
+      "words": 1272,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "3dd58bc1"
+      "bodyFingerprint": "e7b58d8c"
     },
     {
       "url": "/blog/ark-domar-direwolf-lobo-caverna-alcateia/",
@@ -6938,13 +5857,13 @@
       "description": "Veja como capturar Direwolves, aproveitar o bônus de matilha, explorar cavernas e escolher atributos para sobrevivência.",
       "canonical": "https://antrolab.com.br/blog/ark-domar-direwolf-lobo-caverna-alcateia/",
       "robots": "index,follow",
-      "words": 660,
+      "words": 681,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "d7d6b9d7"
+      "bodyFingerprint": "43238100"
     },
     {
       "url": "/blog/ark-domar-equus-cavalo-laco-rocarrout/",
@@ -6953,13 +5872,13 @@
       "description": "Guia do Equus: domesticação passiva montada, Rockarrot, controle do susto, laço e sela de almofariz.",
       "canonical": "https://antrolab.com.br/blog/ark-domar-equus-cavalo-laco-rocarrout/",
       "robots": "index,follow",
-      "words": 642,
+      "words": 663,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "442e9967"
+      "bodyFingerprint": "94640db8"
     },
     {
       "url": "/blog/ark-domar-ferox-element-mutacao/",
@@ -6968,13 +5887,13 @@
       "description": "Guia do Ferox: alimentação passiva com Element, transformação, controle da agressividade e cuidados com sua forma pequena e grande.",
       "canonical": "https://antrolab.com.br/blog/ark-domar-ferox-element-mutacao/",
       "robots": "index,follow",
-      "words": 543,
+      "words": 564,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 2,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "a244d847"
+      "bodyFingerprint": "f55d0c10"
     },
     {
       "url": "/blog/ark-domar-gacha-cristais-recursos/",
@@ -6983,13 +5902,13 @@
       "description": "Aprenda a domesticar o Gacha com alimentação passiva, selecionar recursos de cristais e organizar uma estação de produção eficiente.",
       "canonical": "https://antrolab.com.br/blog/ark-domar-gacha-cristais-recursos/",
       "robots": "index,follow",
-      "words": 514,
+      "words": 535,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 2,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "cdfdcc1"
+      "bodyFingerprint": "233bb652"
     },
     {
       "url": "/blog/ark-domar-gasbags-guia-transporte/",
@@ -6998,13 +5917,13 @@
       "description": "Aprenda a capturar Gasbags por nocaute, lidar com sua inflação defensiva e transformar a criatura em transporte de carga.",
       "canonical": "https://antrolab.com.br/blog/ark-domar-gasbags-guia-transporte/",
       "robots": "index,follow",
-      "words": 533,
+      "words": 554,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 2,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "fbc703c0"
+      "bodyFingerprint": "f27cfceb"
     },
     {
       "url": "/blog/ark-domar-hyaenodon-carne-mochila/",
@@ -7013,13 +5932,13 @@
       "description": "Aprenda a domesticar Hyaenodon sem nocaute, usar Ghillie e armadilhas e aproveitar sua mochila de carne e bônus de matilha.",
       "canonical": "https://antrolab.com.br/blog/ark-domar-hyaenodon-carne-mochila/",
       "robots": "index,follow",
-      "words": 527,
+      "words": 548,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 2,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "e0b9dce1"
+      "bodyFingerprint": "cb9df4e0"
     },
     {
       "url": "/blog/ark-domar-karkinos-catapult-cannon-aberration/",
@@ -7028,13 +5947,13 @@
       "description": "Aprenda por que flechas tranquilizantes não funcionam, onde mirar com catapulta ou canhão e como preparar a captura do Karkinos.",
       "canonical": "https://antrolab.com.br/blog/ark-domar-karkinos-catapult-cannon-aberration/",
       "robots": "index,follow",
-      "words": 644,
+      "words": 665,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "5269904c"
+      "bodyFingerprint": "278bd795"
     },
     {
       "url": "/blog/ark-domar-maewing-guia-babysitter/",
@@ -7043,13 +5962,13 @@
       "description": "Guia do Maewing: nocaute, alimento, armadilha para impedir a fuga e uso da função de amamentação para apoiar a criação.",
       "canonical": "https://antrolab.com.br/blog/ark-domar-maewing-guia-babysitter/",
       "robots": "index,follow",
-      "words": 580,
+      "words": 601,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 2,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "9bbec6ec"
+      "bodyFingerprint": "c0eb00bf"
     },
     {
       "url": "/blog/ark-domar-managarmr-guia-mobilidade/",
@@ -7058,13 +5977,13 @@
       "description": "Guia de captura do Managarmr, uso do sopro congelante e gerenciamento de stamina para mobilidade aérea.",
       "canonical": "https://antrolab.com.br/blog/ark-domar-managarmr-guia-mobilidade/",
       "robots": "index,follow",
-      "words": 1089,
+      "words": 1110,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "10765d27"
+      "bodyFingerprint": "479f4836"
     },
     {
       "url": "/blog/ark-domar-mantis-chifre-deathworm/",
@@ -7073,13 +5992,13 @@
       "description": "Aprenda a domesticar a Mantis passivamente com chifres, evitar sua agressividade e aproveitar a criatura para coletar recursos com ferramentas.",
       "canonical": "https://antrolab.com.br/blog/ark-domar-mantis-chifre-deathworm/",
       "robots": "index,follow",
-      "words": 615,
+      "words": 636,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 2,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "e63435b4"
+      "bodyFingerprint": "f662801b"
     },
     {
       "url": "/blog/ark-domar-megalosaurus-noite/",
@@ -7088,13 +6007,13 @@
       "description": "Entenda o tame por nocaute do Megalosaurus, seu comportamento durante o dia e à noite e como evitar perder o controle da domesticação.",
       "canonical": "https://antrolab.com.br/blog/ark-domar-megalosaurus-noite/",
       "robots": "index,follow",
-      "words": 586,
+      "words": 607,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 2,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "a4eef9f2"
+      "bodyFingerprint": "47b1c889"
     },
     {
       "url": "/blog/ark-domar-megatherium-guia-broodmother/",
@@ -7103,13 +6022,13 @@
       "description": "Guia de captura do Megatherium, preparação de cavernas, bônus contra insetos e função na luta contra a Broodmother.",
       "canonical": "https://antrolab.com.br/blog/ark-domar-megatherium-guia-broodmother/",
       "robots": "index,follow",
-      "words": 1142,
+      "words": 1163,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "6183fc6e"
+      "bodyFingerprint": "a7047def"
     },
     {
       "url": "/blog/ark-domar-mosasaurus-guia-oceano-profundo/",
@@ -7118,13 +6037,13 @@
       "description": "Entenda a captura do Mosasaurus, os riscos de águas profundas e como organizar uma montaria para exploração submarina.",
       "canonical": "https://antrolab.com.br/blog/ark-domar-mosasaurus-guia-oceano-profundo/",
       "robots": "index,follow",
-      "words": 1055,
+      "words": 1076,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "96521493"
+      "bodyFingerprint": "9dbfc21c"
     },
     {
       "url": "/blog/ark-domar-moschops-passivo-recursos/",
@@ -7133,13 +6052,13 @@
       "description": "Guia do Moschops: domesticação passiva com pedidos aleatórios de comida, atributos de coleta e uso como coletor versátil.",
       "canonical": "https://antrolab.com.br/blog/ark-domar-moschops-passivo-recursos/",
       "robots": "index,follow",
-      "words": 677,
+      "words": 698,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "252decc4"
+      "bodyFingerprint": "486121cd"
     },
     {
       "url": "/blog/ark-domar-otter-lontra-perolas-isolamento/",
@@ -7148,13 +6067,13 @@
       "description": "Guia da Lontra em ARK: domesticação passiva com peixes, transporte no ombro, coleta de pérolas e proteção térmica.",
       "canonical": "https://antrolab.com.br/blog/ark-domar-otter-lontra-perolas-isolamento/",
       "robots": "index,follow",
-      "words": 693,
+      "words": 714,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "dd7d2218"
+      "bodyFingerprint": "5e9b6d0f"
     },
     {
       "url": "/blog/ark-domar-oviraptor-aumentar-ovos/",
@@ -7163,13 +6082,13 @@
       "description": "Guia do Oviraptor: domesticação com ovos, uso do modo wander, bônus na produção de ovos e cuidados com o peso do inventário.",
       "canonical": "https://antrolab.com.br/blog/ark-domar-oviraptor-aumentar-ovos/",
       "robots": "noindex,follow",
-      "words": 555,
+      "words": 576,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 2,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "217e56fd"
+      "bodyFingerprint": "61e075dc"
     },
     {
       "url": "/blog/ark-domar-procoptodon-bolsa-filhotes/",
@@ -7178,13 +6097,13 @@
       "description": "Guia do Procoptodon: captura por nocaute, controle da fuga, transporte de criaturas pequenas e benefícios da bolsa na criação.",
       "canonical": "https://antrolab.com.br/blog/ark-domar-procoptodon-bolsa-filhotes/",
       "robots": "index,follow",
-      "words": 541,
+      "words": 562,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 2,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "d7c73dd6"
+      "bodyFingerprint": "da7d3129"
     },
     {
       "url": "/blog/ark-domar-rex-guia/",
@@ -7193,13 +6112,13 @@
       "description": "Saiba como planejar a captura, nocautear um Rex e escolher atributos para combate em ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-domar-rex-guia/",
       "robots": "noindex,follow",
-      "words": 294,
+      "words": 315,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "223984a8"
+      "bodyFingerprint": "e658e521"
     },
     {
       "url": "/blog/ark-domar-roll-rat-mel-abelha/",
@@ -7208,13 +6127,13 @@
       "description": "Guia do Roll Rat em ARK: aprenda a usar mel de abelha gigante no momento certo, evitar falhas na domesticação e aproveitar sua mobilidade.",
       "canonical": "https://antrolab.com.br/blog/ark-domar-roll-rat-mel-abelha/",
       "robots": "index,follow",
-      "words": 578,
+      "words": 599,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 2,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "ee0cb09d"
+      "bodyFingerprint": "4f64e830"
     },
     {
       "url": "/blog/ark-domar-sinomacrops-chitin-mochila/",
@@ -7223,13 +6142,13 @@
       "description": "Aprenda a domesticar o Sinomacrops passivamente com quitina, evitar que ele fuja e aproveitar o voo, o espaço de inventário e a redução de peso.",
       "canonical": "https://antrolab.com.br/blog/ark-domar-sinomacrops-chitin-mochila/",
       "robots": "index,follow",
-      "words": 558,
+      "words": 579,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 2,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "9f5a24a7"
+      "bodyFingerprint": "d9e24c38"
     },
     {
       "url": "/blog/ark-domar-snow-owl-guia-cura/",
@@ -7238,13 +6157,13 @@
       "description": "Guia da Snow Owl: nocaute seguro, alimento preferido, armadilha e uso das habilidades de suporte e mobilidade.",
       "canonical": "https://antrolab.com.br/blog/ark-domar-snow-owl-guia-cura/",
       "robots": "index,follow",
-      "words": 555,
+      "words": 576,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 2,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "ac395d1"
+      "bodyFingerprint": "c1e7f64a"
     },
     {
       "url": "/blog/ark-domar-tapejara-bola-montaria-aerea/",
@@ -7252,14 +6171,14 @@
       "h1": "ARK: como domar o Tapejara e aproveitar sua montaria aérea versátil",
       "description": "Guia do Tapejara: como imobilizar um voador arisco, aplicar torpor com segurança e usar sua sela para transporte e combate.",
       "canonical": "https://antrolab.com.br/blog/ark-domar-tapejara-bola-montaria-aerea/",
-      "robots": "index,follow",
-      "words": 485,
+      "robots": "noindex,follow",
+      "words": 506,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 2,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "445c1129"
+      "inSitemap": false,
+      "bodyFingerprint": "876364a2"
     },
     {
       "url": "/blog/ark-domar-thylacoleo-guia-redwoods/",
@@ -7268,13 +6187,13 @@
       "description": "Veja como reconhecer o perigo nas Redwoods, capturar o Thylacoleo e aproveitar sua mobilidade para exploração terrestre.",
       "canonical": "https://antrolab.com.br/blog/ark-domar-thylacoleo-guia-redwoods/",
       "robots": "index,follow",
-      "words": 1096,
+      "words": 1117,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "49d68fc0"
+      "bodyFingerprint": "b6f49b8b"
     },
     {
       "url": "/blog/ark-domar-triceratops-guia/",
@@ -7283,13 +6202,13 @@
       "description": "Guia de captura do Trike, alimentação, defesa e coleta eficiente de berries e palha.",
       "canonical": "https://antrolab.com.br/blog/ark-domar-triceratops-guia/",
       "robots": "index,follow",
-      "words": 531,
+      "words": 552,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "43cab4cb"
+      "bodyFingerprint": "c800b4d0"
     },
     {
       "url": "/blog/ark-domar-velonasaur-torreta-defesa/",
@@ -7298,13 +6217,13 @@
       "description": "Guia do Velonasaur: captura por nocaute, controle da munição de espinhos, modo torreta e posicionamento defensivo.",
       "canonical": "https://antrolab.com.br/blog/ark-domar-velonasaur-torreta-defesa/",
       "robots": "index,follow",
-      "words": 533,
+      "words": 554,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 2,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "5af8b812"
+      "bodyFingerprint": "77a8ac79"
     },
     {
       "url": "/blog/ark-domar-yutyrannus-guia-suporte-chefes/",
@@ -7313,13 +6232,13 @@
       "description": "Aprenda a capturar o Yutyrannus, usar os rugidos de Coragem e Medo e posicionar a criatura como suporte em combates.",
       "canonical": "https://antrolab.com.br/blog/ark-domar-yutyrannus-guia-suporte-chefes/",
       "robots": "index,follow",
-      "words": 1175,
+      "words": 1196,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "3ea0388a"
+      "bodyFingerprint": "a88ad1bb"
     },
     {
       "url": "/blog/ark-domesticacao-passiva-aproximacao-e-seguranca/",
@@ -7328,13 +6247,13 @@
       "description": "Guia aprofundado de Domesticação passiva: aproximação e segurança. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-domesticacao-passiva-aproximacao-e-seguranca/",
       "robots": "noindex,follow",
-      "words": 1342,
+      "words": 1363,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "23eddcab"
+      "bodyFingerprint": "e13df16a"
     },
     {
       "url": "/blog/ark-domesticacao-por-nocaute-torpor-e-eficiencia/",
@@ -7343,13 +6262,13 @@
       "description": "Guia aprofundado de Domesticação por nocaute: torpor e eficiência. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-domesticacao-por-nocaute-torpor-e-eficiencia/",
       "robots": "noindex,follow",
-      "words": 1348,
+      "words": 1369,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "c71f78fb"
+      "bodyFingerprint": "3a03aafe"
     },
     {
       "url": "/blog/ark-dragon-chefe-estrategia/",
@@ -7358,13 +6277,13 @@
       "description": "Como montar equipe, lidar com ataques perigosos e preparar a arena do Dragon.",
       "canonical": "https://antrolab.com.br/blog/ark-dragon-chefe-estrategia/",
       "robots": "noindex,follow",
-      "words": 332,
+      "words": 353,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "988f94c8"
+      "bodyFingerprint": "1c964841"
     },
     {
       "url": "/blog/ark-dragon-fogo-e-estrategia-de-sobrevivencia/",
@@ -7373,13 +6292,13 @@
       "description": "Guia aprofundado de Dragon: fogo e estratégia de sobrevivência. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-dragon-fogo-e-estrategia-de-sobrevivencia/",
       "robots": "noindex,follow",
-      "words": 1303,
+      "words": 1324,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "81a67c57"
+      "bodyFingerprint": "da266ec"
     },
     {
       "url": "/blog/ark-dung-beetle-fertilizante-e-automacao/",
@@ -7388,13 +6307,13 @@
       "description": "Guia aprofundado de Dung Beetle: fertilizante e automação. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-dung-beetle-fertilizante-e-automacao/",
       "robots": "noindex,follow",
-      "words": 1292,
+      "words": 1313,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "962b619a"
+      "bodyFingerprint": "22ee72c3"
     },
     {
       "url": "/blog/ark-dunkleosteus-mineracao-submarina/",
@@ -7403,13 +6322,13 @@
       "description": "Guia aprofundado de Dunkleosteus: mineração submarina. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-dunkleosteus-mineracao-submarina/",
       "robots": "noindex,follow",
-      "words": 1391,
+      "words": 1412,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "b1df5ba2"
+      "bodyFingerprint": "addc357"
     },
     {
       "url": "/blog/ark-eficiencia-de-domesticacao-fatores-do-bonus/",
@@ -7418,13 +6337,13 @@
       "description": "Guia aprofundado de Eficiência de domesticação: fatores do bônus. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-eficiencia-de-domesticacao-fatores-do-bonus/",
       "robots": "noindex,follow",
-      "words": 1348,
+      "words": 1369,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "2e79c2e7"
+      "bodyFingerprint": "56ca37ee"
     },
     {
       "url": "/blog/ark-element-fontes-custos-e-planejamento/",
@@ -7433,13 +6352,13 @@
       "description": "Guia aprofundado de Element: fontes, custos e planejamento. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-element-fontes-custos-e-planejamento/",
       "robots": "noindex,follow",
-      "words": 1300,
+      "words": 1321,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "c81bd18a"
+      "bodyFingerprint": "52d1c0f9"
     },
     {
       "url": "/blog/ark-endgame-tecnologia-tek/",
@@ -7448,13 +6367,13 @@
       "description": "Guia aprofundado de Endgame: tecnologia Tek. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-endgame-tecnologia-tek/",
       "robots": "noindex,follow",
-      "words": 1224,
+      "words": 1245,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "a4114510"
+      "bodyFingerprint": "64541305"
     },
     {
       "url": "/blog/ark-energia-tek-geradores-e-alcance/",
@@ -7463,13 +6382,13 @@
       "description": "Guia aprofundado de Energia Tek: geradores e alcance. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-energia-tek-geradores-e-alcance/",
       "robots": "noindex,follow",
-      "words": 1293,
+      "words": 1314,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "865b965d"
+      "bodyFingerprint": "c2397136"
     },
     {
       "url": "/blog/ark-engramas-priorizar-desbloqueios/",
@@ -7478,13 +6397,13 @@
       "description": "Guia aprofundado de Engramas: priorizar desbloqueios. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-engramas-priorizar-desbloqueios/",
       "robots": "noindex,follow",
-      "words": 1221,
+      "words": 1242,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "575306f1"
+      "bodyFingerprint": "f008b802"
     },
     {
       "url": "/blog/ark-escolher-local-de-base-agua-metal-e-defesa/",
@@ -7493,13 +6412,13 @@
       "description": "Guia aprofundado de Escolher local de base: água, metal e defesa. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-escolher-local-de-base-agua-metal-e-defesa/",
       "robots": "noindex,follow",
-      "words": 1317,
+      "words": 1338,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "c9a8d387"
+      "bodyFingerprint": "6dd5f86e"
     },
     {
       "url": "/blog/ark-estufa-irrigacao-e-producao-agricola/",
@@ -7508,13 +6427,13 @@
       "description": "Guia aprofundado de Estufa: irrigação e produção agrícola. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-estufa-irrigacao-e-producao-agricola/",
       "robots": "noindex,follow",
-      "words": 1296,
+      "words": 1317,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "43209c8a"
+      "bodyFingerprint": "afbcc7c7"
     },
     {
       "url": "/blog/ark-estufa-plantacoes-farm/",
@@ -7523,13 +6442,13 @@
       "description": "Irrigação, fertilizante, sementes e produção agrícola para receitas e consumo.",
       "canonical": "https://antrolab.com.br/blog/ark-estufa-plantacoes-farm/",
       "robots": "noindex,follow",
-      "words": 316,
+      "words": 337,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "4fa0684b"
+      "bodyFingerprint": "1de2a826"
     },
     {
       "url": "/blog/ark-extinction-corrupted-zonas/",
@@ -7538,13 +6457,13 @@
       "description": "Roteiro para explorar Extinction, gerenciar perigos e organizar recursos no mapa.",
       "canonical": "https://antrolab.com.br/blog/ark-extinction-corrupted-zonas/",
       "robots": "noindex,follow",
-      "words": 294,
+      "words": 315,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "ed621e42"
+      "bodyFingerprint": "ca0a97a5"
     },
     {
       "url": "/blog/ark-extinction-element-veins/",
@@ -7553,13 +6472,13 @@
       "description": "Guia aprofundado de Extinction: Element Veins. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-extinction-element-veins/",
       "robots": "noindex,follow",
-      "words": 1260,
+      "words": 1281,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "3c387d54"
+      "bodyFingerprint": "96984013"
     },
     {
       "url": "/blog/ark-fabricator-e-chemistry-bench-producao/",
@@ -7568,13 +6487,13 @@
       "description": "Guia aprofundado de Fabricator e Chemistry Bench: produção. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-fabricator-e-chemistry-bench-producao/",
       "robots": "noindex,follow",
-      "words": 1296,
+      "words": 1317,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "fb2afde8"
+      "bodyFingerprint": "fe4cb999"
     },
     {
       "url": "/blog/ark-farm-de-xp-matando-filhotes/",
@@ -7583,13 +6502,13 @@
       "description": "Uma das estratégias mais curiosas de progressão em ARK: Survival Evolved é usar a própria criação de dinossauros para gerar experiência: reproduzir...",
       "canonical": "https://antrolab.com.br/blog/ark-farm-de-xp-matando-filhotes/",
       "robots": "index,follow",
-      "words": 2172,
+      "words": 2193,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "9e84ff12"
+      "bodyFingerprint": "9231e0f"
     },
     {
       "url": "/blog/ark-farmar-metal-rotas-recursos/",
@@ -7598,13 +6517,13 @@
       "description": "Escolha regiões, organize rotas, transporte minério e reduza perdas durante a mineração.",
       "canonical": "https://antrolab.com.br/blog/ark-farmar-metal-rotas-recursos/",
       "robots": "noindex,follow",
-      "words": 299,
+      "words": 320,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "a6af4e91"
+      "bodyFingerprint": "697c5a6c"
     },
     {
       "url": "/blog/ark-fire-wyvern-sopro-e-combate-aereo/",
@@ -7613,13 +6532,13 @@
       "description": "Guia aprofundado de Fire Wyvern: sopro e combate aéreo. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-fire-wyvern-sopro-e-combate-aereo/",
       "robots": "noindex,follow",
-      "words": 1413,
+      "words": 1434,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "f9fc3ce5"
+      "bodyFingerprint": "38d5d4ee"
     },
     {
       "url": "/blog/ark-fjordur-reinos-e-portais/",
@@ -7628,13 +6547,13 @@
       "description": "Guia aprofundado de Fjordur: reinos e portais. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-fjordur-reinos-e-portais/",
       "robots": "noindex,follow",
-      "words": 1263,
+      "words": 1284,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "1f4ce958"
+      "bodyFingerprint": "ee563c89"
     },
     {
       "url": "/blog/ark-genesis-missoes-e-biomas/",
@@ -7643,13 +6562,13 @@
       "description": "Guia aprofundado de Genesis: missões e biomas. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-genesis-missoes-e-biomas/",
       "robots": "noindex,follow",
-      "words": 1264,
+      "words": 1285,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "fcb070b1"
+      "bodyFingerprint": "4e694634"
     },
     {
       "url": "/blog/ark-giganotosaurus-captura-e-controle-de-risco/",
@@ -7658,13 +6577,13 @@
       "description": "Guia aprofundado de Giganotosaurus: captura e controle de risco. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-giganotosaurus-captura-e-controle-de-risco/",
       "robots": "noindex,follow",
-      "words": 1415,
+      "words": 1436,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "964bd02f"
+      "bodyFingerprint": "43f304d2"
     },
     {
       "url": "/blog/ark-giganotosaurus-domar-risco/",
@@ -7673,13 +6592,13 @@
       "description": "Planejamento de armadilha, nocaute, alimentação e cuidados com um dos predadores mais perigosos.",
       "canonical": "https://antrolab.com.br/blog/ark-giganotosaurus-domar-risco/",
       "robots": "noindex,follow",
-      "words": 473,
+      "words": 494,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "d08e4892"
+      "bodyFingerprint": "ee123c11"
     },
     {
       "url": "/blog/ark-gigantoraptor-criacao-e-cuidado-de-filhotes/",
@@ -7688,13 +6607,13 @@
       "description": "Guia aprofundado de Gigantoraptor: criação e cuidado de filhotes. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-gigantoraptor-criacao-e-cuidado-de-filhotes/",
       "robots": "noindex,follow",
-      "words": 1416,
+      "words": 1437,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "cff6e27a"
+      "bodyFingerprint": "65faa3bd"
     },
     {
       "url": "/blog/ark-hyaenodon-mochila-de-carne-e-matilha/",
@@ -7703,13 +6622,13 @@
       "description": "Guia aprofundado de Hyaenodon: mochila de carne e matilha. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-hyaenodon-mochila-de-carne-e-matilha/",
       "robots": "noindex,follow",
-      "words": 1410,
+      "words": 1431,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "dabd0fd6"
+      "bodyFingerprint": "f9fef2e3"
     },
     {
       "url": "/blog/ark-ice-wyvern-ovos-e-criacao/",
@@ -7718,13 +6637,13 @@
       "description": "Guia aprofundado de Ice Wyvern: ovos e criação. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-ice-wyvern-ovos-e-criacao/",
       "robots": "noindex,follow",
-      "words": 1410,
+      "words": 1431,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "97a07f02"
+      "bodyFingerprint": "9458ad19"
     },
     {
       "url": "/blog/ark-imprinting-filhotes-guia/",
@@ -7733,13 +6652,13 @@
       "description": "Solicitações de cuidado, intervalos, bônus de vínculo e rotina para criar filhotes.",
       "canonical": "https://antrolab.com.br/blog/ark-imprinting-filhotes-guia/",
       "robots": "noindex,follow",
-      "words": 341,
+      "words": 362,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "53956603"
+      "bodyFingerprint": "3fe5dac2"
     },
     {
       "url": "/blog/ark-imprinting-vinculo-e-bonus-de-filhotes/",
@@ -7748,13 +6667,13 @@
       "description": "Guia aprofundado de Imprinting: vínculo e bônus de filhotes. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-imprinting-vinculo-e-bonus-de-filhotes/",
       "robots": "noindex,follow",
-      "words": 1415,
+      "words": 1436,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "84dd6005"
+      "bodyFingerprint": "7f9d3b4e"
     },
     {
       "url": "/blog/ark-incubacao-de-ovos-temperatura-e-estabilidade/",
@@ -7763,13 +6682,13 @@
       "description": "Guia aprofundado de Incubação de ovos: temperatura e estabilidade. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-incubacao-de-ovos-temperatura-e-estabilidade/",
       "robots": "noindex,follow",
-      "words": 1414,
+      "words": 1435,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "ed3bffc0"
+      "bodyFingerprint": "c6036cdb"
     },
     {
       "url": "/blog/ark-incubar-ovos-temperatura/",
@@ -7778,13 +6697,13 @@
       "description": "Temperatura, incubação, chocadeiras e cuidados essenciais com ovos fertilizados.",
       "canonical": "https://antrolab.com.br/blog/ark-incubar-ovos-temperatura/",
       "robots": "noindex,follow",
-      "words": 324,
+      "words": 345,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "613103a1"
+      "bodyFingerprint": "6d707c18"
     },
     {
       "url": "/blog/ark-kibble-fabricacao-e-escolha-da-racao/",
@@ -7793,13 +6712,13 @@
       "description": "Guia aprofundado de Kibble: fabricação e escolha da ração. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-kibble-fabricacao-e-escolha-da-racao/",
       "robots": "noindex,follow",
-      "words": 1344,
+      "words": 1365,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "4c3f0dec"
+      "bodyFingerprint": "5dc7ef2f"
     },
     {
       "url": "/blog/ark-lightning-wyvern-precisao-de-combate/",
@@ -7808,13 +6727,13 @@
       "description": "Guia aprofundado de Lightning Wyvern: precisão de combate. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-lightning-wyvern-precisao-de-combate/",
       "robots": "noindex,follow",
-      "words": 1407,
+      "words": 1428,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "75223015"
+      "bodyFingerprint": "283affa2"
     },
     {
       "url": "/blog/ark-lost-island-criaturas-e-regioes/",
@@ -7823,13 +6742,13 @@
       "description": "Guia aprofundado de Lost Island: criaturas e regiões. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-lost-island-criaturas-e-regioes/",
       "robots": "noindex,follow",
-      "words": 1273,
+      "words": 1294,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "ace22938"
+      "bodyFingerprint": "e38fc3ad"
     },
     {
       "url": "/blog/ark-mammoth-madeira-e-suporte-de-equipe/",
@@ -7838,13 +6757,13 @@
       "description": "Guia aprofundado de Mammoth: madeira e suporte de equipe. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-mammoth-madeira-e-suporte-de-equipe/",
       "robots": "noindex,follow",
-      "words": 1413,
+      "words": 1434,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "7c0e8e33"
+      "bodyFingerprint": "f8cf79b8"
     },
     {
       "url": "/blog/ark-mantis-ferramentas-e-coleta/",
@@ -7853,13 +6772,13 @@
       "description": "Guia aprofundado de Mantis: ferramentas e coleta. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-mantis-ferramentas-e-coleta/",
       "robots": "noindex,follow",
-      "words": 1400,
+      "words": 1421,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "b8646548"
+      "bodyFingerprint": "e710a09d"
     },
     {
       "url": "/blog/ark-megalodon-alcateia-para-o-oceano/",
@@ -7868,13 +6787,13 @@
       "description": "Guia aprofundado de Megalodon: alcateia para o oceano. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-megalodon-alcateia-para-o-oceano/",
       "robots": "noindex,follow",
-      "words": 1404,
+      "words": 1425,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "5e2c001a"
+      "bodyFingerprint": "1895310d"
     },
     {
       "url": "/blog/ark-megapithecus-estrategia-chefe/",
@@ -7883,13 +6802,13 @@
       "description": "Preparação para o Megapithecus, leitura do cenário e organização da equipe.",
       "canonical": "https://antrolab.com.br/blog/ark-megapithecus-estrategia-chefe/",
       "robots": "noindex,follow",
-      "words": 315,
+      "words": 336,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "f1b05469"
+      "bodyFingerprint": "3624fc36"
     },
     {
       "url": "/blog/ark-megapithecus-terreno-e-posicionamento/",
@@ -7898,13 +6817,13 @@
       "description": "Guia aprofundado de Megapithecus: terreno e posicionamento. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-megapithecus-terreno-e-posicionamento/",
       "robots": "noindex,follow",
-      "words": 1289,
+      "words": 1310,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "daa6fd5d"
+      "bodyFingerprint": "ed768bca"
     },
     {
       "url": "/blog/ark-megatherium-bonus-contra-insetos/",
@@ -7913,13 +6832,13 @@
       "description": "Guia aprofundado de Megatherium: bônus contra insetos. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-megatherium-bonus-contra-insetos/",
       "robots": "noindex,follow",
-      "words": 1401,
+      "words": 1422,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "61252e26"
+      "bodyFingerprint": "e02b6f91"
     },
     {
       "url": "/blog/ark-melhor-comida-domar-kibble/",
@@ -7928,13 +6847,13 @@
       "description": "Entenda como escolher kibble, carne, peixe e vegetais para domesticar criaturas sem desperdiçar recursos.",
       "canonical": "https://antrolab.com.br/blog/ark-melhor-comida-domar-kibble/",
       "robots": "noindex,follow",
-      "words": 293,
+      "words": 314,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "874ad6f7"
+      "bodyFingerprint": "59d9d1f8"
     },
     {
       "url": "/blog/ark-mergulho-equipamento-e-oxigenio/",
@@ -7943,13 +6862,13 @@
       "description": "Guia aprofundado de Mergulho: equipamento e oxigênio. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-mergulho-equipamento-e-oxigenio/",
       "robots": "noindex,follow",
-      "words": 1228,
+      "words": 1249,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "a1ae36d"
+      "bodyFingerprint": "7af0e532"
     },
     {
       "url": "/blog/ark-metal-forja-comum-e-industrial/",
@@ -7958,13 +6877,13 @@
       "description": "Guia aprofundado de Metal: forja comum e industrial. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-metal-forja-comum-e-industrial/",
       "robots": "noindex,follow",
-      "words": 1298,
+      "words": 1319,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "2106fbd5"
+      "bodyFingerprint": "3775dad4"
     },
     {
       "url": "/blog/ark-midgame-da-pedra-ao-metal/",
@@ -7973,13 +6892,13 @@
       "description": "Guia aprofundado de Midgame: da pedra ao metal. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-midgame-da-pedra-ao-metal/",
       "robots": "noindex,follow",
-      "words": 1240,
+      "words": 1261,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "efc56561"
+      "bodyFingerprint": "78a742a0"
     },
     {
       "url": "/blog/ark-mods-compatibilidade-e-conflitos/",
@@ -7988,13 +6907,13 @@
       "description": "Guia aprofundado de Mods: compatibilidade e conflitos. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-mods-compatibilidade-e-conflitos/",
       "robots": "noindex,follow",
-      "words": 1286,
+      "words": 1307,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "b8735919"
+      "bodyFingerprint": "225f6446"
     },
     {
       "url": "/blog/ark-mosasaurus-transporte-e-base-submarina/",
@@ -8003,13 +6922,13 @@
       "description": "Guia aprofundado de Mosasaurus: transporte e base submarina. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-mosasaurus-transporte-e-base-submarina/",
       "robots": "noindex,follow",
-      "words": 1407,
+      "words": 1428,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "b38de971"
+      "bodyFingerprint": "97bf6766"
     },
     {
       "url": "/blog/ark-mutacoes-criaturas-entender/",
@@ -8018,13 +6937,13 @@
       "description": "Entenda mutações, contadores, herança de atributos e como organizar projetos de breeding.",
       "canonical": "https://antrolab.com.br/blog/ark-mutacoes-criaturas-entender/",
       "robots": "noindex,follow",
-      "words": 348,
+      "words": 369,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "c506ace3"
+      "bodyFingerprint": "d775de50"
     },
     {
       "url": "/blog/ark-mutacoes-linhagens-e-atributos-herdados/",
@@ -8033,13 +6952,13 @@
       "description": "Guia aprofundado de Mutações: linhagens e atributos herdados. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-mutacoes-linhagens-e-atributos-herdados/",
       "robots": "noindex,follow",
-      "words": 1406,
+      "words": 1427,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "7c63bf89"
+      "bodyFingerprint": "65c63004"
     },
     {
       "url": "/blog/ark-otter-artefatos-e-protecao-contra-frio/",
@@ -8048,13 +6967,13 @@
       "description": "Guia aprofundado de Otter: artefatos e proteção contra frio. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-otter-artefatos-e-protecao-contra-frio/",
       "robots": "noindex,follow",
-      "words": 1411,
+      "words": 1432,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "d7c7ba54"
+      "bodyFingerprint": "71cef13"
     },
     {
       "url": "/blog/ark-overseer-tek-cave-e-ascensao/",
@@ -8063,13 +6982,13 @@
       "description": "Guia aprofundado de Overseer: Tek Cave e ascensão. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-overseer-tek-cave-e-ascensao/",
       "robots": "noindex,follow",
-      "words": 1297,
+      "words": 1318,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "76e6a5a0"
+      "bodyFingerprint": "d30b5a79"
     },
     {
       "url": "/blog/ark-oviraptor-automacao-de-ovos/",
@@ -8078,13 +6997,13 @@
       "description": "Guia aprofundado de Oviraptor: automação de ovos. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-oviraptor-automacao-de-ovos/",
       "robots": "noindex,follow",
-      "words": 1401,
+      "words": 1422,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "55d2c968"
+      "bodyFingerprint": "b0a5c2ef"
     },
     {
       "url": "/blog/ark-oviraptor-para-que-serve-como-domar-e-usar-na-base/",
@@ -8093,13 +7012,13 @@
       "description": "Descubra para que serve o Oviraptor no ARK, como domar com ovos, ativar o bônus de postura, coletar ovos e organizar sua base no Survival Evolved e Ascended.",
       "canonical": "https://antrolab.com.br/blog/ark-oviraptor-para-que-serve-como-domar-e-usar-na-base/",
       "robots": "index,follow",
-      "words": 1659,
+      "words": 1680,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 1,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "b76265c4"
+      "bodyFingerprint": "1f6f0c79"
     },
     {
       "url": "/blog/ark-ovos-wyvern-roubar-seguro/",
@@ -8108,13 +7027,13 @@
       "description": "Planeje a coleta de ovos, prepare a montaria, proteja a fuga e cuide do filhote.",
       "canonical": "https://antrolab.com.br/blog/ark-ovos-wyvern-roubar-seguro/",
       "robots": "noindex,follow",
-      "words": 343,
+      "words": 364,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "7da9c155"
+      "bodyFingerprint": "9270a16a"
     },
     {
       "url": "/blog/ark-perolas-de-silica-e-negras-rotas/",
@@ -8123,13 +7042,13 @@
       "description": "Guia aprofundado de Pérolas de sílica e negras: rotas. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-perolas-de-silica-e-negras-rotas/",
       "robots": "noindex,follow",
-      "words": 1301,
+      "words": 1322,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "ba7eb373"
+      "bodyFingerprint": "e9ecb34"
     },
     {
       "url": "/blog/ark-petroleo-e-gasolina-extracao-e-refino/",
@@ -8138,13 +7057,13 @@
       "description": "Guia aprofundado de Petróleo e gasolina: extração e refino. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-petroleo-e-gasolina-extracao-e-refino/",
       "robots": "noindex,follow",
-      "words": 1299,
+      "words": 1320,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "10d48bf6"
+      "bodyFingerprint": "1de43e21"
     },
     {
       "url": "/blog/ark-poison-wyvern-uso-em-pvp-e-pve/",
@@ -8153,13 +7072,13 @@
       "description": "Guia aprofundado de Poison Wyvern: uso em PvP e PvE. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-poison-wyvern-uso-em-pvp-e-pve/",
       "robots": "noindex,follow",
-      "words": 1422,
+      "words": 1443,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "65fa3abb"
+      "bodyFingerprint": "9a99b5e6"
     },
     {
       "url": "/blog/ark-polimero-organico-farmar/",
@@ -8168,13 +7087,13 @@
       "description": "Compare polímero comum e orgânico, entenda usos e evite perder materiais perecíveis.",
       "canonical": "https://antrolab.com.br/blog/ark-polimero-organico-farmar/",
       "robots": "noindex,follow",
-      "words": 310,
+      "words": 331,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "9a1b4af8"
+      "bodyFingerprint": "405b67c1"
     },
     {
       "url": "/blog/ark-polimero-organico-ou-comum-comparacao/",
@@ -8183,13 +7102,13 @@
       "description": "Guia aprofundado de Polímero orgânico ou comum: comparação. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-polimero-organico-ou-comum-comparacao/",
       "robots": "noindex,follow",
-      "words": 1293,
+      "words": 1314,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "308d972b"
+      "bodyFingerprint": "e85b8e04"
     },
     {
       "url": "/blog/ark-primeiras-horas-do-spawn-ao-abrigo/",
@@ -8198,13 +7117,13 @@
       "description": "Guia aprofundado de Primeiras horas: do spawn ao abrigo. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-primeiras-horas-do-spawn-ao-abrigo/",
       "robots": "noindex,follow",
-      "words": 1242,
+      "words": 1263,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "56bd3bed"
+      "bodyFingerprint": "16fae89c"
     },
     {
       "url": "/blog/ark-projetos-e-caixas-de-suprimento-qualidade-e-custo/",
@@ -8213,13 +7132,13 @@
       "description": "Guia aprofundado de Projetos e caixas de suprimento: qualidade e custo. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-projetos-e-caixas-de-suprimento-qualidade-e-custo/",
       "robots": "noindex,follow",
-      "words": 1358,
+      "words": 1379,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "856a1a3f"
+      "bodyFingerprint": "4abc0da8"
     },
     {
       "url": "/blog/ark-pteranodon-domar-primeiro-voo/",
@@ -8228,13 +7147,13 @@
       "description": "Guia de captura, sela, stamina e rotas seguras para começar a explorar pelo ar.",
       "canonical": "https://antrolab.com.br/blog/ark-pteranodon-domar-primeiro-voo/",
       "robots": "noindex,follow",
-      "words": 429,
+      "words": 450,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "f283490a"
+      "bodyFingerprint": "e5f05d2f"
     },
     {
       "url": "/blog/ark-pve-layout-de-criacao-e-producao/",
@@ -8243,13 +7162,13 @@
       "description": "Guia aprofundado de PvE: layout de criação e produção. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-pve-layout-de-criacao-e-producao/",
       "robots": "noindex,follow",
-      "words": 1305,
+      "words": 1326,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "e4fc6455"
+      "bodyFingerprint": "77a0d848"
     },
     {
       "url": "/blog/ark-pvp-bases-ocultas-e-evacuacao/",
@@ -8258,13 +7177,13 @@
       "description": "Guia aprofundado de PvP: bases ocultas e evacuação. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-pvp-bases-ocultas-e-evacuacao/",
       "robots": "noindex,follow",
-      "words": 1297,
+      "words": 1318,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "abc6a187"
+      "bodyFingerprint": "4884306e"
     },
     {
       "url": "/blog/ark-pvp-defesa-em-camadas/",
@@ -8273,13 +7192,13 @@
       "description": "Guia aprofundado de PvP: defesa em camadas. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-pvp-defesa-em-camadas/",
       "robots": "noindex,follow",
-      "words": 1295,
+      "words": 1316,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "2aeb5605"
+      "bodyFingerprint": "3e52e328"
     },
     {
       "url": "/blog/ark-pvp-linhagens-e-atributos/",
@@ -8288,13 +7207,13 @@
       "description": "Guia aprofundado de PvP: linhagens e atributos. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-pvp-linhagens-e-atributos/",
       "robots": "noindex,follow",
-      "words": 1235,
+      "words": 1256,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "9388b853"
+      "bodyFingerprint": "4e005032"
     },
     {
       "url": "/blog/ark-pvp-preparacao-contra-raid/",
@@ -8303,13 +7222,13 @@
       "description": "Guia aprofundado de PvP: preparação contra raid. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-pvp-preparacao-contra-raid/",
       "robots": "noindex,follow",
-      "words": 1292,
+      "words": 1313,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "23116d1b"
+      "bodyFingerprint": "742bbf3e"
     },
     {
       "url": "/blog/ark-quetzal-base-movel-aerea/",
@@ -8318,13 +7237,13 @@
       "description": "Guia aprofundado de Quetzal: base móvel aérea. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-quetzal-base-movel-aerea/",
       "robots": "noindex,follow",
-      "words": 1402,
+      "words": 1423,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "5f026eaf"
+      "bodyFingerprint": "96b0daea"
     },
     {
       "url": "/blog/ark-quetzal-domar-transporte/",
@@ -8333,13 +7252,13 @@
       "description": "Estratégias para localizar, capturar e transformar o Quetzal em plataforma aérea de logística.",
       "canonical": "https://antrolab.com.br/blog/ark-quetzal-domar-transporte/",
       "robots": "noindex,follow",
-      "words": 412,
+      "words": 433,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "3adc108f"
+      "bodyFingerprint": "c39e41c8"
     },
     {
       "url": "/blog/ark-ragnarok-highlands-deserto-e-rotas/",
@@ -8348,13 +7267,13 @@
       "description": "Guia aprofundado de Ragnarok: Highlands, deserto e rotas. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-ragnarok-highlands-deserto-e-rotas/",
       "robots": "noindex,follow",
-      "words": 1273,
+      "words": 1294,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "48b7b4cf"
+      "bodyFingerprint": "a77906e"
     },
     {
       "url": "/blog/ark-ragnarok-mapa-guia-iniciante/",
@@ -8363,13 +7282,13 @@
       "description": "Escolha região inicial, explore biomas e organize recursos no mapa Ragnarok.",
       "canonical": "https://antrolab.com.br/blog/ark-ragnarok-mapa-guia-iniciante/",
       "robots": "noindex,follow",
-      "words": 316,
+      "words": 337,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "a180fd4a"
+      "bodyFingerprint": "3a079729"
     },
     {
       "url": "/blog/ark-reproducao-criaturas-guia/",
@@ -8378,13 +7297,13 @@
       "description": "Acasalamento, ovos, gestação, herança de atributos e planejamento de linhagens.",
       "canonical": "https://antrolab.com.br/blog/ark-reproducao-criaturas-guia/",
       "robots": "noindex,follow",
-      "words": 378,
+      "words": 399,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "f9e9c08b"
+      "bodyFingerprint": "42c36020"
     },
     {
       "url": "/blog/ark-reproducao-intervalo-e-gestao-de-casais/",
@@ -8393,13 +7312,13 @@
       "description": "Guia aprofundado de Reprodução: intervalo e gestão de casais. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-reproducao-intervalo-e-gestao-de-casais/",
       "robots": "noindex,follow",
-      "words": 1412,
+      "words": 1433,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "152f99c3"
+      "bodyFingerprint": "1e051b68"
     },
     {
       "url": "/blog/ark-rock-drake-ovos-aberration-guia/",
@@ -8408,13 +7327,13 @@
       "description": "Guia de preparação para roubar ovos de Rock Drake, escapar da zona radioativa e criar o filhote com segurança.",
       "canonical": "https://antrolab.com.br/blog/ark-rock-drake-ovos-aberration-guia/",
       "robots": "index,follow",
-      "words": 1080,
+      "words": 1101,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "2d26d615"
+      "bodyFingerprint": "70f3f108"
     },
     {
       "url": "/blog/ark-rock-drake-planar-e-escalar-aberration/",
@@ -8423,13 +7342,13 @@
       "description": "Guia aprofundado de Rock Drake: planar e escalar Aberration. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-rock-drake-planar-e-escalar-aberration/",
       "robots": "noindex,follow",
-      "words": 1410,
+      "words": 1431,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "872a5028"
+      "bodyFingerprint": "ec23af95"
     },
     {
       "url": "/blog/ark-scorched-earth-agua-e-calor/",
@@ -8438,13 +7357,13 @@
       "description": "Guia aprofundado de Scorched Earth: água e calor. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-scorched-earth-agua-e-calor/",
       "robots": "noindex,follow",
-      "words": 1277,
+      "words": 1298,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "e613887a"
+      "bodyFingerprint": "d720c11b"
     },
     {
       "url": "/blog/ark-scorched-earth-calor-agua/",
@@ -8453,13 +7372,13 @@
       "description": "Estratégias para calor extremo, hidratação, tempestades e coleta em Scorched Earth.",
       "canonical": "https://antrolab.com.br/blog/ark-scorched-earth-calor-agua/",
       "robots": "noindex,follow",
-      "words": 295,
+      "words": 316,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "96182eea"
+      "bodyFingerprint": "6319912d"
     },
     {
       "url": "/blog/ark-selas-armadura-e-projetos/",
@@ -8468,13 +7387,13 @@
       "description": "Guia aprofundado de Selas: armadura e projetos. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-selas-armadura-e-projetos/",
       "robots": "noindex,follow",
-      "words": 1334,
+      "words": 1355,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "2f2e08cd"
+      "bodyFingerprint": "23720cde"
     },
     {
       "url": "/blog/ark-servidor-dedicado-backup-e-recuperacao/",
@@ -8483,13 +7402,13 @@
       "description": "Guia aprofundado de Servidor dedicado: backup e recuperação. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-servidor-dedicado-backup-e-recuperacao/",
       "robots": "noindex,follow",
-      "words": 1296,
+      "words": 1317,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "6aa3caa9"
+      "bodyFingerprint": "2e378ae8"
     },
     {
       "url": "/blog/ark-shadowmane-domesticacao-e-furtividade/",
@@ -8498,13 +7417,13 @@
       "description": "Guia aprofundado de Shadowmane: domesticação e furtividade. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-shadowmane-domesticacao-e-furtividade/",
       "robots": "noindex,follow",
-      "words": 1400,
+      "words": 1421,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "c283f05f"
+      "bodyFingerprint": "ed4efb18"
     },
     {
       "url": "/blog/ark-single-player-configuracoes-equilibradas/",
@@ -8513,13 +7432,13 @@
       "description": "Guia aprofundado de Single-player: configurações equilibradas. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-single-player-configuracoes-equilibradas/",
       "robots": "noindex,follow",
-      "words": 1279,
+      "words": 1300,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "35f49996"
+      "bodyFingerprint": "ae3dba23"
     },
     {
       "url": "/blog/ark-snow-owl-cura-e-reconhecimento/",
@@ -8528,13 +7447,13 @@
       "description": "Guia aprofundado de Snow Owl: cura e reconhecimento. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-snow-owl-cura-e-reconhecimento/",
       "robots": "noindex,follow",
-      "words": 1405,
+      "words": 1426,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "97cc5845"
+      "bodyFingerprint": "90274aa"
     },
     {
       "url": "/blog/ark-sobrevivencia-oceano-mergulho/",
@@ -8543,13 +7462,13 @@
       "description": "Preparação para exploração subaquática, equipamento, montarias e rotas de retorno.",
       "canonical": "https://antrolab.com.br/blog/ark-sobrevivencia-oceano-mergulho/",
       "robots": "noindex,follow",
-      "words": 357,
+      "words": 378,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "e871ac3b"
+      "bodyFingerprint": "163a0dbc"
     },
     {
       "url": "/blog/ark-spinosaurus-bonus-na-agua-e-combate/",
@@ -8558,13 +7477,13 @@
       "description": "Guia aprofundado de Spinosaurus: bônus na água e combate. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-spinosaurus-bonus-na-agua-e-combate/",
       "robots": "noindex,follow",
-      "words": 1417,
+      "words": 1438,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "7442b2b6"
+      "bodyFingerprint": "ee2dc4f9"
     },
     {
       "url": "/blog/ark-spinosaurus-domar-utilizar/",
@@ -8573,13 +7492,13 @@
       "description": "Guia de localização, captura e uso do Spino em rios, combate e exploração.",
       "canonical": "https://antrolab.com.br/blog/ark-spinosaurus-domar-utilizar/",
       "robots": "noindex,follow",
-      "words": 443,
+      "words": 464,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "a1c3b00c"
+      "bodyFingerprint": "f1c0a135"
     },
     {
       "url": "/blog/ark-tapejara-controle-de-voo-em-equipe/",
@@ -8588,13 +7507,13 @@
       "description": "Guia aprofundado de Tapejara: controle de voo em equipe. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-tapejara-controle-de-voo-em-equipe/",
       "robots": "noindex,follow",
-      "words": 1414,
+      "words": 1435,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "f2c21daa"
+      "bodyFingerprint": "38d62987"
     },
     {
       "url": "/blog/ark-taxas-de-servidor-xp-coleta-e-tame/",
@@ -8603,13 +7522,13 @@
       "description": "Guia aprofundado de Taxas de servidor: XP, coleta e tame. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-taxas-de-servidor-xp-coleta-e-tame/",
       "robots": "noindex,follow",
-      "words": 1312,
+      "words": 1333,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "1121fb64"
+      "bodyFingerprint": "85380a65"
     },
     {
       "url": "/blog/ark-the-center-ilhas-e-oceano/",
@@ -8618,13 +7537,13 @@
       "description": "Guia aprofundado de The Center: ilhas e oceano. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-the-center-ilhas-e-oceano/",
       "robots": "noindex,follow",
-      "words": 1271,
+      "words": 1292,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "b5a486ae"
+      "bodyFingerprint": "a1bfc549"
     },
     {
       "url": "/blog/ark-the-island-progredir-iniciante/",
@@ -8633,13 +7552,13 @@
       "description": "Prioridades para sobreviver, evoluir, explorar cavernas e preparar os primeiros chefes.",
       "canonical": "https://antrolab.com.br/blog/ark-the-island-progredir-iniciante/",
       "robots": "noindex,follow",
-      "words": 332,
+      "words": 353,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "7e77e32e"
+      "bodyFingerprint": "b3295f71"
     },
     {
       "url": "/blog/ark-the-island-progressao-por-biomas/",
@@ -8648,13 +7567,13 @@
       "description": "Guia aprofundado de The Island: progressão por biomas. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-the-island-progressao-por-biomas/",
       "robots": "noindex,follow",
-      "words": 1295,
+      "words": 1316,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "8ce2d7a4"
+      "bodyFingerprint": "52e09f3f"
     },
     {
       "url": "/blog/ark-therizinosaurus-domar-guia/",
@@ -8663,13 +7582,13 @@
       "description": "Estratégia de captura, armadilha, alimentação e uso do Therizino como coletor versátil.",
       "canonical": "https://antrolab.com.br/blog/ark-therizinosaurus-domar-guia/",
       "robots": "noindex,follow",
-      "words": 450,
+      "words": 471,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "290456af"
+      "bodyFingerprint": "fd910354"
     },
     {
       "url": "/blog/ark-therizinosaurus-especializacoes-de-coleta/",
@@ -8678,13 +7597,13 @@
       "description": "Guia aprofundado de Therizinosaurus: especializações de coleta. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-therizinosaurus-especializacoes-de-coleta/",
       "robots": "noindex,follow",
-      "words": 1400,
+      "words": 1421,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "6f16d294"
+      "bodyFingerprint": "64952fe9"
     },
     {
       "url": "/blog/ark-thylacoleo-captura-nas-redwoods/",
@@ -8693,13 +7612,13 @@
       "description": "Guia aprofundado de Thylacoleo: captura nas Redwoods. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-thylacoleo-captura-nas-redwoods/",
       "robots": "noindex,follow",
-      "words": 1401,
+      "words": 1422,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "868fba20"
+      "bodyFingerprint": "37aa02ef"
     },
     {
       "url": "/blog/ark-tipos-de-wyvern-elementos-e-funcoes/",
@@ -8708,13 +7627,13 @@
       "description": "Guia aprofundado de Tipos de Wyvern: elementos e funções. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-tipos-de-wyvern-elementos-e-funcoes/",
       "robots": "noindex,follow",
-      "words": 1415,
+      "words": 1436,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "e06f9378"
+      "bodyFingerprint": "11b3e701"
     },
     {
       "url": "/blog/ark-titas-de-extinction-controle-e-uso/",
@@ -8723,13 +7642,13 @@
       "description": "Guia aprofundado de Titãs de Extinction: controle e uso. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-titas-de-extinction-controle-e-uso/",
       "robots": "noindex,follow",
-      "words": 1306,
+      "words": 1327,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "20ddf41c"
+      "bodyFingerprint": "a602a1c1"
     },
     {
       "url": "/blog/ark-torpor-narcoticos-como-funciona/",
@@ -8738,13 +7657,13 @@
       "description": "Entenda a barra de torpor, a inconsciência e como manter uma criatura desacordada durante a domesticação.",
       "canonical": "https://antrolab.com.br/blog/ark-torpor-narcoticos-como-funciona/",
       "robots": "noindex,follow",
-      "words": 298,
+      "words": 319,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "e3fba83f"
+      "bodyFingerprint": "aa1c2a34"
     },
     {
       "url": "/blog/ark-torpor-narcoticos-e-monitoramento/",
@@ -8753,13 +7672,13 @@
       "description": "Guia aprofundado de Torpor: narcóticos e monitoramento. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-torpor-narcoticos-e-monitoramento/",
       "robots": "noindex,follow",
-      "words": 1332,
+      "words": 1353,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "97adacf4"
+      "bodyFingerprint": "4bd8dc43"
     },
     {
       "url": "/blog/ark-torretas-municao-e-configuracao/",
@@ -8768,13 +7687,13 @@
       "description": "Guia aprofundado de Torretas: munição e configuração. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-torretas-municao-e-configuracao/",
       "robots": "noindex,follow",
-      "words": 1286,
+      "words": 1307,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "49430779"
+      "bodyFingerprint": "480e1b7c"
     },
     {
       "url": "/blog/ark-tribos-cargos-e-permissoes/",
@@ -8783,13 +7702,13 @@
       "description": "Guia aprofundado de Tribos: cargos e permissões. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-tribos-cargos-e-permissoes/",
       "robots": "noindex,follow",
-      "words": 1286,
+      "words": 1307,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "1d325549"
+      "bodyFingerprint": "1bb55ab6"
     },
     {
       "url": "/blog/ark-tusoteuthis-captura-no-fundo-do-mar/",
@@ -8798,13 +7717,13 @@
       "description": "Guia aprofundado de Tusoteuthis: captura no fundo do mar. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-tusoteuthis-captura-no-fundo-do-mar/",
       "robots": "noindex,follow",
-      "words": 1413,
+      "words": 1434,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "59af1cbe"
+      "bodyFingerprint": "52a07f3d"
     },
     {
       "url": "/blog/ark-valguero-zonas-subterraneas/",
@@ -8813,13 +7732,13 @@
       "description": "Guia aprofundado de Valguero: zonas subterrâneas. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-valguero-zonas-subterraneas/",
       "robots": "noindex,follow",
-      "words": 1258,
+      "words": 1279,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "512e4aba"
+      "bodyFingerprint": "14f93cf"
     },
     {
       "url": "/blog/ark-yutyrannus-coragem-e-rugido-de-medo/",
@@ -8828,13 +7747,13 @@
       "description": "Guia aprofundado de Yutyrannus: coragem e rugido de medo. Veja preparação, execução, otimização, erros comuns e diferenças entre versões de ARK.",
       "canonical": "https://antrolab.com.br/blog/ark-yutyrannus-coragem-e-rugido-de-medo/",
       "robots": "noindex,follow",
-      "words": 1410,
+      "words": 1431,
       "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "17c46a5c"
+      "bodyFingerprint": "e013e0f7"
     },
     {
       "url": "/blog/avif-ou-webp/",
