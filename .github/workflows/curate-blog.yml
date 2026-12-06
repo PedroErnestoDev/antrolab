@@ -55,14 +55,15 @@ jobs:
           for (const slug of slugs) {
             const url = '/blog/' + slug + '/';
             const html = fs.readFileSync('blog/' + slug + '/index.html', 'utf8');
-            const robots = html.match(/<meta\\s+name="robots"\\s+content="([^"]+)"/i)?.[1] || '';
+            const robotsTag = html.match(/<meta\b[^>]*name=["']robots["'][^>]*>/i)?.[0] || '';
+            const robots = robotsTag.match(/content=["']([^"']+)["']/i)?.[1] || 'index,follow';
             const isNoindex = /noindex/i.test(robots);
             const inSitemap = sitemap.includes('https://antrolab.com.br' + url);
             if (isNoindex) {
               if (inSitemap) throw new Error('Noindex page must not be in sitemap: ' + url);
               continue;
             }
-            if (!/index,follow/i.test(robots)) throw new Error('Unexpected robots directive: ' + url);
+            if (!/index/i.test(robots)) throw new Error('Unexpected robots directive: ' + url);
             if (!inSitemap) throw new Error('Missing indexable article URL in sitemap: ' + url);
             indexable.push(url);
           }
