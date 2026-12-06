@@ -92,11 +92,17 @@ for (const file of files) {
   if (!urls.length) { console.warn(`${file}: sem imagem; revisar editorialmente.`); continue; }
   for (const item of urls) checks.push({ file, ...item });
 }
-const unique = [...new Map(checks.map((item) => [item.url, item])).values()];
+const usageMap = new Map();
+for (const item of checks) {
+  const entry = usageMap.get(item.url) || { ...item, files: [] };
+  entry.files.push(item.file);
+  usageMap.set(item.url, entry);
+}
+const unique = [...usageMap.values()];
 console.log(`Validando ${unique.length} URLs de imagem em ${files.length} artigo(s)...`);
 const results = await Promise.all(unique.map(async (item) => ({ ...item, ...(await checkUrl(item.url)) })));
 for (const result of results) {
-  console.log(`${result.ok ? "OK" : "FALHA"} ${result.file} [${result.role}] ${result.url} ${result.ok ? result.type : result.error}`);
+  console.log(`${result.ok ? "OK" : "FALHA"} ${result.file} [${result.role}] ${result.url} ${result.ok ? result.type : result.error}${result.ok ? "" : " | usado em: " + result.files.join(", ")}`);
 }
 const failed = results.filter((result) => !result.ok);
 if (failed.length) {
