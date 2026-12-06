@@ -76,6 +76,7 @@ const summary = {
   issueCounts: issues.reduce((acc, issue) => (acc[issue.type] = (acc[issue.type] || 0) + 1, acc), {}),
   noindexPages: pages.filter((p) => p.robots.includes("noindex")).length,
   pagesMissingFromSitemap: pages.filter((p) => !p.inSitemap).length,
+  pagesWithImages: pages.filter((p) => p.images > 0).length,
   pagesBelow250Words: pages.filter((p) => p.words < 250).length,
   duplicateTitleGroups: [...titleMap.values()].filter((x) => x.length > 1).length,
   duplicateDescriptionGroups: [...descriptionMap.values()].filter((x) => x.length > 1).length,
