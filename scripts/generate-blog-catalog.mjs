@@ -34,7 +34,8 @@ const getText = (html, pattern) => {
   return match ? stripTags(match[1]) : "";
 };
 const classify = (slug, title, html) => {
-  const visible = html
+  const articleContent = html.match(/<article\b[^>]*class=["'][^"']*article-content[^"']*["'][\s\S]*?<\/article>/i)?.[0] || html;
+  const visible = articleContent
     .replace(/<script\b[\s\S]*?<\/script>/gi, " ")
     .replace(/<style\b[\s\S]*?<\/style>/gi, " ")
     .replace(/<[^>]+>/g, " ")
@@ -91,7 +92,7 @@ for (const slug of slugs) {
   const html = fs.readFileSync(path.join(blogDir, slug, "index.html"), "utf8");
   const url = `/blog/${slug}/`;
   const saved = curated.get(url) || {};
-  const title = saved.title || meta(html, "og:title") || getText(html, /<title>([\s\S]*?)<\/title>/i).replace(/\\s*\\|\\s*AntroLab(?: Games)?$/i, "") || getText(html, /<h1[^>]*>([\s\S]*?)<\/h1>/i) || slug.replace(/-/g, " ");
+  const title = saved.title || getText(html, /<h1[^>]*>([\s\S]*?)<\/h1>/i) || getText(html, /<title>([\s\S]*?)<\/title>/i).replace(/\\s*\\|\\s*AntroLab(?: Games)?$/i, "") || meta(html, "og:title") || slug.replace(/-/g, " ");
   const description = saved.description || meta(html, "description") || meta(html, "og:description");
   const inferred = classify(slug, title, html);
   articles.push({
