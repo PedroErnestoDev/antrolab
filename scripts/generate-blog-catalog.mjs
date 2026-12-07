@@ -33,6 +33,16 @@ const getText = (html, pattern) => {
   const match = html.match(pattern);
   return match ? stripTags(match[1]) : "";
 };
+const publishedAt = (html) => {
+  const structured = html.match(/"datePublished"\s*:\s*"([^"]+)"/i);
+  if (structured) {
+    const parsed = new Date(structured[1]);
+    if (!Number.isNaN(parsed.getTime())) return parsed.toISOString().slice(0, 10);
+  }
+  const visible = html.match(/Publicado em\s*(\d{2})\/(\d{2})\/(\d{4})/i);
+  if (visible) return `${visible[3]}-${visible[2]}-${visible[1]}`;
+  return "";
+};
 const classify = (slug, title, html) => {
   const articleContent = html.match(/<article\b[^>]*class=["'][^"']*article-content[^"']*["'][\s\S]*?<\/article>/i)?.[0] || html;
   const visible = articleContent
@@ -98,6 +108,7 @@ for (const slug of slugs) {
   const inferred = classify(slug, title, html);
   articles.push({
     url, title, description,
+    publishedAt: publishedAt(html) || saved.publishedAt || "",
     category: saved.category || inferred.category,
     ...(saved.franchise || inferred.franchise ? { franchise: saved.franchise || inferred.franchise } : {}),
     ...(saved.platform?.length || inferred.platform.length ? { platform: saved.platform?.length ? saved.platform : inferred.platform } : {}),
