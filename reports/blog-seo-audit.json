@@ -1,8 +1,8 @@
 {
   "summary": {
-    "articlePagesScanned": 1305,
+    "articlePagesScanned": 1306,
     "issueCounts": {
-      "no-images-review": 1118
+      "no-images-review": 1119
     },
     "noindexPages": 134,
     "pagesMissingFromSitemap": 0,
@@ -4409,6 +4409,10 @@
     {
       "type": "no-images-review",
       "url": "/blog/reduzir-fotos-para-whatsapp/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/reduzir-latencia-fone-bluetooth-pc/"
     },
     {
       "type": "no-images-review",
@@ -23762,6 +23766,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "41ae4ba1"
+    },
+    {
+      "url": "/blog/reduzir-latencia-fone-bluetooth-pc/",
+      "title": "Fone Bluetooth no PC: como reduzir o atraso do áudio | AntroLab",
+      "h1": "Fone Bluetooth no PC: como reduzir o atraso do áudio",
+      "description": "O áudio do fone Bluetooth chega atrasado no PC? Entenda as causas, ajuste o Windows, confira codecs e descubra quando um adaptador ou outro fone resolve.",
+      "canonical": "https://antrolab.com.br/blog/reduzir-latencia-fone-bluetooth-pc/",
+      "robots": "index,follow",
+      "words": 1250,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "626f3d59"
     },
     {
       "url": "/blog/reduzir-lcp-imagens/",
