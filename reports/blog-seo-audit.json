@@ -1,14 +1,15 @@
 {
   "summary": {
-    "articlePagesScanned": 1306,
+    "articlePagesScanned": 1316,
     "issueCounts": {
-      "no-images-review": 1119
+      "no-images-review": 1129,
+      "thin-content-review": 2
     },
     "noindexPages": 134,
     "pagesMissingFromSitemap": 0,
     "noindexPagesCorrectlyExcludedFromSitemap": 134,
     "pagesWithImages": 14,
-    "pagesBelow250Words": 0,
+    "pagesBelow250Words": 2,
     "duplicateTitleGroups": 0,
     "duplicateDescriptionGroups": 0,
     "duplicateBodyGroups": 0
@@ -17,6 +18,10 @@
     {
       "type": "no-images-review",
       "url": "/blog/apple-watch-se-3-vs-melhores-smartwatches-mesma-faixa-preco/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/ativar-xmp-expo-memoria-ram/"
     },
     {
       "type": "no-images-review",
@@ -4088,6 +4093,10 @@
     },
     {
       "type": "no-images-review",
+      "url": "/blog/configurar-rede-convidados-roteador/"
+    },
+    {
+      "type": "no-images-review",
       "url": "/blog/contar-caracteres-com-sem-espacos/"
     },
     {
@@ -4149,6 +4158,10 @@
     {
       "type": "no-images-review",
       "url": "/blog/escrever-titulos-claros/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/esim-como-ativar-transferir-celular/"
     },
     {
       "type": "no-images-review",
@@ -4268,7 +4281,20 @@
     },
     {
       "type": "no-images-review",
+      "url": "/blog/mostrar-extensoes-arquivos-windows/"
+    },
+    {
+      "type": "thin-content-review",
+      "url": "/blog/mostrar-extensoes-arquivos-windows/",
+      "words": 231
+    },
+    {
+      "type": "no-images-review",
       "url": "/blog/nomear-versionar-documentos/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/notebook-superaquecendo-diagnosticar-temperatura/"
     },
     {
       "type": "no-images-review",
@@ -4424,6 +4450,10 @@
     },
     {
       "type": "no-images-review",
+      "url": "/blog/relatorio-bateria-windows/"
+    },
+    {
+      "type": "no-images-review",
       "url": "/blog/remover-dados-pessoais-documentos/"
     },
     {
@@ -4437,6 +4467,14 @@
     {
       "type": "no-images-review",
       "url": "/blog/resolucao-imagens-para-sites/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/resolver-conflito-saves-steam-cloud/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/revisar-permissoes-aplicativos-android/"
     },
     {
       "type": "no-images-review",
@@ -4460,6 +4498,10 @@
     },
     {
       "type": "no-images-review",
+      "url": "/blog/taxa-atualizacao-monitor-hz-configurar/"
+    },
+    {
+      "type": "no-images-review",
       "url": "/blog/testar-qr-code/"
     },
     {
@@ -4469,6 +4511,15 @@
     {
       "type": "no-images-review",
       "url": "/blog/tiff-para-que-serve/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/usar-nfc-com-seguranca-celular/"
+    },
+    {
+      "type": "thin-content-review",
+      "url": "/blog/usar-nfc-com-seguranca-celular/",
+      "words": 237
     },
     {
       "type": "no-images-review",
@@ -7101,6 +7152,21 @@
       "brokenInternalLinks": [],
       "inSitemap": false,
       "bodyFingerprint": "e013e0f7"
+    },
+    {
+      "url": "/blog/ativar-xmp-expo-memoria-ram/",
+      "title": "XMP e EXPO: como ativar o perfil correto da memória RAM | AntroLab",
+      "h1": "XMP e EXPO: como ativar o perfil correto da memória RAM",
+      "description": "Entenda XMP e AMD EXPO, verifique a compatibilidade da RAM e aprenda a ativar perfis na BIOS com testes de estabilidade e formas de recuperação.",
+      "canonical": "https://antrolab.com.br/blog/ativar-xmp-expo-memoria-ram/",
+      "robots": "index,follow",
+      "words": 271,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "835aac34"
     },
     {
       "url": "/blog/avif-ou-webp/",
@@ -22358,6 +22424,21 @@
       "bodyFingerprint": "9c307225"
     },
     {
+      "url": "/blog/configurar-rede-convidados-roteador/",
+      "title": "Rede Wi-Fi para convidados: como configurar no roteador | AntroLab",
+      "h1": "Rede Wi-Fi para convidados: como configurar no roteador",
+      "description": "Crie uma rede Wi-Fi para visitantes, use senha independente e configure isolamento de dispositivos para proteger computadores e aparelhos da rede principal.",
+      "canonical": "https://antrolab.com.br/blog/configurar-rede-convidados-roteador/",
+      "robots": "index,follow",
+      "words": 253,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "d7a89171"
+    },
+    {
       "url": "/blog/contar-caracteres-com-sem-espacos/",
       "title": "Como contar caracteres com e sem espaços | AntroLab",
       "h1": "Como contar caracteres com e sem espaços",
@@ -22596,6 +22677,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "f9f5d4b5"
+    },
+    {
+      "url": "/blog/esim-como-ativar-transferir-celular/",
+      "title": "eSIM no celular: como ativar e transferir sua linha | AntroLab",
+      "h1": "eSIM no celular: como ativar e transferir sua linha",
+      "description": "Aprenda a ativar um eSIM, transferir a linha entre celulares e evitar perder o acesso ao número ao trocar de aparelho ou restaurar o sistema.",
+      "canonical": "https://antrolab.com.br/blog/esim-como-ativar-transferir-celular/",
+      "robots": "index,follow",
+      "words": 286,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "e2b89224"
     },
     {
       "url": "/blog/estrategia-formatos-modernos/",
@@ -23183,6 +23279,21 @@
       "bodyFingerprint": "529458e0"
     },
     {
+      "url": "/blog/mostrar-extensoes-arquivos-windows/",
+      "title": "Extensões de arquivos no Windows: como mostrar e conferir | AntroLab",
+      "h1": "Extensões de arquivos no Windows: como mostrar e conferir",
+      "description": "Ative a exibição de extensões no Windows, reconheça tipos reais de arquivos e evite confundir documentos, executáveis e anexos com nomes enganosos.",
+      "canonical": "https://antrolab.com.br/blog/mostrar-extensoes-arquivos-windows/",
+      "robots": "index,follow",
+      "words": 231,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "d77fc067"
+    },
+    {
       "url": "/blog/nomear-versionar-documentos/",
       "title": "Como nomear e versionar documentos digitais | AntroLab",
       "h1": "Como nomear e versionar documentos digitais",
@@ -23196,6 +23307,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "35f204dd"
+    },
+    {
+      "url": "/blog/notebook-superaquecendo-diagnosticar-temperatura/",
+      "title": "Notebook superaquecendo: como diagnosticar e reduzir calor | AntroLab",
+      "h1": "Notebook superaquecendo: como diagnosticar e reduzir calor",
+      "description": "Identifique superaquecimento no notebook, monitore temperaturas com segurança, melhore a ventilação e reconheça quando a limpeza técnica é necessária.",
+      "canonical": "https://antrolab.com.br/blog/notebook-superaquecendo-diagnosticar-temperatura/",
+      "robots": "index,follow",
+      "words": 268,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "f7e03721"
     },
     {
       "url": "/blog/o-que-e-dpi/",
@@ -23813,6 +23939,21 @@
       "bodyFingerprint": "323c9070"
     },
     {
+      "url": "/blog/relatorio-bateria-windows/",
+      "title": "Relatório de bateria do Windows: como gerar e analisar | AntroLab",
+      "h1": "Relatório de bateria do Windows: como gerar e analisar",
+      "description": "Gere o relatório de bateria do Windows, compare capacidade de projeto e carga completa e entenda ciclos, autonomia e sinais de desgaste sem instalar programas.",
+      "canonical": "https://antrolab.com.br/blog/relatorio-bateria-windows/",
+      "robots": "index,follow",
+      "words": 269,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "fcb8eb4d"
+    },
+    {
       "url": "/blog/remover-dados-pessoais-documentos/",
       "title": "Como remover dados pessoais de documentos | AntroLab",
       "h1": "Como remover dados pessoais de documentos",
@@ -23871,6 +24012,36 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "1e130ebd"
+    },
+    {
+      "url": "/blog/resolver-conflito-saves-steam-cloud/",
+      "title": "Steam Cloud: como resolver conflitos de salvamento | AntroLab",
+      "h1": "Steam Cloud: como resolver conflitos de salvamento",
+      "description": "Entenda conflitos do Steam Cloud, compare arquivos locais e na nuvem e proteja o progresso dos jogos antes de escolher qual versão sincronizar.",
+      "canonical": "https://antrolab.com.br/blog/resolver-conflito-saves-steam-cloud/",
+      "robots": "index,follow",
+      "words": 271,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "4063fa0b"
+    },
+    {
+      "url": "/blog/revisar-permissoes-aplicativos-android/",
+      "title": "Permissões de aplicativos Android: como revisar acessos | AntroLab",
+      "h1": "Permissões de aplicativos Android: como revisar acessos",
+      "description": "Revise permissões no Android, limite câmera, microfone e localização e identifique solicitações excessivas para reduzir o acesso de aplicativos aos seus.",
+      "canonical": "https://antrolab.com.br/blog/revisar-permissoes-aplicativos-android/",
+      "robots": "index,follow",
+      "words": 274,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "e6c8a9ec"
     },
     {
       "url": "/blog/revisar-textos-formularios/",
@@ -23948,6 +24119,21 @@
       "bodyFingerprint": "6c4aad3a"
     },
     {
+      "url": "/blog/taxa-atualizacao-monitor-hz-configurar/",
+      "title": "Taxa de atualização do monitor: como configurar os Hz | AntroLab",
+      "h1": "Taxa de atualização do monitor: como configurar os Hz",
+      "description": "Entenda 60, 120, 144 e 240 Hz, confira a taxa real do monitor e ajuste Windows, cabo e jogos para aproveitar a tela com fluidez e compatibilidade.",
+      "canonical": "https://antrolab.com.br/blog/taxa-atualizacao-monitor-hz-configurar/",
+      "robots": "index,follow",
+      "words": 273,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "f88c3ece"
+    },
+    {
       "url": "/blog/testar-qr-code/",
       "title": "Como testar um QR Code antes de imprimir | AntroLab",
       "h1": "Como testar um QR Code antes de imprimir",
@@ -23991,6 +24177,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "c9fe3351"
+    },
+    {
+      "url": "/blog/usar-nfc-com-seguranca-celular/",
+      "title": "NFC no celular: como usar pagamentos com segurança | AntroLab",
+      "h1": "NFC no celular: como usar pagamentos com segurança",
+      "description": "Saiba como funciona o NFC no celular, proteja pagamentos por aproximação e revise bloqueio de tela, cartões cadastrados e notificações de transações.",
+      "canonical": "https://antrolab.com.br/blog/usar-nfc-com-seguranca-celular/",
+      "robots": "index,follow",
+      "words": 237,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "24a5c289"
     },
     {
       "url": "/blog/verificar-antes-baixar-arquivo/",
