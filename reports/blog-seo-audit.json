@@ -2,18 +2,22 @@
   "summary": {
     "articlePagesScanned": 1305,
     "issueCounts": {
-      "no-images-review": 1115
+      "no-images-review": 1118
     },
     "noindexPages": 134,
     "pagesMissingFromSitemap": 0,
     "noindexPagesCorrectlyExcludedFromSitemap": 134,
-    "pagesWithImages": 17,
+    "pagesWithImages": 14,
     "pagesBelow250Words": 0,
     "duplicateTitleGroups": 0,
     "duplicateDescriptionGroups": 0,
     "duplicateBodyGroups": 0
   },
   "issues": [
+    {
+      "type": "no-images-review",
+      "url": "/blog/apple-watch-se-3-vs-melhores-smartwatches-mesma-faixa-preco/"
+    },
     {
       "type": "no-images-review",
       "url": "/blog/avif-ou-webp/"
@@ -4252,6 +4256,10 @@
     },
     {
       "type": "no-images-review",
+      "url": "/blog/melhores-smartwatches-baratos-alternativas-redmi-watch-5-active/"
+    },
+    {
+      "type": "no-images-review",
       "url": "/blog/metadados-exif-fotografias/"
     },
     {
@@ -4396,6 +4404,10 @@
     },
     {
       "type": "no-images-review",
+      "url": "/blog/qual-console-comprar-para-jogar-gta-6-ps5-xbox-series/"
+    },
+    {
+      "type": "no-images-review",
       "url": "/blog/reduzir-fotos-para-whatsapp/"
     },
     {
@@ -4483,13 +4495,13 @@
       "description": "Apple Watch SE 3 vale o preço? Compare com Galaxy Watch8, Garmin Venu 3, Huawei Watch GT 5 Pro e Amazfit Balance 2 em bateria, saúde, GPS, treino e compatibilidade.",
       "canonical": "https://antrolab.com.br/blog/apple-watch-se-3-vs-melhores-smartwatches-mesma-faixa-preco/",
       "robots": "index,follow",
-      "words": 2859,
-      "images": 6,
+      "words": 2768,
+      "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 1,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "79c48a15"
+      "bodyFingerprint": "1ade7a03"
     },
     {
       "url": "/blog/ark-aberration-luz-e-radiacao/",
@@ -23113,13 +23125,13 @@
       "description": "Procurar um relógio melhor que o Redmi Watch 5 Active gastando aproximadamente R$ 200 a R$ 300 exige cuidado: nessa faixa, muitos modelos parecem...",
       "canonical": "https://antrolab.com.br/blog/melhores-smartwatches-baratos-alternativas-redmi-watch-5-active/",
       "robots": "index,follow",
-      "words": 2085,
-      "images": 6,
+      "words": 2023,
+      "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "4ae6855b"
+      "bodyFingerprint": "42b4de25"
     },
     {
       "url": "/blog/metadados-exif-fotografias/",
@@ -23728,13 +23740,13 @@
       "description": "Se a dúvida é qual console comprar para jogar GTA 6 , a primeira informação é objetiva: a Rockstar confirmou o jogo para PlayStation 5 e Xbox Series X|S ....",
       "canonical": "https://antrolab.com.br/blog/qual-console-comprar-para-jogar-gta-6-ps5-xbox-series/",
       "robots": "index,follow",
-      "words": 3725,
-      "images": 5,
+      "words": 3666,
+      "images": 0,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "d6c8e473"
+      "bodyFingerprint": "991173ea"
     },
     {
       "url": "/blog/reduzir-fotos-para-whatsapp/",
