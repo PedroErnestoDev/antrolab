@@ -1,5 +1,95 @@
 [
   {
+    "url": "/blog/relatorio-bateria-windows/",
+    "title": "Relatório de bateria do Windows: como gerar e analisar",
+    "description": "Gere o relatório de bateria do Windows, compare capacidade de projeto e carga completa e entenda ciclos, autonomia e sinais de desgaste sem instalar programas.",
+    "publishedAt": "2026-12-07",
+    "category": "Windows e PC",
+    "contentType": "Guia",
+    "tags": "relatorio bateria windows"
+  },
+  {
+    "url": "/blog/revisar-permissoes-aplicativos-android/",
+    "title": "Permissões de aplicativos Android: como revisar acessos",
+    "description": "Revise permissões no Android, limite câmera, microfone e localização e identifique solicitações excessivas para reduzir o acesso de aplicativos aos seus.",
+    "publishedAt": "2026-12-07",
+    "category": "Celulares e privacidade",
+    "contentType": "Guia",
+    "tags": "revisar permissoes aplicativos android"
+  },
+  {
+    "url": "/blog/taxa-atualizacao-monitor-hz-configurar/",
+    "title": "Taxa de atualização do monitor: como configurar os Hz",
+    "description": "Entenda 60, 120, 144 e 240 Hz, confira a taxa real do monitor e ajuste Windows, cabo e jogos para aproveitar a tela com fluidez e compatibilidade.",
+    "publishedAt": "2026-12-07",
+    "category": "PC e monitores",
+    "contentType": "Guia",
+    "tags": "taxa atualizacao monitor hz configurar"
+  },
+  {
+    "url": "/blog/resolver-conflito-saves-steam-cloud/",
+    "title": "Steam Cloud: como resolver conflitos de salvamento",
+    "description": "Entenda conflitos do Steam Cloud, compare arquivos locais e na nuvem e proteja o progresso dos jogos antes de escolher qual versão sincronizar.",
+    "publishedAt": "2026-12-07",
+    "category": "Games e plataformas",
+    "contentType": "Guia",
+    "tags": "resolver conflito saves steam cloud"
+  },
+  {
+    "url": "/blog/configurar-rede-convidados-roteador/",
+    "title": "Rede Wi-Fi para convidados: como configurar no roteador",
+    "description": "Crie uma rede Wi-Fi para visitantes, use senha independente e configure isolamento de dispositivos para proteger computadores e aparelhos da rede principal.",
+    "publishedAt": "2026-12-07",
+    "category": "Redes e segurança",
+    "contentType": "Guia",
+    "tags": "configurar rede convidados roteador"
+  },
+  {
+    "url": "/blog/usar-nfc-com-seguranca-celular/",
+    "title": "NFC no celular: como usar pagamentos com segurança",
+    "description": "Saiba como funciona o NFC no celular, proteja pagamentos por aproximação e revise bloqueio de tela, cartões cadastrados e notificações de transações.",
+    "publishedAt": "2026-12-07",
+    "category": "Celulares e segurança",
+    "contentType": "Guia",
+    "tags": "usar nfc com seguranca celular"
+  },
+  {
+    "url": "/blog/mostrar-extensoes-arquivos-windows/",
+    "title": "Extensões de arquivos no Windows: como mostrar e conferir",
+    "description": "Ative a exibição de extensões no Windows, reconheça tipos reais de arquivos e evite confundir documentos, executáveis e anexos com nomes enganosos.",
+    "publishedAt": "2026-12-07",
+    "category": "Windows e segurança",
+    "contentType": "Guia",
+    "tags": "mostrar extensoes arquivos windows"
+  },
+  {
+    "url": "/blog/ativar-xmp-expo-memoria-ram/",
+    "title": "XMP e EXPO: como ativar o perfil correto da memória RAM",
+    "description": "Entenda XMP e AMD EXPO, verifique a compatibilidade da RAM e aprenda a ativar perfis na BIOS com testes de estabilidade e formas de recuperação.",
+    "publishedAt": "2026-12-07",
+    "category": "Hardware e PC",
+    "contentType": "Guia",
+    "tags": "ativar xmp expo memoria ram"
+  },
+  {
+    "url": "/blog/esim-como-ativar-transferir-celular/",
+    "title": "eSIM no celular: como ativar e transferir sua linha",
+    "description": "Aprenda a ativar um eSIM, transferir a linha entre celulares e evitar perder o acesso ao número ao trocar de aparelho ou restaurar o sistema.",
+    "publishedAt": "2026-12-07",
+    "category": "Celulares e conectividade",
+    "contentType": "Guia",
+    "tags": "esim como ativar transferir celular"
+  },
+  {
+    "url": "/blog/notebook-superaquecendo-diagnosticar-temperatura/",
+    "title": "Notebook superaquecendo: como diagnosticar e reduzir calor",
+    "description": "Identifique superaquecimento no notebook, monitore temperaturas com segurança, melhore a ventilação e reconheça quando a limpeza técnica é necessária.",
+    "publishedAt": "2026-12-07",
+    "category": "PC e manutenção",
+    "contentType": "Guia",
+    "tags": "notebook superaquecendo diagnosticar temperatura"
+  },
+  {
     "url": "/blog/apple-watch-se-3-vs-melhores-smartwatches-mesma-faixa-preco/",
     "title": "Apple Watch SE 3 vale a pena? Compare com Samsung, Garmin, Huawei e Amazfit",
     "description": "Apple Watch SE 3 vale o preço? Compare com Galaxy Watch8, Garmin Venu 3, Huawei Watch GT 5 Pro e Amazfit Balance 2 em bateria, saúde, GPS, treino e compatibilidade.",
