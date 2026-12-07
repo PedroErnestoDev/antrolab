@@ -1,8 +1,8 @@
 {
   "summary": {
-    "articlePagesScanned": 1303,
+    "articlePagesScanned": 1304,
     "issueCounts": {
-      "no-images-review": 1114
+      "no-images-review": 1115
     },
     "noindexPages": 134,
     "pagesMissingFromSitemap": 0,
@@ -49,6 +49,10 @@
     {
       "type": "no-images-review",
       "url": "/blog/checklist-revisao-publicar-texto/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-alinhar-e-limpar-cabecote-impressora-hp-deskjet/"
     },
     {
       "type": "no-images-review",
@@ -7216,6 +7220,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "443893fe"
+    },
+    {
+      "url": "/blog/como-alinhar-e-limpar-cabecote-impressora-hp-deskjet/",
+      "title": "Como alinhar e limpar o cabeçote da impressora HP DeskJet | AntroLab",
+      "h1": "Como alinhar e limpar o cabeçote de impressão das impressoras HP DeskJet",
+      "description": "Aprenda a limpar os cabeçotes e alinhar os cartuchos da HP DeskJet pelo aplicativo HP ou Windows. Veja como corrigir falhas, riscos e impressões borradas.",
+      "canonical": "https://antrolab.com.br/blog/como-alinhar-e-limpar-cabecote-impressora-hp-deskjet/",
+      "robots": "index,follow",
+      "words": 1264,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "bd9c5c5c"
     },
     {
       "url": "/blog/como-comprimir-imagem-online/",
