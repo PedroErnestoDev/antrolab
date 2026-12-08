@@ -1,8 +1,8 @@
 {
   "summary": {
-    "articlePagesScanned": 1316,
+    "articlePagesScanned": 1324,
     "issueCounts": {
-      "no-images-review": 1129,
+      "no-images-review": 1137,
       "thin-content-review": 2
     },
     "noindexPages": 134,
@@ -15,6 +15,10 @@
     "duplicateBodyGroups": 0
   },
   "issues": [
+    {
+      "type": "no-images-review",
+      "url": "/blog/android-depuracao-usb-desativar-seguranca/"
+    },
     {
       "type": "no-images-review",
       "url": "/blog/apple-watch-se-3-vs-melhores-smartwatches-mesma-faixa-preco/"
@@ -4141,6 +4145,14 @@
     },
     {
       "type": "no-images-review",
+      "url": "/blog/dns-over-https-navegador-configurar/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/docker-volumes-bind-mounts-diferencas/"
+    },
+    {
+      "type": "no-images-review",
       "url": "/blog/enviar-pdf-por-email/"
     },
     {
@@ -4194,6 +4206,14 @@
     {
       "type": "no-images-review",
       "url": "/blog/gif-png-webp-animado/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/git-rebase-vs-merge-quando-usar/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/git-stash-como-salvar-trabalho-temporario/"
     },
     {
       "type": "no-images-review",
@@ -4366,6 +4386,10 @@
     },
     {
       "type": "no-images-review",
+      "url": "/blog/ponto-restauracao-windows-criar-recuperar/"
+    },
+    {
+      "type": "no-images-review",
       "url": "/blog/preparar-arquivos-nuvem/"
     },
     {
@@ -4387,6 +4411,10 @@
     {
       "type": "no-images-review",
       "url": "/blog/privacidade-imagens-metadados/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/proteger-arquivo-env-segredos-git/"
     },
     {
       "type": "no-images-review",
@@ -4535,6 +4563,10 @@
     },
     {
       "type": "no-images-review",
+      "url": "/blog/wsl2-onde-guardar-arquivos-projetos/"
+    },
+    {
+      "type": "no-images-review",
       "url": "/blog/xbox-series-x-vs-series-s/"
     },
     {
@@ -4543,6 +4575,21 @@
     }
   ],
   "pages": [
+    {
+      "url": "/blog/android-depuracao-usb-desativar-seguranca/",
+      "title": "Depuração USB no Android: como ativar e usar com segurança | AntroLab",
+      "h1": "Depuração USB no Android: como ativar e usar com segurança",
+      "description": "Veja como ativar a depuração USB no Android para desenvolvimento, autorizar computadores confiáveis e desativar o recurso após concluir os testes.",
+      "canonical": "https://antrolab.com.br/blog/android-depuracao-usb-desativar-seguranca/",
+      "robots": "index,follow",
+      "words": 327,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "1131680b"
+    },
     {
       "url": "/blog/apple-watch-se-3-vs-melhores-smartwatches-mesma-faixa-preco/",
       "title": "Apple Watch SE 3 vale a pena? Compare com Samsung, Garmin, Huawei e Amazfit | AntroLab",
@@ -22604,6 +22651,36 @@
       "bodyFingerprint": "3b2d1b30"
     },
     {
+      "url": "/blog/dns-over-https-navegador-configurar/",
+      "title": "DNS over HTTPS: como ativar no navegador com segurança | AntroLab",
+      "h1": "DNS over HTTPS: como ativar no navegador com segurança",
+      "description": "Entenda DNS over HTTPS, configure a resolução DNS criptografada no navegador e conheça limites de privacidade, compatibilidade e políticas de rede.",
+      "canonical": "https://antrolab.com.br/blog/dns-over-https-navegador-configurar/",
+      "robots": "index,follow",
+      "words": 339,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "eed3c603"
+    },
+    {
+      "url": "/blog/docker-volumes-bind-mounts-diferencas/",
+      "title": "Docker volumes e bind mounts: diferenças e usos práticos | AntroLab",
+      "h1": "Docker volumes e bind mounts: diferenças e usos práticos",
+      "description": "Entenda Docker volumes e bind mounts, compare persistência, portabilidade e permissões e escolha onde armazenar dados de contêineres com segurança.",
+      "canonical": "https://antrolab.com.br/blog/docker-volumes-bind-mounts-diferencas/",
+      "robots": "index,follow",
+      "words": 310,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "c82ba883"
+    },
+    {
       "url": "/blog/enviar-pdf-por-email/",
       "title": "Como enviar documentos PDF por e-mail | AntroLab",
       "h1": "Como enviar documentos PDF por e-mail",
@@ -22812,6 +22889,36 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "f0cdacf1"
+    },
+    {
+      "url": "/blog/git-rebase-vs-merge-quando-usar/",
+      "title": "Git rebase ou merge: quando usar cada estratégia prática | AntroLab",
+      "h1": "Git rebase ou merge: quando usar cada estratégia prática",
+      "description": "Compare Git rebase e merge, entenda o histórico resultante e escolha uma estratégia segura para integrar branches sem perder rastreabilidade.",
+      "canonical": "https://antrolab.com.br/blog/git-rebase-vs-merge-quando-usar/",
+      "robots": "index,follow",
+      "words": 318,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "ba5d54ed"
+    },
+    {
+      "url": "/blog/git-stash-como-salvar-trabalho-temporario/",
+      "title": "Git stash: como guardar alterações sem fazer commit | AntroLab",
+      "h1": "Git stash: como guardar alterações sem fazer commit",
+      "description": "Aprenda a guardar mudanças temporariamente com Git stash, listar entradas, recuperar arquivos e evitar conflitos ao alternar entre tarefas em um repositório.",
+      "canonical": "https://antrolab.com.br/blog/git-stash-como-salvar-trabalho-temporario/",
+      "robots": "index,follow",
+      "words": 323,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "40936b5b"
     },
     {
       "url": "/blog/gta-5-modo-historia-guia-tres-protagonistas/",
@@ -23609,6 +23716,21 @@
       "bodyFingerprint": "96a10599"
     },
     {
+      "url": "/blog/ponto-restauracao-windows-criar-recuperar/",
+      "title": "Ponto de restauração do Windows: como criar e usar | AntroLab",
+      "h1": "Ponto de restauração do Windows: como criar e usar",
+      "description": "Aprenda a criar pontos de restauração no Windows, recuperar configurações após falhas e entender o que a restauração preserva ou não no computador.",
+      "canonical": "https://antrolab.com.br/blog/ponto-restauracao-windows-criar-recuperar/",
+      "robots": "index,follow",
+      "words": 316,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "c134b34d"
+    },
+    {
       "url": "/blog/preparar-arquivos-nuvem/",
       "title": "Como preparar arquivos para compartilhar na nuvem | AntroLab",
       "h1": "Como preparar arquivos para compartilhar na nuvem",
@@ -23697,6 +23819,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "be08815"
+    },
+    {
+      "url": "/blog/proteger-arquivo-env-segredos-git/",
+      "title": "Arquivo .env: proteja segredos e evite vazamentos no Git | AntroLab",
+      "h1": "Arquivo .env: proteja segredos e evite vazamentos no Git",
+      "description": "Aprenda a manter chaves de API e senhas fora do Git, configurar .gitignore, revisar commits e agir corretamente se um segredo já foi exposto.",
+      "canonical": "https://antrolab.com.br/blog/proteger-arquivo-env-segredos-git/",
+      "robots": "index,follow",
+      "words": 312,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "65a3fd2b"
     },
     {
       "url": "/blog/proteger-pdf-com-senha/",
@@ -24237,6 +24374,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "ab98bd2"
+    },
+    {
+      "url": "/blog/wsl2-onde-guardar-arquivos-projetos/",
+      "title": "WSL2: onde guardar arquivos para projetos de código | AntroLab",
+      "h1": "WSL2: onde guardar arquivos para projetos de código",
+      "description": "Saiba onde armazenar projetos no WSL2, compare o sistema de arquivos Linux com pastas do Windows e evite lentidão e problemas de permissões.",
+      "canonical": "https://antrolab.com.br/blog/wsl2-onde-guardar-arquivos-projetos/",
+      "robots": "index,follow",
+      "words": 316,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "bede24da"
     },
     {
       "url": "/blog/xbox-series-x-vs-series-s/",
