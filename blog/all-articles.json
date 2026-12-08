@@ -2562,7 +2562,7 @@
   {
     "url": "/blog/como-limpar-cache-celular-android-liberar-espaco/",
     "title": "Como limpar o cache do celular Android e liberar espaço",
-    "description": "Aprenda a limpar o cache de aplicativos no Android, liberar espaço de armazenamento e saber quando vale a pena apagar dados temporários sem perder informações importantes.",
+    "description": "O cache é um conjunto de arquivos temporários que os aplicativos guardam no celular para abrir mais rápido e consumir menos dados. Imagens de capa...",
     "publishedAt": "2026-12-08",
     "category": "Ferramentas digitais",
     "contentType": "Tutorial",
@@ -11208,19 +11208,6 @@
     "tags": ""
   },
   {
-    "url": "/blog/xbox-series-x-vs-series-s-qual-escolher/",
-    "title": "Xbox Series X vs Series S: qual console combina com seu perfil?",
-    "description": "Entenda as diferenças de proposta entre Xbox Series X e Series S, armazenamento, mídia física e experiência em jogos.",
-    "publishedAt": "2026-12-03",
-    "category": "Games",
-    "franchise": "Xbox",
-    "platform": [
-      "Xbox Series X|S"
-    ],
-    "contentType": "Comparativo",
-    "tags": "xbox series x series s comparação console microsoft"
-  },
-  {
     "url": "/blog/xbox-series-x-vs-series-s/",
     "title": "Xbox Series X vs Series S: quais são as diferenças na prática?",
     "description": "Compare desempenho, resolução, armazenamento, leitor de discos e perfil de uso dos Xbox Series X e Series S.",
@@ -11232,6 +11219,19 @@
     ],
     "contentType": "Comparativo",
     "tags": "xbox series x series s"
+  },
+  {
+    "url": "/blog/xbox-series-x-vs-series-s-qual-escolher/",
+    "title": "Xbox Series X vs Series S: qual console combina com seu perfil?",
+    "description": "Entenda as diferenças de proposta entre Xbox Series X e Series S, armazenamento, mídia física e experiência em jogos.",
+    "publishedAt": "2026-12-03",
+    "category": "Games",
+    "franchise": "Xbox",
+    "platform": [
+      "Xbox Series X|S"
+    ],
+    "contentType": "Comparativo",
+    "tags": "xbox series x series s comparação console microsoft"
   },
   {
     "url": "/blog/zip-e-rar-diferencas/",

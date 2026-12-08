@@ -1,8 +1,8 @@
 {
   "summary": {
-    "articlePagesScanned": 1332,
+    "articlePagesScanned": 1337,
     "issueCounts": {
-      "no-images-review": 1144,
+      "no-images-review": 1149,
       "thin-content-review": 2
     },
     "noindexPages": 134,
@@ -62,6 +62,10 @@
     {
       "type": "no-images-review",
       "url": "/blog/checklist-revisao-publicar-texto/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-agendar-envio-email-gmail/"
     },
     {
       "type": "no-images-review",
@@ -4229,6 +4233,10 @@
     },
     {
       "type": "no-images-review",
+      "url": "/blog/google-lens-como-usar-pesquisa-imagem/"
+    },
+    {
+      "type": "no-images-review",
       "url": "/blog/gta-5-tres-protagonistas-trocar-personagem/"
     },
     {
@@ -4313,6 +4321,10 @@
     },
     {
       "type": "no-images-review",
+      "url": "/blog/modo-nao-perturbe-android-iphone-configurar/"
+    },
+    {
+      "type": "no-images-review",
       "url": "/blog/mostrar-extensoes-arquivos-windows/"
     },
     {
@@ -4339,6 +4351,10 @@
     {
       "type": "no-images-review",
       "url": "/blog/o-que-e-phishing-como-identificar-golpes/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/o-que-e-vpn-quando-usar/"
     },
     {
       "type": "no-images-review",
@@ -4568,6 +4584,10 @@
       "type": "thin-content-review",
       "url": "/blog/usar-nfc-com-seguranca-celular/",
       "words": 237
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/verificacao-em-duas-etapas-ativar-google-whatsapp-instagram/"
     },
     {
       "type": "no-images-review",
@@ -7392,6 +7412,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "443893fe"
+    },
+    {
+      "url": "/blog/como-agendar-envio-email-gmail/",
+      "title": "Como agendar o envio de e-mail no Gmail | AntroLab",
+      "h1": "Como agendar o envio de e-mail no Gmail",
+      "description": "Veja como agendar e-mails no Gmail pelo celular e pelo computador, editar ou cancelar um envio agendado e organizar lembretes.",
+      "canonical": "https://antrolab.com.br/blog/como-agendar-envio-email-gmail/",
+      "robots": "index,follow",
+      "words": 518,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "88254a8e"
     },
     {
       "url": "/blog/como-alinhar-e-limpar-cabecote-impressora-hp-deskjet/",
@@ -23009,6 +23044,21 @@
       "bodyFingerprint": "646a240d"
     },
     {
+      "url": "/blog/google-lens-como-usar-pesquisa-imagem/",
+      "title": "Google Lens: como usar para pesquisar por imagem e traduzir textos | AntroLab",
+      "h1": "Google Lens: como usar para pesquisar por imagem e traduzir textos",
+      "description": "Aprenda a usar o Google Lens para identificar objetos, plantas e produtos por foto, copiar texto de imagens e traduzir placas e cardápios.",
+      "canonical": "https://antrolab.com.br/blog/google-lens-como-usar-pesquisa-imagem/",
+      "robots": "index,follow",
+      "words": 553,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "d989abfe"
+    },
+    {
       "url": "/blog/gta-5-modo-historia-guia-tres-protagonistas/",
       "title": "GTA 5: como funciona o modo história e os três protagonistas | AntroLab Games",
       "h1": "GTA 5: como funciona o modo história e os três protagonistas",
@@ -23459,6 +23509,21 @@
       "bodyFingerprint": "504c104b"
     },
     {
+      "url": "/blog/modo-nao-perturbe-android-iphone-configurar/",
+      "title": "Modo Não Perturbe: como configurar no Android e no iPhone | AntroLab",
+      "h1": "Modo Não Perturbe: como configurar no Android e no iPhone",
+      "description": "Aprenda a configurar o Modo Não Perturbe no Android e no iPhone, criar exceções para contatos importantes e programar horários de silêncio.",
+      "canonical": "https://antrolab.com.br/blog/modo-nao-perturbe-android-iphone-configurar/",
+      "robots": "index,follow",
+      "words": 533,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "4dfa63f9"
+    },
+    {
       "url": "/blog/monitor-gamer-hz-resolucao-painel-como-escolher/",
       "title": "Monitor gamer: como escolher resolução, Hz, painel e tamanho | AntroLab Games",
       "h1": "Monitor gamer: como escolher resolução, Hz, painel e tamanho",
@@ -23562,6 +23627,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "284442fa"
+    },
+    {
+      "url": "/blog/o-que-e-vpn-quando-usar/",
+      "title": "O que é VPN e quando vale a pena usar | AntroLab",
+      "h1": "O que é VPN e quando vale a pena usar",
+      "description": "Entenda o que é uma VPN, como ela protege sua conexão em redes Wi-Fi públicas e em quais situações ela realmente faz diferença.",
+      "canonical": "https://antrolab.com.br/blog/o-que-e-vpn-quando-usar/",
+      "robots": "index,follow",
+      "words": 543,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "caf37634"
     },
     {
       "url": "/blog/ocr-em-pdf/",
@@ -24447,6 +24527,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "24a5c289"
+    },
+    {
+      "url": "/blog/verificacao-em-duas-etapas-ativar-google-whatsapp-instagram/",
+      "title": "Verificação em duas etapas: como ativar no Google, WhatsApp e Instagram | AntroLab",
+      "h1": "Verificação em duas etapas: como ativar no Google, WhatsApp e Instagram",
+      "description": "Aprenda a ativar a verificação em duas etapas no Google, WhatsApp e Instagram e proteja suas contas mesmo que a senha vaze.",
+      "canonical": "https://antrolab.com.br/blog/verificacao-em-duas-etapas-ativar-google-whatsapp-instagram/",
+      "robots": "index,follow",
+      "words": 595,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "75c84993"
     },
     {
       "url": "/blog/verificar-antes-baixar-arquivo/",
