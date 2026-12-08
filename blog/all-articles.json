@@ -11110,5 +11110,23 @@
     "category": "Arquivos e produtividade",
     "contentType": "Comparativo",
     "tags": ""
+  },
+  {
+    "url": "/blog/vrr-freesync-gsync-como-funciona/",
+    "title": "VRR, FreeSync e G-SYNC: como funciona a taxa variável",
+    "description": "Entenda VRR, AMD FreeSync e NVIDIA G-SYNC, confira compatibilidade entre monitor e placa de vídeo e ajuste jogos para reduzir tearing e travamentos visuais.",
+    "publishedAt": "2026-12-08",
+    "category": "Hardware e games",
+    "contentType": "Guia",
+    "tags": "vrr freesync g-sync taxa variável"
+  },
+  {
+    "url": "/blog/verificar-hash-sha256-arquivo-windows/",
+    "title": "SHA-256 no Windows: como verificar a integridade de arquivos",
+    "description": "Aprenda a calcular e comparar hashes SHA-256 no Windows para conferir downloads, detectar alterações e validar arquivos com PowerShell ou CertUtil.",
+    "publishedAt": "2026-12-08",
+    "category": "Windows e segurança",
+    "contentType": "Guia",
+    "tags": "sha-256 hash integridade arquivos windows"
   }
 ]
