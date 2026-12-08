@@ -1,5 +1,14 @@
 [
   {
+    "url": "/blog/airpods-pro-2-vs-galaxy-buds3-pro/",
+    "title": "AirPods Pro 2 vs Galaxy Buds3 Pro: qual fone com ANC escolher?",
+    "description": "Compare AirPods Pro 2 e Galaxy Buds3 Pro em som, cancelamento de ruído, bateria e recursos para escolher o fone ideal para o seu celular.",
+    "publishedAt": "2026-12-08",
+    "category": "Tecnologia",
+    "contentType": "Comparativo",
+    "tags": "airpods pro 2 galaxy buds3 pro fones anc comparacao"
+  },
+  {
     "url": "/blog/android-depuracao-usb-desativar-seguranca/",
     "title": "Depuração USB no Android: como ativar e usar com segurança",
     "description": "Veja como ativar a depuração USB no Android para desenvolvimento, autorizar computadores confiáveis e desativar o recurso após concluir os testes.",
@@ -12368,6 +12377,24 @@
     "tags": ""
   },
   {
+    "url": "/blog/ipad-air-m3-vs-galaxy-tab-s10-fe/",
+    "title": "iPad Air M3 vs Galaxy Tab S10 FE: qual tablet vale a pena?",
+    "description": "Compare iPad Air M3 e Galaxy Tab S10 FE em desempenho, tela, caneta, bateria e preço e veja qual tablet vale mais a pena.",
+    "publishedAt": "2026-12-08",
+    "category": "Tecnologia",
+    "contentType": "Comparativo",
+    "tags": "ipad air m3 galaxy tab s10 fe tablet comparacao"
+  },
+  {
+    "url": "/blog/iphone-17-vs-galaxy-s25/",
+    "title": "iPhone 17 vs Galaxy S25: qual flagship vale mais a pena em 2026?",
+    "description": "Compare iPhone 17 e Galaxy S25 em desempenho, tela, câmeras, bateria e preço para decidir qual flagship combina com você.",
+    "publishedAt": "2026-12-08",
+    "category": "Tecnologia",
+    "contentType": "Comparativo",
+    "tags": "iphone 17 galaxy s25 celular comparacao flagship"
+  },
+  {
     "url": "/blog/jpeg-progressivo-como-funciona/",
     "title": "JPEG progressivo: como funciona",
     "description": "Guia prático do AntroLab: jpeg progressivo: como funciona. Entenda os conceitos, siga recomendações e evite erros comuns.",
@@ -12411,6 +12438,15 @@
     "category": "Texto e escrita",
     "contentType": "Guia",
     "tags": ""
+  },
+  {
+    "url": "/blog/macbook-air-m4-vs-galaxy-book5-pro/",
+    "title": "MacBook Air M4 vs Galaxy Book5 Pro: qual notebook vale a pena?",
+    "description": "Compare MacBook Air M4 e Galaxy Book5 Pro em tela, desempenho, bateria, portas e ecossistema para escolher o ultraportátil certo.",
+    "publishedAt": "2026-12-08",
+    "category": "Tecnologia",
+    "contentType": "Comparativo",
+    "tags": "macbook air m4 galaxy book5 pro notebook comparacao"
   },
   {
     "url": "/blog/manter-proporcao-imagem/",
@@ -12507,6 +12543,15 @@
     "category": "Windows e segurança",
     "contentType": "Comparativo",
     "tags": ""
+  },
+  {
+    "url": "/blog/nintendo-switch-2-vs-steam-deck-oled/",
+    "title": "Nintendo Switch 2 vs Steam Deck OLED: qual portátil escolher?",
+    "description": "Compare Nintendo Switch 2 e Steam Deck OLED em tela, desempenho, bateria, biblioteca e preço e descubra qual portátil faz sentido para você.",
+    "publishedAt": "2026-12-08",
+    "category": "Games",
+    "contentType": "Comparativo",
+    "tags": "nintendo switch 2 steam deck oled portatil console comparacao"
   },
   {
     "url": "/blog/nomear-versionar-documentos/",
@@ -13216,19 +13261,6 @@
     "tags": ""
   },
   {
-    "url": "/blog/xbox-series-x-vs-series-s/",
-    "title": "Xbox Series X vs Series S: quais são as diferenças na prática?",
-    "description": "Compare desempenho, resolução, armazenamento, leitor de discos e perfil de uso dos Xbox Series X e Series S.",
-    "publishedAt": "2026-12-03",
-    "category": "Games",
-    "franchise": "Xbox",
-    "platform": [
-      "Xbox"
-    ],
-    "contentType": "Comparativo",
-    "tags": "xbox series x series s"
-  },
-  {
     "url": "/blog/xbox-series-x-vs-series-s-qual-escolher/",
     "title": "Xbox Series X vs Series S: qual console combina com seu perfil?",
     "description": "Entenda as diferenças de proposta entre Xbox Series X e Series S, armazenamento, mídia física e experiência em jogos.",
@@ -13240,6 +13272,19 @@
     ],
     "contentType": "Comparativo",
     "tags": "xbox series x series s comparação console microsoft"
+  },
+  {
+    "url": "/blog/xbox-series-x-vs-series-s/",
+    "title": "Xbox Series X vs Series S: quais são as diferenças na prática?",
+    "description": "Compare desempenho, resolução, armazenamento, leitor de discos e perfil de uso dos Xbox Series X e Series S.",
+    "publishedAt": "2026-12-03",
+    "category": "Games",
+    "franchise": "Xbox",
+    "platform": [
+      "Xbox"
+    ],
+    "contentType": "Comparativo",
+    "tags": "xbox series x series s"
   },
   {
     "url": "/blog/zip-e-rar-diferencas/",
