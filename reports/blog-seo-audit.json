@@ -1,8 +1,8 @@
 {
   "summary": {
-    "articlePagesScanned": 1337,
+    "articlePagesScanned": 1342,
     "issueCounts": {
-      "no-images-review": 1149,
+      "no-images-review": 1154,
       "thin-content-review": 2
     },
     "noindexPages": 134,
@@ -15,6 +15,10 @@
     "duplicateBodyGroups": 0
   },
   "issues": [
+    {
+      "type": "no-images-review",
+      "url": "/blog/airpods-pro-2-vs-galaxy-buds3-pro/"
+    },
     {
       "type": "no-images-review",
       "url": "/blog/android-depuracao-usb-desativar-seguranca/"
@@ -4273,6 +4277,14 @@
     },
     {
       "type": "no-images-review",
+      "url": "/blog/ipad-air-m3-vs-galaxy-tab-s10-fe/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/iphone-17-vs-galaxy-s25/"
+    },
+    {
+      "type": "no-images-review",
       "url": "/blog/jpeg-progressivo-como-funciona/"
     },
     {
@@ -4290,6 +4302,10 @@
     {
       "type": "no-images-review",
       "url": "/blog/lorem-ipsum-quando-usar/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/macbook-air-m4-vs-galaxy-book5-pro/"
     },
     {
       "type": "no-images-review",
@@ -4331,6 +4347,10 @@
       "type": "thin-content-review",
       "url": "/blog/mostrar-extensoes-arquivos-windows/",
       "words": 231
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/nintendo-switch-2-vs-steam-deck-oled/"
     },
     {
       "type": "no-images-review",
@@ -4623,6 +4643,21 @@
     }
   ],
   "pages": [
+    {
+      "url": "/blog/airpods-pro-2-vs-galaxy-buds3-pro/",
+      "title": "AirPods Pro 2 vs Galaxy Buds3 Pro: qual fone com ANC escolher? | AntroLab",
+      "h1": "AirPods Pro 2 vs Galaxy Buds3 Pro: qual fone com ANC escolher?",
+      "description": "Compare AirPods Pro 2 e Galaxy Buds3 Pro em som, cancelamento de ruído, bateria e recursos para escolher o fone ideal para o seu celular.",
+      "canonical": "https://antrolab.com.br/blog/airpods-pro-2-vs-galaxy-buds3-pro/",
+      "robots": "index,follow",
+      "words": 1190,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "9245f91e"
+    },
     {
       "url": "/blog/android-depuracao-usb-desativar-seguranca/",
       "title": "Depuração USB no Android: como ativar e usar com segurança | AntroLab",
@@ -23329,6 +23364,36 @@
       "bodyFingerprint": "3d1e6ec7"
     },
     {
+      "url": "/blog/ipad-air-m3-vs-galaxy-tab-s10-fe/",
+      "title": "iPad Air M3 vs Galaxy Tab S10 FE: qual tablet vale a pena? | AntroLab",
+      "h1": "iPad Air M3 vs Galaxy Tab S10 FE: qual tablet vale a pena?",
+      "description": "Compare iPad Air M3 e Galaxy Tab S10 FE em desempenho, tela, caneta, bateria e preço e veja qual tablet vale mais a pena.",
+      "canonical": "https://antrolab.com.br/blog/ipad-air-m3-vs-galaxy-tab-s10-fe/",
+      "robots": "index,follow",
+      "words": 1267,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "a7c8ed0d"
+    },
+    {
+      "url": "/blog/iphone-17-vs-galaxy-s25/",
+      "title": "iPhone 17 vs Galaxy S25: qual flagship vale mais a pena em 2026? | AntroLab",
+      "h1": "iPhone 17 vs Galaxy S25: qual flagship vale mais a pena em 2026?",
+      "description": "Compare iPhone 17 e Galaxy S25 em desempenho, tela, câmeras, bateria e preço para decidir qual flagship combina com você.",
+      "canonical": "https://antrolab.com.br/blog/iphone-17-vs-galaxy-s25/",
+      "robots": "index,follow",
+      "words": 1243,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "87a80177"
+    },
+    {
       "url": "/blog/jpeg-progressivo-como-funciona/",
       "title": "JPEG progressivo: como funciona | AntroLab",
       "h1": "JPEG progressivo: como funciona",
@@ -23402,6 +23467,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "f5354479"
+    },
+    {
+      "url": "/blog/macbook-air-m4-vs-galaxy-book5-pro/",
+      "title": "MacBook Air M4 vs Galaxy Book5 Pro: qual notebook vale a pena? | AntroLab",
+      "h1": "MacBook Air M4 vs Galaxy Book5 Pro: qual notebook vale a pena?",
+      "description": "Compare MacBook Air M4 e Galaxy Book5 Pro em tela, desempenho, bateria, portas e ecossistema para escolher o ultraportátil certo.",
+      "canonical": "https://antrolab.com.br/blog/macbook-air-m4-vs-galaxy-book5-pro/",
+      "robots": "index,follow",
+      "words": 1218,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "19aa945a"
     },
     {
       "url": "/blog/manter-proporcao-imagem/",
@@ -23552,6 +23632,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "d77fc067"
+    },
+    {
+      "url": "/blog/nintendo-switch-2-vs-steam-deck-oled/",
+      "title": "Nintendo Switch 2 vs Steam Deck OLED: qual portátil escolher? | AntroLab Games",
+      "h1": "Nintendo Switch 2 vs Steam Deck OLED: qual portátil escolher?",
+      "description": "Compare Nintendo Switch 2 e Steam Deck OLED em tela, desempenho, bateria, biblioteca e preço e descubra qual portátil faz sentido para você.",
+      "canonical": "https://antrolab.com.br/blog/nintendo-switch-2-vs-steam-deck-oled/",
+      "robots": "index,follow",
+      "words": 1200,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "73babc76"
     },
     {
       "url": "/blog/nomear-versionar-documentos/",
