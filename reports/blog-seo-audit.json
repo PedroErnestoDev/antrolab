@@ -1,6 +1,6 @@
 {
   "summary": {
-    "articlePagesScanned": 1326,
+    "articlePagesScanned": 1327,
     "issueCounts": {
       "no-images-review": 1139,
       "thin-content-review": 2
@@ -6952,6 +6952,21 @@
       "brokenInternalLinks": [],
       "inSitemap": false,
       "bodyFingerprint": "f1c0a135"
+    },
+    {
+      "url": "/blog/ark-survival-ascended-vs-evolved-diferencas/",
+      "title": "ARK Survival Ascended vs Evolved: diferenças, o que mudou e vale a pena migrar? | AntroLab",
+      "h1": "ARK Survival Ascended vs Evolved: diferenças, o que mudou e vale a pena migrar?",
+      "description": "Compare ARK Survival Ascended e Evolved: gráficos, desempenho, mapas, mods, crossplay e servidores. Veja o que mudou, o que foi perdido e quando vale a pena migrar.",
+      "canonical": "https://antrolab.com.br/blog/ark-survival-ascended-vs-evolved-diferencas/",
+      "robots": "index,follow",
+      "words": 1319,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "21cdfc1d"
     },
     {
       "url": "/blog/ark-tapejara-controle-de-voo-em-equipe/",
