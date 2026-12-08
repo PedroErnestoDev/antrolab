@@ -1,8 +1,8 @@
 {
   "summary": {
-    "articlePagesScanned": 1327,
+    "articlePagesScanned": 1332,
     "issueCounts": {
-      "no-images-review": 1139,
+      "no-images-review": 1144,
       "thin-content-review": 2
     },
     "noindexPages": 134,
@@ -878,6 +878,10 @@
     {
       "type": "no-images-review",
       "url": "/blog/como-escolher-versoes-de-documentos-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-limpar-cache-celular-android-liberar-espaco/"
     },
     {
       "type": "no-images-review",
@@ -4205,6 +4209,10 @@
     },
     {
       "type": "no-images-review",
+      "url": "/blog/gerenciador-de-senhas-como-usar/"
+    },
+    {
+      "type": "no-images-review",
       "url": "/blog/gif-png-webp-animado/"
     },
     {
@@ -4214,6 +4222,10 @@
     {
       "type": "no-images-review",
       "url": "/blog/git-stash-como-salvar-trabalho-temporario/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/google-agenda-organizar-rotina/"
     },
     {
       "type": "no-images-review",
@@ -4323,6 +4335,10 @@
     {
       "type": "no-images-review",
       "url": "/blog/o-que-e-pdfa/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/o-que-e-phishing-como-identificar-golpes/"
     },
     {
       "type": "no-images-review",
@@ -4539,6 +4555,10 @@
     {
       "type": "no-images-review",
       "url": "/blog/tiff-para-que-serve/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/transferir-arquivos-celular-pc-sem-cabo/"
     },
     {
       "type": "no-images-review",
@@ -10432,6 +10452,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "d3b4f7a1"
+    },
+    {
+      "url": "/blog/como-limpar-cache-celular-android-liberar-espaco/",
+      "title": "Como limpar o cache do celular Android e liberar espaço | AntroLab",
+      "h1": "Como limpar o cache do celular Android e liberar espaço",
+      "description": "O cache é um conjunto de arquivos temporários que os aplicativos guardam no celular para abrir mais rápido e consumir menos dados. Imagens de capa...",
+      "canonical": "https://antrolab.com.br/blog/como-limpar-cache-celular-android-liberar-espaco/",
+      "robots": "index,follow",
+      "words": 571,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "a09144ff"
     },
     {
       "url": "/blog/como-melhorar-anexos-de-remetentes-desconhecidos-erros-comuns-e-como-evita-los/",
@@ -22899,6 +22934,21 @@
       "bodyFingerprint": "f78a81dd"
     },
     {
+      "url": "/blog/gerenciador-de-senhas-como-usar/",
+      "title": "Gerenciador de senhas: como criar senhas fortes e guardar com segurança | AntroLab",
+      "h1": "Gerenciador de senhas: como criar senhas fortes e guardar com segurança",
+      "description": "Veja como funciona um gerenciador de senhas, como criar senhas fortes e únicas e por que ele é mais seguro do que anotar senhas ou reutilizá-las.",
+      "canonical": "https://antrolab.com.br/blog/gerenciador-de-senhas-como-usar/",
+      "robots": "index,follow",
+      "words": 536,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "a76baffa"
+    },
+    {
       "url": "/blog/gif-png-webp-animado/",
       "title": "GIF, PNG e WebP animado: diferenças essenciais | AntroLab",
       "h1": "GIF, PNG e WebP animado: diferenças essenciais",
@@ -22942,6 +22992,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "40936b5b"
+    },
+    {
+      "url": "/blog/google-agenda-organizar-rotina/",
+      "title": "Google Agenda: como organizar sua rotina com eventos e lembretes | AntroLab",
+      "h1": "Google Agenda: como organizar sua rotina com eventos e lembretes",
+      "description": "Aprenda a usar o Google Agenda para organizar compromissos, criar eventos recorrentes, definir lembretes e compartilhar agendas com outras pessoas.",
+      "canonical": "https://antrolab.com.br/blog/google-agenda-organizar-rotina/",
+      "robots": "index,follow",
+      "words": 548,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "646a240d"
     },
     {
       "url": "/blog/gta-5-modo-historia-guia-tres-protagonistas/",
@@ -23482,6 +23547,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "fb89802d"
+    },
+    {
+      "url": "/blog/o-que-e-phishing-como-identificar-golpes/",
+      "title": "O que é phishing e como identificar golpes por e-mail e WhatsApp | AntroLab",
+      "h1": "O que é phishing e como identificar golpes por e-mail e WhatsApp",
+      "description": "Entenda o que é phishing, reconheça os sinais de golpes por e-mail, SMS e WhatsApp e saiba o que fazer se clicar em um link suspeito.",
+      "canonical": "https://antrolab.com.br/blog/o-que-e-phishing-como-identificar-golpes/",
+      "robots": "index,follow",
+      "words": 561,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "284442fa"
     },
     {
       "url": "/blog/ocr-em-pdf/",
@@ -24337,6 +24417,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "c9fe3351"
+    },
+    {
+      "url": "/blog/transferir-arquivos-celular-pc-sem-cabo/",
+      "title": "Como transferir arquivos do celular para o PC sem cabo | AntroLab",
+      "h1": "Como transferir arquivos do celular para o PC sem cabo",
+      "description": "Conheça as formas de transferir fotos, vídeos e documentos do celular para o computador sem cabo: nuvem, Wi-Fi, Bluetooth e envio por navegador.",
+      "canonical": "https://antrolab.com.br/blog/transferir-arquivos-celular-pc-sem-cabo/",
+      "robots": "index,follow",
+      "words": 527,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "46635f7c"
     },
     {
       "url": "/blog/usar-nfc-com-seguranca-celular/",
