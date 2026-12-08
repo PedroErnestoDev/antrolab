@@ -712,6 +712,15 @@
     "tags": ""
   },
   {
+    "url": "/blog/como-agendar-envio-email-gmail/",
+    "title": "Como agendar o envio de e-mail no Gmail",
+    "description": "Veja como agendar e-mails no Gmail pelo celular e pelo computador, editar ou cancelar um envio agendado e organizar lembretes.",
+    "publishedAt": "2026-12-08",
+    "category": "Produtividade",
+    "contentType": "Tutorial",
+    "tags": ""
+  },
+  {
     "url": "/blog/como-alinhar-e-limpar-cabecote-impressora-hp-deskjet/",
     "title": "Como alinhar e limpar o cabeçote de impressão das impressoras HP DeskJet",
     "description": "Aprenda a limpar os cabeçotes e alinhar os cartuchos da HP DeskJet pelo aplicativo HP ou Windows. Veja como corrigir falhas, riscos e impressões borradas.",
@@ -10104,6 +10113,15 @@
     "tags": ""
   },
   {
+    "url": "/blog/google-lens-como-usar-pesquisa-imagem/",
+    "title": "Google Lens: como usar para pesquisar por imagem e traduzir textos",
+    "description": "Aprenda a usar o Google Lens para identificar objetos, plantas e produtos por foto, copiar texto de imagens e traduzir placas e cardápios.",
+    "publishedAt": "2026-12-08",
+    "category": "Ferramentas digitais",
+    "contentType": "Tutorial",
+    "tags": ""
+  },
+  {
     "url": "/blog/gta-5-modo-historia-guia-tres-protagonistas/",
     "title": "GTA 5: como funciona o modo história e os três protagonistas",
     "description": "Entenda a estrutura da campanha de GTA V, a alternância entre Michael, Franklin e Trevor e como aproveitar Los Santos.",
@@ -10450,6 +10468,15 @@
     "tags": ""
   },
   {
+    "url": "/blog/modo-nao-perturbe-android-iphone-configurar/",
+    "title": "Modo Não Perturbe: como configurar no Android e no iPhone",
+    "description": "Aprenda a configurar o Modo Não Perturbe no Android e no iPhone, criar exceções para contatos importantes e programar horários de silêncio.",
+    "publishedAt": "2026-12-08",
+    "category": "Produtividade",
+    "contentType": "Tutorial",
+    "tags": ""
+  },
+  {
     "url": "/blog/monitor-gamer-hz-resolucao-painel-como-escolher/",
     "title": "Monitor gamer: como escolher resolução, Hz, painel e tamanho",
     "description": "Entenda 1080p, 1440p, 4K, 144 Hz, IPS, VA e VRR para escolher um monitor equilibrado.",
@@ -10521,6 +10548,15 @@
     "description": "Entenda o que é phishing, reconheça os sinais de golpes por e-mail, SMS e WhatsApp e saiba o que fazer se clicar em um link suspeito.",
     "publishedAt": "2026-12-08",
     "category": "Privacidade e segurança",
+    "contentType": "Tutorial",
+    "tags": ""
+  },
+  {
+    "url": "/blog/o-que-e-vpn-quando-usar/",
+    "title": "O que é VPN e quando vale a pena usar",
+    "description": "Entenda o que é uma VPN, como ela protege sua conexão em redes Wi-Fi públicas e em quais situações ela realmente faz diferença.",
+    "publishedAt": "2026-12-08",
+    "category": "Redes e privacidade",
     "contentType": "Tutorial",
     "tags": ""
   },
@@ -11109,6 +11145,15 @@
     "tags": ""
   },
   {
+    "url": "/blog/verificacao-em-duas-etapas-ativar-google-whatsapp-instagram/",
+    "title": "Verificação em duas etapas: como ativar no Google, WhatsApp e Instagram",
+    "description": "Aprenda a ativar a verificação em duas etapas no Google, WhatsApp e Instagram e proteja suas contas mesmo que a senha vaze.",
+    "publishedAt": "2026-12-08",
+    "category": "Privacidade e segurança",
+    "contentType": "Tutorial",
+    "tags": ""
+  },
+  {
     "url": "/blog/verificar-antes-baixar-arquivo/",
     "title": "O que verificar antes de baixar um arquivo",
     "description": "Guia prático do AntroLab: o que verificar antes de baixar um arquivo. Entenda os conceitos, siga recomendações e evite erros comuns.",
@@ -11163,19 +11208,6 @@
     "tags": ""
   },
   {
-    "url": "/blog/xbox-series-x-vs-series-s/",
-    "title": "Xbox Series X vs Series S: quais são as diferenças na prática?",
-    "description": "Compare desempenho, resolução, armazenamento, leitor de discos e perfil de uso dos Xbox Series X e Series S.",
-    "publishedAt": "2026-12-03",
-    "category": "Games",
-    "franchise": "Xbox",
-    "platform": [
-      "Xbox"
-    ],
-    "contentType": "Comparativo",
-    "tags": "xbox series x series s"
-  },
-  {
     "url": "/blog/xbox-series-x-vs-series-s-qual-escolher/",
     "title": "Xbox Series X vs Series S: qual console combina com seu perfil?",
     "description": "Entenda as diferenças de proposta entre Xbox Series X e Series S, armazenamento, mídia física e experiência em jogos.",
@@ -11187,6 +11219,19 @@
     ],
     "contentType": "Comparativo",
     "tags": "xbox series x series s comparação console microsoft"
+  },
+  {
+    "url": "/blog/xbox-series-x-vs-series-s/",
+    "title": "Xbox Series X vs Series S: quais são as diferenças na prática?",
+    "description": "Compare desempenho, resolução, armazenamento, leitor de discos e perfil de uso dos Xbox Series X e Series S.",
+    "publishedAt": "2026-12-03",
+    "category": "Games",
+    "franchise": "Xbox",
+    "platform": [
+      "Xbox"
+    ],
+    "contentType": "Comparativo",
+    "tags": "xbox series x series s"
   },
   {
     "url": "/blog/zip-e-rar-diferencas/",
