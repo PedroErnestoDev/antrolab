@@ -1,8 +1,8 @@
 {
   "summary": {
-    "articlePagesScanned": 1324,
+    "articlePagesScanned": 1326,
     "issueCounts": {
-      "no-images-review": 1137,
+      "no-images-review": 1139,
       "thin-content-review": 2
     },
     "noindexPages": 134,
@@ -4555,7 +4555,15 @@
     },
     {
       "type": "no-images-review",
+      "url": "/blog/verificar-hash-sha256-arquivo-windows/"
+    },
+    {
+      "type": "no-images-review",
       "url": "/blog/versoes-arquivos-sem-confusao/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/vrr-freesync-gsync-como-funciona/"
     },
     {
       "type": "no-images-review",
@@ -24346,6 +24354,21 @@
       "bodyFingerprint": "6ef1a616"
     },
     {
+      "url": "/blog/verificar-hash-sha256-arquivo-windows/",
+      "title": "SHA-256 no Windows: como verificar a integridade de arquivos | AntroLab",
+      "h1": "SHA-256 no Windows: como verificar a integridade de arquivos",
+      "description": "Aprenda a calcular e comparar hashes SHA-256 no Windows para conferir downloads, detectar alterações e validar arquivos com PowerShell ou CertUtil.",
+      "canonical": "https://antrolab.com.br/blog/verificar-hash-sha256-arquivo-windows/",
+      "robots": "index,follow",
+      "words": 288,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "c90eec20"
+    },
+    {
       "url": "/blog/versoes-arquivos-sem-confusao/",
       "title": "Como manter versões de arquivos sem confusão | AntroLab",
       "h1": "Como manter versões de arquivos sem confusão",
@@ -24359,6 +24382,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "64826d71"
+    },
+    {
+      "url": "/blog/vrr-freesync-gsync-como-funciona/",
+      "title": "VRR, FreeSync e G-SYNC: como funciona a taxa variável | AntroLab",
+      "h1": "VRR, FreeSync e G-SYNC: como funciona a taxa variável",
+      "description": "Entenda VRR, AMD FreeSync e NVIDIA G-SYNC, confira compatibilidade entre monitor e placa de vídeo e ajuste jogos para reduzir tearing e travamentos visuais.",
+      "canonical": "https://antrolab.com.br/blog/vrr-freesync-gsync-como-funciona/",
+      "robots": "index,follow",
+      "words": 290,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "c06952b1"
     },
     {
       "url": "/blog/webp-jpg-png-diferencas/",
