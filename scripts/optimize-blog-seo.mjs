@@ -83,6 +83,7 @@ for (const slug of slugs) {
   const route = "/blog/" + slug + "/";
   const canonical = ORIGIN + route;
   const original = fs.readFileSync(file, "utf8");
+  if (original.includes("ANTROLAB-REDIRECT")) continue; // pagina de redirecionamento: nao tocar
   let html = original;
   const h1 = strip(html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1] || "").trim();
   const titleTag = strip(html.match(/<title\b[^>]*>([\s\S]*?)<\/title>/i)?.[1] || "").trim();

@@ -32,6 +32,7 @@ for (const file of files) {
   const route = rel === "index.html" ? "/" : "/" + rel.slice(0, -"index.html".length);
   let html = fs.readFileSync(file, "utf8");
   const original = html;
+  if (html.includes("ANTROLAB-REDIRECT")) continue; // pagina de redirecionamento: manter canonical do keeper
 
   if (/<link\s+rel=["']canonical["']/i.test(html)) {
     html = html.replace(/<link\s+rel=["']canonical["'][^>]*>/i, '<link rel="canonical" href="' + origin + route + '">');

@@ -101,6 +101,7 @@ const slugs = fs.readdirSync(blogDir, { withFileTypes: true })
 const articles = [];
 for (const slug of slugs) {
   const html = fs.readFileSync(path.join(blogDir, slug, "index.html"), "utf8");
+  if (html.includes("ANTROLAB-REDIRECT")) continue; // pagina de redirecionamento: fora do catalogo
   const url = `/blog/${slug}/`;
   const saved = curated.get(url) || {};
   const title = saved.title || getText(html, /<h1[^>]*>([\s\S]*?)<\/h1>/i) || getText(html, /<title>([\s\S]*?)<\/title>/i).replace(/\\s*\\|\\s*AntroLab(?: Games)?$/i, "") || meta(html, "og:title") || slug.replace(/-/g, " ");

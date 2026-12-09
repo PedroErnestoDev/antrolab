@@ -76,6 +76,7 @@ const editorial={
 ["Limpeza segura","Guarde uma cópia original, identifique quais caracteres causam o problema, defina uma regra específica e aplique a limpeza em uma cópia. Compare o resultado e revise acentos, pontuação, quebras e idiomas mistos. Um caractere invisível não é necessariamente malicioso: pode fazer parte legítima de um idioma ou de uma regra de formatação."]]}
 };
 const keep=new Set(fs.readdirSync(path.join(ROOT,"blog"),{withFileTypes:true}).filter(e=>e.isDirectory()&&fs.existsSync(path.join(ROOT,"blog",e.name,"index.html"))).map(e=>e.name));
+for(const s of [...keep]){try{if(fs.readFileSync(path.join(ROOT,"blog",s,"index.html"),"utf8").includes("ANTROLAB-REDIRECT"))keep.delete(s);}catch{}} // redirects fora de sitemap/catalogo
 function walk(dir,out=[]){for(const e of fs.readdirSync(dir,{withFileTypes:true})){if([".git","node_modules"].includes(e.name))continue;const p=path.join(dir,e.name);if(e.isDirectory())walk(p,out);else out.push(p)}return out}
 const supplement={
 "avif-ou-webp":[
@@ -168,6 +169,7 @@ const articleFiles=walk(path.join(ROOT,"blog")).filter(p=>/^blog\/[^/]+\/index\.
 let noindex=0,rewritten=0;
 for(const file of articleFiles){
  const slug=path.relative(ROOT,file).split(path.sep).join("/").split("/")[1];let html=fs.readFileSync(file,"utf8");
+ if(html.includes("ANTROLAB-REDIRECT")) continue; // pagina de redirecionamento: nao reescrever robots nem conteudo
  if(editorial[slug]){
   const d=editorial[slug];html=html.replace(/<article\b[\s\S]*?<\/article>/i,makeBody(d,slug));
   html=html.replace(/<title>[\s\S]*?<\/title>/i,"<title>"+d.title+" | AntroLab</title>");
@@ -194,6 +196,7 @@ sitemap=sitemap.replace(/<url>\s*<loc>https:\/\/antrolab\.com\.br\/blog\/([^<]+)
 const sitemapUrls=new Set([...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match=>match[1]));
 for(const file of articleFiles){
  const slug=path.relative(ROOT,file).split(path.sep).join("/").split("/")[1];
+ if(fs.readFileSync(file,"utf8").includes("ANTROLAB-REDIRECT")) continue; // redirect nao entra no sitemap
  const url=ORIGIN+"/blog/"+slug+"/";
  if(!sitemapUrls.has(url)){sitemap=sitemap.replace("</urlset>", "  <url><loc>"+url+"</loc></url>\n</urlset>");sitemapUrls.add(url)}
 }
