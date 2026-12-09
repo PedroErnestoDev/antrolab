@@ -37,13 +37,33 @@ const safe=(key,fallback)=>{try{return localStorage.getItem(key)||fallback}catch
 const write=(key,value)=>{try{localStorage.setItem(key,value)}catch{}};
 const iconRefresh=()=>{if(window.lucide?.createIcons)window.lucide.createIcons()};
 const header=document.querySelector("#site-header");
-if(header){header.innerHTML='<header class="site-header"><div class="wrap nav"><a class="brand" href="/" aria-label="AntroLab — página inicial"><span class="brand-mark">A<span>.</span></span> antrolab</a><nav class="nav-links" id="nav-links" aria-label="Navegação principal"><a href="/">Início</a><a href="/ferramentas/">Ferramentas</a><a href="/blog/">Blog</a><a href="/sobre/">Sobre</a><a href="/contato/">Contato</a></nav><div class="nav-actions"><a class="nav-cta" href="/ferramentas/">Explorar ferramentas</a><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar tema"><i data-lucide="moon"></i></button><button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false"><i data-lucide="menu"></i></button></div></div></header>';
+if(header){header.innerHTML='<header class="site-header"><div class="wrap nav"><a class="brand" href="/" aria-label="AntroLab — página inicial"><span class="brand-mark">A<span>.</span></span> antrolab</a><nav class="nav-links" id="nav-links" aria-label="Navegação principal"><a href="/">Início</a><a href="/ferramentas/">Ferramentas</a><a href="/blog/">Blog</a><a href="/sobre/">Sobre</a><a href="/contato/">Contato</a></nav><div class="nav-actions"><form class="header-search" id="header-search" data-site-search role="search" action="/blog/" method="get"><input type="search" name="q" placeholder="Buscar artigos..." aria-label="Buscar artigos" autocomplete="off"><button type="submit" aria-label="Buscar artigos"><i data-lucide="search"></i></button></form><a class="nav-cta" href="/ferramentas/">Explorar ferramentas</a><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar tema"><i data-lucide="moon"></i></button><button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false"><i data-lucide="menu"></i></button></div></div></header>';
 const current=location.pathname;header.querySelectorAll(".nav-links a").forEach(a=>{if(a.getAttribute("href")===current||(current.startsWith("/ferramentas/")&&a.getAttribute("href")==="/ferramentas/"))a.setAttribute("aria-current","page")})}
 const footer=document.querySelector("#site-footer");
 if(footer)footer.innerHTML='<footer class="site-footer"><div class="wrap"><div class="footer-top"><div class="footer-brand"><a class="brand" href="/"><span class="brand-mark">A<span>.</span></span> antrolab</a><p>Ferramentas digitais, guias de games e conteúdo de tecnologia em um só lugar.</p></div><div class="footer-links"><div><b>Explorar</b><a href="/ferramentas/">Todas as ferramentas</a><a href="/blog/">AntroLab Games e guias</a><a href="/sobre/">Sobre o AntroLab</a><a href="/contato/">Contato</a></div><div><b>Informações</b><a href="/privacidade/">Privacidade</a><a href="/termos/">Termos de uso</a><a href="/cookies/">Cookies</a></div></div></div><div class="footer-bottom"><span>© '+new Date().getFullYear()+' AntroLab. Todos os direitos reservados.</span><span>Ferramentas úteis. Sem complicação.</span></div></div></footer>';
 document.documentElement.dataset.theme=safe("antrolab-theme","light");
 document.querySelector("#theme-toggle")?.addEventListener("click",()=>{const next=document.documentElement.dataset.theme==="dark"?"light":"dark";document.documentElement.dataset.theme=next;write("antrolab-theme",next);const b=document.querySelector("#theme-toggle");if(b)b.setAttribute("aria-label",next==="dark"?"Ativar tema claro":"Ativar tema escuro");iconRefresh()});
 document.querySelector("#menu-toggle")?.addEventListener("click",()=>{const nav=document.querySelector("#nav-links"),btn=document.querySelector("#menu-toggle");const open=nav?.classList.toggle("open");btn?.setAttribute("aria-expanded",String(Boolean(open)));btn?.setAttribute("aria-label",open?"Fechar menu":"Abrir menu")});
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const isCompactSearch=()=>window.matchMedia("(max-width: 1024px)").matches;
+document.querySelectorAll("form[data-site-search]").forEach(form=>{
+ const input=form.querySelector("input[name=q]"),submitBtn=form.querySelector("button[type=submit]");
+ form.addEventListener("submit",e=>{e.preventDefault();const q=(input?.value||"").trim();if(!q){if(form.classList.contains("header-search")&&isCompactSearch()){document.querySelector("#nav-links")?.classList.remove("open");form.classList.add("expanded")}input?.focus();return}location.href="/blog/?q="+encodeURIComponent(q)});
+ submitBtn?.addEventListener("click",e=>{if(form.classList.contains("header-search")&&isCompactSearch()&&!form.classList.contains("expanded")&&!(input?.value||"").trim()){e.preventDefault();document.querySelector("#nav-links")?.classList.remove("open");form.classList.add("expanded");input?.focus()}});
+ input?.addEventListener("keydown",e=>{if(e.key==="Escape"){form.classList.remove("expanded");input.blur()}});
+});
+const latestGrid=document.querySelector("#latest-articles");
+if(latestGrid){
+ const latestSection=document.querySelector("#latest-articles-section");
+ fetch("/blog/all-articles.json",{credentials:"same-origin"}).then(r=>{if(!r.ok)throw new Error("latest articles unavailable");return r.json()}).then(articles=>{
+  const newest=[...articles].sort((a,b)=>Date.parse(b.publishedAt||"")-Date.parse(a.publishedAt||"")||String(a.title||"").localeCompare(String(b.title||""),"pt-BR")).slice(0,6);
+  if(!newest.length)throw new Error("no articles");
+  latestGrid.innerHTML=newest.map(a=>'<a class="blog-card" href="'+esc(a.url)+'"><span class="eyebrow">'+esc([a.category,a.contentType].filter(Boolean).join(" · ")||"Artigo")+'</span><h2>'+esc(a.title)+'</h2><p>'+esc(a.description||"")+'</p><span class="blog-read">Ler artigo <i data-lucide="arrow-up-right"></i></span></a>').join("");
+  document.querySelector("#latest-status")?.remove();
+  if(latestSection)latestSection.hidden=false;
+  iconRefresh();
+ }).catch(()=>{if(latestSection)latestSection.hidden=true});
+}
 function card(t){return '<a class="tool-card" href="'+t.url+'"><span class="card-arrow"><i data-lucide="arrow-up-right"></i></span><span class="tool-icon"><i data-lucide="'+t.icon+'"></i></span><h3>'+t.name+'</h3><p>'+t.desc+'</p><span class="tool-card-meta"><i data-lucide="check-circle-2"></i> Grátis · Sem cadastro</span></a>'}
 const featured=document.querySelector("#featured-tools");if(featured)featured.innerHTML=TOOLS.slice(0,6).map(card).join("");
 const catalog=document.querySelector("#tool-catalog");
