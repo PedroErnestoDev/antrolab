@@ -20,9 +20,11 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Check JavaScript syntax
+      - name: Check JavaScript and Node scripts syntax
         run: |
-          find assets/js -type f -name "*.js" -print0 | while IFS= read -r -d '' file; do
+          find assets/js scripts -type f \( -name "*.js" -o -name "*.mjs" \) -print0 | while IFS= read -r -d '' file; do
             echo "Checking $file"
             node --check "$file"
           done
+      - name: Validate article indexation and catalog
+        run: node scripts/validate-site.mjs

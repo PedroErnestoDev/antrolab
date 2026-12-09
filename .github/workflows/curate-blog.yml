@@ -26,6 +26,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Quarantine repetitive template articles from search
+        run: node scripts/quarantine-template-articles.mjs
       - name: Curate blog articles and indexation
         run: node scripts/curate-blog-editorial.mjs
       - name: Expand thin articles and differentiate duplicated editorial bodies
@@ -40,8 +42,12 @@ jobs:
         run: node scripts/optimize-blog-seo.mjs
       - name: Curate ARK articles, remove vector artwork and filter indexation
         run: node scripts/curate-ark-content.mjs
+      - name: Audit external image licensing evidence
+        run: node scripts/audit-media-licenses.mjs
       - name: Run full SEO and editorial quality audit
         run: node scripts/audit-blog-seo.mjs
+      - name: Validate generated catalog and indexation
+        run: node scripts/validate-site.mjs
       - name: Validate catalog and indexation
         run: |
           node --input-type=module <<'NODE'

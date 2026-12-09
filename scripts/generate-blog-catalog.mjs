@@ -29,6 +29,10 @@ const meta = (html, name) => {
   return "";
 };
 const stripTags = (value = "") => decode(value.replace(/<[^>]*>/g, " "));
+const attr = (tag, name) => { const match = tag.match(new RegExp("\\b" + name + "\\s*=\\s*(['\"])(.*?)\\1", "i")); return match ? decode(match[2]) : ""; };
+const categoryAliases = new Map([["TECNOLOGIA","Tecnologia"],["Texto e escrita","Texto"],["Formatos de imagem","Imagens"],["Arquivos e organização","Arquivos e produtividade"],["Redes e privacidade","Privacidade e segurança"],["Privacidade e segurança digital","Privacidade e segurança"],["Desenvolvimento","Desenvolvimento web"],["Desenvolvimento e segurança","Desenvolvimento web"],["Celulares e privacidade","Privacidade e segurança"],["Hardware e games","Hardware e PC"]]);
+const normalizeCategory = value => categoryAliases.get(value) || value;
+const getImage = (html,title) => { const article=html.match(/<article\b[^>]*class=["'][^"']*article-content[^"']*["'][\s\S]*?<\/article>/i)?.[0]||html; const tag=article.match(/<img\b[^>]*>/i)?.[0]; if(!tag)return null; const src=attr(tag,"src")||attr(tag,"data-src")||attr(tag,"data-lazy-src"); if(!src||/^data:image\/svg\+xml/i.test(src))return null; return {image:src,imageAlt:attr(tag,"alt")||title}; };
 const getText = (html, pattern) => {
   const match = html.match(pattern);
   return match ? stripTags(match[1]) : "";
@@ -102,20 +106,40 @@ const articles = [];
 for (const slug of slugs) {
   const html = fs.readFileSync(path.join(blogDir, slug, "index.html"), "utf8");
   if (html.includes("ANTROLAB-REDIRECT")) continue; // pagina de redirecionamento: fora do catalogo
+  if (meta(html, "robots").toLowerCase().includes("noindex")) continue;
   const url = `/blog/${slug}/`;
   const saved = curated.get(url) || {};
   const title = saved.title || getText(html, /<h1[^>]*>([\s\S]*?)<\/h1>/i) || getText(html, /<title>([\s\S]*?)<\/title>/i).replace(/\\s*\\|\\s*AntroLab(?: Games)?$/i, "") || meta(html, "og:title") || slug.replace(/-/g, " ");
   const description = saved.description || meta(html, "description") || meta(html, "og:description");
   const inferred = classify(slug, title, html);
+  const image = getImage(html, title);
   articles.push({
     url, title, description,
     publishedAt: publishedAt(html) || saved.publishedAt || "",
-    category: saved.category || inferred.category,
+    category: normalizeCategory(saved.category || inferred.category),
     ...(saved.franchise || inferred.franchise ? { franchise: saved.franchise || inferred.franchise } : {}),
     ...(saved.platform?.length || inferred.platform.length ? { platform: saved.platform?.length ? saved.platform : inferred.platform } : {}),
     contentType: saved.contentType || inferred.contentType,
-    tags: saved.tags || ""
+    tags: saved.tags || "",
+    ...(image ? image : {})
   });
 }
-fs.writeFileSync(path.join(blogDir, "all-articles.json"), JSON.stringify(articles, null, 2) + "\n");
-console.log(`Generated blog/all-articles.json with ${articles.length} unique article pages.`);
+fs.writeFileSync(path.join(blogDir, "all-articles.json"), JSON.stringify(articles) + "\n");
+const escapeHtml = (value = "") => String(value).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const recent = [...articles].sort((a,b)=>(Date.parse(b.publishedAt||"")||0)-(Date.parse(a.publishedAt||"")||0)||a.title.localeCompare(b.title,"pt-BR")).slice(0,20);
+const recentUrls = new Set(recent.map(item=>item.url));
+const alphabetical = articles.filter(item=>!recentUrls.has(item.url)).sort((a,b)=>a.title.localeCompare(b.title,"pt-BR")).slice(0,24);
+const renderCard = item => {
+  const cover = item.image ? '<img class="blog-card-cover" src="' + escapeHtml(item.image) + '" alt="' + escapeHtml(item.imageAlt || item.title) + '" loading="lazy" decoding="async">' : "";
+  const classes = item.image ? "blog-card has-cover" : "blog-card";
+  return '<a class="' + classes + '" href="' + escapeHtml(item.url) + '">' + cover
+    + '<span class="eyebrow">' + escapeHtml([item.franchise || item.category, item.contentType || "artigo"].filter(Boolean).join(" · ")) + '</span>'
+    + '<h2>' + escapeHtml(item.title) + '</h2><p>' + escapeHtml(item.description || "") + '</p><span class="blog-read">Ler artigo ↗</span></a>';
+};
+const blogIndexPath = path.join(blogDir, "index.html");
+let blogIndex = fs.readFileSync(blogIndexPath, "utf8");
+blogIndex = blogIndex.replace(/(<div class="blog-grid" id="blog-featured"[^>]*>)[\s\S]*?(<\/div>)/i, "$1" + recent.map(renderCard).join("") + "$2");
+blogIndex = blogIndex.replace(/(<div class="blog-grid" id="blog-results"[^>]*>)[\s\S]*?(<\/div>)/i, "$1" + alphabetical.map(renderCard).join("") + "$2");
+blogIndex = blogIndex.replace("Carregando artigos...", "Artigos disponíveis no catálogo. Use a pesquisa e os filtros para refinar a lista.");
+fs.writeFileSync(blogIndexPath, blogIndex);
+console.log(JSON.stringify({articles:articles.length,staticFeatured:recent.length,staticAlphabetical:alphabetical.length,articlesWithCover:articles.filter(item=>item.image).length,catalogBytes:Buffer.byteLength(JSON.stringify(articles))},null,2));

@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-const ROOT=process.cwd(), ORIGIN="https://antrolab.com.br", TODAY="2026-12-06";
+const ROOT=process.cwd(), ORIGIN="https://antrolab.com.br", TODAY=new Date().toISOString().slice(0,10);
 const editorial={
 "avif-ou-webp":{title:"AVIF ou WebP: qual formato escolher para imagens na web",description:"Compare AVIF e WebP em compressão, transparência, compatibilidade e desempenho. Veja como escolher e testar o formato adequado para seu site.",category:"Imagens",sections:[
 ["Diferenças entre AVIF e WebP","WebP oferece compressão com e sem perdas, transparência e animação, com suporte amplo nos navegadores atuais. AVIF utiliza a tecnologia de codificação AV1 e pode produzir arquivos ainda menores em determinadas imagens. O resultado depende do conteúdo, dos parâmetros de codificação e das ferramentas utilizadas."],
@@ -165,6 +165,8 @@ const supplement={
 ]};
 function makeBody(data,slug){const related={"avif-ou-webp":[["/ferramentas/conversor-imagem/","Conversor de imagens"],["/ferramentas/compressor-imagem/","Compressor de imagens"],["/blog/webp-jpg-png-diferencas/","WebP, JPG e PNG"]],"otimizacao-imagens-core-web-vitals":[["/ferramentas/compressor-imagem/","Compressor de imagens"],["/ferramentas/redimensionador/","Redimensionador de imagens"],["/blog/lazy-loading-imagens/","Lazy loading de imagens"],["/blog/imagens-responsivas-srcset-sizes/","Imagens responsivas"]],"lazy-loading-imagens":[["/blog/otimizacao-imagens-core-web-vitals/","Core Web Vitals"],["/blog/imagens-responsivas-srcset-sizes/","Imagens responsivas"],["/ferramentas/compressor-imagem/","Compressor de imagens"]],"imagens-responsivas-srcset-sizes":[["/ferramentas/redimensionador/","Redimensionador de imagens"],["/blog/otimizacao-imagens-core-web-vitals/","Core Web Vitals"],["/blog/lazy-loading-imagens/","Lazy loading"]],"reduzir-tamanho-pdf":[["/blog/ocr-em-pdf/","OCR em PDF"],["/ferramentas/","Ferramentas do AntroLab"]],"ocr-em-pdf":[["/blog/reduzir-tamanho-pdf/","Reduzir tamanho de PDF"],["/ferramentas/","Ferramentas do AntroLab"]],"qr-code-para-wifi":[["/ferramentas/qr-code/","Gerador de QR Code"],["/blog/como-criar-qr-code/","Como criar um QR Code"],["/blog/qr-estatico-dinamico/","QR Code estático ou dinâmico"]],"qr-estatico-dinamico":[["/ferramentas/qr-code/","Gerador de QR Code"],["/blog/como-criar-qr-code/","Como criar um QR Code"],["/blog/qr-code-para-wifi/","QR Code para Wi-Fi"]],"identificar-links-suspeitos":[["/blog/qr-code-para-wifi/","Cuidados com QR Codes"],["/sobre/","Sobre o AntroLab"]],"backup-3-2-1":[["/ferramentas/","Ferramentas digitais do AntroLab"]],"calcular-tempo-leitura-texto":[["/ferramentas/contador-palavras/","Contador de palavras"],["/blog/como-contar-palavras-caracteres/","Contagem de palavras e caracteres"]],"caracteres-invisiveis-copiar-texto":[["/ferramentas/formatador-texto/","Formatador de texto"],["/blog/como-contar-palavras-caracteres/","Contagem de palavras e caracteres"]]};const links=related[slug]||[["/ferramentas/","Ferramentas do AntroLab"]];return '<article class="article-content">'+data.sections.map((s,i)=>'<h2 id="secao-'+(i+1)+'">'+s[0]+'</h2><p>'+s[1]+'</p><p>'+((supplement[slug]||[])[i]||'')+'</p>').join("")+'<h2>Ferramentas e leituras relacionadas</h2><ul>'+links.map(x=>'<li><a href="'+x[0]+'">'+x[1]+'</a></li>').join("")+'</ul><p><a href="/blog/">Voltar ao blog do AntroLab</a></p></article>'}
 function setTag(html,re,tag){return re.test(html)?html.replace(re,tag):html.replace(/<\/head>/i,tag+"</head>")}
+const isTemplateHold = (slug) => /-criterios-para-escolher-a-melhor-solucao$/.test(slug);
+const isNoindex = (html) => /<meta\s+name=["']robots["'][^>]*content=["'][^"']*noindex/i.test(html);
 const articleFiles=walk(path.join(ROOT,"blog")).filter(p=>/^blog\/[^/]+\/index\.html$/.test(path.relative(ROOT,p).split(path.sep).join("/")));
 let noindex=0,rewritten=0;
 for(const file of articleFiles){
@@ -183,20 +185,32 @@ for(const file of articleFiles){
   if(sm){const schema=JSON.parse(sm[1]);schema.headline=d.title;schema.description=d.description;schema.dateModified=TODAY;html=html.replace(sm[0],'<script type="application/ld+json">'+JSON.stringify(schema)+'</script>')}
   rewritten++;
  }
- html=setTag(html,/<meta\s+name=["']robots["'][^>]*>/i,'<meta name="robots" content="index,follow">');
+ const shouldNoindex = !editorial[slug] && (isTemplateHold(slug) || isNoindex(html));
+ html=setTag(html,/<meta\s+name=["']robots["'][^>]*>/i,shouldNoindex?'<meta name="robots" content="noindex,follow">':'<meta name="robots" content="index,follow">');
+ if(shouldNoindex) noindex++;
  fs.writeFileSync(file,html);
 }
 const catalogPath=path.join(ROOT,"blog","artigos.json");
-const catalog=JSON.parse(fs.readFileSync(catalogPath,"utf8")).filter(x=>keep.has(x.url.split("/").filter(Boolean).at(-1)));
+const catalog=JSON.parse(fs.readFileSync(catalogPath,"utf8")).filter(x=>{
+ const slug=x.url.split("/").filter(Boolean).at(-1),file=path.join(ROOT,"blog",slug,"index.html");
+ return fs.existsSync(file)&&!isNoindex(fs.readFileSync(file,"utf8"));
+});
 for(const x of catalog){const slug=x.url.split("/").filter(Boolean).at(-1);if(editorial[slug]){x.title=editorial[slug].title;x.description=editorial[slug].description;x.category=editorial[slug].category;x.tags=""}}
 catalog.sort((a,b)=>a.title.localeCompare(b.title,"pt-BR"));
 fs.writeFileSync(catalogPath,JSON.stringify(catalog,null,2)+"\n");
 const smPath=path.join(ROOT,"sitemap.xml");let sitemap=fs.readFileSync(smPath,"utf8");
-sitemap=sitemap.replace(/<url>\s*<loc>https:\/\/antrolab\.com\.br\/blog\/([^<]+)<\/loc>\s*<\/url>/g,(entry,part)=>keep.has(part.replace(/\/$/,""))?entry:"");
+sitemap=sitemap.replace(/<url\b[\s\S]*?<\/url>/gi,(entry)=>{
+  const loc=entry.match(/<loc>([^<]+)<\/loc>/i)?.[1]||"";
+  const slug=loc.match(/^https:\/\/antrolab\.com\.br\/blog\/([^/]+)\/?$/)?.[1];
+  if(!slug)return entry;
+  const file=path.join(ROOT,"blog",slug,"index.html");
+  return !fs.existsSync(file)||isNoindex(fs.readFileSync(file,"utf8"))?"":entry;
+ });
 const sitemapUrls=new Set([...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match=>match[1]));
 for(const file of articleFiles){
  const slug=path.relative(ROOT,file).split(path.sep).join("/").split("/")[1];
- if(fs.readFileSync(file,"utf8").includes("ANTROLAB-REDIRECT")) continue; // redirect nao entra no sitemap
+  const pageHtml=fs.readFileSync(file,"utf8");
+  if(pageHtml.includes("ANTROLAB-REDIRECT")||isNoindex(pageHtml)) continue; // redirect e noindex nao entram no sitemap
  const url=ORIGIN+"/blog/"+slug+"/";
  if(!sitemapUrls.has(url)){sitemap=sitemap.replace("</urlset>", "  <url><loc>"+url+"</loc></url>\n</urlset>");sitemapUrls.add(url)}
 }
