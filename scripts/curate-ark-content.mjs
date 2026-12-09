@@ -4,7 +4,7 @@ import path from "node:path";
 const ROOT = process.cwd();
 const BLOG = path.join(ROOT, "blog");
 const ORIGIN = "https://antrolab.com.br";
-const TODAY = "2026-12-06";
+const TODAY = new Date().toISOString().slice(0, 10);
 const readJson = (file) => JSON.parse(fs.readFileSync(path.join(BLOG, file), "utf8"));
 const writeJson = (file, value) => fs.writeFileSync(path.join(BLOG, file), JSON.stringify(value, null, 2) + "\n");
 const strip = (html = "") => html
