@@ -1,6 +1,6 @@
 {
   "summary": {
-    "articlePagesScanned": 1342,
+    "articlePagesScanned": 1343,
     "issueCounts": {
       "no-images-review": 1154,
       "thin-content-review": 2
@@ -8,7 +8,7 @@
     "noindexPages": 134,
     "pagesMissingFromSitemap": 0,
     "noindexPagesCorrectlyExcludedFromSitemap": 134,
-    "pagesWithImages": 14,
+    "pagesWithImages": 15,
     "pagesBelow250Words": 2,
     "duplicateTitleGroups": 0,
     "duplicateDescriptionGroups": 0,
@@ -19537,6 +19537,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "aad80362"
+    },
+    {
+      "url": "/blog/como-qr-code-guarda-link-por-dentro/",
+      "title": "Como o QR Code guarda um link por dentro: codificação, versões e correção de erros | AntroLab",
+      "h1": "Como o QR Code guarda um link por dentro: codificação, versões e correção de erros",
+      "description": "Você aponta a câmera do celular para um monte de quadradinhos pretos e brancos e, em menos de um segundo, o navegador abre um site. Parece mágica, mas não...",
+      "canonical": "https://antrolab.com.br/blog/como-qr-code-guarda-link-por-dentro/",
+      "robots": "index,follow",
+      "words": 2306,
+      "images": 3,
+      "missingAlt": 0,
+      "internalBlogLinks": 9,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "b76fece3"
     },
     {
       "url": "/blog/como-redimensionar-imagem/",
