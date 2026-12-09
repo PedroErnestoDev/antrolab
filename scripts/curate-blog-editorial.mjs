@@ -185,7 +185,9 @@ for(const file of articleFiles){
   if(sm){const schema=JSON.parse(sm[1]);schema.headline=d.title;schema.description=d.description;schema.dateModified=TODAY;html=html.replace(sm[0],'<script type="application/ld+json">'+JSON.stringify(schema)+'</script>')}
   rewritten++;
  }
- html=setTag(html,/<meta\s+name=["']robots["'][^>]*>/i,'<meta name="robots" content="index,follow">');
+ const shouldNoindex = !editorial[slug] && (isTemplateHold(slug) || isNoindex(html));
+ html=setTag(html,/<meta\s+name=["']robots["'][^>]*>/i,shouldNoindex?'<meta name="robots" content="noindex,follow">':'<meta name="robots" content="index,follow">');
+ if(shouldNoindex) noindex++;
  fs.writeFileSync(file,html);
 }
 const catalogPath=path.join(ROOT,"blog","artigos.json");
@@ -207,7 +209,8 @@ sitemap=sitemap.replace(/<url\b[\s\S]*?<\/url>/gi,(entry)=>{
 const sitemapUrls=new Set([...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match=>match[1]));
 for(const file of articleFiles){
  const slug=path.relative(ROOT,file).split(path.sep).join("/").split("/")[1];
- if(fs.readFileSync(file,"utf8").includes("ANTROLAB-REDIRECT")) continue; // redirect nao entra no sitemap
+  const pageHtml=fs.readFileSync(file,"utf8");
+  if(pageHtml.includes("ANTROLAB-REDIRECT")||isNoindex(pageHtml)) continue; // redirect e noindex nao entram no sitemap
  const url=ORIGIN+"/blog/"+slug+"/";
  if(!sitemapUrls.has(url)){sitemap=sitemap.replace("</urlset>", "  <url><loc>"+url+"</loc></url>\n</urlset>");sitemapUrls.add(url)}
 }
