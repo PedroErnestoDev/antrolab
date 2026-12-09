@@ -125,4 +125,21 @@ for (const slug of slugs) {
   });
 }
 fs.writeFileSync(path.join(blogDir, "all-articles.json"), JSON.stringify(articles) + "\n");
-console.log(`Generated blog/all-articles.json with ${articles.length} unique article pages.`);
+const escapeHtml = (value = "") => String(value).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const recent = [...articles].sort((a,b)=>(Date.parse(b.publishedAt||"")||0)-(Date.parse(a.publishedAt||"")||0)||a.title.localeCompare(b.title,"pt-BR")).slice(0,20);
+const recentUrls = new Set(recent.map(item=>item.url));
+const alphabetical = articles.filter(item=>!recentUrls.has(item.url)).sort((a,b)=>a.title.localeCompare(b.title,"pt-BR")).slice(0,24);
+const renderCard = item => {
+  const cover = item.image ? '<img class="blog-card-cover" src="' + escapeHtml(item.image) + '" alt="' + escapeHtml(item.imageAlt || item.title) + '" loading="lazy" decoding="async">' : "";
+  const classes = item.image ? "blog-card has-cover" : "blog-card";
+  return '<a class="' + classes + '" href="' + escapeHtml(item.url) + '">' + cover
+    + '<span class="eyebrow">' + escapeHtml([item.franchise || item.category, item.contentType || "artigo"].filter(Boolean).join(" · ")) + '</span>'
+    + '<h2>' + escapeHtml(item.title) + '</h2><p>' + escapeHtml(item.description || "") + '</p><span class="blog-read">Ler artigo ↗</span></a>';
+};
+const blogIndexPath = path.join(blogDir, "index.html");
+let blogIndex = fs.readFileSync(blogIndexPath, "utf8");
+blogIndex = blogIndex.replace(/(<div class="blog-grid" id="blog-featured"[^>]*>)[\s\S]*?(<\/div>)/i, "$1" + recent.map(renderCard).join("") + "$2");
+blogIndex = blogIndex.replace(/(<div class="blog-grid" id="blog-results"[^>]*>)[\s\S]*?(<\/div>)/i, "$1" + alphabetical.map(renderCard).join("") + "$2");
+blogIndex = blogIndex.replace("Carregando artigos...", "Artigos disponíveis no catálogo. Use a pesquisa e os filtros para refinar a lista.");
+fs.writeFileSync(blogIndexPath, blogIndex);
+console.log(JSON.stringify({articles:articles.length,staticFeatured:recent.length,staticAlphabetical:alphabetical.length,articlesWithCover:articles.filter(item=>item.image).length,catalogBytes:Buffer.byteLength(JSON.stringify(articles))},null,2));
