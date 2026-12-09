@@ -10,7 +10,7 @@
 - O workflow valida catálogo, sitemap, canonical e imagens sem ALT.
 - O carregamento de anúncios é desativado em páginas institucionais e páginas 404.
 - A auditoria de mídia identifica fontes externas que exigem prova de licença.
-- O artigo ZIP/RAR será reescrito em revisão editorial separada.
+- O artigo ZIP/RAR foi reescrito para corresponder ao título, com comparação técnica, limitações e fontes primárias.
 
 ## Ações que dependem de dados ou decisões do proprietário
 
