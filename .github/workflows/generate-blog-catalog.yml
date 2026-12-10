@@ -38,7 +38,7 @@ jobs:
             .filter(entry => entry.isDirectory() && fs.existsSync('blog/' + entry.name + '/index.html'))
             .filter(entry => {
               const html = fs.readFileSync('blog/' + entry.name + '/index.html', 'utf8');
-              return !html.includes('ANTROLAB-REDIRECT') && !/<meta\\s+name=["']robots["']\\s+content=["'][^"']*noindex/i.test(html);
+              return !html.includes('ANTROLAB-REDIRECT') && !/<meta\s+name=["']robots["']\s+content=["'][^"']*noindex/i.test(html);
             });
           if (articles.length !== paths.length) throw new Error('Catalog count does not match indexable article pages');
           const urls = new Set(articles.map(article => article.url));
@@ -71,7 +71,7 @@ jobs:
             .filter(entry => entry.isDirectory() && fs.existsSync('blog/' + entry.name + '/index.html'))
             .filter(entry => {
               const html = fs.readFileSync('blog/' + entry.name + '/index.html', 'utf8');
-              return !html.includes('ANTROLAB-REDIRECT') && !/<meta\\s+name=["']robots["']\\s+content=["'][^"']*noindex/i.test(html);
+              return !html.includes('ANTROLAB-REDIRECT') && !/<meta\s+name=["']robots["']\s+content=["'][^"']*noindex/i.test(html);
             });
           if (articles.length !== paths.length) throw new Error('Catalog count does not match indexable article pages');
           const urls = new Set(articles.map(article => article.url));
