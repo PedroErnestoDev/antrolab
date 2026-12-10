@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T11:14:19.851Z",
-  "uniqueExternalImageSources": 19,
+  "generatedAt": "2026-12-10T09:17:45.551Z",
+  "uniqueExternalImageSources": 24,
   "sources": [
     {
       "src": "https://a.storyblok.com/f/310574/5d7bc70b38/ps5-vs-ps5-pro_1440x742.jpg",
@@ -66,6 +66,15 @@
       ]
     },
     {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Abandoned_Hotel_Room_in_Grand_Hotel_Pristine.jpg/1280px-Abandoned_Hotel_Room_in_Grand_Hotel_Pristine.jpg",
+      "host": "thumb.wikimedia.org",
+      "kind": "wikimedia-check-attribution",
+      "attributionEvidenceInPage": true,
+      "articles": [
+        "resident-evil-requiem-guia-completo"
+      ]
+    },
+    {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/QR_codes_at_Ding_Darling_Refuge.jpg/1280px-QR_codes_at_Ding_Darling_Refuge.jpg",
       "host": "thumb.wikimedia.org",
       "kind": "wikimedia-check-attribution",
@@ -75,12 +84,30 @@
       ]
     },
     {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Gaming-PC_20240426_HOF2511-HDR_RAW-Export.png/1280px-Gaming-PC_20240426_HOF2511-HDR_RAW-Export.png",
+      "host": "thumb.wikimedia.org",
+      "kind": "wikimedia-check-attribution",
+      "attributionEvidenceInPage": true,
+      "articles": [
+        "como-aumentar-fps-jogos-pc-guia"
+      ]
+    },
+    {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Leeds_Castle%2C_Kent%2C_England_3_-_May_09.jpg/1280px-Leeds_Castle%2C_Kent%2C_England_3_-_May_09.jpg",
       "host": "thumb.wikimedia.org",
       "kind": "wikimedia-check-attribution",
       "attributionEvidenceInPage": true,
       "articles": [
         "the-witcher-4-the-game-awards-2026-o-que-esperar"
+      ]
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Shi_DeRu_and_Shi_DeYang.jpg/1280px-Shi_DeRu_and_Shi_DeYang.jpg",
+      "host": "thumb.wikimedia.org",
+      "kind": "wikimedia-check-attribution",
+      "attributionEvidenceInPage": true,
+      "articles": [
+        "phantom-blade-zero-guia-completo"
       ]
     },
     {
@@ -102,12 +129,30 @@
       ]
     },
     {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/SIS_Building_and_Vauxhall_Bridge_2026-08-14.jpg/1280px-SIS_Building_and_Vauxhall_Bridge_2026-08-14.jpg",
+      "host": "thumb.wikimedia.org",
+      "kind": "wikimedia-check-attribution",
+      "attributionEvidenceInPage": true,
+      "articles": [
+        "007-first-light-guia-jogo-james-bond"
+      ]
+    },
+    {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Xbox-360-Controller-Black.jpg/1280px-Xbox-360-Controller-Black.jpg",
       "host": "thumb.wikimedia.org",
       "kind": "wikimedia-check-attribution",
       "attributionEvidenceInPage": true,
       "articles": [
         "gta-6-atualizacao-1-003-trilha-sonora-justice"
+      ]
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/New_York_City_%28New_York%2C_USA%29%2C_Manhattan%2C_Skyline_--_2012_--_6677.jpg/1280px-New_York_City_%28New_York%2C_USA%29%2C_Manhattan%2C_Skyline_--_2012_--_6677.jpg",
+      "host": "thumb.wikimedia.org",
+      "kind": "wikimedia-check-attribution",
+      "attributionEvidenceInPage": true,
+      "articles": [
+        "control-resonant-guia-completo"
       ]
     },
     {

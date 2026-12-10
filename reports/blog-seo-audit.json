@@ -1,6 +1,6 @@
 {
   "summary": {
-    "articlePagesScanned": 1348,
+    "articlePagesScanned": 1353,
     "issueCounts": {
       "no-images-review": 1154,
       "thin-content-review": 2
@@ -8,7 +8,7 @@
     "noindexPages": 334,
     "pagesMissingFromSitemap": 0,
     "noindexPagesCorrectlyExcludedFromSitemap": 334,
-    "pagesWithImages": 20,
+    "pagesWithImages": 25,
     "pagesBelow250Words": 2,
     "duplicateTitleGroups": 0,
     "duplicateDescriptionGroups": 0,
@@ -4644,6 +4644,21 @@
   ],
   "pages": [
     {
+      "url": "/blog/007-first-light-guia-jogo-james-bond/",
+      "title": "007 First Light: guia do jogo do James Bond — história, gameplay e plataformas | AntroLab",
+      "h1": "007 First Light: guia do jogo do James Bond — história, gameplay e plataformas",
+      "description": "007 First Light é o jogo de James Bond da IO Interactive, estúdio de Hitman. Veja a história de origem do agente 007, as plataformas e quando chega ao Switch 2.",
+      "canonical": "https://antrolab.com.br/blog/007-first-light-guia-jogo-james-bond/",
+      "robots": "index,follow",
+      "words": 1240,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 5,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "603e1d43"
+    },
+    {
       "url": "/blog/airpods-pro-2-vs-galaxy-buds3-pro/",
       "title": "AirPods Pro 2 vs Galaxy Buds3 Pro: qual fone com ANC escolher? | AntroLab",
       "h1": "AirPods Pro 2 vs Galaxy Buds3 Pro: qual fone com ANC escolher?",
@@ -7477,6 +7492,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "bd9c5c5c"
+    },
+    {
+      "url": "/blog/como-aumentar-fps-jogos-pc-guia/",
+      "title": "Como aumentar o FPS em jogos no PC: guia prático com 10 ajustes | AntroLab",
+      "h1": "Como aumentar o FPS em jogos no PC: guia prático com 10 ajustes",
+      "description": "Seus jogos estão travando ou com FPS baixo? Veja como aumentar o FPS no PC com ajustes de gráfico, drivers, resolução e outras dicas que funcionam de verdade.",
+      "canonical": "https://antrolab.com.br/blog/como-aumentar-fps-jogos-pc-guia/",
+      "robots": "index,follow",
+      "words": 1547,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 5,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "22210046"
     },
     {
       "url": "/blog/como-comprimir-imagem-online/",
@@ -22644,6 +22674,21 @@
       "bodyFingerprint": "32c0ee88"
     },
     {
+      "url": "/blog/control-resonant-guia-completo/",
+      "title": "Control Resonant: guia — história, gameplay, plataformas e o que mudou | AntroLab",
+      "h1": "Control Resonant: guia — história, gameplay, plataformas e o que mudou",
+      "description": "Control Resonant é a sequência de Control, da Remedy. Veja a história de Dylan Faden, o combate corpo a corpo, as plataformas e as novidades do jogo.",
+      "canonical": "https://antrolab.com.br/blog/control-resonant-guia-completo/",
+      "robots": "index,follow",
+      "words": 1165,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 5,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "fbf249"
+    },
+    {
       "url": "/blog/converter-imagem-sem-alterar-dimensoes/",
       "title": "Como converter uma imagem sem alterar suas dimensões | AntroLab",
       "h1": "Como converter uma imagem sem alterar suas dimensões",
@@ -24009,6 +24054,21 @@
       "bodyFingerprint": "1693dc87"
     },
     {
+      "url": "/blog/phantom-blade-zero-guia-completo/",
+      "title": "Phantom Blade Zero: guia — história, combate, plataformas e lançamento | AntroLab",
+      "h1": "Phantom Blade Zero: guia — história, combate, plataformas e lançamento",
+      "description": "Phantom Blade Zero é o RPG de ação wuxia da S-GAME. Veja a história de Soul, o combate rápido, as plataformas e por que ele não é um Soulslike.",
+      "canonical": "https://antrolab.com.br/blog/phantom-blade-zero-guia-completo/",
+      "robots": "index,follow",
+      "words": 1246,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 5,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "4d53eb58"
+    },
+    {
       "url": "/blog/pixels-centimetros-resolucao/",
       "title": "Pixels, centímetros e resolução: entenda as diferenças | AntroLab",
       "h1": "Pixels, centímetros e resolução: entenda as diferenças",
@@ -24472,6 +24532,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "a40046ad"
+    },
+    {
+      "url": "/blog/resident-evil-requiem-guia-completo/",
+      "title": "Resident Evil Requiem: guia completo — história, personagens e plataformas | AntroLab",
+      "h1": "Resident Evil Requiem: guia completo — história, personagens e plataformas",
+      "description": "Resident Evil Requiem é o nono jogo principal da série de survival horror da Capcom e um dos jogos mais comentados de 2026. Lançado em 27 de fevereiro de...",
+      "canonical": "https://antrolab.com.br/blog/resident-evil-requiem-guia-completo/",
+      "robots": "index,follow",
+      "words": 1303,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 5,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "df574d55"
     },
     {
       "url": "/blog/resolucao-imagens-para-sites/",
