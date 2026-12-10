@@ -77,6 +77,21 @@
   "url": "/en/blog/atualizar-firmware-roteador-seguranca/"
  },
  {
+  "category": "Games",
+  "contentType": "Guide",
+  "description": "Pokémon Legends: Z-A arrived on October 16, 2025 for Nintendo Switch and Switch 2. See the starters Chikorita, Tepig and Totodile, the new real-time combat and how the Z-A Royale works.",
+  "franchise": "Nintendo",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Eiffel_tower_from_trocadero.jpg/1280px-Eiffel_tower_from_trocadero.jpg",
+  "imageAlt": "Eiffel Tower and the Trocadéro Gardens, in Paris, the real city that inspired Lumiose City in Pokémon Legends: Z-A",
+  "platform": [
+   "Nintendo"
+  ],
+  "publishedAt": "2026-12-10",
+  "tags": "",
+  "title": "Pokémon Legends: Z-A — starter guide: starters, real-time battles and Lumiose City",
+  "url": "/en/blog/pokemon-legends-z-a-guia-comecar/"
+ },
+ {
   "category": "Technology",
   "contentType": "Guide",
   "description": "NVIDIA GTC 2027 is scheduled for March 14 to 18, in San Jose, in a hybrid format. See what the conference covers and what has not yet been announced.",
@@ -145,6 +160,24 @@
   "url": "/en/blog/ifa-berlin-2027-data-local-eletronicos/"
  },
  {
+  "category": "Games",
+  "contentType": "Guide",
+  "description": "Hollow Knight: Silksong arrived on September 4, 2025 for PC, PlayStation, Xbox and Switch. See who Hornet is, how the kingdom of Pharloom works and tips for the first hours.",
+  "franchise": "PlayStation",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Giant_silk_moth_%28Adelowalkeria_tristygma%29.jpg/1280px-Giant_silk_moth_%28Adelowalkeria_tristygma%29.jpg",
+  "imageAlt": "Giant silk moth, an insect that evokes the silk theme of Hollow Knight: Silksong",
+  "platform": [
+   "PC",
+   "PlayStation",
+   "Xbox",
+   "Nintendo"
+  ],
+  "publishedAt": "2026-12-10",
+  "tags": "",
+  "title": "Hollow Knight: Silksong — starter guide: Hornet, Pharloom and the first hours",
+  "url": "/en/blog/hollow-knight-silksong-guia-comecar/"
+ },
+ {
   "category": "Web development",
   "contentType": "Guide",
   "description": "Learn to interpret HTTP status codes, tell redirects, client errors, and server failures apart, and diagnose websites and APIs.",
@@ -172,6 +205,24 @@
   "tags": "",
   "title": "GitHub Actions: how to configure secrets and variables",
   "url": "/en/blog/github-actions-secrets-variaveis-ambiente/"
+ },
+ {
+  "category": "Games",
+  "contentType": "Guide",
+  "description": "Ghost of Yotei is the sequel to Ghost of Tsushima, from Sucker Punch, released on October 2, 2025 for PS5. See Atsu's story, Japan in 1603 and what's new in the game.",
+  "franchise": "PlayStation",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/130921_Mount_Yotei_view_from_Toya_Hokkaido_Japan01s5.jpg/1280px-130921_Mount_Yotei_view_from_Toya_Hokkaido_Japan01s5.jpg",
+  "imageAlt": "Mount Yotei seen from Lake Toya, in Hokkaido, the mountain that gives Ghost of Yotei its name",
+  "platform": [
+   "PC",
+   "PlayStation",
+   "Xbox",
+   "Nintendo"
+  ],
+  "publishedAt": "2026-12-10",
+  "tags": "",
+  "title": "Ghost of Yotei: complete guide — story, combat, Ezo and what to expect",
+  "url": "/en/blog/ghost-of-yotei-guia-completo/"
  },
  {
   "category": "Games",
@@ -210,6 +261,23 @@
  {
   "category": "Games",
   "contentType": "Guide",
+  "description": "Elden Ring Nightreign is the cooperative spin-off of Elden Ring, from FromSoftware, released on May 30, 2025. Understand the three-day sessions, the eight Nightfarers and how to play in a trio or solo.",
+  "franchise": "PlayStation",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Tren%C4%8D%C3%ADn_Castle_69.jpg/1280px-Tren%C4%8D%C3%ADn_Castle_69.jpg",
+  "imageAlt": "Medieval Trenčín Castle at sunset, a setting reminiscent of the fortresses of Elden Ring Nightreign",
+  "platform": [
+   "PC",
+   "PlayStation",
+   "Xbox"
+  ],
+  "publishedAt": "2026-12-10",
+  "tags": "",
+  "title": "Elden Ring Nightreign: complete guide — how co-op, the Nightfarers and sessions work",
+  "url": "/en/blog/elden-ring-nightreign-guia-completo/"
+ },
+ {
+  "category": "Games",
+  "contentType": "Guide",
   "description": "Learn what controller deadzone is, identify drift, adjust inner and outer dead zones and find a balance between precision and stability.",
   "franchise": "Xbox",
   "platform": [
@@ -234,6 +302,24 @@
   "tags": "",
   "title": "Cloud gaming: how to reduce latency and stuttering",
   "url": "/en/blog/cloud-gaming-rede-latencia-perda-pacotes/"
+ },
+ {
+  "category": "Games",
+  "contentType": "Guide",
+  "description": "Clair Obscur: Expedition 33 is Sandfall Interactive's turn-based RPG, released on April 24, 2025 for PS5, Xbox Series X|S and PC. See how combat works, the story of the Paintress and tips to get started.",
+  "franchise": "PlayStation",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Camille_Pissarro_-_Boulevard_Montmartre%2C_Spring_-_Google_Art_Project.jpg/1280px-Camille_Pissarro_-_Boulevard_Montmartre%2C_Spring_-_Google_Art_Project.jpg",
+  "imageAlt": "Boulevard Montmartre in spring, a painting by Camille Pissarro from 1897, in the mood of the Belle Époque Paris of Clair Obscur: Expedition 33",
+  "platform": [
+   "PC",
+   "PlayStation",
+   "Xbox",
+   "Nintendo"
+  ],
+  "publishedAt": "2026-12-10",
+  "tags": "",
+  "title": "Clair Obscur: Expedition 33 — starter guide: combat, parry and what to know before playing",
+  "url": "/en/blog/clair-obscur-expedition-33-guia-comecar/"
  },
  {
   "category": "Web development",
@@ -276,6 +362,119 @@
   "url": "/en/blog/prevenir-burn-in-tv-monitor-oled/"
  },
  {
+  "category": "Technology",
+  "contentType": "Comparison",
+  "description": "Compare iPhone 17 Pro Max and Galaxy S25 Ultra in performance, cameras, display, battery and price to decide which flagship suits you.",
+  "franchise": "ARK",
+  "publishedAt": "2026-12-09",
+  "tags": "",
+  "title": "iPhone 17 Pro Max vs Galaxy S25 Ultra: which premium flagship is worth it in 2026?",
+  "url": "/en/blog/iphone-17-pro-max-vs-galaxy-s25-ultra/"
+ },
+ {
+  "category": "Technology",
+  "contentType": "Tutorial",
+  "description": "See how to turn on WhatsApp backup on Google Drive and iCloud, choose the ideal frequency and restore your chats on a new phone.",
+  "publishedAt": "2026-12-09",
+  "tags": "",
+  "title": "WhatsApp backup: how to avoid losing your chats",
+  "url": "/en/blog/como-fazer-backup-whatsapp-nao-perder-conversas/"
+ },
+ {
+  "category": "Games",
+  "contentType": "Guide",
+  "description": "The Witcher 4 is one of the most anticipated games at The Game Awards 2026. The game is nominated for Most Anticipated Game, and CD Projekt confirmed that The...",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Leeds_Castle%2C_Kent%2C_England_3_-_May_09.jpg/1280px-Leeds_Castle%2C_Kent%2C_England_3_-_May_09.jpg",
+  "imageAlt": "Medieval castle surrounded by water and gardens, illustrative image with a fantasy mood",
+  "publishedAt": "2026-12-09",
+  "tags": "",
+  "title": "The Witcher 4 at The Game Awards 2026: what to expect from the announcement",
+  "url": "/en/blog/the-witcher-4-the-game-awards-2026-o-que-esperar/"
+ },
+ {
+  "category": "Games",
+  "contentType": "Article",
+  "description": "The Game Awards 2026 is this Thursday, December 10, at 10 p.m. in Brazil. See where to watch for free, who the Game of the Year nominees are and what to expect from announcements.",
+  "franchise": "GTA",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/The_Game_Awards_2022_audience_%28cropped%29.png/1280px-The_Game_Awards_2022_audience_%28cropped%29.png",
+  "imageAlt": "The Game Awards audience at a previous edition of the awards",
+  "platform": [
+   "PlayStation"
+  ],
+  "publishedAt": "2026-12-09",
+  "tags": "",
+  "title": "The Game Awards 2026: when it is, Brazil time, where to watch and the nominees",
+  "url": "/en/blog/the-game-awards-2026-data-horario-indicados-como-assistir/"
+ },
+ {
+  "category": "Games",
+  "contentType": "Guide",
+  "description": "Resident Evil Requiem is the ninth main game in Capcom's series. See the story of Grace Ashcroft, the return of Leon, the platforms and what to expect from the survival horror.",
+  "franchise": "GTA",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Abandoned_Hotel_Room_in_Grand_Hotel_Pristine.jpg/1280px-Abandoned_Hotel_Room_in_Grand_Hotel_Pristine.jpg",
+  "imageAlt": "Abandoned hotel room, a setting reminiscent of the hotel where Resident Evil Requiem takes place",
+  "platform": [
+   "PC",
+   "PlayStation",
+   "Xbox",
+   "Nintendo"
+  ],
+  "publishedAt": "2026-12-09",
+  "tags": "",
+  "title": "Resident Evil Requiem: complete guide — story, characters and platforms",
+  "url": "/en/blog/resident-evil-requiem-guia-completo/"
+ },
+ {
+  "category": "Games",
+  "contentType": "Guide",
+  "description": "Phantom Blade Zero is S-GAME's wuxia action RPG. See the story of Soul, the fast combat, the platforms and why it is not a Soulslike.",
+  "franchise": "ARK",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Shi_DeRu_and_Shi_DeYang.jpg/1280px-Shi_DeRu_and_Shi_DeYang.jpg",
+  "imageAlt": "Two Shaolin Temple kung fu masters training, a reference for the combat of Phantom Blade Zero",
+  "platform": [
+   "PC",
+   "PlayStation",
+   "Xbox",
+   "Nintendo"
+  ],
+  "publishedAt": "2026-12-09",
+  "tags": "",
+  "title": "Phantom Blade Zero: guide — story, combat, platforms and launch",
+  "url": "/en/blog/phantom-blade-zero-guia-completo/"
+ },
+ {
+  "category": "Games",
+  "contentType": "Comparison",
+  "description": "Compare PS5 Pro and Xbox Series X in GPU, storage, exclusive games, Game Pass and price to decide which home console suits you.",
+  "franchise": "PlayStation",
+  "platform": [
+   "PlayStation",
+   "Xbox"
+  ],
+  "publishedAt": "2026-12-09",
+  "tags": "",
+  "title": "PS5 Pro vs Xbox Series X: which more powerful console is worth it in 2026?",
+  "url": "/en/blog/ps5-pro-vs-xbox-series-x/"
+ },
+ {
+  "category": "Technology",
+  "contentType": "Tutorial",
+  "description": "Find out which settings really save phone battery, such as adaptive brightness, battery saver mode and the apps that use the most energy.",
+  "publishedAt": "2026-12-09",
+  "tags": "",
+  "title": "How to save phone battery with simple settings",
+  "url": "/en/blog/como-economizar-bateria-celular-ajustes/"
+ },
+ {
+  "category": "Technology",
+  "contentType": "Tutorial",
+  "description": "Learn how to record your phone screen with the built-in Android and iPhone feature, including audio, and see what to do when the recording doesn't show up in the gallery.",
+  "publishedAt": "2026-12-09",
+  "tags": "",
+  "title": "How to record your phone screen on Android and iPhone",
+  "url": "/en/blog/como-gravar-tela-celular-android-iphone/"
+ },
+ {
   "category": "Games",
   "contentType": "Guide",
   "description": "Are your games stuttering or running at low FPS? See how to increase FPS on PC with graphics settings, drivers, resolution, and other tips that actually work.",
@@ -288,6 +487,89 @@
   "tags": "",
   "title": "How to increase FPS in PC games: practical guide with 10 tweaks",
   "url": "/en/blog/como-aumentar-fps-jogos-pc-guia/"
+ },
+ {
+  "category": "Technology",
+  "contentType": "Tutorial",
+  "description": "Learn how to block spam calls and unknown numbers on Android and iPhone, silence sales calls and report suspicious numbers.",
+  "publishedAt": "2026-12-09",
+  "tags": "",
+  "title": "How to block spam calls on Android and iPhone",
+  "url": "/en/blog/como-bloquear-chamadas-spam-android-iphone/"
+ },
+ {
+  "category": "Technology",
+  "contentType": "Article",
+  "description": "The storage full warning in Google Photos appears when the account's free 15 GB run out — and that space is shared between Google...",
+  "publishedAt": "2026-12-09",
+  "tags": "",
+  "title": "Google Photos out of space? How to free up space without deleting anything",
+  "url": "/en/blog/como-liberar-espaco-google-fotos-sem-apagar-lembrancas/"
+ },
+ {
+  "category": "Games",
+  "contentType": "Article",
+  "description": "GTA 6 received its first major update after launch: version 1.003 arrived on December 4, 2026 with 117 fixes, including missions...",
+  "franchise": "GTA",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Xbox-360-Controller-Black.jpg/1280px-Xbox-360-Controller-Black.jpg",
+  "imageAlt": "Black video game controller on a white background",
+  "platform": [
+   "PlayStation",
+   "Xbox"
+  ],
+  "publishedAt": "2026-12-09",
+  "tags": "",
+  "title": "GTA 6: update 1.003, Justice soundtrack and what changed after launch",
+  "url": "/en/blog/gta-6-atualizacao-1-003-trilha-sonora-justice/"
+ },
+ {
+  "category": "Games",
+  "contentType": "Comparison",
+  "description": "GTA 6 arrives at The Game Awards 2026 with 8 nominations, including Game of the Year, and sales records: 32.5 million copies before launch and a 99 score on Metacritic.",
+  "franchise": "GTA",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Miami%2C_Florida_skyline.jpg/1280px-Miami%2C_Florida_skyline.jpg",
+  "imageAlt": "Miami skyline, the city that inspires Vice City, the setting of GTA 6",
+  "platform": [
+   "PC",
+   "PlayStation",
+   "Xbox"
+  ],
+  "publishedAt": "2026-12-09",
+  "tags": "",
+  "title": "GTA 6 at The Game Awards 2026: 8 nominations, sales records and what to expect",
+  "url": "/en/blog/gta-6-the-game-awards-2026-indicacoes-recordes/"
+ },
+ {
+  "category": "Games",
+  "contentType": "Guide",
+  "description": "Fortnite Infinite will have its world premiere at The Game Awards 2026, this Thursday, December 10. See what has already been confirmed about announcements and what is still rumor.",
+  "franchise": "GTA",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/RTX_2015_-_Gaming_%2819824807853%29.jpg/1280px-RTX_2015_-_Gaming_%2819824807853%29.jpg",
+  "imageAlt": "Players taking part in a gaming event, with several computers and screens",
+  "platform": [
+   "PlayStation"
+  ],
+  "publishedAt": "2026-12-09",
+  "tags": "",
+  "title": "Fortnite Infinite and The Game Awards 2026 announcements: what has been confirmed so far",
+  "url": "/en/blog/fortnite-infinite-the-game-awards-2026-anuncio/"
+ },
+ {
+  "category": "Games",
+  "contentType": "Guide",
+  "description": "Control Resonant is the sequel to Control, from Remedy. See the story of Dylan Faden, the melee combat, the platforms and what's new in the game.",
+  "franchise": "GTA",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/New_York_City_%28New_York%2C_USA%29%2C_Manhattan%2C_Skyline_--_2012_--_6677.jpg/1280px-New_York_City_%28New_York%2C_USA%29%2C_Manhattan%2C_Skyline_--_2012_--_6677.jpg",
+  "imageAlt": "Manhattan skyline, New York, the city where Control Resonant takes place",
+  "platform": [
+   "PC",
+   "PlayStation",
+   "Xbox"
+  ],
+  "publishedAt": "2026-12-09",
+  "tags": "",
+  "title": "Control Resonant: guide — story, gameplay, platforms and what changed",
+  "url": "/en/blog/control-resonant-guia-completo/"
  },
  {
   "category": "Games",
