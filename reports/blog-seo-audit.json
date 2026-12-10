@@ -1,6 +1,6 @@
 {
   "summary": {
-    "articlePagesScanned": 1378,
+    "articlePagesScanned": 1386,
     "issueCounts": {
       "no-images-review": 1174,
       "thin-content-review": 2
@@ -8,7 +8,7 @@
     "noindexPages": 334,
     "pagesMissingFromSitemap": 0,
     "noindexPagesCorrectlyExcludedFromSitemap": 334,
-    "pagesWithImages": 30,
+    "pagesWithImages": 38,
     "pagesBelow250Words": 2,
     "duplicateTitleGroups": 0,
     "duplicateDescriptionGroups": 0,
@@ -7527,6 +7527,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "e40444a9"
+    },
+    {
+      "url": "/blog/ces-2027-data-local-o-que-esperar/",
+      "title": "CES 2027: data, local e o que esperar da maior feira de tecnologia | AntroLab",
+      "h1": "CES 2027: data, local e o que esperar da maior feira de tecnologia",
+      "description": "A CES 2027 acontece de 6 a 9 de janeiro em Las Vegas. Veja o que já está confirmado sobre datas, local, áreas de tecnologia e programação.",
+      "canonical": "https://antrolab.com.br/blog/ces-2027-data-local-o-que-esperar/",
+      "robots": "index,follow",
+      "words": 700,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "8cd9ccef"
     },
     {
       "url": "/blog/chaves-ssh-gerar-adicionar-github-windows/",
@@ -22889,6 +22904,21 @@
       "bodyFingerprint": "9c307225"
     },
     {
+      "url": "/blog/computex-2027-data-temas-hardware-ia/",
+      "title": "COMPUTEX 2027: datas, IA, hardware e o que esperar | AntroLab",
+      "h1": "COMPUTEX 2027: datas, IA, hardware e o que esperar",
+      "description": "A COMPUTEX 2027 acontece de 1º a 4 de junho em Taipei. Veja os temas oficiais, os locais da feira e o que a edição já confirmou.",
+      "canonical": "https://antrolab.com.br/blog/computex-2027-data-temas-hardware-ia/",
+      "robots": "index,follow",
+      "words": 639,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "7aa6d182"
+    },
+    {
       "url": "/blog/configurar-rede-convidados-roteador/",
       "title": "Rede Wi-Fi para convidados: como configurar no roteador | AntroLab",
       "h1": "Rede Wi-Fi para convidados: como configurar no roteador",
@@ -23369,6 +23399,21 @@
       "bodyFingerprint": "e949a9b7"
     },
     {
+      "url": "/blog/gamescom-latam-2027-data-local-games/",
+      "title": "gamescom latam 2027: datas, local e atrações confirmadas | AntroLab",
+      "h1": "gamescom latam 2027: datas, local e atrações confirmadas",
+      "description": "A gamescom latam 2027 será realizada de 22 a 25 de abril no Distrito Anhembi, em São Paulo. Veja as informações confirmadas e o que ainda falta divulgar.",
+      "canonical": "https://antrolab.com.br/blog/gamescom-latam-2027-data-local-games/",
+      "robots": "index,follow",
+      "words": 702,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "51deaad"
+    },
+    {
       "url": "/blog/gerenciador-de-senhas-como-usar/",
       "title": "Gerenciador de senhas: como criar senhas fortes e guardar com segurança | AntroLab",
       "h1": "Gerenciador de senhas: como criar senhas fortes e guardar com segurança",
@@ -23457,6 +23502,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "646a240d"
+    },
+    {
+      "url": "/blog/google-io-2027-data-o-que-esperar/",
+      "title": "Google I/O 2027: o que é, temas e o que já foi confirmado | AntroLab",
+      "h1": "Google I/O 2027: o que é, temas e o que já foi confirmado",
+      "description": "O Google I/O é a conferência de desenvolvedores da empresa. Veja para que serve, quais áreas costuma abordar e por que a data de 2027 ainda exige confirmação.",
+      "canonical": "https://antrolab.com.br/blog/google-io-2027-data-o-que-esperar/",
+      "robots": "index,follow",
+      "words": 683,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "e179771"
     },
     {
       "url": "/blog/google-lens-como-usar-pesquisa-imagem/",
@@ -23757,6 +23817,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "15c29056"
+    },
+    {
+      "url": "/blog/ifa-berlin-2027-data-local-eletronicos/",
+      "title": "IFA Berlin 2027: datas, local e tecnologias da feira | AntroLab",
+      "h1": "IFA Berlin 2027: datas, local e tecnologias da feira",
+      "description": "A IFA Berlin 2027 será realizada de 3 a 7 de setembro, em Berlim. Saiba o que é a feira e quais categorias de eletrônicos fazem parte do evento.",
+      "canonical": "https://antrolab.com.br/blog/ifa-berlin-2027-data-local-eletronicos/",
+      "robots": "index,follow",
+      "words": 642,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "a34c389c"
     },
     {
       "url": "/blog/imagens-responsivas-srcset-sizes/",
@@ -24119,6 +24194,21 @@
       "bodyFingerprint": "d77fc067"
     },
     {
+      "url": "/blog/mwc-barcelona-2027-data-temas-conectividade/",
+      "title": "MWC Barcelona 2027: datas, local e tendências de conectividade | AntroLab",
+      "h1": "MWC Barcelona 2027: datas, local e tendências de conectividade",
+      "description": "O MWC Barcelona 2027 será realizado de 1º a 4 de março. Entenda o foco do congresso em redes móveis, IA, telecomunicações e conectividade.",
+      "canonical": "https://antrolab.com.br/blog/mwc-barcelona-2027-data-temas-conectividade/",
+      "robots": "index,follow",
+      "words": 670,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "794b518"
+    },
+    {
       "url": "/blog/nintendo-switch-2-vs-steam-deck-oled/",
       "title": "Nintendo Switch 2 vs Steam Deck OLED: qual portátil escolher? | AntroLab Games",
       "h1": "Nintendo Switch 2 vs Steam Deck OLED: qual portátil escolher?",
@@ -24162,6 +24252,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "f7e03721"
+    },
+    {
+      "url": "/blog/nvidia-gtc-2027-data-ia-gpus/",
+      "title": "NVIDIA GTC 2027: datas, IA e computação acelerada | AntroLab",
+      "h1": "NVIDIA GTC 2027: datas, IA e computação acelerada",
+      "description": "A NVIDIA GTC 2027 está marcada para 14 a 18 de março, em San Jose, com formato híbrido. Veja o que a conferência aborda e o que ainda não foi anunciado.",
+      "canonical": "https://antrolab.com.br/blog/nvidia-gtc-2027-data-ia-gpus/",
+      "robots": "index,follow",
+      "words": 688,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "a3583b37"
     },
     {
       "url": "/blog/o-que-e-dpi/",
@@ -25302,6 +25407,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "c06952b1"
+    },
+    {
+      "url": "/blog/web-summit-rio-2027-data-local-tecnologia/",
+      "title": "Web Summit Rio 2027: datas, local e o que esperar | AntroLab",
+      "h1": "Web Summit Rio 2027: datas, local e o que esperar",
+      "description": "O Web Summit Rio 2027 acontece de 14 a 17 de junho no Riocentro. Veja o que é o evento e quais informações já foram divulgadas oficialmente.",
+      "canonical": "https://antrolab.com.br/blog/web-summit-rio-2027-data-local-tecnologia/",
+      "robots": "index,follow",
+      "words": 681,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "7f60540e"
     },
     {
       "url": "/blog/webp-jpg-png-diferencas/",

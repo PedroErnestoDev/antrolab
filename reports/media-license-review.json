@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T09:41:02.001Z",
-  "uniqueExternalImageSources": 29,
+  "generatedAt": "2026-12-10T10:04:51.997Z",
+  "uniqueExternalImageSources": 37,
   "sources": [
     {
       "src": "https://a.storyblok.com/f/310574/5d7bc70b38/ps5-vs-ps5-pro_1440x742.jpg",
@@ -18,6 +18,78 @@
       "attributionEvidenceInPage": false,
       "articles": [
         "gta-5-modo-historia-guia-tres-protagonistas"
+      ]
+    },
+    {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Above_Ground_Terminus_of_Taipei_Nangang_Exhibition_Center_Station_on_the_Taipei_Metro.jpg?width=1280",
+      "host": "commons.wikimedia.org",
+      "kind": "wikimedia-check-attribution",
+      "attributionEvidenceInPage": true,
+      "articles": [
+        "computex-2027-data-temas-hardware-ia"
+      ]
+    },
+    {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Fira_de_Barcelona_%28Gran_Via%29.jpg?width=1280",
+      "host": "commons.wikimedia.org",
+      "kind": "wikimedia-check-attribution",
+      "attributionEvidenceInPage": true,
+      "articles": [
+        "mwc-barcelona-2027-data-temas-conectividade"
+      ]
+    },
+    {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Googleplex_HQ.jpg?width=1280",
+      "host": "commons.wikimedia.org",
+      "kind": "wikimedia-check-attribution",
+      "attributionEvidenceInPage": true,
+      "articles": [
+        "google-io-2027-data-o-que-esperar"
+      ]
+    },
+    {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Las_Vegas_Convention_Ctr.jpg?width=1280",
+      "host": "commons.wikimedia.org",
+      "kind": "wikimedia-check-attribution",
+      "attributionEvidenceInPage": true,
+      "articles": [
+        "ces-2027-data-local-o-que-esperar"
+      ]
+    },
+    {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Messe_Berlin_mit_Funkturm_2.jpg?width=1280",
+      "host": "commons.wikimedia.org",
+      "kind": "wikimedia-check-attribution",
+      "attributionEvidenceInPage": true,
+      "articles": [
+        "ifa-berlin-2027-data-local-eletronicos"
+      ]
+    },
+    {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/NVIDIA_GPU.jpg?width=1280",
+      "host": "commons.wikimedia.org",
+      "kind": "wikimedia-check-attribution",
+      "attributionEvidenceInPage": true,
+      "articles": [
+        "nvidia-gtc-2027-data-ia-gpus"
+      ]
+    },
+    {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Projeto-Distrito-Anhembi.jpg?width=1280",
+      "host": "commons.wikimedia.org",
+      "kind": "wikimedia-check-attribution",
+      "attributionEvidenceInPage": true,
+      "articles": [
+        "gamescom-latam-2027-data-local-games"
+      ]
+    },
+    {
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Riocentro_-_Rio_de_Janeiro%2C_Brasil.png?width=1280",
+      "host": "commons.wikimedia.org",
+      "kind": "wikimedia-check-attribution",
+      "attributionEvidenceInPage": true,
+      "articles": [
+        "web-summit-rio-2027-data-local-tecnologia"
       ]
     },
     {
