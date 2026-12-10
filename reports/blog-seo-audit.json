@@ -1,6 +1,6 @@
 {
   "summary": {
-    "articlePagesScanned": 1363,
+    "articlePagesScanned": 1368,
     "issueCounts": {
       "no-images-review": 1164,
       "thin-content-review": 2
@@ -8,7 +8,7 @@
     "noindexPages": 334,
     "pagesMissingFromSitemap": 0,
     "noindexPagesCorrectlyExcludedFromSitemap": 334,
-    "pagesWithImages": 25,
+    "pagesWithImages": 30,
     "pagesBelow250Words": 2,
     "duplicateTitleGroups": 0,
     "duplicateDescriptionGroups": 0,
@@ -23134,6 +23134,21 @@
       "bodyFingerprint": "9be74e1d"
     },
     {
+      "url": "/blog/fable-2027-data-lancamento-o-que-esperar/",
+      "title": "Fable 2027: data de lançamento, plataformas e o que esperar | AntroLab",
+      "h1": "Fable 2027: data de lançamento, plataformas e o que esperar",
+      "description": "Fable será lançado em 23 de fevereiro de 2027 para Xbox Series X|S, Windows PC e PlayStation 5, com entrada no Xbox Game Pass já no primeiro dia. É o...",
+      "canonical": "https://antrolab.com.br/blog/fable-2027-data-lancamento-o-que-esperar/",
+      "robots": "index,follow",
+      "words": 1328,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "d70e0246"
+    },
+    {
       "url": "/blog/fontes-incorporadas-pdf/",
       "title": "Fontes incorporadas em PDF: por que são importantes | AntroLab",
       "h1": "Fontes incorporadas em PDF: por que são importantes",
@@ -23192,6 +23207,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "9e1cafb3"
+    },
+    {
+      "url": "/blog/forza-horizon-6-ps5-data-lancamento-o-que-esperar/",
+      "title": "Forza Horizon 6 no PS5: data de lançamento, o que muda e o que esperar | AntroLab",
+      "h1": "Forza Horizon 6 no PS5: data de lançamento, o que muda e o que esperar",
+      "description": "Forza Horizon 6 será lançado para PlayStation 5 em 26 de janeiro de 2027 , nas edições Standard e Deluxe. Quem comprar a Premium Edition joga cinco dias...",
+      "canonical": "https://antrolab.com.br/blog/forza-horizon-6-ps5-data-lancamento-o-que-esperar/",
+      "robots": "index,follow",
+      "words": 1303,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "e949a9b7"
     },
     {
       "url": "/blog/gerenciador-de-senhas-como-usar/",
@@ -23837,6 +23867,36 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "8950568"
+    },
+    {
+      "url": "/blog/metro-2039-data-lancamento-o-que-esperar/",
+      "title": "Metro 2039: data de lançamento, plataformas e o que esperar | AntroLab",
+      "h1": "Metro 2039: data de lançamento, plataformas e o que esperar",
+      "description": "Metro 2039 será lançado em 4 de fevereiro de 2027 para PlayStation 5, Xbox Series X|S e PC, via Steam, Epic Games Store e Microsoft Store. É o quarto jogo...",
+      "canonical": "https://antrolab.com.br/blog/metro-2039-data-lancamento-o-que-esperar/",
+      "robots": "index,follow",
+      "words": 1201,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "5c36cf57"
+    },
+    {
+      "url": "/blog/metroid-ravenous-data-lancamento-o-que-esperar/",
+      "title": "Metroid Ravenous: data de lançamento, plataformas e o que esperar | AntroLab",
+      "h1": "Metroid Ravenous: data de lançamento, plataformas e o que esperar",
+      "description": "Metroid Ravenous será lançado em 28 de janeiro de 2027, exclusivamente para Nintendo Switch 2. É o novo jogo 2D de Samus Aran, desenvolvido pela...",
+      "canonical": "https://antrolab.com.br/blog/metroid-ravenous-data-lancamento-o-que-esperar/",
+      "robots": "index,follow",
+      "words": 1204,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "8f16e82a"
     },
     {
       "url": "/blog/modelos-documentos-retrabalho/",
@@ -24827,6 +24887,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "35aff291"
+    },
+    {
+      "url": "/blog/stranger-than-heaven-data-lancamento-o-que-esperar/",
+      "title": "Stranger Than Heaven: data de lançamento, plataformas e o que esperar | AntroLab",
+      "h1": "Stranger Than Heaven: data de lançamento, plataformas e o que esperar",
+      "description": "Stranger Than Heaven chega em 15 de janeiro de 2027 para PlayStation 5, Xbox Series X|S e PC, via Steam e Microsoft Store, e entra no catálogo do Xbox...",
+      "canonical": "https://antrolab.com.br/blog/stranger-than-heaven-data-lancamento-o-que-esperar/",
+      "robots": "index,follow",
+      "words": 1436,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "8a72bb8a"
     },
     {
       "url": "/blog/svg-ou-png/",
