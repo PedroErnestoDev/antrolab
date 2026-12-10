@@ -1,8 +1,8 @@
 {
   "summary": {
-    "articlePagesScanned": 1353,
+    "articlePagesScanned": 1363,
     "issueCounts": {
-      "no-images-review": 1154,
+      "no-images-review": 1164,
       "thin-content-review": 2
     },
     "noindexPages": 334,
@@ -77,6 +77,10 @@
     },
     {
       "type": "no-images-review",
+      "url": "/blog/como-bloquear-chamadas-spam-android-iphone/"
+    },
+    {
+      "type": "no-images-review",
       "url": "/blog/como-comprimir-imagem-online/"
     },
     {
@@ -86,6 +90,10 @@
     {
       "type": "no-images-review",
       "url": "/blog/como-criar-qr-code/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-economizar-bateria-celular-ajustes/"
     },
     {
       "type": "no-images-review",
@@ -886,6 +894,18 @@
     {
       "type": "no-images-review",
       "url": "/blog/como-escolher-versoes-de-documentos-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-fazer-backup-whatsapp-nao-perder-conversas/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-gravar-tela-celular-android-iphone/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-liberar-espaco-google-fotos-sem-apagar-lembrancas/"
     },
     {
       "type": "no-images-review",
@@ -4281,11 +4301,19 @@
     },
     {
       "type": "no-images-review",
+      "url": "/blog/iphone-17-pro-max-vs-galaxy-s25-ultra/"
+    },
+    {
+      "type": "no-images-review",
       "url": "/blog/iphone-17-vs-galaxy-s25/"
     },
     {
       "type": "no-images-review",
       "url": "/blog/jpeg-progressivo-como-funciona/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/kindle-paperwhite-vs-kobo-libra-colour/"
     },
     {
       "type": "no-images-review",
@@ -4306,6 +4334,10 @@
     {
       "type": "no-images-review",
       "url": "/blog/macbook-air-m4-vs-galaxy-book5-pro/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/macbook-pro-m4-vs-dell-xps-14/"
     },
     {
       "type": "no-images-review",
@@ -4478,6 +4510,10 @@
     },
     {
       "type": "no-images-review",
+      "url": "/blog/ps5-pro-vs-xbox-series-x/"
+    },
+    {
+      "type": "no-images-review",
       "url": "/blog/ps6-rumores-confirmacoes-guia/"
     },
     {
@@ -4567,6 +4603,10 @@
     {
       "type": "no-images-review",
       "url": "/blog/seguranca-ao-escanear-qr-code/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/sony-wh-1000xm5-vs-bose-quietcomfort-ultra/"
     },
     {
       "type": "no-images-review",
@@ -7509,6 +7549,21 @@
       "bodyFingerprint": "22210046"
     },
     {
+      "url": "/blog/como-bloquear-chamadas-spam-android-iphone/",
+      "title": "Como bloquear chamadas de spam no Android e no iPhone | AntroLab",
+      "h1": "Como bloquear chamadas de spam no Android e no iPhone",
+      "description": "Aprenda a bloquear chamadas de spam e números desconhecidos no Android e no iPhone, silenciar ligações de vendas e denunciar números suspeitos.",
+      "canonical": "https://antrolab.com.br/blog/como-bloquear-chamadas-spam-android-iphone/",
+      "robots": "index,follow",
+      "words": 578,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "479a0801"
+    },
+    {
       "url": "/blog/como-comprimir-imagem-online/",
       "title": "Como comprimir imagens online sem perder qualidade | AntroLab",
       "h1": "Como comprimir imagens online sem perder qualidade",
@@ -7552,6 +7607,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "54a66498"
+    },
+    {
+      "url": "/blog/como-economizar-bateria-celular-ajustes/",
+      "title": "Como economizar bateria do celular com ajustes simples | AntroLab",
+      "h1": "Como economizar bateria do celular com ajustes simples",
+      "description": "Descubra quais ajustes realmente economizam bateria do celular, como brilho adaptável, modo de economia e os apps que mais consomem energia.",
+      "canonical": "https://antrolab.com.br/blog/como-economizar-bateria-celular-ajustes/",
+      "robots": "index,follow",
+      "words": 595,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "3336e27"
     },
     {
       "url": "/blog/como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao/",
@@ -10552,6 +10622,51 @@
       "brokenInternalLinks": [],
       "inSitemap": false,
       "bodyFingerprint": "d3b4f7a1"
+    },
+    {
+      "url": "/blog/como-fazer-backup-whatsapp-nao-perder-conversas/",
+      "title": "Backup do WhatsApp: como não perder suas conversas | AntroLab",
+      "h1": "Backup do WhatsApp: como não perder suas conversas",
+      "description": "Veja como ativar o backup do WhatsApp no Google Drive e no iCloud, escolher a frequência ideal e restaurar suas conversas em um celular novo.",
+      "canonical": "https://antrolab.com.br/blog/como-fazer-backup-whatsapp-nao-perder-conversas/",
+      "robots": "index,follow",
+      "words": 570,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "f63be094"
+    },
+    {
+      "url": "/blog/como-gravar-tela-celular-android-iphone/",
+      "title": "Como gravar a tela do celular no Android e no iPhone | AntroLab",
+      "h1": "Como gravar a tela do celular no Android e no iPhone",
+      "description": "Aprenda a gravar a tela do celular com o recurso nativo do Android e do iPhone, incluindo áudio, e veja o que fazer quando a gravação não aparece na galeria.",
+      "canonical": "https://antrolab.com.br/blog/como-gravar-tela-celular-android-iphone/",
+      "robots": "index,follow",
+      "words": 585,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "aaa03001"
+    },
+    {
+      "url": "/blog/como-liberar-espaco-google-fotos-sem-apagar-lembrancas/",
+      "title": "Google Fotos sem espaço? Como liberar espaço sem apagar nada | AntroLab",
+      "h1": "Google Fotos sem espaço? Como liberar espaço sem apagar nada",
+      "description": "O aviso de armazenamento cheio no Google Fotos aparece quando os 15 GB gratuitos da conta do Google acabam — e esse espaço é compartilhado entre Google...",
+      "canonical": "https://antrolab.com.br/blog/como-liberar-espaco-google-fotos-sem-apagar-lembrancas/",
+      "robots": "index,follow",
+      "words": 555,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "366f6a09"
     },
     {
       "url": "/blog/como-limpar-cache-celular-android-liberar-espaco/",
@@ -23484,6 +23599,21 @@
       "bodyFingerprint": "a7c8ed0d"
     },
     {
+      "url": "/blog/iphone-17-pro-max-vs-galaxy-s25-ultra/",
+      "title": "iPhone 17 Pro Max vs Galaxy S25 Ultra: qual flagship premium vale a pena em 2026? | AntroLab",
+      "h1": "iPhone 17 Pro Max vs Galaxy S25 Ultra: qual flagship premium vale a pena em 2026?",
+      "description": "Compare iPhone 17 Pro Max e Galaxy S25 Ultra em desempenho, câmeras, tela, bateria e preço para decidir qual topo de linha combina com você.",
+      "canonical": "https://antrolab.com.br/blog/iphone-17-pro-max-vs-galaxy-s25-ultra/",
+      "robots": "index,follow",
+      "words": 1412,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "3b977bb5"
+    },
+    {
       "url": "/blog/iphone-17-vs-galaxy-s25/",
       "title": "iPhone 17 vs Galaxy S25: qual flagship vale mais a pena em 2026? | AntroLab",
       "h1": "iPhone 17 vs Galaxy S25: qual flagship vale mais a pena em 2026?",
@@ -23512,6 +23642,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "c102a125"
+    },
+    {
+      "url": "/blog/kindle-paperwhite-vs-kobo-libra-colour/",
+      "title": "Kindle Paperwhite vs Kobo Libra Colour: qual e-reader comprar em 2026? | AntroLab",
+      "h1": "Kindle Paperwhite vs Kobo Libra Colour: qual e-reader comprar em 2026?",
+      "description": "Compare Kindle Paperwhite e Kobo Libra Colour em tela, bateria, armazenamento, ecossistema e preço para escolher o e-reader ideal para você.",
+      "canonical": "https://antrolab.com.br/blog/kindle-paperwhite-vs-kobo-libra-colour/",
+      "robots": "index,follow",
+      "words": 1182,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "a19e0f07"
     },
     {
       "url": "/blog/lazy-loading-imagens/",
@@ -23587,6 +23732,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "19aa945a"
+    },
+    {
+      "url": "/blog/macbook-pro-m4-vs-dell-xps-14/",
+      "title": "MacBook Pro M4 vs Dell XPS 14: qual notebook premium vale a pena em 2026? | AntroLab",
+      "h1": "MacBook Pro M4 vs Dell XPS 14: qual notebook premium vale a pena em 2026?",
+      "description": "Compare MacBook Pro M4 e Dell XPS 14 em desempenho, tela, bateria, portas e preço para decidir qual notebook premium combina com o seu trabalho.",
+      "canonical": "https://antrolab.com.br/blog/macbook-pro-m4-vs-dell-xps-14/",
+      "robots": "index,follow",
+      "words": 1327,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "bb833021"
     },
     {
       "url": "/blog/manter-proporcao-imagem/",
@@ -24264,6 +24424,21 @@
       "bodyFingerprint": "820ca87e"
     },
     {
+      "url": "/blog/ps5-pro-vs-xbox-series-x/",
+      "title": "PS5 Pro vs Xbox Series X: qual console mais potente vale a pena em 2026? | AntroLab",
+      "h1": "PS5 Pro vs Xbox Series X: qual console mais potente vale a pena em 2026?",
+      "description": "Compare PS5 Pro e Xbox Series X em GPU, armazenamento, jogos exclusivos, Game Pass e preço para decidir qual console de mesa combina com você.",
+      "canonical": "https://antrolab.com.br/blog/ps5-pro-vs-xbox-series-x/",
+      "robots": "index,follow",
+      "words": 1291,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "40ff7ee3"
+    },
+    {
       "url": "/blog/ps5-vs-ps5-pro-diferencas-vale-a-pena/",
       "title": "PS5 vs PS5 Pro: diferenças gráficas, desempenho e como decidir | AntroLab Games",
       "h1": "PS5 vs PS5 Pro: diferenças gráficas, desempenho e como decidir",
@@ -24637,6 +24812,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "50057fb3"
+    },
+    {
+      "url": "/blog/sony-wh-1000xm5-vs-bose-quietcomfort-ultra/",
+      "title": "Sony WH-1000XM5 vs Bose QuietComfort Ultra: qual fone com ANC é melhor? | AntroLab",
+      "h1": "Sony WH-1000XM5 vs Bose QuietComfort Ultra: qual fone com ANC é melhor?",
+      "description": "Compare Sony WH-1000XM5 e Bose QuietComfort Ultra em cancelamento de ruído, som, bateria, conforto e preço para escolher o fone over-ear ideal.",
+      "canonical": "https://antrolab.com.br/blog/sony-wh-1000xm5-vs-bose-quietcomfort-ultra/",
+      "robots": "index,follow",
+      "words": 1182,
+      "images": 0,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "35aff291"
     },
     {
       "url": "/blog/svg-ou-png/",

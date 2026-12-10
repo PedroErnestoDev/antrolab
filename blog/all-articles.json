@@ -771,6 +771,15 @@
     "imageAlt": "PC gamer com iluminação RGB, usado para ilustrar o guia de FPS"
   },
   {
+    "url": "/blog/como-bloquear-chamadas-spam-android-iphone/",
+    "title": "Como bloquear chamadas de spam no Android e no iPhone",
+    "description": "Aprenda a bloquear chamadas de spam e números desconhecidos no Android e no iPhone, silenciar ligações de vendas e denunciar números suspeitos.",
+    "publishedAt": "2026-12-09",
+    "category": "Tecnologia",
+    "contentType": "Tutorial",
+    "tags": ""
+  },
+  {
     "url": "/blog/como-comprimir-imagem-online/",
     "title": "Como comprimir imagens online sem perder qualidade",
     "description": "Aprenda a reduzir o tamanho de imagens JPG, PNG e WebP, escolher o formato adequado e equilibrar qualidade visual e peso do arquivo.",
@@ -795,6 +804,42 @@
     "publishedAt": "2026-11-27",
     "category": "Utilidades",
     "contentType": "Tutorial",
+    "tags": ""
+  },
+  {
+    "url": "/blog/como-economizar-bateria-celular-ajustes/",
+    "title": "Como economizar bateria do celular com ajustes simples",
+    "description": "Descubra quais ajustes realmente economizam bateria do celular, como brilho adaptável, modo de economia e os apps que mais consomem energia.",
+    "publishedAt": "2026-12-09",
+    "category": "Tecnologia",
+    "contentType": "Tutorial",
+    "tags": ""
+  },
+  {
+    "url": "/blog/como-fazer-backup-whatsapp-nao-perder-conversas/",
+    "title": "Backup do WhatsApp: como não perder suas conversas",
+    "description": "Veja como ativar o backup do WhatsApp no Google Drive e no iCloud, escolher a frequência ideal e restaurar suas conversas em um celular novo.",
+    "publishedAt": "2026-12-09",
+    "category": "Tecnologia",
+    "contentType": "Tutorial",
+    "tags": ""
+  },
+  {
+    "url": "/blog/como-gravar-tela-celular-android-iphone/",
+    "title": "Como gravar a tela do celular no Android e no iPhone",
+    "description": "Aprenda a gravar a tela do celular com o recurso nativo do Android e do iPhone, incluindo áudio, e veja o que fazer quando a gravação não aparece na galeria.",
+    "publishedAt": "2026-12-09",
+    "category": "Tecnologia",
+    "contentType": "Tutorial",
+    "tags": ""
+  },
+  {
+    "url": "/blog/como-liberar-espaco-google-fotos-sem-apagar-lembrancas/",
+    "title": "Google Fotos sem espaço? Como liberar espaço sem apagar nada",
+    "description": "Veja como liberar espaço no Google Fotos com a ferramenta de economia de espaço, a revisão de arquivos grandes e o backup em qualidade econômica, sem apagar suas lembranças.",
+    "publishedAt": "2026-12-09",
+    "category": "Tecnologia",
+    "contentType": "Artigo",
     "tags": ""
   },
   {
@@ -8702,6 +8747,16 @@
     "tags": ""
   },
   {
+    "url": "/blog/iphone-17-pro-max-vs-galaxy-s25-ultra/",
+    "title": "iPhone 17 Pro Max vs Galaxy S25 Ultra: qual flagship premium vale a pena em 2026?",
+    "description": "Compare iPhone 17 Pro Max e Galaxy S25 Ultra em desempenho, câmeras, tela, bateria e preço para decidir qual topo de linha combina com você.",
+    "publishedAt": "2026-12-09",
+    "category": "Tecnologia",
+    "franchise": "ARK",
+    "contentType": "Comparativo",
+    "tags": ""
+  },
+  {
     "url": "/blog/iphone-17-vs-galaxy-s25/",
     "title": "iPhone 17 vs Galaxy S25: qual flagship vale mais a pena em 2026?",
     "description": "Compare iPhone 17 e Galaxy S25 em desempenho, tela, câmeras, bateria e preço para decidir qual flagship combina com você.",
@@ -8718,6 +8773,15 @@
     "publishedAt": "2026-11-27",
     "category": "Imagens",
     "contentType": "Guia",
+    "tags": ""
+  },
+  {
+    "url": "/blog/kindle-paperwhite-vs-kobo-libra-colour/",
+    "title": "Kindle Paperwhite vs Kobo Libra Colour: qual e-reader comprar em 2026?",
+    "description": "Compare Kindle Paperwhite e Kobo Libra Colour em tela, bateria, armazenamento, ecossistema e preço para escolher o e-reader ideal para você.",
+    "publishedAt": "2026-12-09",
+    "category": "Tecnologia",
+    "contentType": "Comparativo",
     "tags": ""
   },
   {
@@ -8761,6 +8825,15 @@
     "title": "MacBook Air M4 vs Galaxy Book5 Pro: qual notebook vale a pena?",
     "description": "Compare MacBook Air M4 e Galaxy Book5 Pro em tela, desempenho, bateria, portas e ecossistema para escolher o ultraportátil certo.",
     "publishedAt": "2026-12-08",
+    "category": "Tecnologia",
+    "contentType": "Comparativo",
+    "tags": ""
+  },
+  {
+    "url": "/blog/macbook-pro-m4-vs-dell-xps-14/",
+    "title": "MacBook Pro M4 vs Dell XPS 14: qual notebook premium vale a pena em 2026?",
+    "description": "Compare MacBook Pro M4 e Dell XPS 14 em desempenho, tela, bateria, portas e preço para decidir qual notebook premium combina com o seu trabalho.",
+    "publishedAt": "2026-12-09",
     "category": "Tecnologia",
     "contentType": "Comparativo",
     "tags": ""
@@ -9223,6 +9296,20 @@
     "tags": "ps5 armazenamento SSD"
   },
   {
+    "url": "/blog/ps5-pro-vs-xbox-series-x/",
+    "title": "PS5 Pro vs Xbox Series X: qual console mais potente vale a pena em 2026?",
+    "description": "Compare PS5 Pro e Xbox Series X em GPU, armazenamento, jogos exclusivos, Game Pass e preço para decidir qual console de mesa combina com você.",
+    "publishedAt": "2026-12-09",
+    "category": "Games",
+    "franchise": "PlayStation",
+    "platform": [
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "Comparativo",
+    "tags": ""
+  },
+  {
     "url": "/blog/ps5-vs-ps5-pro-diferencas-vale-a-pena/",
     "title": "PS5 vs PS5 Pro: diferenças gráficas, desempenho e como decidir",
     "description": "Compare PS5 e PS5 Pro considerando resolução, taxa de quadros, armazenamento, tela e custo total.",
@@ -9408,7 +9495,7 @@
   {
     "url": "/blog/resident-evil-requiem-guia-completo/",
     "title": "Resident Evil Requiem: guia completo — história, personagens e plataformas",
-    "description": "Resident Evil Requiem é o nono jogo principal da série da Capcom. Veja a história de Grace Ashcroft, o retorno de Leon, as plataformas e o que esperar do survival horror.",
+    "description": "Resident Evil Requiem é o nono jogo principal da série de survival horror da Capcom e um dos jogos mais comentados de 2026. Lançado em 27 de fevereiro de...",
     "publishedAt": "2026-12-09",
     "category": "Games",
     "franchise": "GTA",
@@ -9479,6 +9566,15 @@
     "publishedAt": "2026-11-27",
     "category": "QR Code",
     "contentType": "Tutorial",
+    "tags": ""
+  },
+  {
+    "url": "/blog/sony-wh-1000xm5-vs-bose-quietcomfort-ultra/",
+    "title": "Sony WH-1000XM5 vs Bose QuietComfort Ultra: qual fone com ANC é melhor?",
+    "description": "Compare Sony WH-1000XM5 e Bose QuietComfort Ultra em cancelamento de ruído, som, bateria, conforto e preço para escolher o fone over-ear ideal.",
+    "publishedAt": "2026-12-09",
+    "category": "Tecnologia",
+    "contentType": "Comparativo",
     "tags": ""
   },
   {
