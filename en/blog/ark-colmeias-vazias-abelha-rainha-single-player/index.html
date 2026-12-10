@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f8fa">
+<title>ARK ASE: empty hives and no Queen Bee appearing? Here's how to fix it | AntroLab</title>
+<meta name="description" content="Understand why ARK Survival Evolved hives are empty in The Island Single Player and see how to refresh spawns without losing your progress.">
+<link rel="canonical" href="https://antrolab.com.br/en/blog/ark-colmeias-vazias-abelha-rainha-single-player/"><link rel="alternate" hreflang="pt-BR" href="https://antrolab.com.br/blog/ark-colmeias-vazias-abelha-rainha-single-player/"><link rel="alternate" hreflang="en" href="https://antrolab.com.br/en/blog/ark-colmeias-vazias-abelha-rainha-single-player/"><link rel="alternate" hreflang="es" href="https://antrolab.com.br/es/blog/ark-colmeias-vazias-abelha-rainha-single-player/"><link rel="alternate" hreflang="zh-Hans" href="https://antrolab.com.br/zh/blog/ark-colmeias-vazias-abelha-rainha-single-player/"><link rel="alternate" hreflang="x-default" href="https://antrolab.com.br/blog/ark-colmeias-vazias-abelha-rainha-single-player/"><meta name="robots" content="index,follow">
+<meta property="og:type" content="article"><meta property="og:locale" content="en_US"><meta property="og:site_name" content="AntroLab"><meta property="og:title" content="ARK ASE: empty hives and no Queen Bee appearing? See how..."><meta property="og:description" content="Understand why ARK Survival Evolved hives are empty in The Island Single Player and see how to refresh spawns without losing your progress.">
+<meta name="twitter:card" content="summary"><meta property="og:url" content="https://antrolab.com.br/en/blog/ark-colmeias-vazias-abelha-rainha-single-player/">
+<meta name="twitter:title" content="ARK ASE: empty hives and no Queen Bee appearing? See how..."><meta name="twitter:description" content="Understand why ARK Survival Evolved hives are empty in The Island Single Player and see how to refresh spawns without losing your progress.">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/css/styles.css"><script defer src="https://unpkg.com/lucide@latest"></script><script defer src="/assets/js/app.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"ARK ASE: empty hives and no Queen Bee appearing? Here's how to fix it","description":"Understand why ARK Survival Evolved hives are empty in The Island Single Player and see how to refresh spawns without losing your progress.","datePublished":"2026-12-06","dateModified":"2026-12-06","inLanguage":"en","mainEntityOfPage":{"@type":"WebPage","@id":"https://antrolab.com.br/en/blog/ark-colmeias-vazias-abelha-rainha-single-player/"},"author":{"@type":"Organization","name":"AntroLab Editorial Team","url":"https://antrolab.com.br/en/sobre/"},"publisher":{"@type":"Organization","name":"AntroLab","url":"https://antrolab.com.br/en/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why do all ARK ASE hives end up empty in Single Player?","acceptedAnswer":{"@type":"Answer","text":"There is a bug in ARK Survival Evolved where wild Queen Bees are removed when the save is reloaded. The hive structures remain, but they are left without a queen, and she doesn't normally reappear in Single Player."}},{"@type":"Question","name":"Does DestroyWildDinos fix empty hives?","acceptedAnswer":{"@type":"Answer","text":"It is not a specific fix. The command removes wild creatures, but it doesn't remove the hive structures. They can stay on the map without a queen."}},{"@type":"Question","name":"How do I remove all empty hives in ARK?","acceptedAnswer":{"@type":"Answer","text":"In the console, the command cheat DestroyAll BeeHive_C 1 removes the hive structures from the map, including player hives. Then you need to wait for new spawns to generate; the result is not guaranteed."}},{"@type":"Question","name":"Is the Queen Bee bug permanently fixed by deleting the hives?","acceptedAnswer":{"@type":"Answer","text":"No. Removing empty hives can allow new spawn attempts, but it doesn't fix the Queen Bee persistence bug in Single Player. The problem can return after leaving and loading the world."}}]}]}</script>
+</head>
+<body><div id="site-header"></div>
+<main class="wrap">
+<nav class="breadcrumbs" aria-label="You are here"><a href="/en/">Home</a><span>/</span><a href="/en/blog/">Blog</a><span>/</span><a href="/en/guias/ark/">ARK</a><span>/</span><span>Empty hives</span></nav>
+<section class="page-hero"><span class="eyebrow">ANTROLAB GAMES / ARK SURVIVAL EVOLVED</span><h1>ARK ASE: empty hives and no Queen Bee appearing? Here's how to fix it</h1><p>Understand the Queen Bee bug in The Island Single Player, learn why the hives stay on the map, and see how to refresh spawns without mistaking the procedure for a definitive fix.</p><div class="article-meta"><span>AntroLab Team</span><span>Published on 12/06/2026</span><span>Reading time: 8–10 min</span></div></section>
+<div class="article-layout"><article class="article-content">
+<p class="article-disclaimer"><strong>Independent content:</strong> this guide is not affiliated with, sponsored by, or endorsed by Studio Wildcard. ARK and its elements belong to their respective owners. The commands described are for ARK: Survival Evolved (ASE) on PC; don't confuse it with ARK: Survival Ascended (ASA).</p>
+
+
+<p>Finding a giant hive on The Island and discovering it is completely empty is frustrating, especially when the goal is to get a Queen Bee to produce Giant Bee Honey. In <strong>ARK: Survival Evolved in Single Player</strong>, this can happen because of a known bug: wild queens are removed when the world is saved and loaded again, while the hive structures remain in the environment.</p>
+
+
+<p>This guide explains the cause, how to confirm whether any queen is loaded, what the commands actually do, and how to try to refresh the hives. The most important guidance is not to confuse removing the empty structures with a permanent fix for the bug.</p>
+<h2 id="secao-1">Why do ARK ASE hives end up empty?</h2>
+<p>In the Survival Evolved version, there is a persistence problem in Single Player mode related to the entity <code>Bee_Queen_Character_BP_C</code>. When the player ends the session and loads the save again, wild Queen Bees can be eliminated. The hives (<code>BeeHive_C</code>) remain visible, but no longer have a queen inside.</p>
+<p>The behavior is especially confusing because the structure still looks like a normal hive. However, breaking it doesn't guarantee a queen will appear: if the structure is already empty, there is no queen stored inside to come out of it. The ARK community documentation also records that queens don't normally respawn in Single Player after this save cycle.</p>
+<p>This doesn't necessarily mean your map is corrupted or that you configured something wrong. It is a known ASE defect. It also shouldn't be confused with the behavior of ARK: Survival Ascended, which has differences and other spawn reports.</p>
+
+
+<h2 id="secao-2">How to confirm whether hives and Queen Bees exist?</h2>
+<p>Open the game's command console and use the commands below. On PC, the default key to open the console can vary by configuration; in some installations you need to enable console access in the options.</p>
+<h3>Check hive structures</h3>
+<pre><code>cheat GetAllState BeeHive_C</code></pre>
+<p>This command searches for instances of the hive structure. The output may be recorded in the game log, and not appear as a common message on screen.</p>
+<h3>Check loaded Queen Bees</h3>
+<pre><code>cheat GetAllState Bee_Queen_Character_BP_C</code></pre>
+<p>If no queen is listed, that indicates the command didn't find a loaded entity at that moment. In Single Player, spawns can depend on the region being loaded, so repeat the check after visiting the area where hives usually appear. The absence of a result, on its own, doesn't prove the whole map has no queens.</p>
+<p>To follow the output on PC, you can launch ARK from Steam with the launch option <code>-log</code>. This opens a log window that can show the lines returned by the commands. Remove this option later if you no longer need it.</p>
+<h2 id="secao-3">How to remove empty hives and try to generate new ones?</h2>
+<p>If you confirmed the existing hives are empty, the community uses a structure cleanup procedure to let the map try to generate others. Before starting, close the game and copy the save folder if you want a chance to restore it. The copy is a precaution: the commands below change the world's saved state.</p>
+<ol>
+<li>Enter your The Island world in Single Player and open the console.</li>
+<li>Run the hive removal command:</li>
+</ol>
+<pre><code>cheat DestroyAll BeeHive_C 1</code></pre>
+<p><strong>Warning:</strong> this command removes all the structures <code>BeeHive_C</code> found, including hives placed by players. If there is a tamed or built hive you want to preserve, don't run the command without considering this loss. The final parameter extends the removal to include player structures.</p>
+<ol start="3"><li>You don't need to run <code>DestroyWildDinos</code> as a mandatory part of this cleanup. This other command eliminates wild creatures, but doesn't delete the hive structures; so it can leave empty hives on the map.</li><li>Move away from the spawn regions, wait for the game to process the area and come back to check whether new hives were generated.</li><li>When you find a new hive, confirm there is bee activity before preparing the tame.</li></ol>
+<p>The command removes existing structures; it doesn't create a queen instantly and doesn't guarantee the next spawn will be occupied. The rate and timing of reappearance depend on the map's spawn system and on region loading.</p>
+<h2 id="secao-4">Why not just use DestroyWildDinos?</h2>
+<p>The command <code>cheat DestroyWildDinos</code> removes the wild creatures from the map so the population is generated again. It wasn't created to delete environment structures, such as hives and Castoroides dams.</p>
+<p>In practice, if a Queen Bee is removed and the hive remains, the dino wipe doesn't turn that empty structure into an occupied hive. That's why, for the specific problem of queenless hives, the community recommends clearing the hive structures after any refresh attempt that left the old structures on the map.</p>
+<p>Use <code>DestroyWildDinos</code> only when you also want to refresh the general wild creature population. It isn't needed for the specific procedure in this article and can affect the wild fauna you were already tracking.</p>
+<h2 id="secao-5">How to tame the Queen Bee when you find an occupied hive?</h2>
+<p>The Giant Queen Bee is not tamed by knockout. The process is passive and requires care not to kill the queen or make her aggressive. In ASE, the Rare Flower is a known taming food; Simple Kibble also appears as a preferred food in the creature's references. Always check the information for your version and world settings.</p>
+<ul>
+<li><strong>Prepare protection:</strong> Ghillie armor and insect repellent help reduce the risk during the approach.</li>
+<li><strong>Prepare the capture:</strong> a wooden cage can help contain the queen after she leaves the hive. In capture strategies, Giant Bee Honey can be used as bait to lead her to the trap. Be careful with the worker bees that defend the nest.</li>
+<li><strong>Break the occupied hive:</strong> the queen may fly out and spawn drones. Don't attack the queen directly.</li>
+<li><strong>Feed passively:</strong> approach cautiously and use the right taming food when the interaction is available. Avoid touching her or provoking aggression.</li>
+<li><strong>Collect the tamed queen:</strong> after the tame, she can be converted into a placeable hive, which produces Giant Bee Honey and needs Rare Flowers for upkeep/production.</li>
+</ul>
+<p>The method may require a trap and careful positioning. If the queen doesn't accept food, step back and check whether she became aggressive before insisting. Don't assume a silent hive is occupied just because the structure is visible.</p>
+<h2 id="secao-6">Can the bug be fixed permanently in Single Player?</h2>
+<p>Deleting empty hives is an attempt to refresh the spawn points, not a fix for the persistence defect. If a new queen appears, she may still disappear when you leave the world and load the save again. So managing to tame a queen before ending the session may not solve the problem in the long run in vanilla Single Player.</p>
+<p>The community reference itself records that conventional taming is only possible in the first session of a new map, before leaving and loading the world for the first time. After that, in vanilla Single Player, there is no documented definitive fix for queen persistence. If the priority is to keep a queen persistently, the alternatives are to use a hosted dedicated/local server instead of Single Player mode, or to use commands to spawn the creature. These options change the gameplay experience; they aren't needed to test the hive cleanup and should be chosen consciously.</p>
+<h2 id="secao-7">Command summary</h2>
+<table><thead><tr><th>Command</th><th>What it does</th><th>Does it help with this bug?</th></tr></thead><tbody>
+<tr><td><code>cheat GetAllState BeeHive_C</code></td><td>Lists hive structures found.</td><td>Diagnosis.</td></tr>
+<tr><td><code>cheat GetAllState Bee_Queen_Character_BP_C</code></td><td>Lists Queen Bees found/loaded.</td><td>Diagnosis.</td></tr>
+<tr><td><code>cheat DestroyAll BeeHive_C 1</code></td><td>Removes hive structures, including those placed by players.</td><td>Yes, as an attempt to refresh the spawns.</td></tr>
+<tr><td><code>cheat DestroyWildDinos</code></td><td>Removes wild creatures, not the hive structures.</td><td>Not a specific fix.</td></tr>
+</tbody></table>
+<h2>FAQ: questions about empty hives in ARK</h2>
+<h3>Why are all the hives on The Island empty?</h3><p>In ASE Single Player, Queen Bees can be removed when reloading the save. The structures stay on the map, but without the queen.</p>
+<h3>If I destroy all the hives, do they come back?</h3><p>The map can generate new structures at the spawn points, but that isn't instant or guaranteed. The queen persistence bug may still exist.</p>
+<h3>Does DestroyWildDinos delete the hives?</h3><p>No. It removes wild creatures, while the hive structures can remain empty on the map.</p>
+<h3>Does this problem also happen in ARK: Survival Ascended?</h3><p>The bug described in this article is documented for ARK: Survival Evolved. Ascended has its own behavior and spawn reports; don't automatically apply the same diagnostics to both versions.</p>
+<h2>References and updates</h2>
+<ul>
+<li><a href="https://ark.wiki.gg/wiki/Queen_Bee" target="_blank" rel="noopener noreferrer">ARK Official Community Wiki — Queen Bee</a>: Queen Bee behavior, taming and the Single Player bug.</li>
+<li><a href="https://ark.wiki.gg/wiki/Hive" target="_blank" rel="noopener noreferrer">ARK Official Community Wiki — Bee Hive</a>: the hive entity and diagnostic/removal commands.</li>
+<li><a href="https://steamcommunity.com/app/346110/discussions/0/3200370144980648473/" target="_blank" rel="noopener noreferrer">Steam Community — Empty bee hives</a>: player discussion about clearing the structures and respawning.</li>
+</ul>
+<p>Mechanics can vary by update, map, mod and configuration. This article specifically covers ARK: Survival Evolved on The Island in Single Player and was updated on 12/06/2026.</p>
+<h2>Keep reading</h2>
+<ul>
+<li><a href="/en/guias/ark/">Central ARK guide: creatures, maps, resources and progression</a></li>
+<li><a href="/blog/ark-domar-triceratops-guia/">ARK: how to tame a Triceratops and use its charges</a></li>
+<li><a href="/blog/ark-domar-roll-rat-mel-abelha/">ARK: how to tame the Roll Rat with bee honey in Aberration</a></li>
+<li><a href="/en/blog/">See all AntroLab Games guides</a></li>
+</ul>
+</article>
+<aside class="article-aside"><h2>In this article</h2><a href="#secao-1">Why are the hives empty?</a><a href="#secao-2">How to confirm hives and queens</a><a href="#secao-3">How to refresh the hives</a><a href="#secao-4">Why not just use DestroyWildDinos?</a><a href="#secao-5">How to tame the Queen Bee</a><a href="#secao-6">Can the bug be fixed?</a><a href="#secao-7">Command summary</a><a href="/en/guias/ark/">Central ARK guide</a></aside>
+</div></main><div id="site-footer"></div></body></html>

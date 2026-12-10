@@ -148,7 +148,34 @@ sitemap = sitemap.replace(/<url\b[\s\S]*?<\/url>/gi, (entry) => {
 fs.writeFileSync(sitemapPath, sitemap);
 const hubPath = path.join(ROOT, "guias", "ark", "index.html");
 let hub = fs.readFileSync(hubPath, "utf8");
-hub = hub.replace(/<section[^>]*id=["']guias-selecionados["'][\s\S]*?<\/section>/i, "");
+// Remove a seção anterior por balanceamento de tags: o regex não-guloso
+// antigo parava no primeiro </section> interno (fim do grupo 1) e deixava
+// os grupos 2 e 3 órfãos, somando +1 duplicata por execução (a página
+// chegou a 62× cada grupo). A remoção balanceada tira a seção inteira.
+function removeSectionById(html, id) {
+  const startRe = new RegExp('<section[^>]*id=["\']' + id + '["\'][^>]*>', "i");
+  const m = startRe.exec(html);
+  if (!m) return html;
+  const tagRe = /<\/?section\b[^>]*>/gi;
+  tagRe.lastIndex = m.index;
+  let depth = 0;
+  let tag;
+  while ((tag = tagRe.exec(html)) !== null) {
+    if (tag[0].startsWith("</")) {
+      depth -= 1;
+      if (depth === 0) return html.slice(0, m.index) + html.slice(tag.index + tag[0].length);
+    } else {
+      depth += 1;
+    }
+  }
+  return html;
+}
+hub = removeSectionById(hub, "guias-selecionados");
+// Remove grupos órfãos de execuções antigas (seções sem o id, só com o h3
+// do grupo). Os grupos dentro da seção nova ainda não existem aqui, então
+// só sobram os órfãos — cada bloco não tem seções aninhadas, o match
+// não-guloso até o primeiro </section> é seguro.
+hub = hub.replace(/<section class="section"><h3>(?:Domesticação e criaturas|Recursos e produção|Chefes e progressão)<\/h3>[\s\S]*?<\/section>/g, "");
 const groups = [
   { title: "Domesticação e criaturas", test: (a) => !/chefes|boss|farm-de-xp/.test(a.slug) && !/ankylosaurus|doedicurus/.test(a.slug) },
   { title: "Recursos e produção", test: (a) => /ankylosaurus|doedicurus/.test(a.slug) },

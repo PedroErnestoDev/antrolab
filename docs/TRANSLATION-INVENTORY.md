@@ -1,7 +1,8 @@
 # AntroLab — inventário de localização
 
-Branch: `i18n/complete-localization`  
-Idiomas: inglês (`en`), espanhol (`es`) e chinês simplificado (`zh`).  
+Branch: `main`
+Gerado em: 2026-12-10 (UTC)
+Idiomas: inglês (`en`), espanhol (`es`) e chinês simplificado (`zh`).
 Gerado a partir da árvore de arquivos do repositório. ✓ significa que a página traduzida existe na branch; — significa que ainda não existe. A existência do arquivo não substitui revisão editorial, funcional e de SEO.
 
 ## Resumo
@@ -10,7 +11,7 @@ Gerado a partir da árvore de arquivos do repositório. ✓ significa que a pág
 - Páginas centrais/institucionais, incluindo 404: **10**
 - Páginas do catálogo e ferramentas individuais: **10**
 - Artigos individuais do blog: **1391**
-- Traduções encontradas: EN **71**, ES **71**, 中文 **71** (total 213 de 4233 possíveis).
+- Traduções encontradas: EN **128**, ES **128**, 中文 **128** (total 384 de 4233 possíveis).
 
 ## Páginas centrais e institucionais
 
@@ -49,7 +50,7 @@ Gerado a partir da árvore de arquivos do repositório. ✓ significa que a pág
 | `blog/007-first-light-guia-jogo-james-bond/index.html` | ✓ | ✓ | ✓ |
 | `blog/airpods-pro-2-vs-galaxy-buds3-pro/index.html` | ✓ | ✓ | ✓ |
 | `blog/android-depuracao-usb-desativar-seguranca/index.html` | ✓ | ✓ | ✓ |
-| `blog/apple-watch-se-3-vs-melhores-smartwatches-mesma-faixa-preco/index.html` | — | — | — |
+| `blog/apple-watch-se-3-vs-melhores-smartwatches-mesma-faixa-preco/index.html` | ✓ | ✓ | ✓ |
 | `blog/ark-aberration-luz-e-radiacao/index.html` | — | — | — |
 | `blog/ark-aberration-sobreviver-guia/index.html` | — | — | — |
 | `blog/ark-achatina-pasta-cimentante/index.html` | — | — | — |
@@ -73,7 +74,7 @@ Gerado a partir da árvore de arquivos do repositório. ✓ significa que a pág
 | `blog/ark-checklist-antes-de-entrar-em-uma-arena/index.html` | — | — | — |
 | `blog/ark-chefes-preparar-equipe-arena/index.html` | — | — | — |
 | `blog/ark-clima-e-eventos-ambientais/index.html` | — | — | — |
-| `blog/ark-colmeias-vazias-abelha-rainha-single-player/index.html` | — | — | — |
+| `blog/ark-colmeias-vazias-abelha-rainha-single-player/index.html` | ✓ | ✓ | ✓ |
 | `blog/ark-como-derrotar-todos-os-chefes/index.html` | — | — | — |
 | `blog/ark-como-domar-criaturas-guia-iniciante/index.html` | ✓ | ✓ | ✓ |
 | `blog/ark-criaturas-alpha-recompensa-e-risco/index.html` | — | — | — |
@@ -88,35 +89,35 @@ Gerado a partir da árvore de arquivos do repositório. ✓ significa que a pág
 | `blog/ark-diplomacia-e-tribe-log/index.html` | — | — | — |
 | `blog/ark-doedicurus-coletar-pedra/index.html` | — | — | — |
 | `blog/ark-doedicurus-rotas-de-pedra/index.html` | — | — | — |
-| `blog/ark-domar-achatina-pasta-cimentante/index.html` | — | — | — |
-| `blog/ark-domar-allosaurus-alcateia-sangramento/index.html` | — | — | — |
+| `blog/ark-domar-achatina-pasta-cimentante/index.html` | ✓ | ✓ | ✓ |
+| `blog/ark-domar-allosaurus-alcateia-sangramento/index.html` | ✓ | ✓ | ✓ |
 | `blog/ark-domar-argentavis-guia/index.html` | — | — | — |
-| `blog/ark-domar-basilisk-ovos-rock-drake/index.html` | — | — | — |
+| `blog/ark-domar-basilisk-ovos-rock-drake/index.html` | ✓ | ✓ | ✓ |
 | `blog/ark-domar-basilosaurus-guia-oceano/index.html` | — | — | — |
-| `blog/ark-domar-beelzebufo-pasta-cimentante/index.html` | — | — | — |
-| `blog/ark-domar-castoroides-beaver-madeira/index.html` | — | — | — |
+| `blog/ark-domar-beelzebufo-pasta-cimentante/index.html` | ✓ | ✓ | ✓ |
+| `blog/ark-domar-castoroides-beaver-madeira/index.html` | ✓ | ✓ | ✓ |
 | `blog/ark-domar-daeodon-guia-curandeiro/index.html` | — | — | — |
-| `blog/ark-domar-direwolf-lobo-caverna-alcateia/index.html` | — | — | — |
-| `blog/ark-domar-equus-cavalo-laco-rocarrout/index.html` | — | — | — |
-| `blog/ark-domar-ferox-element-mutacao/index.html` | — | — | — |
-| `blog/ark-domar-gacha-cristais-recursos/index.html` | — | — | — |
-| `blog/ark-domar-gasbags-guia-transporte/index.html` | — | — | — |
-| `blog/ark-domar-hyaenodon-carne-mochila/index.html` | — | — | — |
-| `blog/ark-domar-karkinos-catapult-cannon-aberration/index.html` | — | — | — |
-| `blog/ark-domar-maewing-guia-babysitter/index.html` | — | — | — |
+| `blog/ark-domar-direwolf-lobo-caverna-alcateia/index.html` | ✓ | ✓ | ✓ |
+| `blog/ark-domar-equus-cavalo-laco-rocarrout/index.html` | ✓ | ✓ | ✓ |
+| `blog/ark-domar-ferox-element-mutacao/index.html` | ✓ | ✓ | ✓ |
+| `blog/ark-domar-gacha-cristais-recursos/index.html` | ✓ | ✓ | ✓ |
+| `blog/ark-domar-gasbags-guia-transporte/index.html` | ✓ | ✓ | ✓ |
+| `blog/ark-domar-hyaenodon-carne-mochila/index.html` | ✓ | ✓ | ✓ |
+| `blog/ark-domar-karkinos-catapult-cannon-aberration/index.html` | ✓ | ✓ | ✓ |
+| `blog/ark-domar-maewing-guia-babysitter/index.html` | ✓ | ✓ | ✓ |
 | `blog/ark-domar-managarmr-guia-mobilidade/index.html` | — | — | — |
-| `blog/ark-domar-mantis-chifre-deathworm/index.html` | — | — | — |
-| `blog/ark-domar-megalosaurus-noite/index.html` | — | — | — |
+| `blog/ark-domar-mantis-chifre-deathworm/index.html` | ✓ | ✓ | ✓ |
+| `blog/ark-domar-megalosaurus-noite/index.html` | ✓ | ✓ | ✓ |
 | `blog/ark-domar-megatherium-guia-broodmother/index.html` | — | — | — |
 | `blog/ark-domar-mosasaurus-guia-oceano-profundo/index.html` | — | — | — |
-| `blog/ark-domar-moschops-passivo-recursos/index.html` | — | — | — |
-| `blog/ark-domar-otter-lontra-perolas-isolamento/index.html` | — | — | — |
+| `blog/ark-domar-moschops-passivo-recursos/index.html` | ✓ | ✓ | ✓ |
+| `blog/ark-domar-otter-lontra-perolas-isolamento/index.html` | ✓ | ✓ | ✓ |
 | `blog/ark-domar-oviraptor-aumentar-ovos/index.html` | — | — | — |
 | `blog/ark-domar-procoptodon-bolsa-filhotes/index.html` | — | — | — |
 | `blog/ark-domar-rex-guia/index.html` | — | — | — |
 | `blog/ark-domar-roll-rat-mel-abelha/index.html` | — | — | — |
 | `blog/ark-domar-sinomacrops-chitin-mochila/index.html` | — | — | — |
-| `blog/ark-domar-snow-owl-guia-cura/index.html` | — | — | — |
+| `blog/ark-domar-snow-owl-guia-cura/index.html` | ✓ | ✓ | ✓ |
 | `blog/ark-domar-tapejara-bola-montaria-aerea/index.html` | — | — | — |
 | `blog/ark-domar-thylacoleo-guia-redwoods/index.html` | — | — | — |
 | `blog/ark-domar-triceratops-guia/index.html` | — | — | — |
@@ -194,7 +195,7 @@ Gerado a partir da árvore de arquivos do repositório. ✓ significa que a pág
 | `blog/ark-ragnarok-mapa-guia-iniciante/index.html` | — | — | — |
 | `blog/ark-reproducao-criaturas-guia/index.html` | — | — | — |
 | `blog/ark-reproducao-intervalo-e-gestao-de-casais/index.html` | — | — | — |
-| `blog/ark-rock-drake-ovos-aberration-guia/index.html` | — | — | — |
+| `blog/ark-rock-drake-ovos-aberration-guia/index.html` | ✓ | ✓ | ✓ |
 | `blog/ark-rock-drake-planar-e-escalar-aberration/index.html` | — | — | — |
 | `blog/ark-scorched-earth-agua-e-calor/index.html` | — | — | — |
 | `blog/ark-scorched-earth-calor-agua/index.html` | — | — | — |
@@ -224,7 +225,7 @@ Gerado a partir da árvore de arquivos do repositório. ✓ significa que a pág
 | `blog/ark-tusoteuthis-captura-no-fundo-do-mar/index.html` | — | — | — |
 | `blog/ark-valguero-zonas-subterraneas/index.html` | — | — | — |
 | `blog/ark-yutyrannus-coragem-e-rugido-de-medo/index.html` | — | — | — |
-| `blog/ativar-xmp-expo-memoria-ram/index.html` | — | — | — |
+| `blog/ativar-xmp-expo-memoria-ram/index.html` | ✓ | ✓ | ✓ |
 | `blog/atualizar-firmware-roteador-seguranca/index.html` | ✓ | ✓ | ✓ |
 | `blog/avif-ou-webp/index.html` | — | — | — |
 | `blog/backup-3-2-1/index.html` | — | — | — |
@@ -453,7 +454,7 @@ Gerado a partir da árvore de arquivos do repositório. ✓ significa que a pág
 | `blog/como-fazer-backup-whatsapp-nao-perder-conversas/index.html` | ✓ | ✓ | ✓ |
 | `blog/como-gravar-tela-celular-android-iphone/index.html` | ✓ | ✓ | ✓ |
 | `blog/como-liberar-espaco-google-fotos-sem-apagar-lembrancas/index.html` | ✓ | ✓ | ✓ |
-| `blog/como-limpar-cache-celular-android-liberar-espaco/index.html` | — | — | — |
+| `blog/como-limpar-cache-celular-android-liberar-espaco/index.html` | ✓ | ✓ | ✓ |
 | `blog/como-melhorar-anexos-de-remetentes-desconhecidos-erros-comuns-e-como-evita-los/index.html` | — | — | — |
 | `blog/como-melhorar-anexos-para-envio-erros-comuns-e-como-evita-los/index.html` | — | — | — |
 | `blog/como-melhorar-aplicativos-web-gratuitos-erros-comuns-e-como-evita-los/index.html` | — | — | — |
@@ -1274,7 +1275,7 @@ Gerado a partir da árvore de arquivos do repositório. ✓ significa que a pág
 | `blog/descobrir-dimensoes-pixels-imagem/index.html` | — | — | — |
 | `blog/dimensoes-imagens-layout-shift/index.html` | — | — | — |
 | `blog/diminuir-imagens-para-email/index.html` | — | — | — |
-| `blog/dns-over-https-navegador-configurar/index.html` | — | — | — |
+| `blog/dns-over-https-navegador-configurar/index.html` | ✓ | ✓ | ✓ |
 | `blog/docker-volumes-bind-mounts-diferencas/index.html` | — | — | — |
 | `blog/elden-ring-nightreign-guia-completo/index.html` | ✓ | ✓ | ✓ |
 | `blog/enviar-pdf-por-email/index.html` | — | — | — |
@@ -1294,27 +1295,27 @@ Gerado a partir da árvore de arquivos do repositório. ✓ significa que a pág
 | `blog/fortnite-infinite-the-game-awards-2026-anuncio/index.html` | ✓ | ✓ | ✓ |
 | `blog/forza-horizon-6-ps5-data-lancamento-o-que-esperar/index.html` | ✓ | ✓ | ✓ |
 | `blog/gamescom-latam-2027-data-local-games/index.html` | ✓ | ✓ | ✓ |
-| `blog/gerenciador-de-senhas-como-usar/index.html` | — | — | — |
+| `blog/gerenciador-de-senhas-como-usar/index.html` | ✓ | ✓ | ✓ |
 | `blog/ghost-of-yotei-guia-completo/index.html` | ✓ | ✓ | ✓ |
 | `blog/gif-png-webp-animado/index.html` | — | — | — |
 | `blog/git-rebase-vs-merge-quando-usar/index.html` | — | — | — |
 | `blog/git-stash-como-salvar-trabalho-temporario/index.html` | — | — | — |
 | `blog/github-actions-secrets-variaveis-ambiente/index.html` | ✓ | ✓ | ✓ |
-| `blog/google-agenda-organizar-rotina/index.html` | — | — | — |
+| `blog/google-agenda-organizar-rotina/index.html` | ✓ | ✓ | ✓ |
 | `blog/google-io-2027-data-o-que-esperar/index.html` | ✓ | ✓ | ✓ |
-| `blog/google-lens-como-usar-pesquisa-imagem/index.html` | — | — | — |
+| `blog/google-lens-como-usar-pesquisa-imagem/index.html` | ✓ | ✓ | ✓ |
 | `blog/gta-5-modo-historia-guia-tres-protagonistas/index.html` | — | — | — |
 | `blog/gta-5-tres-protagonistas-trocar-personagem/index.html` | — | — | — |
 | `blog/gta-6-atualizacao-1-003-trilha-sonora-justice/index.html` | ✓ | ✓ | ✓ |
-| `blog/gta-6-comecar-campanha-primeiras-horas-dicas/index.html` | — | — | — |
-| `blog/gta-6-como-explorar-leonida-sem-spoilers/index.html` | — | — | — |
-| `blog/gta-6-guia-inicial-leonida-personagens/index.html` | — | — | — |
+| `blog/gta-6-comecar-campanha-primeiras-horas-dicas/index.html` | ✓ | ✓ | ✓ |
+| `blog/gta-6-como-explorar-leonida-sem-spoilers/index.html` | ✓ | ✓ | ✓ |
+| `blog/gta-6-guia-inicial-leonida-personagens/index.html` | ✓ | ✓ | ✓ |
 | `blog/gta-6-informacoes-oficiais-como-verificar/index.html` | — | — | — |
-| `blog/gta-6-jason-lucia-relacao-personagens-guia/index.html` | — | — | — |
-| `blog/gta-6-mapa-leonida-regioes-vice-city/index.html` | — | — | — |
-| `blog/gta-6-plataformas-edicoes-atualizacoes-guia-compra/index.html` | — | — | — |
+| `blog/gta-6-jason-lucia-relacao-personagens-guia/index.html` | ✓ | ✓ | ✓ |
+| `blog/gta-6-mapa-leonida-regioes-vice-city/index.html` | ✓ | ✓ | ✓ |
+| `blog/gta-6-plataformas-edicoes-atualizacoes-guia-compra/index.html` | ✓ | ✓ | ✓ |
 | `blog/gta-6-the-game-awards-2026-indicacoes-recordes/index.html` | ✓ | ✓ | ✓ |
-| `blog/gta-6-veiculos-carros-motos-barcos-guia/index.html` | — | — | — |
+| `blog/gta-6-veiculos-carros-motos-barcos-guia/index.html` | ✓ | ✓ | ✓ |
 | `blog/gta-online-comecar-do-zero/index.html` | — | — | — |
 | `blog/gta-online-ganhar-dinheiro-sem-glitches/index.html` | — | — | — |
 | `blog/gta-online-iniciantes-primeiros-negocios/index.html` | — | — | — |
@@ -1325,9 +1326,9 @@ Gerado a partir da árvore de arquivos do repositório. ✓ significa que a pág
 | `blog/identificar-links-suspeitos/index.html` | — | — | — |
 | `blog/ifa-berlin-2027-data-local-eletronicos/index.html` | ✓ | ✓ | ✓ |
 | `blog/imagens-responsivas-srcset-sizes/index.html` | — | — | — |
-| `blog/ipad-air-m3-vs-galaxy-tab-s10-fe/index.html` | — | — | — |
+| `blog/ipad-air-m3-vs-galaxy-tab-s10-fe/index.html` | ✓ | ✓ | ✓ |
 | `blog/iphone-17-pro-max-vs-galaxy-s25-ultra/index.html` | ✓ | ✓ | ✓ |
-| `blog/iphone-17-vs-galaxy-s25/index.html` | — | — | — |
+| `blog/iphone-17-vs-galaxy-s25/index.html` | ✓ | ✓ | ✓ |
 | `blog/jpeg-progressivo-como-funciona/index.html` | — | — | — |
 | `blog/kindle-paperwhite-vs-kobo-libra-colour/index.html` | — | — | — |
 | `blog/lazy-loading-imagens/index.html` | — | — | — |
@@ -1340,22 +1341,22 @@ Gerado a partir da árvore de arquivos do repositório. ✓ significa que a pág
 | `blog/margens-sangria-impressao/index.html` | — | — | — |
 | `blog/medir-peso-imagens-pagina/index.html` | — | — | — |
 | `blog/melhorar-documentos-digitalizados/index.html` | — | — | — |
-| `blog/melhores-smartwatches-baratos-alternativas-redmi-watch-5-active/index.html` | — | — | — |
+| `blog/melhores-smartwatches-baratos-alternativas-redmi-watch-5-active/index.html` | ✓ | ✓ | ✓ |
 | `blog/metadados-exif-fotografias/index.html` | — | — | — |
 | `blog/metro-2039-data-lancamento-o-que-esperar/index.html` | ✓ | ✓ | ✓ |
 | `blog/metroid-ravenous-data-lancamento-o-que-esperar/index.html` | ✓ | ✓ | ✓ |
 | `blog/modelos-documentos-retrabalho/index.html` | — | — | — |
 | `blog/modo-nao-perturbe-android-iphone-configurar/index.html` | ✓ | ✓ | ✓ |
-| `blog/monitor-gamer-hz-resolucao-painel-como-escolher/index.html` | — | — | — |
+| `blog/monitor-gamer-hz-resolucao-painel-como-escolher/index.html` | ✓ | ✓ | ✓ |
 | `blog/mostrar-extensoes-arquivos-windows/index.html` | — | — | — |
 | `blog/mwc-barcelona-2027-data-temas-conectividade/index.html` | ✓ | ✓ | ✓ |
-| `blog/nintendo-switch-2-vs-steam-deck-oled/index.html` | — | — | — |
+| `blog/nintendo-switch-2-vs-steam-deck-oled/index.html` | ✓ | ✓ | ✓ |
 | `blog/nomear-versionar-documentos/index.html` | — | — | — |
 | `blog/notebook-superaquecendo-diagnosticar-temperatura/index.html` | — | — | — |
 | `blog/nvidia-gtc-2027-data-ia-gpus/index.html` | ✓ | ✓ | ✓ |
 | `blog/o-que-e-dpi/index.html` | — | — | — |
 | `blog/o-que-e-pdfa/index.html` | — | — | — |
-| `blog/o-que-e-phishing-como-identificar-golpes/index.html` | — | — | — |
+| `blog/o-que-e-phishing-como-identificar-golpes/index.html` | ✓ | ✓ | ✓ |
 | `blog/o-que-e-vpn-quando-usar/index.html` | — | — | — |
 | `blog/ocr-em-pdf/index.html` | — | — | — |
 | `blog/organizar-arquivos-pastas/index.html` | — | — | — |
@@ -1366,14 +1367,14 @@ Gerado a partir da árvore de arquivos do repositório. ✓ significa que a pág
 | `blog/padrao-nomes-arquivos-equipes/index.html` | — | — | — |
 | `blog/padronizar-maiusculas-minusculas/index.html` | — | — | — |
 | `blog/palavra-caractere-token/index.html` | — | — | — |
-| `blog/pc-gamer-como-escolher-processador-placa-video/index.html` | — | — | — |
-| `blog/pc-gamer-identificar-gargalo-cpu-gpu/index.html` | — | — | — |
+| `blog/pc-gamer-como-escolher-processador-placa-video/index.html` | ✓ | ✓ | ✓ |
+| `blog/pc-gamer-identificar-gargalo-cpu-gpu/index.html` | ✓ | ✓ | ✓ |
 | `blog/pdf-digitalizado/index.html` | — | — | — |
 | `blog/pdf-ou-docx/index.html` | — | — | — |
 | `blog/pdf-pronto-para-impressao/index.html` | — | — | — |
 | `blog/phantom-blade-zero-guia-completo/index.html` | ✓ | ✓ | ✓ |
 | `blog/pixels-centimetros-resolucao/index.html` | — | — | — |
-| `blog/placa-de-video-como-escolher-vram-rtx-radeon/index.html` | — | — | — |
+| `blog/placa-de-video-como-escolher-vram-rtx-radeon/index.html` | ✓ | ✓ | ✓ |
 | `blog/png8-png24-diferenca/index.html` | — | — | — |
 | `blog/pokemon-legends-z-a-guia-comecar/index.html` | ✓ | ✓ | ✓ |
 | `blog/ponto-restauracao-windows-criar-recuperar/index.html` | — | — | — |
@@ -1386,9 +1387,9 @@ Gerado a partir da árvore de arquivos do repositório. ✓ significa que a pág
 | `blog/privacidade-imagens-metadados/index.html` | — | — | — |
 | `blog/proteger-arquivo-env-segredos-git/index.html` | — | — | — |
 | `blog/proteger-pdf-com-senha/index.html` | — | — | — |
-| `blog/ps5-liberar-espaco-armazenamento/index.html` | — | — | — |
+| `blog/ps5-liberar-espaco-armazenamento/index.html` | ✓ | ✓ | ✓ |
 | `blog/ps5-pro-vs-xbox-series-x/index.html` | ✓ | ✓ | ✓ |
-| `blog/ps5-vs-ps5-pro-diferencas-vale-a-pena/index.html` | — | — | — |
+| `blog/ps5-vs-ps5-pro-diferencas-vale-a-pena/index.html` | ✓ | ✓ | ✓ |
 | `blog/ps6-rumores-confirmacoes-guia/index.html` | — | — | — |
 | `blog/qr-code-cardapios/index.html` | — | — | — |
 | `blog/qr-code-cartao-visita/index.html` | ✓ | ✓ | ✓ |
@@ -1397,9 +1398,9 @@ Gerado a partir da árvore de arquivos do repositório. ✓ significa que a pág
 | `blog/qr-code-para-wifi/index.html` | — | — | — |
 | `blog/qr-code-pode-expirar/index.html` | — | — | — |
 | `blog/qr-estatico-dinamico/index.html` | — | — | — |
-| `blog/qual-console-comprar-para-jogar-gta-6-ps5-xbox-series/index.html` | — | — | — |
+| `blog/qual-console-comprar-para-jogar-gta-6-ps5-xbox-series/index.html` | ✓ | ✓ | ✓ |
 | `blog/reduzir-fotos-para-whatsapp/index.html` | — | — | — |
-| `blog/reduzir-latencia-fone-bluetooth-pc/index.html` | — | — | — |
+| `blog/reduzir-latencia-fone-bluetooth-pc/index.html` | ✓ | ✓ | ✓ |
 | `blog/reduzir-lcp-imagens/index.html` | — | — | — |
 | `blog/reduzir-tamanho-pdf/index.html` | — | — | — |
 | `blog/relatorio-bateria-windows/index.html` | — | — | — |
@@ -1417,23 +1418,23 @@ Gerado a partir da árvore de arquivos do repositório. ✓ significa que a pág
 | `blog/stranger-than-heaven-data-lancamento-o-que-esperar/index.html` | ✓ | ✓ | ✓ |
 | `blog/svg-ou-png/index.html` | — | — | — |
 | `blog/tamanho-impressao-qr-code/index.html` | ✓ | ✓ | ✓ |
-| `blog/taxa-atualizacao-monitor-hz-configurar/index.html` | — | — | — |
-| `blog/testar-qr-code/index.html` | — | — | — |
+| `blog/taxa-atualizacao-monitor-hz-configurar/index.html` | ✓ | ✓ | ✓ |
+| `blog/testar-qr-code/index.html` | ✓ | ✓ | ✓ |
 | `blog/texto-alternativo-imagens/index.html` | — | — | — |
 | `blog/the-game-awards-2026-data-horario-indicados-como-assistir/index.html` | ✓ | ✓ | ✓ |
 | `blog/the-witcher-4-the-game-awards-2026-o-que-esperar/index.html` | ✓ | ✓ | ✓ |
 | `blog/tiff-para-que-serve/index.html` | — | — | — |
-| `blog/transferir-arquivos-celular-pc-sem-cabo/index.html` | — | — | — |
+| `blog/transferir-arquivos-celular-pc-sem-cabo/index.html` | ✓ | ✓ | ✓ |
 | `blog/usar-nfc-com-seguranca-celular/index.html` | — | — | — |
-| `blog/verificacao-em-duas-etapas-ativar-google-whatsapp-instagram/index.html` | — | — | — |
+| `blog/verificacao-em-duas-etapas-ativar-google-whatsapp-instagram/index.html` | ✓ | ✓ | ✓ |
 | `blog/verificar-antes-baixar-arquivo/index.html` | — | — | — |
-| `blog/verificar-hash-sha256-arquivo-windows/index.html` | — | — | — |
+| `blog/verificar-hash-sha256-arquivo-windows/index.html` | ✓ | ✓ | ✓ |
 | `blog/versoes-arquivos-sem-confusao/index.html` | — | — | — |
 | `blog/vrr-freesync-gsync-como-funciona/index.html` | — | — | — |
 | `blog/web-summit-rio-2027-data-local-tecnologia/index.html` | ✓ | ✓ | ✓ |
 | `blog/webp-jpg-png-diferencas/index.html` | — | — | — |
 | `blog/windows-sandbox-testar-aplicativos-isolamento/index.html` | ✓ | ✓ | ✓ |
-| `blog/wsl2-onde-guardar-arquivos-projetos/index.html` | — | — | — |
+| `blog/wsl2-onde-guardar-arquivos-projetos/index.html` | ✓ | ✓ | ✓ |
 | `blog/xbox-series-x-vs-series-s-qual-escolher/index.html` | — | — | — |
-| `blog/xbox-series-x-vs-series-s/index.html` | — | — | — |
+| `blog/xbox-series-x-vs-series-s/index.html` | ✓ | ✓ | ✓ |
 | `blog/zip-e-rar-diferencas/index.html` | — | — | — |

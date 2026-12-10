@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f8fa">
+<title>ARK ASE：蜂巢空无一物、蜂后不出现？看看如何修复 | AntroLab</title>
+<meta name="description" content="了解为什么 ARK Survival Evolved 的蜂巢在 The Island 单人模式中是空的，以及如何在不丢失进度的情况下刷新生成点。">
+<link rel="canonical" href="https://antrolab.com.br/zh/blog/ark-colmeias-vazias-abelha-rainha-single-player/"><link rel="alternate" hreflang="pt-BR" href="https://antrolab.com.br/blog/ark-colmeias-vazias-abelha-rainha-single-player/"><link rel="alternate" hreflang="en" href="https://antrolab.com.br/en/blog/ark-colmeias-vazias-abelha-rainha-single-player/"><link rel="alternate" hreflang="es" href="https://antrolab.com.br/es/blog/ark-colmeias-vazias-abelha-rainha-single-player/"><link rel="alternate" hreflang="zh-Hans" href="https://antrolab.com.br/zh/blog/ark-colmeias-vazias-abelha-rainha-single-player/"><link rel="alternate" hreflang="x-default" href="https://antrolab.com.br/blog/ark-colmeias-vazias-abelha-rainha-single-player/"><meta name="robots" content="index,follow">
+<meta property="og:type" content="article"><meta property="og:locale" content="zh_CN"><meta property="og:site_name" content="AntroLab"><meta property="og:title" content="ARK ASE：蜂巢空无一物、蜂后不出现？看看如何…"><meta property="og:description" content="了解为什么 ARK Survival Evolved 的蜂巢在 The Island 单人模式中是空的，以及如何在不丢失进度的情况下刷新生成点。">
+<meta name="twitter:card" content="summary"><meta property="og:url" content="https://antrolab.com.br/zh/blog/ark-colmeias-vazias-abelha-rainha-single-player/">
+<meta name="twitter:title" content="ARK ASE：蜂巢空无一物、蜂后不出现？看看如何…"><meta name="twitter:description" content="了解为什么 ARK Survival Evolved 的蜂巢在 The Island 单人模式中是空的，以及如何在不丢失进度的情况下刷新生成点。">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/css/styles.css"><script defer src="https://unpkg.com/lucide@latest"></script><script defer src="/assets/js/app.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"ARK ASE：蜂巢空无一物、蜂后不出现？看看如何修复","description":"了解为什么 ARK Survival Evolved 的蜂巢在 The Island 单人模式中是空的，以及如何在不丢失进度的情况下刷新生成点。","datePublished":"2026-12-06","dateModified":"2026-12-06","inLanguage":"zh-Hans","mainEntityOfPage":{"@type":"WebPage","@id":"https://antrolab.com.br/zh/blog/ark-colmeias-vazias-abelha-rainha-single-player/"},"author":{"@type":"Organization","name":"AntroLab 团队","url":"https://antrolab.com.br/zh/sobre/"},"publisher":{"@type":"Organization","name":"AntroLab","url":"https://antrolab.com.br/zh/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"为什么 ARK ASE 的所有蜂巢在单人模式中都是空的？","acceptedAnswer":{"@type":"Answer","text":"ARK Survival Evolved 中存在一个错误：重新加载存档时，野生蜂后会被移除。蜂巢结构仍在，但没有蜂后，而且她通常不会在单人模式中重新出现。"}},{"@type":"Question","name":"DestroyWildDinos 能解决空蜂巢问题吗？","acceptedAnswer":{"@type":"Answer","text":"不是针对性的修复。该命令会移除野生生物，但不会移除蜂巢结构。它们可能继续留在地图上而没有蜂后。"}},{"@type":"Question","name":"如何在 ARK 中移除所有空蜂巢？","acceptedAnswer":{"@type":"Answer","text":"在控制台中，命令 cheat DestroyAll BeeHive_C 1 会移除地图上的蜂巢结构，包括玩家放置的蜂巢。之后需要等待新的生成；结果没有保证。"}},{"@type":"Question","name":"删除蜂巢能彻底修复蜂后的错误吗？","acceptedAnswer":{"@type":"Answer","text":"不能。移除空蜂巢可以让新的生成尝试成为可能，但不能修复单人模式中蜂后的持久性错误。离开并重新加载世界后，问题可能会再次出现。"}}]}]}</script>
+</head>
+<body><div id="site-header"></div>
+<main class="wrap">
+<nav class="breadcrumbs" aria-label="您当前的位置"><a href="/zh/">首页</a><span>/</span><a href="/zh/blog/">博客</a><span>/</span><a href="/zh/guias/ark/">ARK</a><span>/</span><span>空蜂巢</span></nav>
+<section class="page-hero"><span class="eyebrow">ANTROLAB GAMES / ARK SURVIVAL EVOLVED</span><h1>ARK ASE：蜂巢空无一物、蜂后不出现？看看如何修复</h1><p>了解 The Island 单人模式中蜂后的错误，弄清蜂巢为什么还留在地图上，并了解如何刷新生成点——不要把这个操作误认为是彻底的修复。</p><div class="article-meta"><span>AntroLab 团队</span><span>发布于 2026/12/06</span><span>阅读时间：8–10 分钟</span></div></section>
+<div class="article-layout"><article class="article-content">
+<p class="article-disclaimer"><strong>独立内容：</strong> 本指南与 Studio Wildcard 没有关联，也未获得其赞助或认可。ARK 及其元素属于各自的权利人。所述命令适用于 PC 版 ARK: Survival Evolved (ASE)；不要与 ARK: Survival Ascended (ASA) 混淆。</p>
+
+
+<p>在 The Island 找到一个巨型蜂巢却发现它完全是空的，令人沮丧，尤其是当目标是获得一只蜂后以生产巨型蜂蜜时。在 <strong>ARK: Survival Evolved 单人模式</strong>，这可能是由于一个已知的错误：当世界被保存并重新加载时，野生蜂后会被移除，而蜂巢结构仍留在场景中。</p>
+
+
+<p>本指南解释了原因、如何确认是否有蜂后已加载、这些命令的实际作用，以及如何尝试刷新蜂巢。最重要的一点是：不要把清除空结构误认为是彻底修复该错误的方法。</p>
+<h2 id="secao-1">为什么 ARK ASE 的蜂巢会变空？</h2>
+<p>在 Survival Evolved 版本中，单人模式存在一个与以下实体相关的持久性问题 <code>Bee_Queen_Character_BP_C</code>。当玩家结束会话并重新加载存档时，野生蜂后可能会被删除。蜂巢（<code>BeeHive_C</code>）仍然可见，但里面不再有蜂后。</p>
+<p>这种行为尤其令人困惑，因为该结构看起来仍然像一个正常的蜂巢。然而，打破它并不能保证会出现蜂后：如果结构已经是空的，里面就没有储存的蜂后可以出来。ARK 社区文档还记录称，在这个保存周期之后，蜂后在单人模式中通常不会重新出现。</p>
+<p>这并不一定意味着你的地图已损坏或你配置有误。这是 ASE 已知的缺陷。也不应与 ARK: Survival Ascended 的行为混淆，后者存在差异和其他生成报告。</p>
+
+
+<h2 id="secao-2">如何确认是否存在蜂巢和蜂后？</h2>
+<p>打开游戏的命令控制台并使用以下命令。在 PC 上，打开控制台的默认按键可能因配置而异；在某些安装中，需要在选项中启用控制台访问。</p>
+<h3>检查蜂巢结构</h3>
+<pre><code>cheat GetAllState BeeHive_C</code></pre>
+<p>此命令会搜索蜂巢结构的实例。输出可能会记录在游戏日志中，而不会作为普通消息显示在屏幕上。</p>
+<h3>检查已加载的蜂后</h3>
+<pre><code>cheat GetAllState Bee_Queen_Character_BP_C</code></pre>
+<p>如果没有列出蜂后，说明该命令当时没有找到已加载的实体。在单人模式中，生成可能取决于区域是否已加载；因此，请在访问蜂巢常出现区域之后重复检查。单独没有结果并不能证明整张地图都没有蜂后。</p>
+<p>要在 PC 上查看输出，可以通过 Steam 使用启动选项启动 ARK <code>-log</code>。这会打开一个日志窗口，可以显示命令返回的行。如果不再需要，请之后移除该选项。</p>
+<h2 id="secao-3">如何清除空蜂巢并尝试生成新的？</h2>
+<p>如果你确认现有的蜂巢是空的，社区会使用一种清理结构的操作，让地图尝试生成新的蜂巢。开始之前，请关闭游戏并复制存档文件夹，以便有机会恢复。复制是一种预防措施：以下命令会改变世界的保存状态。</p>
+<ol>
+<li>进入你的 The Island 单人世界并打开控制台。</li>
+<li>执行清除蜂巢的命令：</li>
+</ol>
+<pre><code>cheat DestroyAll BeeHive_C 1</code></pre>
+<p><strong>注意：</strong> 此命令会移除所有 <code>BeeHive_C</code> 结构，包括玩家放置的蜂巢。如果有你想保留的已驯服或已建造的蜂巢，请不要在未考虑这一损失的情况下执行该命令。最后一个参数会将清除范围扩大到包括玩家建筑。</p>
+<ol start="3"><li>无需执行 <code>DestroyWildDinos</code> 作为此次清理的必需部分。这个命令会清除野生生物，但不会删除蜂巢结构；因此可能会让空蜂巢留在地图上。</li><li>远离生成区域，等待游戏处理该区域，然后回来查看是否生成了新的蜂巢。</li><li>找到新蜂巢后，在准备驯服之前确认是否有蜜蜂活动。</li></ol>
+<p>该命令会移除现有结构；它不会立即生成一只蜂后，也不能保证下一次生成会有蜂后。重新出现的几率和时间取决于地图的生成系统和区域加载。</p>
+<h2 id="secao-4">为什么不只用 DestroyWildDinos？</h2>
+<p>命令 <code>cheat DestroyWildDinos</code> 会移除地图上的野生生物，以便重新生成种群。它并非用于删除环境结构，例如蜂巢和河狸坝。</p>
+<p>实际上，如果蜂后被移除而蜂巢还在，清除恐龙并不会把那个空结构变成有蜂后的蜂巢。因此，针对无蜂后蜂巢这一具体问题，社区建议在任何刷新尝试留下旧结构后清理蜂巢结构。</p>
+<p>仅在 <code>DestroyWildDinos</code> 你还想刷新野生生物的总体种群时才使用它。它对本文的具体操作并非必需，还可能影响你一直在追踪的野生动物。</p>
+<h2 id="secao-5">找到有蜂后的蜂巢时如何驯服蜂后？</h2>
+<p>巨型蜂后不是通过击晕驯服的。驯服过程是被动式的，需要小心不要杀死蜂后或激怒她。在 ASE 中，稀有花朵是已知的驯服食物；简易饲料在该生物的参考资料中也被列为首选食物。请务必查看你的版本和世界设置的相关信息。</p>
+<ul>
+<li><strong>准备防护：</strong> 吉利服和驱虫剂有助于降低接近过程中的风险。</li>
+<li><strong>准备捕捉：</strong> 木笼可以在蜂后离开蜂巢后帮助困住她。在捕捉策略中，巨型蜂蜜可用作诱饵，把她引到陷阱处。小心守卫蜂巢的工蜂。</li>
+<li><strong>打破有蜂后的蜂巢：</strong> 蜂后可能会飞出来并生成雄蜂。不要直接攻击蜂后。</li>
+<li><strong>被动喂食：</strong> 小心接近，并在互动可用时使用合适的驯服食物。避免碰到她或激怒她。</li>
+<li><strong>收回已驯服的蜂后：</strong> 驯服后，她可以转化为可放置的蜂巢，生产巨型蜂蜜，并且需要稀有花朵来维持/生产。</li>
+</ul>
+<p>该方法可能需要陷阱和谨慎的站位。如果蜂后不接受食物，先退开并确认她是否变得具有攻击性，然后再继续尝试。不要仅因为结构可见就认为一个安静的蜂巢是有蜂后的。</p>
+<h2 id="secao-6">这个错误能在单人模式中彻底修复吗？</h2>
+<p>删除空蜂巢是尝试刷新生成点，而不是修复持久性缺陷。如果出现新的蜂后，当你离开世界并重新加载存档时，她仍可能消失。因此，在结束会话之前成功驯服一只蜂后，可能无法在原版单人模式中长期解决问题。</p>
+<p>社区参考资料本身记录称，常规驯服仅在新地图的第一次会话中可行，即在第一次离开并加载世界之前。此后，在原版单人模式中，没有记录在案的彻底修复蜂后持久性的方法。如果优先目标是长期保留一只蜂后，替代方案是使用托管的专用/本地服务器而不是单人模式，或者使用命令生成该生物。这些选项会改变游戏体验；它们对于测试蜂巢清理并非必需，应有意识地选择。</p>
+<h2 id="secao-7">命令汇总</h2>
+<table><thead><tr><th>命令</th><th>作用</th><th>对这个错误有用吗？</th></tr></thead><tbody>
+<tr><td><code>cheat GetAllState BeeHive_C</code></td><td>列出找到的蜂巢结构。</td><td>诊断。</td></tr>
+<tr><td><code>cheat GetAllState Bee_Queen_Character_BP_C</code></td><td>列出找到/已加载的蜂后。</td><td>诊断。</td></tr>
+<tr><td><code>cheat DestroyAll BeeHive_C 1</code></td><td>移除蜂巢结构，包括玩家放置的蜂巢。</td><td>是，作为尝试刷新生成点的手段。</td></tr>
+<tr><td><code>cheat DestroyWildDinos</code></td><td>移除野生生物，而不是蜂巢结构。</td><td>不是针对性的修复。</td></tr>
+</tbody></table>
+<h2>常见问题：ARK 中的空蜂巢疑问</h2>
+<h3>为什么 The Island 上的所有蜂巢都是空的？</h3><p>在 ASE 单人模式中，重新加载存档时蜂后可能会被移除。结构仍留在地图上，但没有蜂后。</p>
+<h3>如果我摧毁所有蜂巢，它们还会回来吗？</h3><p>地图可以在生成点生成新的结构，但这不是即时的，也没有保证。蜂后持久性错误可能仍然存在。</p>
+<h3>DestroyWildDinos 会删除蜂巢吗？</h3><p>不会。它会移除野生生物，而蜂巢结构可能仍空着留在地图上。</p>
+<h3>这个问题在 ARK: Survival Ascended 中也会发生吗？</h3><p>本文描述的错误是针对 ARK: Survival Evolved 记录的。Ascended 有自己的行为和生成报告；不要自动将相同的诊断方法应用于两个版本。</p>
+<h2>参考资料与更新</h2>
+<ul>
+<li><a href="https://ark.wiki.gg/wiki/Queen_Bee" target="_blank" rel="noopener noreferrer">ARK Official Community Wiki — Queen Bee</a>：行为、驯服与单人模式错误。</li>
+<li><a href="https://ark.wiki.gg/wiki/Hive" target="_blank" rel="noopener noreferrer">ARK Official Community Wiki — Bee Hive</a>：蜂巢实体与诊断/清除命令。</li>
+<li><a href="https://steamcommunity.com/app/346110/discussions/0/3200370144980648473/" target="_blank" rel="noopener noreferrer">Steam Community — Empty bee hives</a>：玩家关于清理结构与重新生成的讨论。</li>
+</ul>
+<p>机制可能因更新、地图、模组和配置而异。本文专门介绍 The Island 单人模式下的 ARK: Survival Evolved，更新于 2026/12/06。</p>
+<h2>继续阅读</h2>
+<ul>
+<li><a href="/zh/guias/ark/">ARK 中央指南：生物、地图、资源与进度</a></li>
+<li><a href="/blog/ark-domar-triceratops-guia/">ARK：如何驯服三角龙并使用其冲锋</a></li>
+<li><a href="/blog/ark-domar-roll-rat-mel-abelha/">ARK：如何在 Aberration 用蜂蜜驯服滚鼠</a></li>
+<li><a href="/zh/blog/">查看所有 AntroLab Games 指南</a></li>
+</ul>
+</article>
+<aside class="article-aside"><h2>本文内容</h2><a href="#secao-1">为什么蜂巢会变空？</a><a href="#secao-2">如何确认蜂巢和蜂后</a><a href="#secao-3">如何刷新蜂巢</a><a href="#secao-4">为什么不只用 DestroyWildDinos？</a><a href="#secao-5">如何驯服蜂后</a><a href="#secao-6">这个错误能修复吗？</a><a href="#secao-7">命令汇总</a><a href="/zh/guias/ark/">ARK 中央指南</a></aside>
+</div></main><div id="site-footer"></div></body></html>

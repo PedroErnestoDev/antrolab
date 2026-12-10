@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f8fa">
+<title>Bluetooth headphones on PC: how to reduce audio delay | AntroLab</title><meta name="description" content="Is your Bluetooth headphones audio delayed on your PC? Understand the causes, adjust Windows, check codecs and find out when an adapter or different headphones solve it.">
+<link rel="canonical" href="https://antrolab.com.br/en/blog/reduzir-latencia-fone-bluetooth-pc/"><link rel="alternate" hreflang="pt-BR" href="https://antrolab.com.br/blog/reduzir-latencia-fone-bluetooth-pc/"><link rel="alternate" hreflang="en" href="https://antrolab.com.br/en/blog/reduzir-latencia-fone-bluetooth-pc/"><link rel="alternate" hreflang="es" href="https://antrolab.com.br/es/blog/reduzir-latencia-fone-bluetooth-pc/"><link rel="alternate" hreflang="zh-Hans" href="https://antrolab.com.br/zh/blog/reduzir-latencia-fone-bluetooth-pc/"><link rel="alternate" hreflang="x-default" href="https://antrolab.com.br/blog/reduzir-latencia-fone-bluetooth-pc/"><meta name="robots" content="index,follow">
+<meta property="og:type" content="article"><meta property="og:locale" content="en_US"><meta property="og:site_name" content="AntroLab"><meta property="og:title" content="Bluetooth headphones on PC: how to reduce audio delay"><meta property="og:description" content="Is your Bluetooth headphones audio delayed on your PC? Understand the causes, adjust Windows, check codecs and find out when an adapter or different headphones solve it."><meta property="og:url" content="https://antrolab.com.br/en/blog/reduzir-latencia-fone-bluetooth-pc/">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Bluetooth headphones on PC: how to reduce audio delay"><meta name="twitter:description" content="Is your Bluetooth headphones audio delayed on your PC? Understand the causes, adjust Windows, check codecs and find out when an adapter or different headphones solve it.">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/css/styles.css"><script defer src="https://unpkg.com/lucide@latest"></script><script defer src="/assets/js/app.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"Bluetooth headphones on PC: how to reduce audio delay","description":"Is your Bluetooth headphones audio delayed on your PC? Understand the causes, adjust Windows, check codecs and find out when an adapter or different headphones solve it.","datePublished":"2026-12-06","dateModified":"2026-12-06","inLanguage":"en","mainEntityOfPage":{"@type":"WebPage","@id":"https://antrolab.com.br/en/blog/reduzir-latencia-fone-bluetooth-pc/"},"author":{"@type":"Organization","name":"AntroLab Editorial Team","url":"https://antrolab.com.br/en/sobre/"},"publisher":{"@type":"Organization","name":"AntroLab","url":"https://antrolab.com.br/en/"},"articleSection":"Technology"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why do Bluetooth headphones lag on PC?","acceptedAnswer":{"@type":"Answer","text":"The delay can come from encoding, transmission, buffers, app processing, the driver or the headphones themselves. Total latency results from several stages."}},{"@type":"Question","name":"Does changing the codec always reduce latency?","acceptedAnswer":{"@type":"Answer","text":"No. The codec must be compatible with the computer and the headphones, and the result also depends on the implementation, the driver and the transmission mode."}},{"@type":"Question","name":"Does Bluetooth LE Audio work on any Windows 11 PC?","acceptedAnswer":{"@type":"Answer","text":"No. Compatible support is needed on the computer, the Bluetooth radio, the drivers and the headphones. Having Bluetooth LE does not guarantee LE Audio support."}}]}]}</script>
+</head>
+<body><div id="site-header"></div><main class="wrap">
+<nav class="breadcrumbs" aria-label="You are here"><a href="/en/">Home</a><span>/</span><a href="/en/blog/">Blog</a><span>/</span><span aria-current="page">Audio and connectivity</span></nav>
+<section class="page-hero"><span class="eyebrow">TECHNOLOGY / PRACTICAL GUIDE</span><h1>Bluetooth headphones on PC: how to reduce audio delay</h1><p>Is your Bluetooth headphones audio delayed on your PC? Understand the causes, adjust Windows, check codecs and find out when an adapter or different headphones solve it.</p><div class="article-meta"><span>AntroLab Editorial Team</span><span>Published December 6, 2026</span><span>7–9 min read</span></div></section>
+<div class="article-layout"><article class="article-content">
+<p><strong>Direct answer:</strong> to reduce the delay of Bluetooth headphones on your computer, first confirm whether the problem is in the app, the connection or the headphones themselves. Update the Bluetooth driver, move the device closer, avoid interference and check whether both sides offer a compatible low-latency mode. There is no universal setting that eliminates the delay of any PC and headset combination.</p>
+<p>Latency is the interval between the sound being generated and its playback. In videos, the app can compensate for part of the difference by synchronizing image and audio; in games, virtual instruments and calls, the delay is more noticeable because the response must follow a real-time action. The documentation from <a href="https://learn.microsoft.com/pt-br/windows-hardware/drivers/audio/low-latency-audio" target="_blank" rel="noopener">Microsoft on low-latency audio</a> explains that the chain includes buffers, processing, driver and hardware.</p>
+<h2 id="secao-1">Identify when the delay happens</h2>
+<p>Before changing settings, reproduce the same scenario in more than one app. Compare a local video, a browser video and a game. If the delay appears in only one program, investigate that app's sync and audio settings. If it happens in all of them, focus the diagnosis on Windows, the adapter and the headphones.</p>
+<table><thead><tr><th>Symptom</th><th>Possible cause</th><th>First test</th></tr></thead><tbody>
+<tr><td>Delay in only one game</td><td>Audio engine, sync or game settings</td><td>Try another game and adjust the audio option in the first one</td></tr>
+<tr><td>Delay in all apps</td><td>Driver, codec, connection or headphones</td><td>Reconnect and try another Bluetooth device</td></tr>
+<tr><td>Dropouts and delay together</td><td>Interference, distance or radio congestion</td><td>Move the headphones closer and reduce obstacles</td></tr>
+<tr><td>Sound changes when the microphone is enabled</td><td>Profile or communication mode switch</td><td>Check the selected input and output device</td></tr>
+</tbody></table>
+<h2 id="secao-2">Initial adjustments in Windows</h2>
+<ol>
+<li>Open <strong>Settings → Bluetooth &amp; devices → Devices</strong> and remove the paired headphones.</li>
+<li>Turn Bluetooth off and on again and put the headphones back into pairing mode.</li>
+<li>Pair again and test without other audio devices connected.</li>
+<li>Open <strong>Settings → System → Sound</strong> and confirm that the selected output is the correct headphones.</li>
+<li>In <strong>More sound settings</strong>, check whether the app is using a different output than the one chosen in the system.</li>
+<li>Install Windows updates and the Bluetooth driver provided by the manufacturer of the computer or adapter.</li>
+</ol>
+<p>Do not install driver packages from unknown sites or utilities that promise to “zero out” latency. Prefer official support from the manufacturer of the PC, motherboard or adapter.</p>
+<h2 id="secao-3">Distance, interference and positioning</h2>
+<p>Bluetooth operates in the 2.4 GHz band, which is also used by Wi-Fi networks and other devices. Walls, the computer case, metal surfaces and the position of the adapter can harm stability. If the computer is under the desk, try the adapter in a front USB port or on a short USB extension cable to position it with a clearer line of sight.</p>
+<ul>
+<li>Test a few meters from the computer, without obstacles.</li>
+<li>Avoid leaving the adapter touching USB hubs and peripherals during diagnosis.</li>
+<li>Temporarily disconnect Bluetooth accessories that are not in use.</li>
+<li>If there are dropouts, try another position for the Wi-Fi router or a different Wi-Fi band, when possible.</li>
+</ul>
+<p>These tests help identify interference, but they do not turn a high-latency headset into a model made for competitive gaming.</p>
+<h2 id="secao-4">Codec, A2DP, HFP and LE Audio: what changes?</h2>
+<p>Bluetooth Classic uses different profiles for playback and communication. A2DP is aimed at stereo playback, while HFP serves hands-free and microphone scenarios. When the microphone on some headsets is enabled, the system may change profile and the perceived audio quality. Microsoft's <a href="https://learn.microsoft.com/pt-br/windows-hardware/drivers/bluetooth/bluetooth-classic-audio" target="_blank" rel="noopener">technical documentation on Bluetooth Classic Audio</a> details this separation and codec negotiation.</p>
+<p>The codec is only one part of the chain. Both devices must offer the same feature and the implementation must be enabled on the system. Forcing developer options or installing unsupported modifications can cause disconnections or no audio, without guaranteeing lower delay.</p>
+<table><thead><tr><th>Technology or profile</th><th>Main use</th><th>Note</th></tr></thead><tbody>
+<tr><td>A2DP</td><td>Stereo media audio</td><td>Classic playback profile</td></tr>
+<tr><td>HFP</td><td>Calls and microphone</td><td>May change audio quality and mode</td></tr>
+<tr><td>SBC, AAC and aptX</td><td>Audio codecs</td><td>Support varies by PC, driver and headphones</td></tr>
+<tr><td>LE Audio</td><td>Audio over Bluetooth Low Energy</td><td>Requires end-to-end compatibility</td></tr>
+</tbody></table>
+<p>LE Audio can offer reduced latency compared to Bluetooth Classic, but it is not enough for the device to advertise Bluetooth LE. According to <a href="https://support.microsoft.com/pt-br/windows/hardware/bluetooth/check-if-a-windows-11-device-supports-bluetooth-low-energy-audio" target="_blank" rel="noopener">Microsoft's official guidance</a>, the computer needs compatible hardware, codec and drivers, and the headphones must also support LE Audio.</p>
+<h2 id="secao-5">When the microphone makes audio worse</h2>
+<p>If the sound loses quality or changes when a call starts, check which microphone is selected in the app. One alternative is to use the laptop's built-in microphone or a separate USB microphone, keeping the Bluetooth headphones only as output. This can avoid switching to a limited communication profile on certain hardware combinations.</p>
+<p>On Windows 11 with compatible LE Audio, some settings let you keep stereo playback while the microphone is active. Availability depends on the system version, updates and drivers. See Microsoft's article on <a href="https://support.microsoft.com/pt-br/windows/hardware/bluetooth/configuring-bluetooth-le-audio-quality-settings-on-windows-11" target="_blank" rel="noopener">configuring LE Audio quality settings</a>; if the option does not appear, do not try to enable it through unofficial means.</p>
+<h2 id="secao-6">When is it worth changing the adapter or headphones?</h2>
+<p>Consider another adapter if the current one receives no updates, drops frequently or does not offer the features the headset requires. Consider other headphones when the manufacturer does not declare a low-latency mode, when the delay persists across different devices or when the main use is competitive gaming, music monitoring or virtual instruments.</p>
+<table><thead><tr><th>Need</th><th>Most suitable choice</th><th>Reason</th></tr></thead><tbody>
+<tr><td>Videos and music</td><td>Stable Bluetooth with app synchronization</td><td>The delay can be compensated in audiovisual playback</td></tr>
+<tr><td>Casual games</td><td>Headphones with a documented low-latency mode</td><td>Reduces the perceived delay when compatible</td></tr>
+<tr><td>Competitive games</td><td>Wired headset or validated low-latency wireless solution</td><td>Greater predictability in response</td></tr>
+<tr><td>Recording and monitoring</td><td>Wired headphones and a suitable interface</td><td>Bluetooth is usually not ideal for real-time monitoring</td></tr>
+</tbody></table>
+<h2 id="secao-7">Diagnostic checklist</h2>
+<ul>
+<li>Does the delay happen in more than one app?</li>
+<li>Do the headphones work correctly near the computer?</li>
+<li>Did the driver come from the official manufacturer?</li>
+<li>Does the problem change when the microphone is enabled?</li>
+<li>Do the PC and headphones support the same codec or LE Audio?</li>
+<li>Does the manufacturer declare a specific low-latency mode?</li>
+</ul>
+<h2>Conclusion</h2>
+<p>Reducing Bluetooth latency requires identifying the point of delay, not just changing a codec. Start with pairing, audio output, driver and positioning. Then investigate profiles and LE Audio compatibility. For tasks where every millisecond matters, compare a wired connection or a wireless system designed for low latency, always checking independent measurements and real compatibility.</p>
+<h2>Frequently asked questions</h2>
+<section class="faq">
+<h3>Why do Bluetooth headphones lag on PC?</h3><p>The delay can come from encoding, transmission, buffers, app processing, the driver or the headphones themselves. Total latency results from several stages.</p>
+<h3>Does changing the codec always reduce latency?</h3><p>No. The codec must be compatible with the computer and the headphones, and the result also depends on the implementation, the driver and the transmission mode.</p>
+<h3>Does Bluetooth LE Audio work on any Windows 11 PC?</h3><p>No. Compatible support is needed on the computer, the Bluetooth radio, the drivers and the headphones. Having Bluetooth LE does not guarantee LE Audio support.</p>
+</section>
+<h2>Keep learning</h2><ul><li><a href="/en/blog/">See all AntroLab guides</a></li><li><a href="/en/ferramentas/">Explore free tools</a></li></ul>
+<p><a href="/en/blog/">Back to the AntroLab blog</a></p>
+<section class="related-articles" aria-labelledby="related-articles-title"><h2 id="related-articles-title">Keep reading</h2><p>See also these related articles:</p><ul><li><a href="/en/blog/monitor-gamer-hz-resolucao-painel-como-escolher/">How to choose a gaming monitor: Hz, resolution and panel</a></li><li><a href="/en/blog/pc-gamer-identificar-gargalo-cpu-gpu/">How to identify a bottleneck between CPU and GPU</a></li><li><a href="/en/blog/qual-console-comprar-para-jogar-gta-6-ps5-xbox-series/">Which console to choose to play GTA 6</a></li></ul></section>
+</article><aside class="article-aside"><h2>In this article</h2><a href="#secao-1">Identify the delay</a><a href="#secao-2">Adjustments in Windows</a><a href="#secao-3">Interference</a><a href="#secao-4">Codecs and LE Audio</a><a href="#secao-5">Microphone use</a><a href="#secao-6">Change adapter or headphones</a><a href="#secao-7">Checklist</a></aside></div></main><div id="site-footer"></div></body></html>
