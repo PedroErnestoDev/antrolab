@@ -16,7 +16,7 @@ walk(root);
 const routes = new Set(["/"]);
 for (const file of files) {
   const rel = path.relative(root, file).split(path.sep).join("/");
-  if (rel === "404.html") continue;
+  if (rel === "404.html" || path.basename(rel).toLowerCase() === "404.html") continue;
   if (rel === "index.html") routes.add("/");
   else if (rel.endsWith("/index.html")) routes.add("/" + rel.slice(0, -"index.html".length));
 }

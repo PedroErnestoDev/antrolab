@@ -1,640 +1,640 @@
 [
- {
-  "category": "网络与安全",
-  "contentType": "指南",
-  "description": "学习如何检查路由器固件版本、获取正确的文件、安全地进行更新，并在必要时恢复配置。",
-  "franchise": "",
-  "image": "",
-  "imageAlt": "",
-  "platform": [],
-  "publishedAt": "2026-12-10",
-  "tags": "",
-  "title": "路由器固件：如何在不丢失设置的情况下更新",
-  "url": "/zh/blog/atualizar-firmware-roteador-seguranca/"
- },
- {
-  "category": "游戏",
-  "contentType": "指南",
-  "description": "了解手柄死区是什么，识别漂移，调整内、外死区，并在精度与稳定性之间找到平衡。",
-  "franchise": "Xbox",
-  "image": "",
-  "imageAlt": "",
-  "platform": [
-   "PC",
-   "Xbox"
-  ],
-  "publishedAt": "2026-12-10",
-  "tags": "",
-  "title": "手柄死区：如何在游戏中校准摇杆",
-  "url": "/zh/blog/calibrar-deadzone-controle-analogo-jogos/"
- },
- {
-  "url": "/zh/blog/cloud-gaming-rede-latencia-perda-pacotes/",
-  "title": "云游戏：如何降低延迟与卡顿",
-  "description": "调整网络以畅玩云游戏：了解延迟、抖动、丢包、Wi-Fi、以太网，以及有助于定位卡顿原因的测试。",
-  "publishedAt": "2026-12-10",
-  "category": "游戏",
-  "franchise": "Xbox",
-  "platform": [
-   "PC",
-   "Xbox"
-  ],
-  "contentType": "指南",
-  "tags": ""
- },
- {
-  "category": "技术",
-  "contentType": "指南",
-  "description": "gamescom latam 2027 将于 4 月 22 日至 25 日在圣保罗安年比区举行。查看已确认的信息与尚未公布的内容。",
-  "franchise": "",
-  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Projeto-Distrito-Anhembi.jpg?width=1280",
-  "imageAlt": "安年比区项目示意图，gamescom latam 2027 的举办地",
-  "platform": [],
-  "publishedAt": "2026-12-10",
-  "tags": "",
-  "title": "gamescom latam 2027：日期、地点与已确认活动",
-  "url": "/zh/blog/gamescom-latam-2027-data-local-games/"
- },
- {
-  "url": "/zh/blog/criar-pendrive-recuperacao-windows/",
-  "title": "Windows 恢复 U 盘：如何创建与使用",
-  "description": "了解如何创建 Windows 恢复驱动器，明白其中包含什么，测试启动，并把 U 盘保存好以备紧急使用。",
-  "publishedAt": "2026-12-10",
-  "category": "Windows",
-  "contentType": "教程",
-  "tags": ""
- },
- {
-  "url": "/zh/blog/chaves-ssh-gerar-adicionar-github-windows/",
-  "title": "Windows 上的 SSH 密钥：生成并在 GitHub 上配置",
-  "description": "在 Windows 上配置 SSH 密钥，将公钥添加到 GitHub，测试身份验证并保护私钥，以访问仓库。",
-  "publishedAt": "2026-12-10",
-  "category": "Web 开发",
-  "contentType": "指南",
-  "tags": ""
- },
- {
-  "url": "/zh/blog/windows-sandbox-testar-aplicativos-isolamento/",
-  "title": "Windows Sandbox：如何安全地测试程序",
-  "description": "了解如何使用 Windows Sandbox 在临时环境中打开程序，理解其限制，并在测试未知文件时降低风险。",
-  "publishedAt": "2026-12-10",
-  "category": "Windows 与安全",
-  "contentType": "指南",
-  "tags": ""
- },
- {
-  "category": "技术",
-  "contentType": "比较",
-  "description": "Web Summit Rio 2027 将于 6 月 14 日至 17 日在 Riocentro 举行。了解这场活动是什么，以及哪些信息已正式公布。",
-  "franchise": "ARK",
-  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Riocentro_-_Rio_de_Janeiro%2C_Brasil.png?width=1280",
-  "imageAlt": "Riocentro，位于里约热内卢的会展中心",
-  "platform": [],
-  "publishedAt": "2026-12-10",
-  "tags": "",
-  "title": "Web Summit Rio 2027：日期、地点与期待内容",
-  "url": "/zh/blog/web-summit-rio-2027-data-local-tecnologia/"
- },
- {
-  "category": "游戏",
-  "contentType": "文章",
-  "description": "Stranger Than Heaven 将于 2027 年 1 月 15 日登陆 PlayStation 5、Xbox Series X|S 与 PC，通过 Steam 与 Microsoft Store 发售，并于发售首日加入 Xbox Game Pass 目录……",
-  "franchise": "PlayStation",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Colorful_neon_street_signs_in_Kabukich%C5%8D%2C_Shinjuku%2C_Tokyo.jpg/1280px-Colorful_neon_street_signs_in_Kabukich%C5%8D%2C_Shinjuku%2C_Tokyo.jpg",
-  "imageAlt": "东京新宿的街道，夜晚霓虹招牌色彩缤纷",
-  "platform": [
-   "PC",
-   "PlayStation",
-   "Xbox",
-   "Nintendo"
-  ],
-  "publishedAt": "2026-12-10",
-  "tags": "",
-  "title": "Stranger Than Heaven：发售日期、平台与期待内容",
-  "url": "/zh/blog/stranger-than-heaven-data-lancamento-o-que-esperar/"
- },
- {
-  "url": "/zh/blog/pokemon-legends-z-a-guia-comecar/",
-  "title": "Pokémon Legends: Z-A — 新手指南：初始宝可梦、实时战斗与 Lumiose City",
-  "description": "Pokémon Legends: Z-A 是宝可梦系列的新作，于 2025 年 10 月 16 日登陆 Nintendo Switch 与 Nintendo Switch 2。",
-  "publishedAt": "2026-12-10",
-  "category": "游戏",
-  "franchise": "Nintendo",
-  "platform": [
-   "Nintendo"
-  ],
-  "contentType": "指南",
-  "tags": "",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Eiffel_tower_from_trocadero.jpg/1280px-Eiffel_tower_from_trocadero.jpg",
-  "imageAlt": "埃菲尔铁塔与特罗卡德罗花园，位于巴黎，这座真实城市启发了 Pokémon Legends: Z-A 中的 Lumiose City"
- },
- {
-  "url": "/zh/blog/prevenir-burn-in-tv-monitor-oled/",
-  "title": "OLED 屏幕烧屏：如何预防永久性印记",
-  "description": "了解 OLED 烧屏，区分暂时性图像残留与永久性印记，并调整亮度、屏保与使用习惯以降低风险。",
-  "publishedAt": "2026-12-10",
-  "category": "硬件与屏幕",
-  "contentType": "指南",
-  "tags": ""
- },
- {
-  "category": "技术",
-  "contentType": "指南",
-  "description": "NVIDIA GTC 2027 定于 3 月 14 日至 18 日在 San Jose 举行，采用混合形式。了解大会涉及的内容与尚未公布的信息。",
-  "franchise": "",
-  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/NVIDIA_GPU.jpg?width=1280",
-  "imageAlt": "NVIDIA 显卡特写照片",
-  "platform": [],
-  "publishedAt": "2026-12-10",
-  "tags": "",
-  "title": "NVIDIA GTC 2027：日期、人工智能与加速计算",
-  "url": "/zh/blog/nvidia-gtc-2027-data-ia-gpus/"
- },
- {
-  "category": "游戏",
-  "contentType": "文章",
-  "description": "Metroid Ravenous 将于 2027 年 1 月 28 日发售，Nintendo Switch 2 独占。这是 Samus Aran 的全新 2D 游戏，由 MercurySteam 开发……",
-  "franchise": "PlayStation",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/A_New_View_of_the_Moon.jpg/1280px-A_New_View_of_the_Moon.jpg",
-  "imageAlt": "月球表面细节照片",
-  "platform": [
-   "PC",
-   "PlayStation",
-   "Nintendo"
-  ],
-  "publishedAt": "2026-12-10",
-  "tags": "",
-  "title": "Metroid Ravenous：发售日期、平台与期待内容",
-  "url": "/zh/blog/metroid-ravenous-data-lancamento-o-que-esperar/"
- },
- {
-  "category": "游戏",
-  "contentType": "文章",
-  "description": "Metro 2039 将于 2027 年 2 月 4 日登陆 PlayStation 5、Xbox Series X|S 与 PC，通过 Steam、Epic Games Store 与 Microsoft Store 发售。这是该系列的第四款游戏……",
-  "franchise": "PlayStation",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Moscow_Metro%2C_Kievskaya_station.jpg",
-  "imageAlt": "莫斯科地铁基辅站，拱顶与吊灯",
-  "platform": [
-   "PC",
-   "PlayStation",
-   "Xbox",
-   "Nintendo"
-  ],
-  "publishedAt": "2026-12-10",
-  "tags": "",
-  "title": "Metro 2039：发售日期、平台与期待内容",
-  "url": "/zh/blog/metro-2039-data-lancamento-o-que-esperar/"
- },
- {
-  "category": "技术",
-  "contentType": "指南",
-  "description": "MWC Barcelona 2027 将于 3 月 1 日至 4 日举行。了解这场大会对移动网络、人工智能、电信与连接的关注。",
-  "franchise": "",
-  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fira_de_Barcelona_%28Gran_Via%29.jpg?width=1280",
-  "imageAlt": "Fira Barcelona Gran Via 会展中心，MWC Barcelona 的举办地",
-  "platform": [],
-  "publishedAt": "2026-12-10",
-  "tags": "",
-  "title": "MWC Barcelona 2027：日期、地点与连接趋势",
-  "url": "/zh/blog/mwc-barcelona-2027-data-temas-conectividade/"
- },
- {
-  "category": "技术",
-  "contentType": "指南",
-  "description": "IFA Berlin 2027 将于 9 月 3 日至 7 日在柏林举行。了解这场展会是什么，以及哪些电子产品类别属于该活动。",
-  "franchise": "",
-  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Messe_Berlin_mit_Funkturm_2.jpg?width=1280",
-  "imageAlt": "Messe Berlin 会展中心入口，背景为 Funkturm 电视塔",
-  "platform": [],
-  "publishedAt": "2026-12-10",
-  "tags": "",
-  "title": "IFA Berlin 2027：日期、地点与展会科技",
-  "url": "/zh/blog/ifa-berlin-2027-data-local-eletronicos/"
- },
- {
-  "url": "/zh/blog/hollow-knight-silksong-guia-comecar/",
-  "title": "Hollow Knight: Silksong — 新手指南：Hornet、Pharloom 与最初的几个小时",
-  "description": "Hollow Knight: Silksong 是 Hollow Knight（2017 年）的续作，是近十年来最受喜爱的独立游戏之一，也是最受期待的游戏发售之一。",
-  "publishedAt": "2026-12-10",
-  "category": "游戏",
-  "franchise": "PlayStation",
-  "platform": [
-   "PC",
-   "PlayStation",
-   "Xbox",
-   "Nintendo"
-  ],
-  "contentType": "指南",
-  "tags": "",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Giant_silk_moth_%28Adelowalkeria_tristygma%29.jpg/1280px-Giant_silk_moth_%28Adelowalkeria_tristygma%29.jpg",
-  "imageAlt": "巨型天蚕蛾，与 Hollow Knight: Silksong 的丝绸主题相呼应的昆虫"
- },
- {
-  "url": "/zh/blog/codigos-status-http-301-302-404-410/",
-  "title": "HTTP 状态：理解代码 200、301、404 和 500",
-  "description": "学会解读 HTTP 状态码，区分重定向、客户端错误与服务器故障，以诊断网站和 API。",
-  "publishedAt": "2026-12-10",
-  "category": "Web 开发",
-  "contentType": "指南",
-  "tags": ""
- },
- {
-  "category": "技术",
-  "contentType": "指南",
-  "description": "Google I/O 是 Google 的开发者大会。了解它的用途、常涉及的领域，以及 2027 年的日期为何仍需确认。",
-  "franchise": "",
-  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Googleplex_HQ.jpg?width=1280",
-  "imageAlt": "Googleplex 大楼，Google 位于 Mountain View 的公司总部",
-  "platform": [],
-  "publishedAt": "2026-12-10",
-  "tags": "",
-  "title": "Google I/O 2027：简介、主题与已确认内容",
-  "url": "/zh/blog/google-io-2027-data-o-que-esperar/"
- },
- {
-  "url": "/zh/blog/github-actions-secrets-variaveis-ambiente/",
-  "title": "GitHub Actions：如何配置 secrets 与变量",
-  "description": "了解 GitHub Actions 中 secrets 与变量的区别，在仓库中配置值，避免在日志和受版本控制的文件中泄露令牌。",
-  "publishedAt": "2026-12-10",
-  "category": "Web 开发",
-  "contentType": "教程",
-  "tags": ""
- },
- {
-  "url": "/zh/blog/ghost-of-yotei-guia-completo/",
-  "title": "Ghost of Yotei：完整指南——剧情、战斗、Ezo 与期待内容",
-  "description": "Ghost of Yotei 是 Sucker Punch 的新作，于 2025 年 10 月 2 日登陆 PlayStation 5，是 Ghost of Tsushima（2020 年）宇宙的延续。",
-  "publishedAt": "2026-12-10",
-  "category": "游戏",
-  "franchise": "PlayStation",
-  "platform": [
-   "PC",
-   "PlayStation",
-   "Xbox",
-   "Nintendo"
-  ],
-  "contentType": "指南",
-  "tags": "",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/130921_Mount_Yotei_view_from_Toya_Hokkaido_Japan01s5.jpg/1280px-130921_Mount_Yotei_view_from_Toya_Hokkaido_Japan01s5.jpg",
-  "imageAlt": "从洞爷湖眺望羊蹄山，位于北海道，这座山为 Ghost of Yotei 命名"
- },
- {
-  "category": "游戏",
-  "contentType": "文章",
-  "description": "Forza Horizon 6 将于 2027 年 1 月 26 日登陆 PlayStation 5，推出 Standard 与 Deluxe 版本。购买 Premium Edition 的玩家可提前五天游玩……",
-  "franchise": "PlayStation",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Lake_Kawaguchiko_Sakura_Mount_Fuji_4.JPG/1280px-Lake_Kawaguchiko_Sakura_Mount_Fuji_4.JPG",
-  "imageAlt": "富士山映衬在日本河口湖上，樱花盛开",
-  "platform": [
-   "PC",
-   "PlayStation",
-   "Xbox"
-  ],
-  "publishedAt": "2026-12-10",
-  "tags": "",
-  "title": "Forza Horizon 6 登陆 PS5：发售日期、变化与期待内容",
-  "url": "/zh/blog/forza-horizon-6-ps5-data-lancamento-o-que-esperar/"
- },
- {
-  "category": "游戏",
-  "contentType": "文章",
-  "description": "Fable 将于 2027 年 2 月 23 日登陆 Xbox Series X|S、Windows PC 与 PlayStation 5，发售首日即可通过 Xbox Game Pass 游玩。这是……",
-  "franchise": "PlayStation",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Dover_Castle_from_the_north.jpg/1280px-Dover_Castle_from_the_north.jpg",
-  "imageAlt": "英格兰多佛城堡，从北面看",
-  "platform": [
-   "PC",
-   "PlayStation",
-   "Xbox"
-  ],
-  "publishedAt": "2026-12-10",
-  "tags": "",
-  "title": "Fable 2027：发售日期、平台与期待内容",
-  "url": "/zh/blog/fable-2027-data-lancamento-o-que-esperar/"
- },
- {
-  "url": "/zh/blog/elden-ring-nightreign-guia-completo/",
-  "title": "Elden Ring Nightreign：完整指南——合作模式、Nightfarers 与游戏流程如何运作",
-  "description": "Elden Ring Nightreign 是 FromSoftware 制作的 Elden Ring 合作衍生作品，于 2025 年 5 月 30 日登陆 PlayStation、Xbox 与 PC。",
-  "publishedAt": "2026-12-10",
-  "category": "游戏",
-  "franchise": "PlayStation",
-  "platform": [
-   "PC",
-   "PlayStation",
-   "Xbox"
-  ],
-  "contentType": "指南",
-  "tags": "",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Tren%C4%8D%C3%ADn_Castle_69.jpg/1280px-Tren%C4%8D%C3%ADn_Castle_69.jpg",
-  "imageAlt": "日落时分的中世纪 Trenčín 城堡，让人联想到 Elden Ring Nightreign 中的要塞场景"
- },
- {
-  "url": "/zh/blog/clair-obscur-expedition-33-guia-comecar/",
-  "title": "Clair Obscur: Expedition 33 — 新手指南：战斗、格挡与开始前需要了解的内容",
-  "description": "Clair Obscur: Expedition 33 是 2025 年最受热议的 RPG 之一：法国工作室 Sandfall Interactive 的处女作，于 2025 年 4 月 24 日发售。",
-  "publishedAt": "2026-12-10",
-  "category": "游戏",
-  "franchise": "PlayStation",
-  "platform": [
-   "PC",
-   "PlayStation",
-   "Xbox",
-   "Nintendo"
-  ],
-  "contentType": "指南",
-  "tags": "",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Camille_Pissarro_-_Boulevard_Montmartre%2C_Spring_-_Google_Art_Project.jpg/1280px-Camille_Pissarro_-_Boulevard_Montmartre%2C_Spring_-_Google_Art_Project.jpg",
-  "imageAlt": "1897 年 Camille Pissarro 的画作《春天蒙马特大道》，呈现 Clair Obscur: Expedition 33 中美好年代巴黎的氛围"
- },
- {
-  "url": "/zh/blog/chrome-devtools-performance-analisar-pagina/",
-  "title": "Chrome DevTools：如何分析页面性能",
-  "description": "使用 Chrome DevTools 的 Performance 面板录制交互，定位长任务，并排查 JavaScript、渲染与网络瓶颈。",
-  "publishedAt": "2026-12-10",
-  "category": "Web 开发",
-  "contentType": "指南",
-  "tags": ""
- },
- {
-  "category": "技术",
-  "contentType": "指南",
-  "description": "COMPUTEX 2027 将于 6 月 1 日至 4 日在台北举行。查看官方主题、展会地点以及本届已确认的信息。",
-  "franchise": "",
-  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Above_Ground_Terminus_of_Taipei_Nangang_Exhibition_Center_Station_on_the_Taipei_Metro.jpg?width=1280",
-  "imageAlt": "台北南港展览馆站地铁站，靠近展览区",
-  "platform": [],
-  "publishedAt": "2026-12-10",
-  "tags": "",
-  "title": "COMPUTEX 2027：日期、人工智能、硬件与期待内容",
-  "url": "/zh/blog/computex-2027-data-temas-hardware-ia/"
- },
- {
-  "category": "技术",
-  "contentType": "指南",
-  "description": "CES 2027 将于 1 月 6 日至 9 日在拉斯维加斯举行。查看关于日期、地点、技术领域与日程安排的已确认信息。",
-  "franchise": "",
-  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Las_Vegas_Convention_Ctr.jpg?width=1280",
-  "imageAlt": "拉斯维加斯会展中心外景，该中心承办部分 CES 活动",
-  "platform": [],
-  "publishedAt": "2026-12-10",
-  "tags": "",
-  "title": "CES 2027：日期、地点与科技盛会值得期待的内容",
-  "url": "/zh/blog/ces-2027-data-local-o-que-esperar/"
- },
- {
-  "category": "技术",
-  "contentType": "教程",
-  "description": "了解哪些设置真正能节省手机电量，例如自适应亮度、省电模式，以及耗电最多的应用。",
-  "franchise": "",
-  "image": "",
-  "imageAlt": "",
-  "platform": [],
-  "publishedAt": "2026-12-09",
-  "tags": "",
-  "title": "如何通过简单设置节省手机电量",
-  "url": "/zh/blog/como-economizar-bateria-celular-ajustes/"
- },
- {
-  "url": "/zh/blog/como-aumentar-fps-jogos-pc-guia/",
-  "title": "如何提高 PC 游戏的 FPS：10 个调整的实用指南",
-  "description": "游戏卡顿或 FPS 太低？了解如何通过显卡设置、驱动程序、分辨率调整及其他真正有效的方法来提高 PC 游戏的 FPS。",
-  "publishedAt": "2026-12-09",
-  "category": "游戏",
-  "platform": [
-   "PC"
-  ],
-  "contentType": "指南",
-  "tags": "",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Gaming-PC_20240426_HOF2511-HDR_RAW-Export.png/1280px-Gaming-PC_20240426_HOF2511-HDR_RAW-Export.png",
-  "imageAlt": "带有 RGB 灯光的游戏 PC，用于说明 FPS 指南"
- },
- {
-  "category": "技术",
-  "contentType": "教程",
-  "description": "学习如何在 Android 和 iPhone 上拦截骚扰电话和陌生号码，静音推销电话并举报可疑号码。",
-  "franchise": "",
-  "image": "",
-  "imageAlt": "",
-  "platform": [],
-  "publishedAt": "2026-12-09",
-  "tags": "",
-  "title": "如何在 Android 和 iPhone 上拦截骚扰电话",
-  "url": "/zh/blog/como-bloquear-chamadas-spam-android-iphone/"
- },
- {
-  "category": "技术",
-  "contentType": "教程",
-  "description": "学习如何使用 Android 和 iPhone 的原生功能录制手机屏幕，包括音频，并了解录制内容未出现在相册中时该怎么办。",
-  "franchise": "",
-  "image": "",
-  "imageAlt": "",
-  "platform": [],
-  "publishedAt": "2026-12-09",
-  "tags": "",
-  "title": "如何在 Android 和 iPhone 上录制手机屏幕",
-  "url": "/zh/blog/como-gravar-tela-celular-android-iphone/"
- },
- {
-  "category": "技术",
-  "contentType": "比较",
-  "description": "从性能、摄像头、屏幕、电池和价格等方面对比 iPhone 17 Pro Max 与 Galaxy S25 Ultra，帮你决定哪款顶级手机更适合你。",
-  "franchise": "ARK",
-  "image": "",
-  "imageAlt": "",
-  "platform": [],
-  "publishedAt": "2026-12-09",
-  "tags": "",
-  "title": "iPhone 17 Pro Max vs Galaxy S25 Ultra：2026 年哪款高端旗舰更值得买？",
-  "url": "/zh/blog/iphone-17-pro-max-vs-galaxy-s25-ultra/"
- },
- {
-  "category": "技术",
-  "contentType": "教程",
-  "description": "了解如何在 Google Drive 和 iCloud 上开启 WhatsApp 备份，选择理想的频率，并在新手机上恢复聊天记录。",
-  "franchise": "",
-  "image": "",
-  "imageAlt": "",
-  "platform": [],
-  "publishedAt": "2026-12-09",
-  "tags": "",
-  "title": "WhatsApp 备份：如何不丢失聊天记录",
-  "url": "/zh/blog/como-fazer-backup-whatsapp-nao-perder-conversas/"
- },
- {
-  "category": "游戏",
-  "contentType": "指南",
-  "description": "The Witcher 4 获得 The Game Awards 2026 最受期待游戏奖提名，CD Projekt 已确认 The Witcher 将亮相颁奖典礼。查看已确认的内容和仍属传闻的内容。",
-  "franchise": "",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Leeds_Castle%2C_Kent%2C_England_3_-_May_09.jpg/1280px-Leeds_Castle%2C_Kent%2C_England_3_-_May_09.jpg",
-  "imageAlt": "被水和花园环绕的中世纪城堡，富有奇幻氛围的示意图片",
-  "platform": [],
-  "publishedAt": "2026-12-09",
-  "tags": "",
-  "title": "The Witcher 4 在 The Game Awards 2026：对发布内容的期待",
-  "url": "/zh/blog/the-witcher-4-the-game-awards-2026-o-que-esperar/"
- },
- {
-  "url": "/zh/blog/the-game-awards-2026-data-horario-indicados-como-assistir/",
-  "title": "The Game Awards 2026：时间、巴西时间、观看方式与提名",
-  "description": "The Game Awards 2026 将于本周四（12 月 10 日）巴西时间 22 点举行。查看免费观看方式、年度游戏提名者以及对新消息的期待。",
-  "publishedAt": "2026-12-09",
-  "category": "游戏",
-  "franchise": "GTA",
-  "platform": [
-   "PlayStation"
-  ],
-  "contentType": "文章",
-  "tags": "",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/The_Game_Awards_2022_audience_%28cropped%29.png/1280px-The_Game_Awards_2022_audience_%28cropped%29.png",
-  "imageAlt": "往届 The Game Awards 的观众"
- },
- {
-  "url": "/zh/blog/resident-evil-requiem-guia-completo/",
-  "title": "Resident Evil Requiem：完整指南——剧情、角色与平台",
-  "description": "Resident Evil Requiem 是 Capcom 生存恐怖系列的第九部主线作品，也是 2026 年最受热议的游戏之一。",
-  "publishedAt": "2026-12-09",
-  "category": "游戏",
-  "franchise": "GTA",
-  "platform": [
-   "PC",
-   "PlayStation",
-   "Xbox",
-   "Nintendo"
-  ],
-  "contentType": "指南",
-  "tags": "",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Abandoned_Hotel_Room_in_Grand_Hotel_Pristine.jpg/1280px-Abandoned_Hotel_Room_in_Grand_Hotel_Pristine.jpg",
-  "imageAlt": "废弃酒店的房间，让人联想到 Resident Evil Requiem 中酒店场景的氛围"
- },
- {
-  "url": "/zh/blog/phantom-blade-zero-guia-completo/",
-  "title": "Phantom Blade Zero：指南——剧情、战斗、平台与发售",
-  "description": "Phantom Blade Zero 是 S-GAME 的武侠动作 RPG。了解 Soul 的故事、快节奏战斗、平台，以及它为何不是一款类魂游戏。",
-  "publishedAt": "2026-12-09",
-  "category": "游戏",
-  "franchise": "ARK",
-  "platform": [
-   "PC",
-   "PlayStation",
-   "Xbox",
-   "Nintendo"
-  ],
-  "contentType": "指南",
-  "tags": "",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Shi_DeRu_and_Shi_DeYang.jpg/1280px-Shi_DeRu_and_Shi_DeYang.jpg",
-  "imageAlt": "两位少林寺功夫大师在训练，是 Phantom Blade Zero 战斗的参考"
- },
- {
-  "category": "游戏",
-  "contentType": "比较",
-  "description": "从 GPU、存储、独占游戏、Game Pass 和价格等方面对比 PS5 Pro 与 Xbox Series X，帮你决定哪款家用主机更适合你。",
-  "franchise": "PlayStation",
-  "image": "",
-  "imageAlt": "",
-  "platform": [
-   "PlayStation",
-   "Xbox"
-  ],
-  "publishedAt": "2026-12-09",
-  "tags": "",
-  "title": "PS5 Pro vs Xbox Series X：2026 年哪款更强的主机更值得买？",
-  "url": "/zh/blog/ps5-pro-vs-xbox-series-x/"
- },
- {
-  "category": "技术",
-  "contentType": "文章",
-  "description": "了解如何使用 Google 相册的节省空间工具、检查大文件，并以节省空间的画质进行备份，从而释放空间，而无需删除你的回忆。",
-  "franchise": "",
-  "image": "",
-  "imageAlt": "",
-  "platform": [],
-  "publishedAt": "2026-12-09",
-  "tags": "",
-  "title": "Google 相册空间不足？如何在不删除任何内容的情况下释放空间",
-  "url": "/zh/blog/como-liberar-espaco-google-fotos-sem-apagar-lembrancas/"
- },
- {
-  "category": "游戏",
-  "contentType": "文章",
-  "description": "GTA 6 的 1.003 更新于 12 月 4 日发布，包含 117 项修复。由 Justice 创作的原创音乐将于 12 月 11 日发行，包含 30 首曲目。了解有哪些变化。",
-  "franchise": "GTA",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Xbox-360-Controller-Black.jpg/1280px-Xbox-360-Controller-Black.jpg",
-  "imageAlt": "白色背景上的黑色游戏手柄",
-  "platform": [
-   "PlayStation",
-   "Xbox"
-  ],
-  "publishedAt": "2026-12-09",
-  "tags": "",
-  "title": "GTA 6：1.003 更新、Justice 原声音乐及发售后的变化",
-  "url": "/zh/blog/gta-6-atualizacao-1-003-trilha-sonora-justice/"
- },
- {
-  "url": "/zh/blog/gta-6-the-game-awards-2026-indicacoes-recordes/",
-  "title": "GTA 6 在 The Game Awards 2026 上：8 项提名、销售纪录与期待内容",
-  "description": "GTA 6 是 The Game Awards 2026 的最大焦点。Rockstar 的这款游戏将在本周四（12 月 10 日）举行的颁奖典礼上获得 8 项提名，比其他任何游戏都多。",
-  "publishedAt": "2026-12-09",
-  "category": "游戏",
-  "franchise": "GTA",
-  "platform": [
-   "PC",
-   "PlayStation",
-   "Xbox"
-  ],
-  "contentType": "比较",
-  "tags": "",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Miami%2C_Florida_skyline.jpg/1280px-Miami%2C_Florida_skyline.jpg",
-  "imageAlt": "迈阿密天际线，这座城市启发了 Vice City，即 GTA 6 的舞台"
- },
- {
-  "category": "游戏",
-  "contentType": "指南",
-  "description": "Fortnite Infinite 将于本周四（12 月 10 日）在 The Game Awards 2026 上全球首发。查看已确认的公布内容和仍属传闻的内容。",
-  "franchise": "GTA",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/RTX_2015_-_Gaming_%2819824807853%29.jpg/1280px-RTX_2015_-_Gaming_%2819824807853%29.jpg",
-  "imageAlt": "玩家参加游戏活动，现场有多台电脑和屏幕",
-  "platform": [
-   "PlayStation"
-  ],
-  "publishedAt": "2026-12-09",
-  "tags": "",
-  "title": "Fortnite Infinite 与 The Game Awards 2026 的公布：已确认的内容",
-  "url": "/zh/blog/fortnite-infinite-the-game-awards-2026-anuncio/"
- },
- {
-  "url": "/zh/blog/control-resonant-guia-completo/",
-  "title": "Control Resonant：指南——剧情、玩法、平台与变化",
-  "description": "Control Resonant 是 Remedy 制作的 Control 续作。了解 Dylan Faden 的故事、近战战斗、平台以及游戏的新内容。",
-  "publishedAt": "2026-12-09",
-  "category": "游戏",
-  "franchise": "GTA",
-  "platform": [
-   "PC",
-   "PlayStation",
-   "Xbox"
-  ],
-  "contentType": "指南",
-  "tags": "",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/New_York_City_%28New_York%2C_USA%29%2C_Manhattan%2C_Skyline_--_2012_--_6677.jpg/1280px-New_York_City_%28New_York%2C_USA%29%2C_Manhattan%2C_Skyline_--_2012_--_6677.jpg",
-  "imageAlt": "曼哈顿天际线，纽约，Control Resonant 的故事发生地"
- },
- {
-  "url": "/zh/blog/007-first-light-guia-jogo-james-bond/",
-  "title": "007 First Light：James Bond 游戏指南——剧情、玩法与平台",
-  "description": "007 First Light 是 IO Interactive（Hitman 工作室）制作的 James Bond 游戏。了解特工 007 的起源故事、平台，以及它何时登陆 Switch 2。",
-  "publishedAt": "2026-12-09",
-  "category": "游戏",
-  "franchise": "GTA",
-  "platform": [
-   "PC",
-   "PlayStation",
-   "Xbox",
-   "Nintendo"
-  ],
-  "contentType": "指南",
-  "tags": "",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/SIS_Building_and_Vauxhall_Bridge_2026-08-14.jpg/1280px-SIS_Building_and_Vauxhall_Bridge_2026-08-14.jpg",
-  "imageAlt": "位于伦敦沃克斯豪尔的 MI6 大楼，英国秘密情报机构的总部，启发了 007 First Light"
- }
+  {
+    "category": "网络与安全",
+    "contentType": "指南",
+    "description": "学习如何检查路由器固件版本、获取正确的文件、安全地进行更新，并在必要时恢复配置。",
+    "franchise": "",
+    "image": "",
+    "imageAlt": "",
+    "platform": [],
+    "publishedAt": "2026-12-10",
+    "tags": "",
+    "title": "路由器固件：如何在不丢失设置的情况下更新",
+    "url": "/zh/blog/atualizar-firmware-roteador-seguranca/"
+  },
+  {
+    "category": "游戏",
+    "contentType": "指南",
+    "description": "了解手柄死区是什么，识别漂移，调整内、外死区，并在精度与稳定性之间找到平衡。",
+    "franchise": "Xbox",
+    "image": "",
+    "imageAlt": "",
+    "platform": [
+      "PC",
+      "Xbox"
+    ],
+    "publishedAt": "2026-12-10",
+    "tags": "",
+    "title": "手柄死区：如何在游戏中校准摇杆",
+    "url": "/zh/blog/calibrar-deadzone-controle-analogo-jogos/"
+  },
+  {
+    "url": "/zh/blog/cloud-gaming-rede-latencia-perda-pacotes/",
+    "title": "云游戏：如何降低延迟与卡顿",
+    "description": "调整网络以畅玩云游戏：了解延迟、抖动、丢包、Wi-Fi、以太网，以及有助于定位卡顿原因的测试。",
+    "publishedAt": "2026-12-10",
+    "category": "游戏",
+    "franchise": "Xbox",
+    "platform": [
+      "PC",
+      "Xbox"
+    ],
+    "contentType": "指南",
+    "tags": ""
+  },
+  {
+    "category": "技术",
+    "contentType": "指南",
+    "description": "gamescom latam 2027 将于 4 月 22 日至 25 日在圣保罗安年比区举行。查看已确认的信息与尚未公布的内容。",
+    "franchise": "",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Projeto-Distrito-Anhembi.jpg?width=1280",
+    "imageAlt": "安年比区项目示意图，gamescom latam 2027 的举办地",
+    "platform": [],
+    "publishedAt": "2026-12-10",
+    "tags": "",
+    "title": "gamescom latam 2027：日期、地点与已确认活动",
+    "url": "/zh/blog/gamescom-latam-2027-data-local-games/"
+  },
+  {
+    "url": "/zh/blog/criar-pendrive-recuperacao-windows/",
+    "title": "Windows 恢复 U 盘：如何创建与使用",
+    "description": "了解如何创建 Windows 恢复驱动器，明白其中包含什么，测试启动，并把 U 盘保存好以备紧急使用。",
+    "publishedAt": "2026-12-10",
+    "category": "Windows",
+    "contentType": "教程",
+    "tags": ""
+  },
+  {
+    "url": "/zh/blog/chaves-ssh-gerar-adicionar-github-windows/",
+    "title": "Windows 上的 SSH 密钥：生成并在 GitHub 上配置",
+    "description": "在 Windows 上配置 SSH 密钥，将公钥添加到 GitHub，测试身份验证并保护私钥，以访问仓库。",
+    "publishedAt": "2026-12-10",
+    "category": "Web 开发",
+    "contentType": "指南",
+    "tags": ""
+  },
+  {
+    "url": "/zh/blog/windows-sandbox-testar-aplicativos-isolamento/",
+    "title": "Windows Sandbox：如何安全地测试程序",
+    "description": "了解如何使用 Windows Sandbox 在临时环境中打开程序，理解其限制，并在测试未知文件时降低风险。",
+    "publishedAt": "2026-12-10",
+    "category": "Windows 与安全",
+    "contentType": "指南",
+    "tags": ""
+  },
+  {
+    "category": "技术",
+    "contentType": "比较",
+    "description": "Web Summit Rio 2027 将于 6 月 14 日至 17 日在 Riocentro 举行。了解这场活动是什么，以及哪些信息已正式公布。",
+    "franchise": "ARK",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Riocentro_-_Rio_de_Janeiro%2C_Brasil.png?width=1280",
+    "imageAlt": "Riocentro，位于里约热内卢的会展中心",
+    "platform": [],
+    "publishedAt": "2026-12-10",
+    "tags": "",
+    "title": "Web Summit Rio 2027：日期、地点与期待内容",
+    "url": "/zh/blog/web-summit-rio-2027-data-local-tecnologia/"
+  },
+  {
+    "category": "游戏",
+    "contentType": "文章",
+    "description": "Stranger Than Heaven 将于 2027 年 1 月 15 日登陆 PlayStation 5、Xbox Series X|S 与 PC，通过 Steam 与 Microsoft Store 发售，并于发售首日加入 Xbox Game Pass 目录……",
+    "franchise": "PlayStation",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Colorful_neon_street_signs_in_Kabukich%C5%8D%2C_Shinjuku%2C_Tokyo.jpg/1280px-Colorful_neon_street_signs_in_Kabukich%C5%8D%2C_Shinjuku%2C_Tokyo.jpg",
+    "imageAlt": "东京新宿的街道，夜晚霓虹招牌色彩缤纷",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo"
+    ],
+    "publishedAt": "2026-12-10",
+    "tags": "",
+    "title": "Stranger Than Heaven：发售日期、平台与期待内容",
+    "url": "/zh/blog/stranger-than-heaven-data-lancamento-o-que-esperar/"
+  },
+  {
+    "url": "/zh/blog/pokemon-legends-z-a-guia-comecar/",
+    "title": "Pokémon Legends: Z-A — 新手指南：初始宝可梦、实时战斗与 Lumiose City",
+    "description": "Pokémon Legends: Z-A 是宝可梦系列的新作，于 2025 年 10 月 16 日登陆 Nintendo Switch 与 Nintendo Switch 2。",
+    "publishedAt": "2026-12-10",
+    "category": "游戏",
+    "franchise": "Nintendo",
+    "platform": [
+      "Nintendo"
+    ],
+    "contentType": "指南",
+    "tags": "",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Eiffel_tower_from_trocadero.jpg/1280px-Eiffel_tower_from_trocadero.jpg",
+    "imageAlt": "埃菲尔铁塔与特罗卡德罗花园，位于巴黎，这座真实城市启发了 Pokémon Legends: Z-A 中的 Lumiose City"
+  },
+  {
+    "url": "/zh/blog/prevenir-burn-in-tv-monitor-oled/",
+    "title": "OLED 屏幕烧屏：如何预防永久性印记",
+    "description": "了解 OLED 烧屏，区分暂时性图像残留与永久性印记，并调整亮度、屏保与使用习惯以降低风险。",
+    "publishedAt": "2026-12-10",
+    "category": "硬件与屏幕",
+    "contentType": "指南",
+    "tags": ""
+  },
+  {
+    "category": "技术",
+    "contentType": "指南",
+    "description": "NVIDIA GTC 2027 定于 3 月 14 日至 18 日在 San Jose 举行，采用混合形式。了解大会涉及的内容与尚未公布的信息。",
+    "franchise": "",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/NVIDIA_GPU.jpg?width=1280",
+    "imageAlt": "NVIDIA 显卡特写照片",
+    "platform": [],
+    "publishedAt": "2026-12-10",
+    "tags": "",
+    "title": "NVIDIA GTC 2027：日期、人工智能与加速计算",
+    "url": "/zh/blog/nvidia-gtc-2027-data-ia-gpus/"
+  },
+  {
+    "category": "游戏",
+    "contentType": "文章",
+    "description": "Metroid Ravenous 将于 2027 年 1 月 28 日发售，Nintendo Switch 2 独占。这是 Samus Aran 的全新 2D 游戏，由 MercurySteam 开发……",
+    "franchise": "PlayStation",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/A_New_View_of_the_Moon.jpg/1280px-A_New_View_of_the_Moon.jpg",
+    "imageAlt": "月球表面细节照片",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Nintendo"
+    ],
+    "publishedAt": "2026-12-10",
+    "tags": "",
+    "title": "Metroid Ravenous：发售日期、平台与期待内容",
+    "url": "/zh/blog/metroid-ravenous-data-lancamento-o-que-esperar/"
+  },
+  {
+    "category": "游戏",
+    "contentType": "文章",
+    "description": "Metro 2039 将于 2027 年 2 月 4 日登陆 PlayStation 5、Xbox Series X|S 与 PC，通过 Steam、Epic Games Store 与 Microsoft Store 发售。这是该系列的第四款游戏……",
+    "franchise": "PlayStation",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Moscow_Metro%2C_Kievskaya_station.jpg",
+    "imageAlt": "莫斯科地铁基辅站，拱顶与吊灯",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo"
+    ],
+    "publishedAt": "2026-12-10",
+    "tags": "",
+    "title": "Metro 2039：发售日期、平台与期待内容",
+    "url": "/zh/blog/metro-2039-data-lancamento-o-que-esperar/"
+  },
+  {
+    "category": "技术",
+    "contentType": "指南",
+    "description": "MWC Barcelona 2027 将于 3 月 1 日至 4 日举行。了解这场大会对移动网络、人工智能、电信与连接的关注。",
+    "franchise": "",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fira_de_Barcelona_%28Gran_Via%29.jpg?width=1280",
+    "imageAlt": "Fira Barcelona Gran Via 会展中心，MWC Barcelona 的举办地",
+    "platform": [],
+    "publishedAt": "2026-12-10",
+    "tags": "",
+    "title": "MWC Barcelona 2027：日期、地点与连接趋势",
+    "url": "/zh/blog/mwc-barcelona-2027-data-temas-conectividade/"
+  },
+  {
+    "category": "技术",
+    "contentType": "指南",
+    "description": "IFA Berlin 2027 将于 9 月 3 日至 7 日在柏林举行。了解这场展会是什么，以及哪些电子产品类别属于该活动。",
+    "franchise": "",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Messe_Berlin_mit_Funkturm_2.jpg?width=1280",
+    "imageAlt": "Messe Berlin 会展中心入口，背景为 Funkturm 电视塔",
+    "platform": [],
+    "publishedAt": "2026-12-10",
+    "tags": "",
+    "title": "IFA Berlin 2027：日期、地点与展会科技",
+    "url": "/zh/blog/ifa-berlin-2027-data-local-eletronicos/"
+  },
+  {
+    "url": "/zh/blog/hollow-knight-silksong-guia-comecar/",
+    "title": "Hollow Knight: Silksong — 新手指南：Hornet、Pharloom 与最初的几个小时",
+    "description": "Hollow Knight: Silksong 是 Hollow Knight（2017 年）的续作，是近十年来最受喜爱的独立游戏之一，也是最受期待的游戏发售之一。",
+    "publishedAt": "2026-12-10",
+    "category": "游戏",
+    "franchise": "PlayStation",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo"
+    ],
+    "contentType": "指南",
+    "tags": "",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Giant_silk_moth_%28Adelowalkeria_tristygma%29.jpg/1280px-Giant_silk_moth_%28Adelowalkeria_tristygma%29.jpg",
+    "imageAlt": "巨型天蚕蛾，与 Hollow Knight: Silksong 的丝绸主题相呼应的昆虫"
+  },
+  {
+    "url": "/zh/blog/codigos-status-http-301-302-404-410/",
+    "title": "HTTP 状态：理解代码 200、301、404 和 500",
+    "description": "学会解读 HTTP 状态码，区分重定向、客户端错误与服务器故障，以诊断网站和 API。",
+    "publishedAt": "2026-12-10",
+    "category": "Web 开发",
+    "contentType": "指南",
+    "tags": ""
+  },
+  {
+    "category": "技术",
+    "contentType": "指南",
+    "description": "Google I/O 是 Google 的开发者大会。了解它的用途、常涉及的领域，以及 2027 年的日期为何仍需确认。",
+    "franchise": "",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Googleplex_HQ.jpg?width=1280",
+    "imageAlt": "Googleplex 大楼，Google 位于 Mountain View 的公司总部",
+    "platform": [],
+    "publishedAt": "2026-12-10",
+    "tags": "",
+    "title": "Google I/O 2027：简介、主题与已确认内容",
+    "url": "/zh/blog/google-io-2027-data-o-que-esperar/"
+  },
+  {
+    "url": "/zh/blog/github-actions-secrets-variaveis-ambiente/",
+    "title": "GitHub Actions：如何配置 secrets 与变量",
+    "description": "了解 GitHub Actions 中 secrets 与变量的区别，在仓库中配置值，避免在日志和受版本控制的文件中泄露令牌。",
+    "publishedAt": "2026-12-10",
+    "category": "Web 开发",
+    "contentType": "教程",
+    "tags": ""
+  },
+  {
+    "url": "/zh/blog/ghost-of-yotei-guia-completo/",
+    "title": "Ghost of Yotei：完整指南——剧情、战斗、Ezo 与期待内容",
+    "description": "Ghost of Yotei 是 Sucker Punch 的新作，于 2025 年 10 月 2 日登陆 PlayStation 5，是 Ghost of Tsushima（2020 年）宇宙的延续。",
+    "publishedAt": "2026-12-10",
+    "category": "游戏",
+    "franchise": "PlayStation",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo"
+    ],
+    "contentType": "指南",
+    "tags": "",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/130921_Mount_Yotei_view_from_Toya_Hokkaido_Japan01s5.jpg/1280px-130921_Mount_Yotei_view_from_Toya_Hokkaido_Japan01s5.jpg",
+    "imageAlt": "从洞爷湖眺望羊蹄山，位于北海道，这座山为 Ghost of Yotei 命名"
+  },
+  {
+    "category": "游戏",
+    "contentType": "文章",
+    "description": "Forza Horizon 6 将于 2027 年 1 月 26 日登陆 PlayStation 5，推出 Standard 与 Deluxe 版本。购买 Premium Edition 的玩家可提前五天游玩……",
+    "franchise": "PlayStation",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Lake_Kawaguchiko_Sakura_Mount_Fuji_4.JPG/1280px-Lake_Kawaguchiko_Sakura_Mount_Fuji_4.JPG",
+    "imageAlt": "富士山映衬在日本河口湖上，樱花盛开",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "publishedAt": "2026-12-10",
+    "tags": "",
+    "title": "Forza Horizon 6 登陆 PS5：发售日期、变化与期待内容",
+    "url": "/zh/blog/forza-horizon-6-ps5-data-lancamento-o-que-esperar/"
+  },
+  {
+    "category": "游戏",
+    "contentType": "文章",
+    "description": "Fable 将于 2027 年 2 月 23 日登陆 Xbox Series X|S、Windows PC 与 PlayStation 5，发售首日即可通过 Xbox Game Pass 游玩。这是……",
+    "franchise": "PlayStation",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Dover_Castle_from_the_north.jpg/1280px-Dover_Castle_from_the_north.jpg",
+    "imageAlt": "英格兰多佛城堡，从北面看",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "publishedAt": "2026-12-10",
+    "tags": "",
+    "title": "Fable 2027：发售日期、平台与期待内容",
+    "url": "/zh/blog/fable-2027-data-lancamento-o-que-esperar/"
+  },
+  {
+    "url": "/zh/blog/elden-ring-nightreign-guia-completo/",
+    "title": "Elden Ring Nightreign：完整指南——合作模式、Nightfarers 与游戏流程如何运作",
+    "description": "Elden Ring Nightreign 是 FromSoftware 制作的 Elden Ring 合作衍生作品，于 2025 年 5 月 30 日登陆 PlayStation、Xbox 与 PC。",
+    "publishedAt": "2026-12-10",
+    "category": "游戏",
+    "franchise": "PlayStation",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "指南",
+    "tags": "",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Tren%C4%8D%C3%ADn_Castle_69.jpg/1280px-Tren%C4%8D%C3%ADn_Castle_69.jpg",
+    "imageAlt": "日落时分的中世纪 Trenčín 城堡，让人联想到 Elden Ring Nightreign 中的要塞场景"
+  },
+  {
+    "url": "/zh/blog/clair-obscur-expedition-33-guia-comecar/",
+    "title": "Clair Obscur: Expedition 33 — 新手指南：战斗、格挡与开始前需要了解的内容",
+    "description": "Clair Obscur: Expedition 33 是 2025 年最受热议的 RPG 之一：法国工作室 Sandfall Interactive 的处女作，于 2025 年 4 月 24 日发售。",
+    "publishedAt": "2026-12-10",
+    "category": "游戏",
+    "franchise": "PlayStation",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo"
+    ],
+    "contentType": "指南",
+    "tags": "",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Camille_Pissarro_-_Boulevard_Montmartre%2C_Spring_-_Google_Art_Project.jpg/1280px-Camille_Pissarro_-_Boulevard_Montmartre%2C_Spring_-_Google_Art_Project.jpg",
+    "imageAlt": "1897 年 Camille Pissarro 的画作《春天蒙马特大道》，呈现 Clair Obscur: Expedition 33 中美好年代巴黎的氛围"
+  },
+  {
+    "url": "/zh/blog/chrome-devtools-performance-analisar-pagina/",
+    "title": "Chrome DevTools：如何分析页面性能",
+    "description": "使用 Chrome DevTools 的 Performance 面板录制交互，定位长任务，并排查 JavaScript、渲染与网络瓶颈。",
+    "publishedAt": "2026-12-10",
+    "category": "Web 开发",
+    "contentType": "指南",
+    "tags": ""
+  },
+  {
+    "category": "技术",
+    "contentType": "指南",
+    "description": "COMPUTEX 2027 将于 6 月 1 日至 4 日在台北举行。查看官方主题、展会地点以及本届已确认的信息。",
+    "franchise": "",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Above_Ground_Terminus_of_Taipei_Nangang_Exhibition_Center_Station_on_the_Taipei_Metro.jpg?width=1280",
+    "imageAlt": "台北南港展览馆站地铁站，靠近展览区",
+    "platform": [],
+    "publishedAt": "2026-12-10",
+    "tags": "",
+    "title": "COMPUTEX 2027：日期、人工智能、硬件与期待内容",
+    "url": "/zh/blog/computex-2027-data-temas-hardware-ia/"
+  },
+  {
+    "category": "技术",
+    "contentType": "指南",
+    "description": "CES 2027 将于 1 月 6 日至 9 日在拉斯维加斯举行。查看关于日期、地点、技术领域与日程安排的已确认信息。",
+    "franchise": "",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Las_Vegas_Convention_Ctr.jpg?width=1280",
+    "imageAlt": "拉斯维加斯会展中心外景，该中心承办部分 CES 活动",
+    "platform": [],
+    "publishedAt": "2026-12-10",
+    "tags": "",
+    "title": "CES 2027：日期、地点与科技盛会值得期待的内容",
+    "url": "/zh/blog/ces-2027-data-local-o-que-esperar/"
+  },
+  {
+    "category": "技术",
+    "contentType": "教程",
+    "description": "了解哪些设置真正能节省手机电量，例如自适应亮度、省电模式，以及耗电最多的应用。",
+    "franchise": "",
+    "image": "",
+    "imageAlt": "",
+    "platform": [],
+    "publishedAt": "2026-12-09",
+    "tags": "",
+    "title": "如何通过简单设置节省手机电量",
+    "url": "/zh/blog/como-economizar-bateria-celular-ajustes/"
+  },
+  {
+    "url": "/zh/blog/como-aumentar-fps-jogos-pc-guia/",
+    "title": "如何提高 PC 游戏的 FPS：10 个调整的实用指南",
+    "description": "游戏卡顿或 FPS 太低？了解如何通过显卡设置、驱动程序、分辨率调整及其他真正有效的方法来提高 PC 游戏的 FPS。",
+    "publishedAt": "2026-12-09",
+    "category": "游戏",
+    "platform": [
+      "PC"
+    ],
+    "contentType": "指南",
+    "tags": "",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Gaming-PC_20240426_HOF2511-HDR_RAW-Export.png/1280px-Gaming-PC_20240426_HOF2511-HDR_RAW-Export.png",
+    "imageAlt": "带有 RGB 灯光的游戏 PC，用于说明 FPS 指南"
+  },
+  {
+    "category": "技术",
+    "contentType": "教程",
+    "description": "学习如何在 Android 和 iPhone 上拦截骚扰电话和陌生号码，静音推销电话并举报可疑号码。",
+    "franchise": "",
+    "image": "",
+    "imageAlt": "",
+    "platform": [],
+    "publishedAt": "2026-12-09",
+    "tags": "",
+    "title": "如何在 Android 和 iPhone 上拦截骚扰电话",
+    "url": "/zh/blog/como-bloquear-chamadas-spam-android-iphone/"
+  },
+  {
+    "category": "技术",
+    "contentType": "教程",
+    "description": "学习如何使用 Android 和 iPhone 的原生功能录制手机屏幕，包括音频，并了解录制内容未出现在相册中时该怎么办。",
+    "franchise": "",
+    "image": "",
+    "imageAlt": "",
+    "platform": [],
+    "publishedAt": "2026-12-09",
+    "tags": "",
+    "title": "如何在 Android 和 iPhone 上录制手机屏幕",
+    "url": "/zh/blog/como-gravar-tela-celular-android-iphone/"
+  },
+  {
+    "category": "技术",
+    "contentType": "比较",
+    "description": "从性能、摄像头、屏幕、电池和价格等方面对比 iPhone 17 Pro Max 与 Galaxy S25 Ultra，帮你决定哪款顶级手机更适合你。",
+    "franchise": "ARK",
+    "image": "",
+    "imageAlt": "",
+    "platform": [],
+    "publishedAt": "2026-12-09",
+    "tags": "",
+    "title": "iPhone 17 Pro Max vs Galaxy S25 Ultra：2026 年哪款高端旗舰更值得买？",
+    "url": "/zh/blog/iphone-17-pro-max-vs-galaxy-s25-ultra/"
+  },
+  {
+    "category": "技术",
+    "contentType": "教程",
+    "description": "了解如何在 Google Drive 和 iCloud 上开启 WhatsApp 备份，选择理想的频率，并在新手机上恢复聊天记录。",
+    "franchise": "",
+    "image": "",
+    "imageAlt": "",
+    "platform": [],
+    "publishedAt": "2026-12-09",
+    "tags": "",
+    "title": "WhatsApp 备份：如何不丢失聊天记录",
+    "url": "/zh/blog/como-fazer-backup-whatsapp-nao-perder-conversas/"
+  },
+  {
+    "category": "游戏",
+    "contentType": "指南",
+    "description": "The Witcher 4 获得 The Game Awards 2026 最受期待游戏奖提名，CD Projekt 已确认 The Witcher 将亮相颁奖典礼。查看已确认的内容和仍属传闻的内容。",
+    "franchise": "",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Leeds_Castle%2C_Kent%2C_England_3_-_May_09.jpg/1280px-Leeds_Castle%2C_Kent%2C_England_3_-_May_09.jpg",
+    "imageAlt": "被水和花园环绕的中世纪城堡，富有奇幻氛围的示意图片",
+    "platform": [],
+    "publishedAt": "2026-12-09",
+    "tags": "",
+    "title": "The Witcher 4 在 The Game Awards 2026：对发布内容的期待",
+    "url": "/zh/blog/the-witcher-4-the-game-awards-2026-o-que-esperar/"
+  },
+  {
+    "url": "/zh/blog/the-game-awards-2026-data-horario-indicados-como-assistir/",
+    "title": "The Game Awards 2026：时间、巴西时间、观看方式与提名",
+    "description": "The Game Awards 2026 将于本周四（12 月 10 日）巴西时间 22 点举行。查看免费观看方式、年度游戏提名者以及对新消息的期待。",
+    "publishedAt": "2026-12-09",
+    "category": "游戏",
+    "franchise": "The Game Awards",
+    "platform": [
+      "PlayStation"
+    ],
+    "contentType": "文章",
+    "tags": "",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/The_Game_Awards_2022_audience_%28cropped%29.png/1280px-The_Game_Awards_2022_audience_%28cropped%29.png",
+    "imageAlt": "往届 The Game Awards 的观众"
+  },
+  {
+    "url": "/zh/blog/resident-evil-requiem-guia-completo/",
+    "title": "Resident Evil Requiem：完整指南——剧情、角色与平台",
+    "description": "Resident Evil Requiem 是 Capcom 生存恐怖系列的第九部主线作品，也是 2026 年最受热议的游戏之一。",
+    "publishedAt": "2026-12-09",
+    "category": "游戏",
+    "franchise": "Resident Evil",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo"
+    ],
+    "contentType": "指南",
+    "tags": "",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Abandoned_Hotel_Room_in_Grand_Hotel_Pristine.jpg/1280px-Abandoned_Hotel_Room_in_Grand_Hotel_Pristine.jpg",
+    "imageAlt": "废弃酒店的房间，让人联想到 Resident Evil Requiem 中酒店场景的氛围"
+  },
+  {
+    "url": "/zh/blog/phantom-blade-zero-guia-completo/",
+    "title": "Phantom Blade Zero：指南——剧情、战斗、平台与发售",
+    "description": "Phantom Blade Zero 是 S-GAME 的武侠动作 RPG。了解 Soul 的故事、快节奏战斗、平台，以及它为何不是一款类魂游戏。",
+    "publishedAt": "2026-12-09",
+    "category": "游戏",
+    "franchise": "ARK",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo"
+    ],
+    "contentType": "指南",
+    "tags": "",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Shi_DeRu_and_Shi_DeYang.jpg/1280px-Shi_DeRu_and_Shi_DeYang.jpg",
+    "imageAlt": "两位少林寺功夫大师在训练，是 Phantom Blade Zero 战斗的参考"
+  },
+  {
+    "category": "游戏",
+    "contentType": "比较",
+    "description": "从 GPU、存储、独占游戏、Game Pass 和价格等方面对比 PS5 Pro 与 Xbox Series X，帮你决定哪款家用主机更适合你。",
+    "franchise": "PlayStation",
+    "image": "",
+    "imageAlt": "",
+    "platform": [
+      "PlayStation",
+      "Xbox"
+    ],
+    "publishedAt": "2026-12-09",
+    "tags": "",
+    "title": "PS5 Pro vs Xbox Series X：2026 年哪款更强的主机更值得买？",
+    "url": "/zh/blog/ps5-pro-vs-xbox-series-x/"
+  },
+  {
+    "category": "技术",
+    "contentType": "文章",
+    "description": "了解如何使用 Google 相册的节省空间工具、检查大文件，并以节省空间的画质进行备份，从而释放空间，而无需删除你的回忆。",
+    "franchise": "",
+    "image": "",
+    "imageAlt": "",
+    "platform": [],
+    "publishedAt": "2026-12-09",
+    "tags": "",
+    "title": "Google 相册空间不足？如何在不删除任何内容的情况下释放空间",
+    "url": "/zh/blog/como-liberar-espaco-google-fotos-sem-apagar-lembrancas/"
+  },
+  {
+    "category": "游戏",
+    "contentType": "文章",
+    "description": "GTA 6 的 1.003 更新于 12 月 4 日发布，包含 117 项修复。由 Justice 创作的原创音乐将于 12 月 11 日发行，包含 30 首曲目。了解有哪些变化。",
+    "franchise": "GTA",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Xbox-360-Controller-Black.jpg/1280px-Xbox-360-Controller-Black.jpg",
+    "imageAlt": "白色背景上的黑色游戏手柄",
+    "platform": [
+      "PlayStation",
+      "Xbox"
+    ],
+    "publishedAt": "2026-12-09",
+    "tags": "",
+    "title": "GTA 6：1.003 更新、Justice 原声音乐及发售后的变化",
+    "url": "/zh/blog/gta-6-atualizacao-1-003-trilha-sonora-justice/"
+  },
+  {
+    "url": "/zh/blog/gta-6-the-game-awards-2026-indicacoes-recordes/",
+    "title": "GTA 6 在 The Game Awards 2026 上：8 项提名、销售纪录与期待内容",
+    "description": "GTA 6 是 The Game Awards 2026 的最大焦点。Rockstar 的这款游戏将在本周四（12 月 10 日）举行的颁奖典礼上获得 8 项提名，比其他任何游戏都多。",
+    "publishedAt": "2026-12-09",
+    "category": "游戏",
+    "franchise": "GTA",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "比较",
+    "tags": "",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Miami%2C_Florida_skyline.jpg/1280px-Miami%2C_Florida_skyline.jpg",
+    "imageAlt": "迈阿密天际线，这座城市启发了 Vice City，即 GTA 6 的舞台"
+  },
+  {
+    "category": "游戏",
+    "contentType": "指南",
+    "description": "Fortnite Infinite 将于本周四（12 月 10 日）在 The Game Awards 2026 上全球首发。查看已确认的公布内容和仍属传闻的内容。",
+    "franchise": "Fortnite",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/RTX_2015_-_Gaming_%2819824807853%29.jpg/1280px-RTX_2015_-_Gaming_%2819824807853%29.jpg",
+    "imageAlt": "玩家参加游戏活动，现场有多台电脑和屏幕",
+    "platform": [
+      "PlayStation"
+    ],
+    "publishedAt": "2026-12-09",
+    "tags": "",
+    "title": "Fortnite Infinite 与 The Game Awards 2026 的公布：已确认的内容",
+    "url": "/zh/blog/fortnite-infinite-the-game-awards-2026-anuncio/"
+  },
+  {
+    "url": "/zh/blog/control-resonant-guia-completo/",
+    "title": "Control Resonant：指南——剧情、玩法、平台与变化",
+    "description": "Control Resonant 是 Remedy 制作的 Control 续作。了解 Dylan Faden 的故事、近战战斗、平台以及游戏的新内容。",
+    "publishedAt": "2026-12-09",
+    "category": "游戏",
+    "franchise": "Control",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "contentType": "指南",
+    "tags": "",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/New_York_City_%28New_York%2C_USA%29%2C_Manhattan%2C_Skyline_--_2012_--_6677.jpg/1280px-New_York_City_%28New_York%2C_USA%29%2C_Manhattan%2C_Skyline_--_2012_--_6677.jpg",
+    "imageAlt": "曼哈顿天际线，纽约，Control Resonant 的故事发生地"
+  },
+  {
+    "url": "/zh/blog/007-first-light-guia-jogo-james-bond/",
+    "title": "007 First Light：James Bond 游戏指南——剧情、玩法与平台",
+    "description": "007 First Light 是 IO Interactive（Hitman 工作室）制作的 James Bond 游戏。了解特工 007 的起源故事、平台，以及它何时登陆 Switch 2。",
+    "publishedAt": "2026-12-09",
+    "category": "游戏",
+    "franchise": "James Bond",
+    "platform": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo"
+    ],
+    "contentType": "指南",
+    "tags": "",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/SIS_Building_and_Vauxhall_Bridge_2026-08-14.jpg/1280px-SIS_Building_and_Vauxhall_Bridge_2026-08-14.jpg",
+    "imageAlt": "位于伦敦沃克斯豪尔的 MI6 大楼，英国秘密情报机构的总部，启发了 007 First Light"
+  }
 ]

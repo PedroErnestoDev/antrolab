@@ -14,7 +14,7 @@ Este checklist separa revisão estática de testes reais no navegador. Os itens 
 ## Ferramentas de imagem
 Executar em JPG, PNG com transparência e WebP:
 - [ ] Compressor: seleção por botão e arrastar/soltar.
-- [ ] Compressor: qualidade configurável em JPEG/WebP; PNG é exportado como WebP para permitir compressão ajustável.
+- [ ] Compressor: qualidade configurável em JPEG/WebP; PNG permanece PNG e não oferece ajuste de qualidade com perda.
 - [ ] Conversor: selecionar PNG, JPEG e WebP; validar MIME e extensão reais do arquivo baixado.
 - [ ] PNG para WebP: aceitar PNG e rejeitar JPG/WebP; arquivo baixado abre e mantém dimensões.
 - [ ] JPG para PNG: aceitar JPG/JPEG e rejeitar PNG/WebP; arquivo baixado abre e fundo é tratado corretamente.
