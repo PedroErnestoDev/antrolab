@@ -1,31 +1,28 @@
 # AntroLab — inventário de localização
 
-Branch de trabalho: `i18n/complete-localization`  
-Idiomas-alvo: inglês (`en`), espanhol (`es`) e chinês simplificado (`zh`).  
-Este inventário foi gerado a partir da árvore de arquivos do repositório em 2026-12-10. Um ✓ indica que o arquivo traduzido existe na branch; — indica que ainda não existe. A presença do arquivo não substitui revisão linguística, funcional e de SEO.
+Branch: `i18n/complete-localization`  
+Idiomas: inglês (`en`), espanhol (`es`) e chinês simplificado (`zh`).  
+Gerado a partir da árvore de arquivos do repositório. ✓ significa que a página traduzida existe na branch; — significa que ainda não existe. A existência do arquivo não substitui revisão editorial, funcional e de SEO.
 
 ## Resumo
 
-- Páginas HTML originais listadas: **1411**
-- Páginas centrais e institucionais (incluindo home): **11**
+- Páginas HTML originais: **1411**
+- Páginas centrais/institucionais, incluindo 404: **10**
 - Páginas do catálogo e ferramentas individuais: **10**
 - Artigos individuais do blog: **1391**
-- Traduções encontradas por idioma (páginas centrais + ferramentas + artigos):
-  - en: 71
-  - es: 71
-  - zh: 71
+- Traduções encontradas: EN **71**, ES **71**, 中文 **71** (total 213 de 4233 possíveis).
 
 ## Páginas centrais e institucionais
 
 | Página original | EN | ES | 中文 |
 |---|:---:|:---:|:---:|
-| `index.html` | ✓ | ✓ | ✓ |
-| `404.html` | — | — | — |
+| `404.html` | ✓ | ✓ | ✓ |
 | `blog/index.html` | ✓ | ✓ | ✓ |
 | `contato/index.html` | ✓ | ✓ | ✓ |
 | `cookies/index.html` | ✓ | ✓ | ✓ |
 | `guias/ark/index.html` | ✓ | ✓ | ✓ |
 | `guias/gta/index.html` | ✓ | ✓ | ✓ |
+| `index.html` | ✓ | ✓ | ✓ |
 | `privacidade/index.html` | ✓ | ✓ | ✓ |
 | `sobre/index.html` | ✓ | ✓ | ✓ |
 | `termos/index.html` | ✓ | ✓ | ✓ |
