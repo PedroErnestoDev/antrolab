@@ -28,3 +28,5 @@ jobs:
           done
       - name: Validate article indexation and catalog
         run: node scripts/validate-site.mjs
+      - name: Validate localized catalogs and sitemap coverage
+        run: node scripts/validate-localized-site.mjs
