@@ -1,5 +1,101 @@
 [
  {
+  "category": "网络与安全",
+  "contentType": "指南",
+  "description": "学习如何检查路由器固件版本、获取正确的文件、安全地进行更新，并在必要时恢复配置。",
+  "franchise": "",
+  "image": "",
+  "imageAlt": "",
+  "platform": [],
+  "publishedAt": "2026-12-10",
+  "tags": "",
+  "title": "路由器固件：如何在不丢失设置的情况下更新",
+  "url": "/zh/blog/atualizar-firmware-roteador-seguranca/"
+ },
+ {
+  "category": "游戏",
+  "contentType": "指南",
+  "description": "了解手柄死区是什么，识别漂移，调整内、外死区，并在精度与稳定性之间找到平衡。",
+  "franchise": "Xbox",
+  "image": "",
+  "imageAlt": "",
+  "platform": [
+   "PC",
+   "Xbox"
+  ],
+  "publishedAt": "2026-12-10",
+  "tags": "",
+  "title": "手柄死区：如何在游戏中校准摇杆",
+  "url": "/zh/blog/calibrar-deadzone-controle-analogo-jogos/"
+ },
+ {
+  "url": "/zh/blog/cloud-gaming-rede-latencia-perda-pacotes/",
+  "title": "云游戏：如何降低延迟与卡顿",
+  "description": "调整网络以畅玩云游戏：了解延迟、抖动、丢包、Wi-Fi、以太网，以及有助于定位卡顿原因的测试。",
+  "publishedAt": "2026-12-10",
+  "category": "游戏",
+  "franchise": "Xbox",
+  "platform": [
+   "PC",
+   "Xbox"
+  ],
+  "contentType": "指南",
+  "tags": ""
+ },
+ {
+  "category": "技术",
+  "contentType": "指南",
+  "description": "gamescom latam 2027 将于 4 月 22 日至 25 日在圣保罗安年比区举行。查看已确认的信息与尚未公布的内容。",
+  "franchise": "",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Projeto-Distrito-Anhembi.jpg?width=1280",
+  "imageAlt": "安年比区项目示意图，gamescom latam 2027 的举办地",
+  "platform": [],
+  "publishedAt": "2026-12-10",
+  "tags": "",
+  "title": "gamescom latam 2027：日期、地点与已确认活动",
+  "url": "/zh/blog/gamescom-latam-2027-data-local-games/"
+ },
+ {
+  "url": "/zh/blog/criar-pendrive-recuperacao-windows/",
+  "title": "Windows 恢复 U 盘：如何创建与使用",
+  "description": "了解如何创建 Windows 恢复驱动器，明白其中包含什么，测试启动，并把 U 盘保存好以备紧急使用。",
+  "publishedAt": "2026-12-10",
+  "category": "Windows",
+  "contentType": "教程",
+  "tags": ""
+ },
+ {
+  "url": "/zh/blog/chaves-ssh-gerar-adicionar-github-windows/",
+  "title": "Windows 上的 SSH 密钥：生成并在 GitHub 上配置",
+  "description": "在 Windows 上配置 SSH 密钥，将公钥添加到 GitHub，测试身份验证并保护私钥，以访问仓库。",
+  "publishedAt": "2026-12-10",
+  "category": "Web 开发",
+  "contentType": "指南",
+  "tags": ""
+ },
+ {
+  "url": "/zh/blog/windows-sandbox-testar-aplicativos-isolamento/",
+  "title": "Windows Sandbox：如何安全地测试程序",
+  "description": "了解如何使用 Windows Sandbox 在临时环境中打开程序，理解其限制，并在测试未知文件时降低风险。",
+  "publishedAt": "2026-12-10",
+  "category": "Windows 与安全",
+  "contentType": "指南",
+  "tags": ""
+ },
+ {
+  "category": "技术",
+  "contentType": "比较",
+  "description": "Web Summit Rio 2027 将于 6 月 14 日至 17 日在 Riocentro 举行。了解这场活动是什么，以及哪些信息已正式公布。",
+  "franchise": "ARK",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Riocentro_-_Rio_de_Janeiro%2C_Brasil.png?width=1280",
+  "imageAlt": "Riocentro，位于里约热内卢的会展中心",
+  "platform": [],
+  "publishedAt": "2026-12-10",
+  "tags": "",
+  "title": "Web Summit Rio 2027：日期、地点与期待内容",
+  "url": "/zh/blog/web-summit-rio-2027-data-local-tecnologia/"
+ },
+ {
   "category": "游戏",
   "contentType": "文章",
   "description": "Stranger Than Heaven 将于 2027 年 1 月 15 日登陆 PlayStation 5、Xbox Series X|S 与 PC，通过 Steam 与 Microsoft Store 发售，并于发售首日加入 Xbox Game Pass 目录……",
@@ -16,6 +112,28 @@
   "tags": "",
   "title": "Stranger Than Heaven：发售日期、平台与期待内容",
   "url": "/zh/blog/stranger-than-heaven-data-lancamento-o-que-esperar/"
+ },
+ {
+  "url": "/zh/blog/prevenir-burn-in-tv-monitor-oled/",
+  "title": "OLED 屏幕烧屏：如何预防永久性印记",
+  "description": "了解 OLED 烧屏，区分暂时性图像残留与永久性印记，并调整亮度、屏保与使用习惯以降低风险。",
+  "publishedAt": "2026-12-10",
+  "category": "硬件与屏幕",
+  "contentType": "指南",
+  "tags": ""
+ },
+ {
+  "category": "技术",
+  "contentType": "指南",
+  "description": "NVIDIA GTC 2027 定于 3 月 14 日至 18 日在 San Jose 举行，采用混合形式。了解大会涉及的内容与尚未公布的信息。",
+  "franchise": "",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/NVIDIA_GPU.jpg?width=1280",
+  "imageAlt": "NVIDIA 显卡特写照片",
+  "platform": [],
+  "publishedAt": "2026-12-10",
+  "tags": "",
+  "title": "NVIDIA GTC 2027：日期、人工智能与加速计算",
+  "url": "/zh/blog/nvidia-gtc-2027-data-ia-gpus/"
  },
  {
   "category": "游戏",
@@ -53,6 +171,63 @@
   "url": "/zh/blog/metro-2039-data-lancamento-o-que-esperar/"
  },
  {
+  "category": "技术",
+  "contentType": "指南",
+  "description": "MWC Barcelona 2027 将于 3 月 1 日至 4 日举行。了解这场大会对移动网络、人工智能、电信与连接的关注。",
+  "franchise": "",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fira_de_Barcelona_%28Gran_Via%29.jpg?width=1280",
+  "imageAlt": "Fira Barcelona Gran Via 会展中心，MWC Barcelona 的举办地",
+  "platform": [],
+  "publishedAt": "2026-12-10",
+  "tags": "",
+  "title": "MWC Barcelona 2027：日期、地点与连接趋势",
+  "url": "/zh/blog/mwc-barcelona-2027-data-temas-conectividade/"
+ },
+ {
+  "category": "技术",
+  "contentType": "指南",
+  "description": "IFA Berlin 2027 将于 9 月 3 日至 7 日在柏林举行。了解这场展会是什么，以及哪些电子产品类别属于该活动。",
+  "franchise": "",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Messe_Berlin_mit_Funkturm_2.jpg?width=1280",
+  "imageAlt": "Messe Berlin 会展中心入口，背景为 Funkturm 电视塔",
+  "platform": [],
+  "publishedAt": "2026-12-10",
+  "tags": "",
+  "title": "IFA Berlin 2027：日期、地点与展会科技",
+  "url": "/zh/blog/ifa-berlin-2027-data-local-eletronicos/"
+ },
+ {
+  "url": "/zh/blog/codigos-status-http-301-302-404-410/",
+  "title": "HTTP 状态：理解代码 200、301、404 和 500",
+  "description": "学会解读 HTTP 状态码，区分重定向、客户端错误与服务器故障，以诊断网站和 API。",
+  "publishedAt": "2026-12-10",
+  "category": "Web 开发",
+  "contentType": "指南",
+  "tags": ""
+ },
+ {
+  "category": "技术",
+  "contentType": "指南",
+  "description": "Google I/O 是 Google 的开发者大会。了解它的用途、常涉及的领域，以及 2027 年的日期为何仍需确认。",
+  "franchise": "",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Googleplex_HQ.jpg?width=1280",
+  "imageAlt": "Googleplex 大楼，Google 位于 Mountain View 的公司总部",
+  "platform": [],
+  "publishedAt": "2026-12-10",
+  "tags": "",
+  "title": "Google I/O 2027：简介、主题与已确认内容",
+  "url": "/zh/blog/google-io-2027-data-o-que-esperar/"
+ },
+ {
+  "url": "/zh/blog/github-actions-secrets-variaveis-ambiente/",
+  "title": "GitHub Actions：如何配置 secrets 与变量",
+  "description": "了解 GitHub Actions 中 secrets 与变量的区别，在仓库中配置值，避免在日志和受版本控制的文件中泄露令牌。",
+  "publishedAt": "2026-12-10",
+  "category": "Web 开发",
+  "contentType": "教程",
+  "tags": ""
+ },
+ {
   "category": "游戏",
   "contentType": "文章",
   "description": "Forza Horizon 6 将于 2027 年 1 月 26 日登陆 PlayStation 5，推出 Standard 与 Deluxe 版本。购买 Premium Edition 的玩家可提前五天游玩……",
@@ -85,5 +260,72 @@
   "tags": "",
   "title": "Fable 2027：发售日期、平台与期待内容",
   "url": "/zh/blog/fable-2027-data-lancamento-o-que-esperar/"
+ },
+ {
+  "url": "/zh/blog/chrome-devtools-performance-analisar-pagina/",
+  "title": "Chrome DevTools：如何分析页面性能",
+  "description": "使用 Chrome DevTools 的 Performance 面板录制交互，定位长任务，并排查 JavaScript、渲染与网络瓶颈。",
+  "publishedAt": "2026-12-10",
+  "category": "Web 开发",
+  "contentType": "指南",
+  "tags": ""
+ },
+ {
+  "category": "技术",
+  "contentType": "指南",
+  "description": "COMPUTEX 2027 将于 6 月 1 日至 4 日在台北举行。查看官方主题、展会地点以及本届已确认的信息。",
+  "franchise": "",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Above_Ground_Terminus_of_Taipei_Nangang_Exhibition_Center_Station_on_the_Taipei_Metro.jpg?width=1280",
+  "imageAlt": "台北南港展览馆站地铁站，靠近展览区",
+  "platform": [],
+  "publishedAt": "2026-12-10",
+  "tags": "",
+  "title": "COMPUTEX 2027：日期、人工智能、硬件与期待内容",
+  "url": "/zh/blog/computex-2027-data-temas-hardware-ia/"
+ },
+ {
+  "category": "技术",
+  "contentType": "指南",
+  "description": "CES 2027 将于 1 月 6 日至 9 日在拉斯维加斯举行。查看关于日期、地点、技术领域与日程安排的已确认信息。",
+  "franchise": "",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Las_Vegas_Convention_Ctr.jpg?width=1280",
+  "imageAlt": "拉斯维加斯会展中心外景，该中心承办部分 CES 活动",
+  "platform": [],
+  "publishedAt": "2026-12-10",
+  "tags": "",
+  "title": "CES 2027：日期、地点与科技盛会值得期待的内容",
+  "url": "/zh/blog/ces-2027-data-local-o-que-esperar/"
+ },
+ {
+  "url": "/zh/blog/como-aumentar-fps-jogos-pc-guia/",
+  "title": "如何提高 PC 游戏的 FPS：10 个调整的实用指南",
+  "description": "游戏卡顿或 FPS 太低？了解如何通过显卡设置、驱动程序、分辨率调整及其他真正有效的方法来提高 PC 游戏的 FPS。",
+  "publishedAt": "2026-12-09",
+  "category": "游戏",
+  "platform": [
+   "PC"
+  ],
+  "contentType": "指南",
+  "tags": "",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Gaming-PC_20240426_HOF2511-HDR_RAW-Export.png/1280px-Gaming-PC_20240426_HOF2511-HDR_RAW-Export.png",
+  "imageAlt": "带有 RGB 灯光的游戏 PC，用于说明 FPS 指南"
+ },
+ {
+  "url": "/zh/blog/007-first-light-guia-jogo-james-bond/",
+  "title": "007 First Light：James Bond 游戏指南——剧情、玩法与平台",
+  "description": "007 First Light 是 IO Interactive（Hitman 工作室）制作的 James Bond 游戏。了解特工 007 的起源故事、平台，以及它何时登陆 Switch 2。",
+  "publishedAt": "2026-12-09",
+  "category": "游戏",
+  "franchise": "GTA",
+  "platform": [
+   "PC",
+   "PlayStation",
+   "Xbox",
+   "Nintendo"
+  ],
+  "contentType": "指南",
+  "tags": "",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/SIS_Building_and_Vauxhall_Bridge_2026-08-14.jpg/1280px-SIS_Building_and_Vauxhall_Bridge_2026-08-14.jpg",
+  "imageAlt": "位于伦敦沃克斯豪尔的 MI6 大楼，英国秘密情报机构的总部，启发了 007 First Light"
  }
 ]

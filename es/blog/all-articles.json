@@ -1,5 +1,41 @@
 [
  {
+  "url": "/es/blog/gamescom-latam-2027-data-local-games/",
+  "title": "gamescom latam 2027: fechas, lugar y atracciones confirmadas",
+  "description": "La gamescom latam 2027 se celebrará del 22 al 25 de abril en el Distrito Anhembi, en São Paulo. Consulta la información confirmada y lo que aún falta por divulgar.",
+  "publishedAt": "2026-12-10",
+  "category": "Tecnología",
+  "contentType": "Guía",
+  "tags": "",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Projeto-Distrito-Anhembi.jpg?width=1280",
+  "imageAlt": "Imagen ilustrativa del proyecto del Distrito Anhembi, lugar de la gamescom latam 2027"
+ },
+ {
+  "url": "/es/blog/windows-sandbox-testar-aplicativos-isolamento/",
+  "title": "Windows Sandbox: cómo probar programas con seguridad",
+  "description": "Aprende a usar Windows Sandbox para abrir programas en un entorno temporal, entender sus límites y reducir los riesgos al probar archivos desconocidos.",
+  "publishedAt": "2026-12-10",
+  "category": "Windows y seguridad",
+  "franchise": "",
+  "platform": [],
+  "contentType": "Guía",
+  "tags": "",
+  "image": "",
+  "imageAlt": ""
+ },
+ {
+  "url": "/es/blog/web-summit-rio-2027-data-local-tecnologia/",
+  "title": "Web Summit Rio 2027: fechas, lugar y qué esperar",
+  "description": "El Web Summit Rio 2027 se celebra del 14 al 17 de junio en Riocentro. Descubre qué es el evento y qué información ya se ha divulgado oficialmente.",
+  "publishedAt": "2026-12-10",
+  "category": "Tecnología",
+  "franchise": "ARK",
+  "contentType": "Comparativa",
+  "tags": "",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Riocentro_-_Rio_de_Janeiro%2C_Brasil.png?width=1280",
+  "imageAlt": "Riocentro, centro de convenciones en Río de Janeiro"
+ },
+ {
   "url": "/es/blog/stranger-than-heaven-data-lancamento-o-que-esperar/",
   "title": "Stranger Than Heaven: fecha de lanzamiento, plataformas y qué esperar",
   "description": "Stranger Than Heaven llega el 15 de enero de 2027 para PlayStation 5, Xbox Series X|S y PC, a través de Steam y Microsoft Store, y se incorpora al catálogo de Xbox...",
@@ -16,6 +52,30 @@
   "tags": "",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Colorful_neon_street_signs_in_Kabukich%C5%8D%2C_Shinjuku%2C_Tokyo.jpg/1280px-Colorful_neon_street_signs_in_Kabukich%C5%8D%2C_Shinjuku%2C_Tokyo.jpg",
   "imageAlt": "Calle de Shinjuku, en Tokio, con letreros de neón de colores por la noche"
+ },
+ {
+  "url": "/es/blog/criar-pendrive-recuperacao-windows/",
+  "title": "Pendrive de recuperación de Windows: cómo crearlo y usarlo",
+  "description": "Aprende a crear una unidad de recuperación de Windows, a entender qué contiene, a probar el arranque y a guardar el pendrive para emergencias.",
+  "publishedAt": "2026-12-10",
+  "category": "Windows",
+  "franchise": "",
+  "platform": [],
+  "contentType": "Tutorial",
+  "tags": "",
+  "image": "",
+  "imageAlt": ""
+ },
+ {
+  "url": "/es/blog/nvidia-gtc-2027-data-ia-gpus/",
+  "title": "NVIDIA GTC 2027: fechas, IA y computación acelerada",
+  "description": "La NVIDIA GTC 2027 está prevista del 14 al 18 de marzo, en San José, en formato híbrido. Descubre qué aborda la conferencia y qué aún no se ha anunciado.",
+  "publishedAt": "2026-12-10",
+  "category": "Tecnología",
+  "contentType": "Guía",
+  "tags": "",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/NVIDIA_GPU.jpg?width=1280",
+  "imageAlt": "Tarjeta gráfica NVIDIA fotografiada en detalle"
  },
  {
   "url": "/es/blog/metroid-ravenous-data-lancamento-o-que-esperar/",
@@ -53,6 +113,52 @@
   "imageAlt": "Estación Kievskaya del metro de Moscú, con arcos y lámparas"
  },
  {
+  "url": "/es/blog/mwc-barcelona-2027-data-temas-conectividade/",
+  "title": "MWC Barcelona 2027: fechas, lugar y tendencias de conectividad",
+  "description": "El MWC Barcelona 2027 se celebrará del 1.º al 4 de marzo. Entiende el enfoque del congreso en redes móviles, IA, telecomunicaciones y conectividad.",
+  "publishedAt": "2026-12-10",
+  "category": "Tecnología",
+  "contentType": "Guía",
+  "tags": "",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fira_de_Barcelona_%28Gran_Via%29.jpg?width=1280",
+  "imageAlt": "Complejo Fira Barcelona Gran Via, sede del MWC Barcelona"
+ },
+ {
+  "url": "/es/blog/ifa-berlin-2027-data-local-eletronicos/",
+  "title": "IFA Berlin 2027: fechas, lugar y tecnologías de la feria",
+  "description": "La IFA Berlin 2027 se celebrará del 3 al 7 de septiembre, en Berlín. Descubre qué es la feria y qué categorías de productos electrónicos forman parte del evento.",
+  "publishedAt": "2026-12-10",
+  "category": "Tecnología",
+  "contentType": "Guía",
+  "tags": "",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Messe_Berlin_mit_Funkturm_2.jpg?width=1280",
+  "imageAlt": "Entrada del complejo Messe Berlin con la torre Funkturm al fondo"
+ },
+ {
+  "url": "/es/blog/google-io-2027-data-o-que-esperar/",
+  "title": "Google I/O 2027: qué es, temas y qué ya se ha confirmado",
+  "description": "Google I/O es la conferencia de desarrolladores de la empresa. Descubre para qué sirve, qué áreas suele abordar y por qué la fecha de 2027 aún necesita confirmación.",
+  "publishedAt": "2026-12-10",
+  "category": "Tecnología",
+  "contentType": "Guía",
+  "tags": "",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Googleplex_HQ.jpg?width=1280",
+  "imageAlt": "Edificio del Googleplex, sede corporativa de Google en Mountain View"
+ },
+ {
+  "url": "/es/blog/github-actions-secrets-variaveis-ambiente/",
+  "title": "GitHub Actions: cómo configurar secrets y variables",
+  "description": "Entiende la diferencia entre secrets y variables en GitHub Actions, configura valores en el repositorio y evita exponer tokens en los logs y en los archivos versionados.",
+  "publishedAt": "2026-12-10",
+  "category": "Desarrollo web",
+  "franchise": "",
+  "platform": [],
+  "contentType": "Tutorial",
+  "tags": "",
+  "image": "",
+  "imageAlt": ""
+ },
+ {
   "url": "/es/blog/forza-horizon-6-ps5-data-lancamento-o-que-esperar/",
   "title": "Forza Horizon 6 en PS5: fecha de lanzamiento, qué cambia y qué esperar",
   "description": "Forza Horizon 6 se lanzará para PlayStation 5 el 26 de enero de 2027, en las ediciones Standard y Deluxe. Quien compre la Premium Edition juega cinco días...",
@@ -70,6 +176,15 @@
   "imageAlt": "Monte Fuji al fondo del lago Kawaguchi, en Japón, con cerezos en flor"
  },
  {
+  "url": "/es/blog/atualizar-firmware-roteador-seguranca/",
+  "title": "Firmware del router: cómo actualizar sin perder los ajustes",
+  "description": "Aprende a comprobar la versión del firmware del router, obtener el archivo correcto, realizar la actualización con seguridad y recuperar la configuración si es necesario.",
+  "publishedAt": "2026-12-10",
+  "category": "Redes y seguridad",
+  "contentType": "Guía",
+  "tags": ""
+ },
+ {
   "url": "/es/blog/fable-2027-data-lancamento-o-que-esperar/",
   "title": "Fable 2027: fecha de lanzamiento, plataformas y qué esperar",
   "description": "Fable se lanzará el 23 de febrero de 2027 para Xbox Series X|S, Windows PC y PlayStation 5, con entrada en Xbox Game Pass ya el primer día. Es el...",
@@ -85,5 +200,142 @@
   "tags": "",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Dover_Castle_from_the_north.jpg/1280px-Dover_Castle_from_the_north.jpg",
   "imageAlt": "Castillo de Dover, en Inglaterra, visto desde el norte"
+ },
+ {
+  "url": "/es/blog/codigos-status-http-301-302-404-410/",
+  "title": "Estado HTTP: entiende los códigos 200, 301, 404 y 500",
+  "description": "Aprende a interpretar los códigos de estado HTTP, a diferenciar redirecciones, errores del cliente y fallos del servidor para diagnosticar sitios web y API.",
+  "publishedAt": "2026-12-10",
+  "category": "Desarrollo web",
+  "franchise": "",
+  "platform": [],
+  "contentType": "Guía",
+  "tags": "",
+  "image": "",
+  "imageAlt": ""
+ },
+ {
+  "url": "/es/blog/calibrar-deadzone-controle-analogo-jogos/",
+  "title": "Deadzone del mando: cómo calibrar el analógico en los juegos",
+  "description": "Aprende qué es la deadzone del mando, identifica el drift, ajusta las zonas muertas internas y externas y encuentra un equilibrio entre precisión y estabilidad.",
+  "publishedAt": "2026-12-10",
+  "category": "Juegos",
+  "franchise": "Xbox",
+  "platform": [
+   "PC",
+   "Xbox"
+  ],
+  "contentType": "Guía",
+  "tags": ""
+ },
+ {
+  "url": "/es/blog/cloud-gaming-rede-latencia-perda-pacotes/",
+  "title": "Cloud gaming: cómo reducir la latencia y los tirones",
+  "description": "Ajusta la red para los juegos en la nube: entiende la latencia, el jitter, la pérdida de paquetes, el Wi-Fi, Ethernet y las pruebas que ayudan a localizar la causa de los tirones.",
+  "publishedAt": "2026-12-10",
+  "category": "Juegos",
+  "franchise": "Xbox",
+  "platform": [
+   "PC",
+   "Xbox"
+  ],
+  "contentType": "Guía",
+  "tags": "",
+  "image": "",
+  "imageAlt": ""
+ },
+ {
+  "url": "/es/blog/chaves-ssh-gerar-adicionar-github-windows/",
+  "title": "Clave SSH en Windows: generar y configurar en GitHub",
+  "description": "Configura una clave SSH en Windows, añade la clave pública a GitHub, prueba la autenticación y protege la clave privada para acceder a repositorios.",
+  "publishedAt": "2026-12-10",
+  "category": "Desarrollo web",
+  "franchise": "",
+  "platform": [],
+  "contentType": "Guía",
+  "tags": "",
+  "image": "",
+  "imageAlt": ""
+ },
+ {
+  "url": "/es/blog/chrome-devtools-performance-analisar-pagina/",
+  "title": "Chrome DevTools: cómo analizar el rendimiento de las páginas",
+  "description": "Usa el panel Performance de Chrome DevTools para grabar interacciones, localizar tareas largas e investigar cuellos de botella de JavaScript, renderizado y red.",
+  "publishedAt": "2026-12-10",
+  "category": "Desarrollo web",
+  "franchise": "",
+  "platform": [],
+  "contentType": "Guía",
+  "tags": "",
+  "image": "",
+  "imageAlt": ""
+ },
+ {
+  "url": "/es/blog/computex-2027-data-temas-hardware-ia/",
+  "title": "COMPUTEX 2027: fechas, IA, hardware y qué esperar",
+  "description": "La COMPUTEX 2027 se celebra del 1.º al 4 de junio en Taipéi. Consulta los temas oficiales, los recintos de la feria y lo que la edición ya ha confirmado.",
+  "publishedAt": "2026-12-10",
+  "category": "Tecnología",
+  "contentType": "Guía",
+  "tags": "",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Above_Ground_Terminus_of_Taipei_Nangang_Exhibition_Center_Station_on_the_Taipei_Metro.jpg?width=1280",
+  "imageAlt": "Estación de metro Taipei Nangang Exhibition Center, cerca de la zona de exposiciones"
+ },
+ {
+  "url": "/es/blog/ces-2027-data-local-o-que-esperar/",
+  "title": "CES 2027: fecha, lugar y qué esperar de la mayor feria de tecnología",
+  "description": "La CES 2027 se celebra del 6 al 9 de enero en Las Vegas. Consulta qué ya está confirmado sobre fechas, lugar, áreas de tecnología y programación.",
+  "publishedAt": "2026-12-10",
+  "category": "Tecnología",
+  "contentType": "Guía",
+  "tags": "",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Las_Vegas_Convention_Ctr.jpg?width=1280",
+  "imageAlt": "Fachada del Las Vegas Convention Center, lugar que acoge parte de la CES"
+ },
+ {
+  "url": "/es/blog/prevenir-burn-in-tv-monitor-oled/",
+  "title": "Burn-in en pantallas OLED: cómo prevenir marcas permanentes",
+  "description": "Entiende el burn-in en OLED, diferencia la retención temporal de las marcas permanentes y ajusta el brillo, el protector de pantalla y los hábitos de uso para reducir el riesgo.",
+  "publishedAt": "2026-12-10",
+  "category": "Hardware y pantallas",
+  "franchise": "",
+  "platform": [],
+  "contentType": "Guía",
+  "tags": "",
+  "image": "",
+  "imageAlt": ""
+ },
+ {
+  "url": "/es/blog/como-aumentar-fps-jogos-pc-guia/",
+  "title": "Cómo aumentar los FPS en juegos en PC: guía práctica con 10 ajustes",
+  "description": "¿Tus juegos se traban o van con FPS bajos? Descubre cómo aumentar los FPS en PC con ajustes de gráficos, drivers, resolución y otros consejos que funcionan de verdad.",
+  "publishedAt": "2026-12-09",
+  "category": "Juegos",
+  "franchise": "",
+  "platform": [
+   "PC"
+  ],
+  "contentType": "Guía",
+  "tags": "",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Gaming-PC_20240426_HOF2511-HDR_RAW-Export.png/1280px-Gaming-PC_20240426_HOF2511-HDR_RAW-Export.png",
+  "imageAlt": "PC gamer con iluminación RGB, usado para ilustrar la guía de FPS"
+ },
+ {
+  "url": "/es/blog/007-first-light-guia-jogo-james-bond/",
+  "title": "007 First Light: guía del juego de James Bond — historia, gameplay y plataformas",
+  "description": "007 First Light es el juego de James Bond de IO Interactive, estudio de Hitman. Descubre la historia de origen del agente 007, las plataformas y cuándo llega a Switch 2.",
+  "publishedAt": "2026-12-09",
+  "category": "Juegos",
+  "franchise": "GTA",
+  "platform": [
+   "PC",
+   "PlayStation",
+   "Xbox",
+   "Nintendo"
+  ],
+  "contentType": "Guía",
+  "tags": "",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/SIS_Building_and_Vauxhall_Bridge_2026-08-14.jpg/1280px-SIS_Building_and_Vauxhall_Bridge_2026-08-14.jpg",
+  "imageAlt": "Edificio del MI6 en Vauxhall, Londres, sede del servicio secreto británico que inspira 007 First Light"
  }
 ]
