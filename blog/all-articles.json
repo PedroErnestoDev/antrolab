@@ -796,14 +796,17 @@
     "description": "Clair Obscur: Expedition 33 é o RPG de turnos da Sandfall Interactive, lançado em 24 de abril de 2025 para PS5, Xbox Series X|S e PC. Veja como funciona o combate, a história da Pintora e as dicas para começar.",
     "publishedAt": "2026-12-10",
     "category": "Games",
-    "franchise": "Clair Obscur",
+    "franchise": "PlayStation",
     "platform": [
-      "PlayStation 5",
-      "Xbox Series X|S",
-      "PC"
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo"
     ],
     "contentType": "Guia",
-    "tags": "clair obscur expedition 33 sandfall rpg turnos parry"
+    "tags": "",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Camille_Pissarro_-_Boulevard_Montmartre%2C_Spring_-_Google_Art_Project.jpg/1280px-Camille_Pissarro_-_Boulevard_Montmartre%2C_Spring_-_Google_Art_Project.jpg",
+    "imageAlt": "Boulevard Montmartre na primavera, pintura de Camille Pissarro de 1897, no clima da Paris da Belle Époque de Clair Obscur: Expedition 33"
   },
   {
     "url": "/blog/cloud-gaming-rede-latencia-perda-pacotes/",
@@ -8371,16 +8374,16 @@
     "description": "Elden Ring Nightreign é o spin-off cooperativo de Elden Ring, da FromSoftware, lançado em 30 de maio de 2025. Entenda as sessões de três dias, os oito Nightfarers e como jogar em trio ou solo.",
     "publishedAt": "2026-12-10",
     "category": "Games",
-    "franchise": "Elden Ring",
+    "franchise": "PlayStation",
     "platform": [
-      "PlayStation 5",
-      "PlayStation 4",
-      "Xbox Series X|S",
-      "Xbox One",
-      "PC"
+      "PC",
+      "PlayStation",
+      "Xbox"
     ],
     "contentType": "Guia",
-    "tags": "elden ring nightreign fromsoftware coop nightfarers limveld"
+    "tags": "",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Tren%C4%8D%C3%ADn_Castle_69.jpg/1280px-Tren%C4%8D%C3%ADn_Castle_69.jpg",
+    "imageAlt": "Castelo medieval de Trenčín ao pôr do sol, cenário que remete às fortalezas de Elden Ring Nightreign"
   },
   {
     "url": "/blog/enviar-pdf-por-email/",
@@ -8580,12 +8583,17 @@
     "description": "Ghost of Yotei é a sequência de Ghost of Tsushima, da Sucker Punch, lançada em 2 de outubro de 2025 para PS5. Veja a história de Atsu, o Japão de 1603 e as novidades do jogo.",
     "publishedAt": "2026-12-10",
     "category": "Games",
-    "franchise": "Ghost of Tsushima",
+    "franchise": "PlayStation",
     "platform": [
-      "PlayStation 5"
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo"
     ],
     "contentType": "Guia",
-    "tags": "ghost of yotei atsu sucker punch ezo ps5"
+    "tags": "",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/130921_Mount_Yotei_view_from_Toya_Hokkaido_Japan01s5.jpg/1280px-130921_Mount_Yotei_view_from_Toya_Hokkaido_Japan01s5.jpg",
+    "imageAlt": "Monte Yotei visto do Lago Toya, em Hokkaido, a montanha que dá nome a Ghost of Yotei"
   },
   {
     "url": "/blog/gif-png-webp-animado/",
@@ -8920,18 +8928,17 @@
     "description": "Hollow Knight: Silksong chegou em 4 de setembro de 2025 para PC, PlayStation, Xbox e Switch. Veja quem é Hornet, como funciona o reino de Pharloom e as dicas para as primeiras horas.",
     "publishedAt": "2026-12-10",
     "category": "Games",
-    "franchise": "Hollow Knight",
+    "franchise": "PlayStation",
     "platform": [
       "PC",
-      "PlayStation 5",
-      "PlayStation 4",
-      "Xbox Series X|S",
-      "Xbox One",
-      "Nintendo Switch",
-      "Nintendo Switch 2"
+      "PlayStation",
+      "Xbox",
+      "Nintendo"
     ],
     "contentType": "Guia",
-    "tags": "hollow knight silksong hornet team cherry metroidvania pharloom"
+    "tags": "",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Giant_silk_moth_%28Adelowalkeria_tristygma%29.jpg/1280px-Giant_silk_moth_%28Adelowalkeria_tristygma%29.jpg",
+    "imageAlt": "Mariposa-da-seda gigante, inseto que remete ao tema da seda de Hollow Knight: Silksong"
   },
   {
     "url": "/blog/identificar-arquivos-duplicados/",
@@ -9495,13 +9502,14 @@
     "description": "Pokémon Legends: Z-A chegou em 16 de outubro de 2025 para Nintendo Switch e Switch 2. Veja os iniciantes Chikorita, Tepig e Totodile, o novo combate em tempo real e como funciona a Z-A Royale.",
     "publishedAt": "2026-12-10",
     "category": "Games",
-    "franchise": "Pokémon",
+    "franchise": "Nintendo",
     "platform": [
-      "Nintendo Switch",
-      "Nintendo Switch 2"
+      "Nintendo"
     ],
     "contentType": "Guia",
-    "tags": "pokemon legends z-a lumiose mega evolucao game freak"
+    "tags": "",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Eiffel_tower_from_trocadero.jpg/1280px-Eiffel_tower_from_trocadero.jpg",
+    "imageAlt": "Torre Eiffel e Jardins do Trocadéro, em Paris, a cidade real que inspirou Lumiose City de Pokémon Legends: Z-A"
   },
   {
     "url": "/blog/ponto-restauracao-windows-criar-recuperar/",

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T11:08:29.530Z",
-  "uniqueExternalImageSources": 37,
+  "generatedAt": "2026-12-10T11:24:56.887Z",
+  "uniqueExternalImageSources": 42,
   "sources": [
     {
       "src": "https://a.storyblok.com/f/310574/5d7bc70b38/ps5-vs-ps5-pro_1440x742.jpg",
@@ -165,6 +165,15 @@
       ]
     },
     {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Eiffel_tower_from_trocadero.jpg/1280px-Eiffel_tower_from_trocadero.jpg",
+      "host": "thumb.wikimedia.org",
+      "kind": "wikimedia-check-attribution",
+      "attributionEvidenceInPage": true,
+      "articles": [
+        "pokemon-legends-z-a-guia-comecar"
+      ]
+    },
+    {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/QR_codes_at_Ding_Darling_Refuge.jpg/1280px-QR_codes_at_Ding_Darling_Refuge.jpg",
       "host": "thumb.wikimedia.org",
       "kind": "wikimedia-check-attribution",
@@ -207,6 +216,24 @@
       "attributionEvidenceInPage": true,
       "articles": [
         "phantom-blade-zero-guia-completo"
+      ]
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/130921_Mount_Yotei_view_from_Toya_Hokkaido_Japan01s5.jpg/1280px-130921_Mount_Yotei_view_from_Toya_Hokkaido_Japan01s5.jpg",
+      "host": "thumb.wikimedia.org",
+      "kind": "wikimedia-check-attribution",
+      "attributionEvidenceInPage": true,
+      "articles": [
+        "ghost-of-yotei-guia-completo"
+      ]
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Giant_silk_moth_%28Adelowalkeria_tristygma%29.jpg/1280px-Giant_silk_moth_%28Adelowalkeria_tristygma%29.jpg",
+      "host": "thumb.wikimedia.org",
+      "kind": "wikimedia-check-attribution",
+      "attributionEvidenceInPage": true,
+      "articles": [
+        "hollow-knight-silksong-guia-comecar"
       ]
     },
     {
@@ -261,6 +288,24 @@
       "attributionEvidenceInPage": true,
       "articles": [
         "stranger-than-heaven-data-lancamento-o-que-esperar"
+      ]
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Tren%C4%8D%C3%ADn_Castle_69.jpg/1280px-Tren%C4%8D%C3%ADn_Castle_69.jpg",
+      "host": "thumb.wikimedia.org",
+      "kind": "wikimedia-check-attribution",
+      "attributionEvidenceInPage": true,
+      "articles": [
+        "elden-ring-nightreign-guia-completo"
+      ]
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Camille_Pissarro_-_Boulevard_Montmartre%2C_Spring_-_Google_Art_Project.jpg/1280px-Camille_Pissarro_-_Boulevard_Montmartre%2C_Spring_-_Google_Art_Project.jpg",
+      "host": "thumb.wikimedia.org",
+      "kind": "wikimedia-check-attribution",
+      "attributionEvidenceInPage": true,
+      "articles": [
+        "clair-obscur-expedition-33-guia-comecar"
       ]
     },
     {
