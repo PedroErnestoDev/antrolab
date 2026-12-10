@@ -8594,6 +8594,24 @@
     "imageAlt": "Monte Fuji ao fundo do lago Kawaguchi, no Japão, com cerejeiras em flor"
   },
   {
+    "url": "/blog/galaxy-s25-fe-vs-pixel-10/",
+    "title": "Galaxy S25 FE vs Pixel 10: qual celular premium vale a pena em 2026?",
+    "description": "Compare Galaxy S25 FE e Pixel 10 em desempenho, tela, câmeras, bateria e preço para decidir qual celular premium combina com você.",
+    "publishedAt": "2026-12-10",
+    "category": "Tecnologia",
+    "contentType": "Comparativo",
+    "tags": ""
+  },
+  {
+    "url": "/blog/galaxy-watch-8-vs-apple-watch-series-11/",
+    "title": "Galaxy Watch 8 vs Apple Watch Series 11: qual smartwatch vale a pena em 2026?",
+    "description": "Compare Galaxy Watch 8 e Apple Watch Series 11 em tela, bateria, saúde, recursos e compatibilidade para escolher o smartwatch certo.",
+    "publishedAt": "2026-12-10",
+    "category": "Tecnologia",
+    "contentType": "Comparativo",
+    "tags": ""
+  },
+  {
     "url": "/blog/gamescom-latam-2027-data-local-games/",
     "title": "gamescom latam 2027: datas, local e atrações confirmadas",
     "description": "A gamescom latam 2027 será realizada de 22 a 25 de abril no Distrito Anhembi, em São Paulo. Veja as informações confirmadas e o que ainda falta divulgar.",
@@ -9041,6 +9059,15 @@
     "publishedAt": "2026-12-08",
     "category": "Tecnologia",
     "franchise": "ARK",
+    "contentType": "Comparativo",
+    "tags": ""
+  },
+  {
+    "url": "/blog/jbl-charge-6-vs-anker-soundcore-boom-2/",
+    "title": "JBL Charge 6 vs Anker Soundcore Boom 2: qual caixa de som vale a pena?",
+    "description": "Compare JBL Charge 6 e Anker Soundcore Boom 2 em som, graves, bateria, resistência à água e preço para escolher a caixa ideal.",
+    "publishedAt": "2026-12-10",
+    "category": "Tecnologia",
     "contentType": "Comparativo",
     "tags": ""
   },
@@ -9785,6 +9812,15 @@
     "tags": ""
   },
   {
+    "url": "/blog/redmi-note-14-pro-5g-vs-galaxy-a56-5g/",
+    "title": "Redmi Note 14 Pro 5G vs Galaxy A56 5G: qual intermediário vale a pena?",
+    "description": "Compare Redmi Note 14 Pro 5G e Galaxy A56 5G em tela, desempenho, câmeras, bateria e atualizações para escolher o intermediário certo.",
+    "publishedAt": "2026-12-10",
+    "category": "Tecnologia",
+    "contentType": "Comparativo",
+    "tags": ""
+  },
+  {
     "url": "/blog/reduzir-fotos-para-whatsapp/",
     "title": "Como reduzir o tamanho de fotos para enviar pelo WhatsApp",
     "description": "Guia prático do AntroLab: como reduzir o tamanho de fotos para enviar pelo whatsapp. Entenda os conceitos, siga recomendações e evite erros comuns.",
@@ -9942,6 +9978,15 @@
     "description": "Compare Sony WH-1000XM5 e Bose QuietComfort Ultra em cancelamento de ruído, som, bateria, conforto e preço para escolher o fone over-ear ideal.",
     "publishedAt": "2026-12-09",
     "category": "Tecnologia",
+    "contentType": "Comparativo",
+    "tags": ""
+  },
+  {
+    "url": "/blog/steam-deck-oled-vs-rog-ally-x/",
+    "title": "Steam Deck OLED vs ROG Ally X: qual portátil gamer vale a pena em 2026?",
+    "description": "Compare Steam Deck OLED e ROG Ally X em desempenho, tela, bateria, sistema e biblioteca para escolher o portátil gamer certo para você.",
+    "publishedAt": "2026-12-10",
+    "category": "Games",
     "contentType": "Comparativo",
     "tags": ""
   },
@@ -10156,19 +10201,6 @@
     "tags": ""
   },
   {
-    "url": "/blog/xbox-series-x-vs-series-s/",
-    "title": "Xbox Series X vs Series S: quais são as diferenças na prática?",
-    "description": "Compare desempenho, resolução, armazenamento, leitor de discos e perfil de uso dos Xbox Series X e Series S.",
-    "publishedAt": "2026-12-03",
-    "category": "Games",
-    "franchise": "Xbox",
-    "platform": [
-      "Xbox"
-    ],
-    "contentType": "Comparativo",
-    "tags": "xbox series x series s"
-  },
-  {
     "url": "/blog/xbox-series-x-vs-series-s-qual-escolher/",
     "title": "Xbox Series X vs Series S: qual console combina com seu perfil?",
     "description": "Entenda as diferenças de proposta entre Xbox Series X e Series S, armazenamento, mídia física e experiência em jogos.",
@@ -10182,6 +10214,19 @@
     "tags": "xbox series x series s comparação console microsoft",
     "image": "https://antrolab.com.br/assets/img/blog/xbox-series-comparison.svg",
     "imageAlt": "Ilustração comparativa de dois consoles Xbox de tamanhos diferentes e controles."
+  },
+  {
+    "url": "/blog/xbox-series-x-vs-series-s/",
+    "title": "Xbox Series X vs Series S: quais são as diferenças na prática?",
+    "description": "Compare desempenho, resolução, armazenamento, leitor de discos e perfil de uso dos Xbox Series X e Series S.",
+    "publishedAt": "2026-12-03",
+    "category": "Games",
+    "franchise": "Xbox",
+    "platform": [
+      "Xbox"
+    ],
+    "contentType": "Comparativo",
+    "tags": "xbox series x series s"
   },
   {
     "url": "/blog/zip-e-rar-diferencas/",
