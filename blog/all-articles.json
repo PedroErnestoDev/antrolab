@@ -9987,6 +9987,11 @@
     "description": "Compare Steam Deck OLED e ROG Ally X em desempenho, tela, bateria, sistema e biblioteca para escolher o portátil gamer certo para você.",
     "publishedAt": "2026-12-10",
     "category": "Games",
+    "franchise": "Xbox",
+    "platform": [
+      "PC",
+      "Xbox"
+    ],
     "contentType": "Comparativo",
     "tags": ""
   },
@@ -10201,6 +10206,19 @@
     "tags": ""
   },
   {
+    "url": "/blog/xbox-series-x-vs-series-s/",
+    "title": "Xbox Series X vs Series S: quais são as diferenças na prática?",
+    "description": "Compare desempenho, resolução, armazenamento, leitor de discos e perfil de uso dos Xbox Series X e Series S.",
+    "publishedAt": "2026-12-03",
+    "category": "Games",
+    "franchise": "Xbox",
+    "platform": [
+      "Xbox"
+    ],
+    "contentType": "Comparativo",
+    "tags": "xbox series x series s"
+  },
+  {
     "url": "/blog/xbox-series-x-vs-series-s-qual-escolher/",
     "title": "Xbox Series X vs Series S: qual console combina com seu perfil?",
     "description": "Entenda as diferenças de proposta entre Xbox Series X e Series S, armazenamento, mídia física e experiência em jogos.",
@@ -10214,19 +10232,6 @@
     "tags": "xbox series x series s comparação console microsoft",
     "image": "https://antrolab.com.br/assets/img/blog/xbox-series-comparison.svg",
     "imageAlt": "Ilustração comparativa de dois consoles Xbox de tamanhos diferentes e controles."
-  },
-  {
-    "url": "/blog/xbox-series-x-vs-series-s/",
-    "title": "Xbox Series X vs Series S: quais são as diferenças na prática?",
-    "description": "Compare desempenho, resolução, armazenamento, leitor de discos e perfil de uso dos Xbox Series X e Series S.",
-    "publishedAt": "2026-12-03",
-    "category": "Games",
-    "franchise": "Xbox",
-    "platform": [
-      "Xbox"
-    ],
-    "contentType": "Comparativo",
-    "tags": "xbox series x series s"
   },
   {
     "url": "/blog/zip-e-rar-diferencas/",
