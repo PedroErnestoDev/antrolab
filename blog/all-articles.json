@@ -658,6 +658,15 @@
     "tags": ""
   },
   {
+    "url": "/blog/atualizar-firmware-roteador-seguranca/",
+    "title": "Firmware do roteador: como atualizar sem perder ajustes",
+    "description": "Aprenda a verificar a versão do firmware do roteador, obter o arquivo correto, fazer a atualização com segurança e recuperar a configuração se necessário.",
+    "publishedAt": "2026-12-10",
+    "category": "Redes e segurança",
+    "contentType": "Guia",
+    "tags": ""
+  },
+  {
     "url": "/blog/avif-ou-webp/",
     "title": "AVIF ou WebP: qual formato escolher para imagens na web",
     "description": "Compare AVIF e WebP em compressão, transparência, compatibilidade e desempenho. Veja como escolher e testar o formato adequado para seu site.",
@@ -694,6 +703,20 @@
     "tags": ""
   },
   {
+    "url": "/blog/calibrar-deadzone-controle-analogo-jogos/",
+    "title": "Deadzone do controle: como calibrar o analógico nos jogos",
+    "description": "Aprenda o que é deadzone no controle, identifique drift, ajuste zonas mortas internas e externas e encontre um equilíbrio entre precisão e estabilidade.",
+    "publishedAt": "2026-12-10",
+    "category": "Games",
+    "franchise": "Xbox",
+    "platform": [
+      "PC",
+      "Xbox"
+    ],
+    "contentType": "Guia",
+    "tags": ""
+  },
+  {
     "url": "/blog/caracteres-invisiveis-copiar-texto/",
     "title": "Caracteres invisíveis no texto: como identificar e remover com segurança",
     "description": "Saiba o que são espaços não separáveis, caracteres de largura zero e marcas invisíveis, como encontrá-los e quando não removê-los.",
@@ -708,6 +731,15 @@
     "description": "Guia prático do AntroLab: o que é cdn de imagens e quando vale a pena. Entenda os conceitos, siga recomendações e evite erros comuns.",
     "publishedAt": "2026-11-27",
     "category": "Performance e web",
+    "contentType": "Guia",
+    "tags": ""
+  },
+  {
+    "url": "/blog/chaves-ssh-gerar-adicionar-github-windows/",
+    "title": "Chave SSH no Windows: gerar e configurar no GitHub",
+    "description": "Configure uma chave SSH no Windows, adicione a chave pública ao GitHub, teste a autenticação e proteja a chave privada para acessar repositórios.",
+    "publishedAt": "2026-12-10",
+    "category": "Desenvolvimento web",
     "contentType": "Guia",
     "tags": ""
   },
@@ -735,6 +767,38 @@
     "description": "Guia prático do AntroLab: checklist de revisão antes de publicar um texto. Entenda os conceitos, siga recomendações e evite erros comuns.",
     "publishedAt": "2026-11-27",
     "category": "Texto",
+    "contentType": "Guia",
+    "tags": ""
+  },
+  {
+    "url": "/blog/chrome-devtools-performance-analisar-pagina/",
+    "title": "Chrome DevTools: como analisar o desempenho de páginas",
+    "description": "Use o painel Performance do Chrome DevTools para gravar interações, localizar tarefas longas e investigar gargalos de JavaScript, renderização e rede.",
+    "publishedAt": "2026-12-10",
+    "category": "Desenvolvimento web",
+    "contentType": "Guia",
+    "tags": ""
+  },
+  {
+    "url": "/blog/cloud-gaming-rede-latencia-perda-pacotes/",
+    "title": "Cloud gaming: como reduzir a latência e os travamentos",
+    "description": "Ajuste a rede para jogos em nuvem: entenda latência, jitter, perda de pacotes, Wi-Fi, Ethernet e testes que ajudam a localizar a causa dos travamentos.",
+    "publishedAt": "2026-12-10",
+    "category": "Games",
+    "franchise": "Xbox",
+    "platform": [
+      "PC",
+      "Xbox"
+    ],
+    "contentType": "Guia",
+    "tags": ""
+  },
+  {
+    "url": "/blog/codigos-status-http-301-302-404-410/",
+    "title": "Status HTTP: entenda os códigos 200, 301, 404 e 500",
+    "description": "Aprenda a interpretar códigos de status HTTP, diferenciar redirecionamentos, erros do cliente e falhas do servidor para diagnosticar sites e APIs.",
+    "publishedAt": "2026-12-10",
+    "category": "Desenvolvimento web",
     "contentType": "Guia",
     "tags": ""
   },
@@ -8202,6 +8266,15 @@
     "tags": ""
   },
   {
+    "url": "/blog/criar-pendrive-recuperacao-windows/",
+    "title": "Pendrive de recuperação do Windows: como criar e usar",
+    "description": "Veja como criar uma unidade de recuperação do Windows, entender o que ela contém, testar a inicialização e guardar o pendrive para emergências.",
+    "publishedAt": "2026-12-10",
+    "category": "Windows",
+    "contentType": "Tutorial",
+    "tags": ""
+  },
+  {
     "url": "/blog/cuidados-compartilhar-documentos/",
     "title": "Cuidados ao compartilhar documentos pessoais",
     "description": "Guia prático do AntroLab: cuidados ao compartilhar documentos pessoais. Entenda os conceitos, siga recomendações e evite erros comuns.",
@@ -8354,7 +8427,7 @@
   {
     "url": "/blog/fable-2027-data-lancamento-o-que-esperar/",
     "title": "Fable 2027: data de lançamento, plataformas e o que esperar",
-    "description": "Fable lança em 23 de fevereiro de 2027 para Xbox Series, PS5 e PC, no Game Pass no dia um. Veja plataformas, preço, acesso antecipado, a vilã Isabel e o que esperar do reboot de Albion.",
+    "description": "Fable será lançado em 23 de fevereiro de 2027 para Xbox Series X|S, Windows PC e PlayStation 5, com entrada no Xbox Game Pass já no primeiro dia. É o...",
     "publishedAt": "2026-12-10",
     "category": "Games",
     "franchise": "PlayStation",
@@ -8413,7 +8486,7 @@
   {
     "url": "/blog/forza-horizon-6-ps5-data-lancamento-o-que-esperar/",
     "title": "Forza Horizon 6 no PS5: data de lançamento, o que muda e o que esperar",
-    "description": "Forza Horizon 6 chega ao PS5 em 26 de janeiro de 2027, com acesso antecipado em 21 de janeiro para a Premium Edition. Veja o que muda, cross-play, cross-save, expansões e preço.",
+    "description": "Forza Horizon 6 será lançado para PlayStation 5 em 26 de janeiro de 2027 , nas edições Standard e Deluxe. Quem comprar a Premium Edition joga cinco dias...",
     "publishedAt": "2026-12-10",
     "category": "Games",
     "franchise": "PlayStation",
@@ -8461,6 +8534,15 @@
     "publishedAt": "2026-12-08",
     "category": "Desenvolvimento web",
     "contentType": "Comparativo",
+    "tags": ""
+  },
+  {
+    "url": "/blog/github-actions-secrets-variaveis-ambiente/",
+    "title": "GitHub Actions: como configurar secrets e variáveis",
+    "description": "Entenda a diferença entre secrets e variáveis no GitHub Actions, configure valores no repositório e evite expor tokens em logs e arquivos versionados.",
+    "publishedAt": "2026-12-10",
+    "category": "Desenvolvimento web",
+    "contentType": "Tutorial",
     "tags": ""
   },
   {
@@ -8929,7 +9011,7 @@
   {
     "url": "/blog/metro-2039-data-lancamento-o-que-esperar/",
     "title": "Metro 2039: data de lançamento, plataformas e o que esperar",
-    "description": "Metro 2039 lança em 4 de fevereiro de 2027 para PS5, Xbox Series e PC. Veja plataformas, preço, modo 4K 60 FPS com ray tracing, o novo protagonista e o que esperar do FPS pós-apocalíptico da 4A Games.",
+    "description": "Metro 2039 será lançado em 4 de fevereiro de 2027 para PlayStation 5, Xbox Series X|S e PC, via Steam, Epic Games Store e Microsoft Store. É o quarto jogo...",
     "publishedAt": "2026-12-10",
     "category": "Games",
     "franchise": "PlayStation",
@@ -8947,7 +9029,7 @@
   {
     "url": "/blog/metroid-ravenous-data-lancamento-o-que-esperar/",
     "title": "Metroid Ravenous: data de lançamento, plataformas e o que esperar",
-    "description": "Metroid Ravenous lança em 28 de janeiro de 2027, exclusivo para Nintendo Switch 2. Veja preço no Brasil, português, tamanho do jogo, amiibo, Special Edition e o que esperar do novo Metroid 2D.",
+    "description": "Metroid Ravenous será lançado em 28 de janeiro de 2027, exclusivamente para Nintendo Switch 2. É o novo jogo 2D de Samus Aran, desenvolvido pela...",
     "publishedAt": "2026-12-10",
     "category": "Games",
     "franchise": "PlayStation",
@@ -9325,6 +9407,15 @@
     "tags": ""
   },
   {
+    "url": "/blog/prevenir-burn-in-tv-monitor-oled/",
+    "title": "Burn-in em telas OLED: como prevenir marcas permanentes",
+    "description": "Entenda o burn-in em OLED, diferencie retenção temporária de marcas permanentes e ajuste brilho, proteção de tela e hábitos de uso para reduzir o risco.",
+    "publishedAt": "2026-12-10",
+    "category": "Hardware e telas",
+    "contentType": "Guia",
+    "tags": ""
+  },
+  {
     "url": "/blog/privacidade-imagens-metadados/",
     "title": "Privacidade em imagens: metadados e compartilhamento",
     "description": "Guia prático do AntroLab: privacidade em imagens: metadados e compartilhamento. Entenda os conceitos, siga recomendações e evite erros comuns.",
@@ -9649,7 +9740,7 @@
   {
     "url": "/blog/stranger-than-heaven-data-lancamento-o-que-esperar/",
     "title": "Stranger Than Heaven: data de lançamento, plataformas e o que esperar",
-    "description": "Stranger Than Heaven lança em 15 de janeiro de 2027 para PS5, Xbox Series e PC, no Game Pass no dia um. Veja plataformas, preço, história e o que esperar do novo jogo da SEGA e do Ryu Ga Gotoku Studio.",
+    "description": "Stranger Than Heaven chega em 15 de janeiro de 2027 para PlayStation 5, Xbox Series X|S e PC, via Steam e Microsoft Store, e entra no catálogo do Xbox...",
     "publishedAt": "2026-12-10",
     "category": "Games",
     "franchise": "PlayStation",
@@ -9824,6 +9915,15 @@
     "publishedAt": "2026-11-27",
     "category": "Imagens",
     "contentType": "Comparativo",
+    "tags": ""
+  },
+  {
+    "url": "/blog/windows-sandbox-testar-aplicativos-isolamento/",
+    "title": "Windows Sandbox: como testar programas com segurança",
+    "description": "Aprenda a usar o Windows Sandbox para abrir programas em um ambiente temporário, entender seus limites e reduzir riscos ao testar arquivos desconhecidos.",
+    "publishedAt": "2026-12-10",
+    "category": "Windows e segurança",
+    "contentType": "Guia",
     "tags": ""
   },
   {
