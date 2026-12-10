@@ -75,7 +75,7 @@ Gerado a partir da árvore de arquivos do repositório. ✓ significa que a pág
 | `blog/ark-clima-e-eventos-ambientais/index.html` | — | — | — |
 | `blog/ark-colmeias-vazias-abelha-rainha-single-player/index.html` | — | — | — |
 | `blog/ark-como-derrotar-todos-os-chefes/index.html` | — | — | — |
-| `blog/ark-como-domar-criaturas-guia-iniciante/index.html` | — | — | — |
+| `blog/ark-como-domar-criaturas-guia-iniciante/index.html` | ✓ | ✓ | ✓ |
 | `blog/ark-criaturas-alpha-recompensa-e-risco/index.html` | — | — | — |
 | `blog/ark-criaturas-coletar-cada-recurso/index.html` | — | — | — |
 | `blog/ark-cristal-e-obsidiana-mineracao/index.html` | — | — | — |
@@ -145,7 +145,7 @@ Gerado a partir da árvore de arquivos do repositório. ✓ significa que a pág
 | `blog/ark-fjordur-reinos-e-portais/index.html` | — | — | — |
 | `blog/ark-genesis-missoes-e-biomas/index.html` | — | — | — |
 | `blog/ark-giganotosaurus-captura-e-controle-de-risco/index.html` | — | — | — |
-| `blog/ark-giganotosaurus-domar-risco/index.html` | — | — | — |
+| `blog/ark-giganotosaurus-domar-risco/index.html` | ✓ | ✓ | ✓ |
 | `blog/ark-gigantoraptor-criacao-e-cuidado-de-filhotes/index.html` | — | — | — |
 | `blog/ark-hyaenodon-mochila-de-carne-e-matilha/index.html` | — | — | — |
 | `blog/ark-ice-wyvern-ovos-e-criacao/index.html` | — | — | — |
@@ -206,7 +206,7 @@ Gerado a partir da árvore de arquivos do repositório. ✓ significa que a pág
 | `blog/ark-sobrevivencia-oceano-mergulho/index.html` | — | — | — |
 | `blog/ark-spinosaurus-bonus-na-agua-e-combate/index.html` | — | — | — |
 | `blog/ark-spinosaurus-domar-utilizar/index.html` | — | — | — |
-| `blog/ark-survival-ascended-vs-evolved-diferencas/index.html` | — | — | — |
+| `blog/ark-survival-ascended-vs-evolved-diferencas/index.html` | ✓ | ✓ | ✓ |
 | `blog/ark-tapejara-controle-de-voo-em-equipe/index.html` | — | — | — |
 | `blog/ark-taxas-de-servidor-xp-coleta-e-tame/index.html` | — | — | — |
 | `blog/ark-the-center-ilhas-e-oceano/index.html` | — | — | — |
