@@ -735,6 +735,15 @@
     "tags": ""
   },
   {
+    "url": "/blog/celular-esquentando-causas-o-que-fazer/",
+    "title": "Celular esquentando demais: causas e o que fazer",
+    "description": "Celular quente durante jogos, carregamento ou no sol? Entenda as causas mais comuns do aquecimento e o que fazer para resfriar o aparelho com segurança.",
+    "publishedAt": "2026-12-10",
+    "category": "Tecnologia",
+    "contentType": "Tutorial",
+    "tags": ""
+  },
+  {
     "url": "/blog/ces-2027-data-local-o-que-esperar/",
     "title": "CES 2027: data, local e o que esperar da maior feira de tecnologia",
     "description": "A CES 2027 acontece de 6 a 9 de janeiro em Las Vegas. Veja o que já está confirmado sobre datas, local, áreas de tecnologia e programação.",
@@ -878,6 +887,15 @@
     "description": "Aprenda a reduzir o tamanho de imagens JPG, PNG e WebP, escolher o formato adequado e equilibrar qualidade visual e peso do arquivo.",
     "publishedAt": "2026-11-27",
     "category": "Imagens",
+    "contentType": "Tutorial",
+    "tags": ""
+  },
+  {
+    "url": "/blog/como-conectar-celular-na-tv/",
+    "title": "Como conectar o celular na TV: espelhamento, Chromecast e cabo",
+    "description": "Veja como conectar o celular na TV por espelhamento sem fio, Chromecast, AirPlay ou cabo HDMI e escolha o melhor método para o seu aparelho.",
+    "publishedAt": "2026-12-10",
+    "category": "Tecnologia",
     "contentType": "Tutorial",
     "tags": ""
   },
@@ -2592,6 +2610,15 @@
     "publishedAt": "2026-11-27",
     "category": "Ferramentas digitais",
     "contentType": "Comparativo",
+    "tags": ""
+  },
+  {
+    "url": "/blog/como-melhorar-sinal-wifi-em-casa/",
+    "title": "Como melhorar o sinal do Wi-Fi em casa com ajustes simples",
+    "description": "Wi-Fi fraco em alguns cômodos? Veja como melhorar o sinal com a posição do roteador, a banda certa, menos interferência e quando vale um repetidor.",
+    "publishedAt": "2026-12-10",
+    "category": "Tecnologia",
+    "contentType": "Tutorial",
     "tags": ""
   },
   {
@@ -6361,6 +6388,15 @@
     "imageAlt": "Exemplo real de QR Code gerado para o link do blog do AntroLab"
   },
   {
+    "url": "/blog/como-recuperar-fotos-apagadas-celular/",
+    "title": "Como recuperar fotos apagadas do celular no Android e no iPhone",
+    "description": "Apagou uma foto sem querer? Veja como recuperar fotos apagadas no Android e no iPhone pela lixeira, pelo backup e o que fazer quando não há cópia.",
+    "publishedAt": "2026-12-10",
+    "category": "Tecnologia",
+    "contentType": "Tutorial",
+    "tags": ""
+  },
+  {
     "url": "/blog/como-redimensionar-imagem/",
     "title": "Como redimensionar uma imagem sem distorcer",
     "description": "Veja como alterar largura e altura, preservar a proporção e escolher dimensões adequadas para sites, redes sociais e documentos.",
@@ -9179,6 +9215,15 @@
     "tags": ""
   },
   {
+    "url": "/blog/modo-aviao-para-que-serve-quando-usar/",
+    "title": "Modo avião: para que serve e quando usar no celular",
+    "description": "O modo avião desliga as conexões sem fio do celular, mas não é só para voos. Entenda para que ele serve e quando vale a pena ativar.",
+    "publishedAt": "2026-12-10",
+    "category": "Tecnologia",
+    "contentType": "Tutorial",
+    "tags": ""
+  },
+  {
     "url": "/blog/modo-nao-perturbe-android-iphone-configurar/",
     "title": "Modo Não Perturbe: como configurar no Android e no iPhone",
     "description": "Aprenda a configurar o Modo Não Perturbe no Android e no iPhone, criar exceções para contatos importantes e programar horários de silêncio.",
@@ -10111,19 +10156,6 @@
     "tags": ""
   },
   {
-    "url": "/blog/xbox-series-x-vs-series-s/",
-    "title": "Xbox Series X vs Series S: quais são as diferenças na prática?",
-    "description": "Compare desempenho, resolução, armazenamento, leitor de discos e perfil de uso dos Xbox Series X e Series S.",
-    "publishedAt": "2026-12-03",
-    "category": "Games",
-    "franchise": "Xbox",
-    "platform": [
-      "Xbox"
-    ],
-    "contentType": "Comparativo",
-    "tags": "xbox series x series s"
-  },
-  {
     "url": "/blog/xbox-series-x-vs-series-s-qual-escolher/",
     "title": "Xbox Series X vs Series S: qual console combina com seu perfil?",
     "description": "Entenda as diferenças de proposta entre Xbox Series X e Series S, armazenamento, mídia física e experiência em jogos.",
@@ -10137,6 +10169,19 @@
     "tags": "xbox series x series s comparação console microsoft",
     "image": "https://antrolab.com.br/assets/img/blog/xbox-series-comparison.svg",
     "imageAlt": "Ilustração comparativa de dois consoles Xbox de tamanhos diferentes e controles."
+  },
+  {
+    "url": "/blog/xbox-series-x-vs-series-s/",
+    "title": "Xbox Series X vs Series S: quais são as diferenças na prática?",
+    "description": "Compare desempenho, resolução, armazenamento, leitor de discos e perfil de uso dos Xbox Series X e Series S.",
+    "publishedAt": "2026-12-03",
+    "category": "Games",
+    "franchise": "Xbox",
+    "platform": [
+      "Xbox"
+    ],
+    "contentType": "Comparativo",
+    "tags": "xbox series x series s"
   },
   {
     "url": "/blog/zip-e-rar-diferencas/",
