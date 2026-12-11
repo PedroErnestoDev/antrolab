@@ -16,8 +16,6 @@ jobs:
   javascript-syntax:
     name: JavaScript syntax
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -36,24 +34,10 @@ jobs:
       - name: Validate localized catalogs and sitemap coverage
         run: node scripts/validate-localized-site.mjs
 
-      - name: Repair hreflang on audit branch
-        if: github.event_name == 'push' && github.ref == 'refs/heads/audit/seo-sitewide-20261211'
-        run: node scripts/repair-hreflang.mjs
       - name: Audit content, local links and images
-        if: github.event_name == 'push' && github.ref == 'refs/heads/audit/seo-sitewide-20261211'
         run: node scripts/audit-deep-seo.mjs
       - name: Audit sitewide SEO across languages
         run: node scripts/audit-sitewide-seo.mjs
-      - name: Commit validated hreflang repairs on audit branch
-        if: github.event_name == 'push' && github.ref == 'refs/heads/audit/seo-sitewide-20261211'
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- ':(glob)**/index.html' index.html
-          if ! git diff --cached --quiet; then
-            git commit -m 'Repair hreflang references across existing translations'
-            git push origin HEAD:refs/heads/audit/seo-sitewide-20261211
-          fi
       - name: Upload sitewide SEO report
         uses: actions/upload-artifact@v4
         with:
