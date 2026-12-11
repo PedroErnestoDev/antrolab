@@ -10,3 +10,8 @@
 .blog-grid>.blog-card>.blog-read{margin:auto 18px 16px;padding:12px 0 0;border-top:1px solid var(--line);min-height:0;font-size:13px}
 @media(max-width:900px){.blog-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}
 @media(max-width:560px){.blog-grid{grid-template-columns:minmax(0,1fr);gap:16px}.blog-grid>.blog-card>h2{font-size:20px}}
+
+/* Original AntroLab editorial cover on article pages */
+.article-cover{width:100%;margin:0 0 28px;overflow:hidden;border:1px solid var(--line);border-radius:12px;background:#101014}
+.article-cover img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.article-cover figcaption{padding:8px 12px;color:var(--muted);font-size:11px}
