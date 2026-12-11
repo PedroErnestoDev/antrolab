@@ -1,6 +1,6 @@
 {
-  "scanned": 2330,
-  "changed": 188,
+  "scanned": 2335,
+  "changed": 183,
   "articles": [
     {
       "file": "blog/007-first-light-guia-jogo-james-bond/index.html",
@@ -38,6 +38,15 @@
       "file": "blog/apple-watch-se-3-vs-melhores-smartwatches-mesma-faixa-preco/index.html",
       "title": "Apple Watch SE 3 vale a pena? Compare com Samsung, Garmin, Huawei e Amazfit",
       "words": 2772,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
+    },
+    {
+      "file": "blog/apple-watch-ultra-3-vs-garmin-fenix-8/index.html",
+      "title": "Apple Watch Ultra 3 vs Garmin Fenix 8: qual relógio de aventura vale a pena em 2026?",
+      "words": 1320,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -14626,6 +14635,15 @@
       "flags": []
     },
     {
+      "file": "blog/galaxy-z-flip-7-vs-motorola-razr-60-ultra/index.html",
+      "title": "Galaxy Z Flip 7 vs Motorola Razr 60 Ultra: qual dobrável flip vale a pena em 2026?",
+      "words": 1319,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
+    },
+    {
       "file": "blog/gamescom-latam-2027-data-local-games/index.html",
       "title": "gamescom latam 2027: datas, local e atrações confirmadas",
       "words": 706,
@@ -14970,6 +14988,15 @@
       "file": "blog/ipad-air-m3-vs-galaxy-tab-s10-fe/index.html",
       "title": "iPad Air M3 vs Galaxy Tab S10 FE: qual tablet vale a pena?",
       "words": 1271,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
+    },
+    {
+      "file": "blog/ipad-pro-m4-vs-galaxy-tab-s10-ultra/index.html",
+      "title": "iPad Pro M4 vs Galaxy Tab S10 Ultra: qual tablet premium vale a pena em 2026?",
+      "words": 1303,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -15496,6 +15523,15 @@
       ]
     },
     {
+      "file": "blog/pixel-10-pro-vs-iphone-17-pro/index.html",
+      "title": "Pixel 10 Pro vs iPhone 17 Pro: qual flagship compacto vale a pena em 2026?",
+      "words": 1372,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
+    },
+    {
       "file": "blog/pixels-centimetros-resolucao/index.html",
       "title": "Pixels, centímetros e resolução: entenda as diferenças",
       "words": 304,
@@ -15962,6 +15998,15 @@
       ]
     },
     {
+      "file": "blog/sony-wf-1000xm5-vs-airpods-pro-2/index.html",
+      "title": "Sony WF-1000XM5 vs AirPods Pro 2: qual fone com ANC vale a pena em 2026?",
+      "words": 1234,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
+    },
+    {
       "file": "blog/sony-wh-1000xm5-vs-bose-quietcomfort-ultra/index.html",
       "title": "Sony WH-1000XM5 vs Bose QuietComfort Ultra: qual fone com ANC é melhor?",
       "words": 1186,
@@ -16319,9 +16364,9 @@
       "file": "en/blog/ark-checklist-antes-de-entrar-em-uma-arena/index.html",
       "title": "Checklist before entering an arena",
       "words": 828,
-      "duplicatesRemoved": 12,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": []
     },
     {
@@ -16604,7 +16649,7 @@
       "words": 535,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-structured-example"
       ]
@@ -16953,7 +16998,7 @@
       "words": 535,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -17019,7 +17064,7 @@
       "words": 538,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -19711,9 +19756,9 @@
       "file": "es/blog/ark-checklist-antes-de-entrar-em-uma-arena/index.html",
       "title": "Checklist antes de entrar en una arena",
       "words": 1023,
-      "duplicatesRemoved": 8,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": []
     },
     {
