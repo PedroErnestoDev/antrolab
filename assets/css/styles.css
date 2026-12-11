@@ -125,3 +125,11 @@ html:not([data-theme]),html[data-theme=dark]{color-scheme:dark;--bg:#09090c;--su
 @media(max-width:900px){.hero{min-height:unset;padding:32px;gap:12px}.hero-art{min-height:320px}}
 @media(max-width:680px){.hero{margin-top:12px;padding:24px 18px;gap:12px}.hero h1{font-size:clamp(34px,9vw,48px)}.hero-art{min-height:265px}.section{padding-block:38px}.nav-links{gap:14px}.float-card{max-width:90%}.blog-grid{gap:12px}}
 @media(prefers-reduced-motion:reduce){.tool-card:hover,.blog-card:hover,.button:hover{transform:none}}
+
+
+/* Cinematic homepage banner — local optimized WebP */
+.hero.wrap{background-color:#10090e;background-image:linear-gradient(90deg,#09090cf5 0%,#09090ce8 27%,#09090caa 48%,#09090c12 78%),url('/assets/img/antrolab-hero.webp');background-size:cover;background-position:center,right center;background-repeat:no-repeat;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);min-height:540px}
+.hero.wrap .hero-copy{position:relative;z-index:1;grid-column:1;max-width:620px}
+.hero.wrap .hero-art{display:none}
+.hero.wrap .hero-copy>p{color:#eee5e9}
+@media(max-width:680px){.hero.wrap{grid-template-columns:minmax(0,1fr);min-height:0;padding:230px 20px 28px;background-image:linear-gradient(180deg,#09090c00 0%,#09090c22 22%,#09090cf5 43%,#09090c 70%),url('/assets/img/antrolab-hero.webp');background-size:100% 100%,auto 340px;background-position:center,75% top;background-repeat:no-repeat}}
