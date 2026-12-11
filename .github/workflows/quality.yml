@@ -5,6 +5,7 @@ on:
     branches:
       - main
       - "redesign/**"
+      - "audit/**"
   pull_request:
     branches:
       - main
@@ -30,3 +31,11 @@ jobs:
         run: node scripts/validate-site.mjs
       - name: Validate localized catalogs and sitemap coverage
         run: node scripts/validate-localized-site.mjs
+
+      - name: Audit sitewide SEO across languages
+        run: node scripts/audit-sitewide-seo.mjs
+      - name: Upload sitewide SEO report
+        uses: actions/upload-artifact@v4
+        with:
+          name: sitewide-seo-audit
+          path: reports/sitewide-seo-audit.json
