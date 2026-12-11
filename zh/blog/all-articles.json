@@ -2,7 +2,7 @@
  {
   "url": "/zh/blog/windows-sandbox-testar-aplicativos-isolamento/",
   "title": "Windows Sandbox：如何安全地测试程序",
-  "description": "了解如何使用 Windows Sandbox 在临时环境中打开程序，理解其限制，并在测试未知文件时降低风险。",
+  "description": "Windows Sandbox 会在虚拟化环境中启动一个干净且一次性的 Windows 安装。",
   "publishedAt": "2026-12-10",
   "category": "Windows 与安全",
   "contentType": "指南",
@@ -42,7 +42,7 @@
  {
   "url": "/zh/blog/prevenir-burn-in-tv-monitor-oled/",
   "title": "OLED 屏幕烧屏：如何预防永久性印记",
-  "description": "了解 OLED 烧屏，区分暂时性图像残留与永久性印记，并调整亮度、屏保与使用习惯以降低风险。",
+  "description": "暂时性残留是可能在一段时间或一次补偿周期后消失的残影。",
   "publishedAt": "2026-12-10",
   "category": "硬件与屏幕",
   "contentType": "指南",
@@ -171,7 +171,7 @@
  {
   "url": "/zh/blog/github-actions-secrets-variaveis-ambiente/",
   "title": "GitHub Actions：如何配置 secrets 与变量",
-  "description": "了解 GitHub Actions 中 secrets 与变量的区别，在仓库中配置值，避免在日志和受版本控制的文件中泄露令牌。",
+  "description": "对令牌、密码、私钥和凭据使用 secrets。",
   "publishedAt": "2026-12-10",
   "category": "Web 开发",
   "contentType": "教程",
@@ -262,7 +262,7 @@
  {
   "url": "/zh/blog/criar-pendrive-recuperacao-windows/",
   "title": "Windows 恢复 U 盘：如何创建与使用",
-  "description": "了解如何创建 Windows 恢复驱动器，明白其中包含什么，测试启动，并把 U 盘保存好以备紧急使用。",
+  "description": "准备一个容量符合向导要求的 U 盘，并把其中的所有内容复制到其他位置。",
   "publishedAt": "2026-12-10",
   "category": "Windows",
   "contentType": "教程",
@@ -768,7 +768,7 @@
  {
   "url": "/zh/blog/modo-nao-perturbe-android-iphone-configurar/",
   "title": "勿扰模式：如何在 Android 和 iPhone 上设置",
-  "description": "了解如何在 Android 和 iPhone 上设置勿扰模式、为重要联系人添加例外，并安排免打扰时段。",
+  "description": "勿扰模式可以静音来电、通知和提醒，同时让手机继续处理真正重要的事情。",
   "publishedAt": "2026-12-08",
   "category": "生产力",
   "contentType": "教程",
@@ -807,7 +807,7 @@
  {
   "url": "/zh/blog/google-lens-como-usar-pesquisa-imagem/",
   "title": "Google Lens：如何用它以图搜图并翻译文本",
-  "description": "学习如何使用 Google Lens 通过照片识别物体、植物和产品，从图片中复制文字，并翻译标牌和菜单。",
+  "description": "Google Lens 是 Google 推出的一款能理解图片内容的工具：将相机对准物体、植物、文字或产品，它就会显示相关信息。",
   "publishedAt": "2026-12-08",
   "category": "数字工具",
   "contentType": "教程",
@@ -816,7 +816,7 @@
  {
   "url": "/zh/blog/google-agenda-organizar-rotina/",
   "title": "Google 日历：如何用活动与提醒安排日常",
-  "description": "学习如何使用 Google 日历来安排约会、创建重复活动、设置提醒并与他人共享日历。",
+  "description": "数字日历将约会、截止日期和提醒集中在一处，并在手机与电脑之间同步一切。",
   "publishedAt": "2026-12-08",
   "category": "生产力",
   "contentType": "教程",
@@ -845,7 +845,7 @@
  {
   "url": "/zh/blog/gerenciador-de-senhas-como-usar/",
   "title": "密码管理器：如何创建高强度密码并安全保存",
-  "description": "了解密码管理器的工作原理、如何创建高强度且唯一的密码，以及为什么它比记在纸上或重复使用密码更安全。",
+  "description": "当同一个密码用于多项服务时，一次泄露就会危及所有账号。",
   "publishedAt": "2026-12-08",
   "category": "隐私与安全",
   "contentType": "教程",
@@ -867,7 +867,7 @@
  {
   "url": "/zh/blog/dns-over-https-navegador-configurar/",
   "title": "DNS over HTTPS：如何在浏览器中安全启用",
-  "description": "了解 DNS over HTTPS，在浏览器中配置加密 DNS 解析，并了解隐私限制、兼容性与网络策略。",
+  "description": "在传统 DNS 中，查询可能以未加密方式传输。",
   "publishedAt": "2026-12-08",
   "category": "隐私与安全",
   "contentType": "教程",
@@ -889,7 +889,7 @@
  {
   "url": "/zh/blog/como-limpar-cache-celular-android-liberar-espaco/",
   "title": "如何清理安卓手机缓存并释放空间",
-  "description": "缓存是应用保存在手机上的一组临时文件，用于加快打开速度并减少数据消耗。封面图片……",
+  "description": "缓存是应用保存在手机上的一组临时文件，用于加快打开速度并减少数据消耗。",
   "publishedAt": "2026-12-08",
   "category": "数字工具",
   "contentType": "教程",
@@ -926,7 +926,7 @@
  {
   "url": "/zh/blog/android-depuracao-usb-desativar-seguranca/",
   "title": "Android USB 调试：如何开启并安全使用",
-  "description": "了解如何在 Android 上开启 USB 调试以进行开发、授权可信电脑，并在测试完成后关闭该功能。",
+  "description": "打开“设置”，找到“关于手机”。",
   "publishedAt": "2026-12-08",
   "category": "游戏",
   "contentType": "比较",
@@ -1068,7 +1068,7 @@
  {
   "url": "/zh/blog/ativar-xmp-expo-memoria-ram/",
   "title": "XMP 与 EXPO：如何启用正确的内存配置文件",
-  "description": "了解 XMP 与 AMD EXPO，检查内存兼容性，并学习如何在 BIOS 中启用配置文件，包括稳定性测试与恢复方法。",
+  "description": "XMP 与 AMD EXPO 会为兼容套装应用预设的频率和时序。",
   "publishedAt": "2026-12-07",
   "category": "硬件与电脑",
   "contentType": "对比",
@@ -1126,7 +1126,7 @@
  {
   "url": "/zh/blog/ark-colmeias-vazias-abelha-rainha-single-player/",
   "title": "ARK ASE：蜂巢空无一物、蜂后不出现？看看如何修复",
-  "description": "了解 ARK Survival Evolved The Island 单人模式中的蜂后错误，以及如何安全地刷新空蜂巢。",
+  "description": "本指南解释了原因、如何确认是否有蜂后已加载、这些命令的实际作用，以及如何尝试刷新蜂巢。",
   "publishedAt": "2026-12-06",
   "category": "游戏",
   "franchise": "ARK",
@@ -1601,7 +1601,7 @@
  {
   "url": "/zh/blog/ark-domar-direwolf-lobo-caverna-alcateia/",
   "title": "ARK：如何驯服恐狼并组队探索洞穴",
-  "description": "了解如何捕捉恐狼、利用群体加成、探索洞穴并为生存选择属性。",
+  "description": "恐狼是一种以探索和群体战斗为主的陆地坐骑。",
   "publishedAt": "2026-12-03",
   "category": "游戏",
   "franchise": "ARK",
@@ -1646,7 +1646,7 @@
  {
   "url": "/zh/blog/ark-domar-basilisk-ovos-rock-drake/",
   "title": "ARK：如何用受精蛋在 Aberration 驯服 Basilisk",
-  "description": "了解用受精 Rock Drake 蛋被动驯服 Basilisk 的方法、诱饵的放置位置以及该区域的风险。",
+  "description": "Basilisk 采用被动驯服，但并不是随便带什么食物都行。",
   "publishedAt": "2026-12-03",
   "category": "游戏",
   "franchise": "ARK",

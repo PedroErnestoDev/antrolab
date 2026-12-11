@@ -168,11 +168,13 @@ function setTag(html,re,tag){return re.test(html)?html.replace(re,tag):html.repl
 const isTemplateHold = (slug) => /-criterios-para-escolher-a-melhor-solucao$/.test(slug);
 const isNoindex = (html) => /<meta\s+name=["']robots["'][^>]*content=["'][^"']*noindex/i.test(html);
 const articleFiles=walk(path.join(ROOT,"blog")).filter(p=>/^blog\/[^/]+\/index\.html$/.test(path.relative(ROOT,p).split(path.sep).join("/")));
+const reviewedSlugs = new Set();
 let noindex=0,rewritten=0;
 for(const file of articleFiles){
  const slug=path.relative(ROOT,file).split(path.sep).join("/").split("/")[1];let html=fs.readFileSync(file,"utf8");
  if(html.includes("ANTROLAB-REDIRECT")) continue; // pagina de redirecionamento: nao reescrever robots nem conteudo
- if(editorial[slug]){
+ if (html.includes('data-editorial-reviewed="true"')) reviewedSlugs.add(slug);
+ if(editorial[slug] && !reviewedSlugs.has(slug)){
   const d=editorial[slug];html=html.replace(/<article\b[\s\S]*?<\/article>/i,makeBody(d,slug));
   html=html.replace(/<title>[\s\S]*?<\/title>/i,"<title>"+d.title+" | AntroLab</title>");
   html=setTag(html,/<meta\s+name=["']description["'][^>]*>/i,'<meta name="description" content="'+d.description+'">');
@@ -195,7 +197,7 @@ const catalog=JSON.parse(fs.readFileSync(catalogPath,"utf8")).filter(x=>{
  const slug=x.url.split("/").filter(Boolean).at(-1),file=path.join(ROOT,"blog",slug,"index.html");
  return fs.existsSync(file)&&!isNoindex(fs.readFileSync(file,"utf8"));
 });
-for(const x of catalog){const slug=x.url.split("/").filter(Boolean).at(-1);if(editorial[slug]){x.title=editorial[slug].title;x.description=editorial[slug].description;x.category=editorial[slug].category;x.tags=""}}
+for(const x of catalog){const slug=x.url.split("/").filter(Boolean).at(-1);if(editorial[slug] && !reviewedSlugs.has(slug)){x.title=editorial[slug].title;x.description=editorial[slug].description;x.category=editorial[slug].category;x.tags=""}}
 catalog.sort((a,b)=>a.title.localeCompare(b.title,"pt-BR"));
 fs.writeFileSync(catalogPath,JSON.stringify(catalog,null,2)+"\n");
 const smPath=path.join(ROOT,"sitemap.xml");let sitemap=fs.readFileSync(smPath,"utf8");

@@ -2,7 +2,7 @@
  {
   "url": "/es/blog/windows-sandbox-testar-aplicativos-isolamento/",
   "title": "Windows Sandbox: cómo probar programas con seguridad",
-  "description": "Aprende a usar Windows Sandbox para abrir programas en un entorno temporal, entender sus límites y reducir los riesgos al probar archivos desconocidos.",
+  "description": "Windows Sandbox inicia una instalación limpia y desechable de Windows en un entorno virtualizado.",
   "publishedAt": "2026-12-10",
   "category": "Windows y seguridad",
   "franchise": "",
@@ -45,7 +45,7 @@
  {
   "url": "/es/blog/prevenir-burn-in-tv-monitor-oled/",
   "title": "Burn-in en pantallas OLED: cómo prevenir marcas permanentes",
-  "description": "Entiende el burn-in en OLED, diferencia la retención temporal de las marcas permanentes y ajusta el brillo, el protector de pantalla y los hábitos de uso para reducir el riesgo.",
+  "description": "La retención temporal es una imagen residual que puede desaparecer después de algún tiempo o de un ciclo de compensación.",
   "publishedAt": "2026-12-10",
   "category": "Hardware y pantallas",
   "franchise": "",
@@ -170,7 +170,7 @@
  {
   "url": "/es/blog/github-actions-secrets-variaveis-ambiente/",
   "title": "GitHub Actions: cómo configurar secrets y variables",
-  "description": "Entiende la diferencia entre secrets y variables en GitHub Actions, configura valores en el repositorio y evita exponer tokens en los logs y en los archivos versionados.",
+  "description": "Usa secrets para tokens, contraseñas, claves privadas y credenciales.",
   "publishedAt": "2026-12-10",
   "category": "Desarrollo web",
   "franchise": "",
@@ -263,7 +263,7 @@
  {
   "url": "/es/blog/criar-pendrive-recuperacao-windows/",
   "title": "Pendrive de recuperación de Windows: cómo crearlo y usarlo",
-  "description": "Aprende a crear una unidad de recuperación de Windows, a entender qué contiene, a probar el arranque y a guardar el pendrive para emergencias.",
+  "description": "Separa un pendrive con capacidad compatible con el asistente y copia a otro lugar todo lo que haya en él.",
   "publishedAt": "2026-12-10",
   "category": "Windows",
   "franchise": "",
@@ -287,7 +287,7 @@
  {
   "url": "/es/blog/codigos-status-http-301-302-404-410/",
   "title": "Estado HTTP: entiende los códigos 200, 301, 404 y 500",
-  "description": "Aprende a interpretar los códigos de estado HTTP, a diferenciar redirecciones, errores del cliente y fallos del servidor para diagnosticar sitios web y API.",
+  "description": "400 indica petición inválida; 401 falta de autenticación válida; 403 denegación de acceso; 404 recurso no encontrado; 429 exceso de peticiones.",
   "publishedAt": "2026-12-10",
   "category": "Desarrollo web",
   "franchise": "",
@@ -371,7 +371,7 @@
  {
   "url": "/es/blog/calibrar-deadzone-controle-analogo-jogos/",
   "title": "Deadzone del mando: cómo calibrar el analógico en los juegos",
-  "description": "Aprende qué es la deadzone del mando, identifica el drift, ajusta las zonas muertas internas y externas y encuentra un equilibrio entre precisión y estabilidad.",
+  "description": "La deadzone interna define cuánto puede moverse el analógico desde el centro sin generar entrada.",
   "publishedAt": "2026-12-10",
   "category": "Juegos",
   "franchise": "Xbox",
@@ -385,7 +385,7 @@
  {
   "url": "/es/blog/atualizar-firmware-roteador-seguranca/",
   "title": "Firmware del router: cómo actualizar sin perder los ajustes",
-  "description": "Aprende a comprobar la versión del firmware del router, obtener el archivo correcto, realizar la actualización con seguridad y recuperar la configuración si es necesario.",
+  "description": "Consulta la etiqueta del router y la interfaz administrativa.",
   "publishedAt": "2026-12-10",
   "category": "Redes y seguridad",
   "contentType": "Guía",
@@ -790,7 +790,7 @@
  {
   "url": "/es/blog/google-lens-como-usar-pesquisa-imagem/",
   "title": "Google Lens: cómo usarlo para buscar por imagen y traducir textos",
-  "description": "Aprende a usar Google Lens para identificar objetos, plantas y productos por foto, copiar texto de imágenes y traducir carteles y menús.",
+  "description": "Google Lens es una herramienta de Google que entiende el contenido de las imágenes: apunta la cámara a un objeto, una planta, un texto o un producto y muestra información relacionada.",
   "publishedAt": "2026-12-08",
   "category": "Herramientas digitales",
   "contentType": "Tutorial",
@@ -828,7 +828,7 @@
  {
   "url": "/es/blog/gerenciador-de-senhas-como-usar/",
   "title": "Gestor de contraseñas: cómo crear contraseñas seguras y guardarlas con seguridad",
-  "description": "Descubre cómo funciona un gestor de contraseñas, cómo crear contraseñas seguras y únicas y por qué es más seguro que anotar contraseñas o reutilizarlas.",
+  "description": "Cuando la misma contraseña se usa en varios servicios, una sola filtración compromete todas las cuentas.",
   "publishedAt": "2026-12-08",
   "category": "Privacidad y seguridad",
   "contentType": "Tutorial",
@@ -846,7 +846,7 @@
  {
   "url": "/es/blog/dns-over-https-navegador-configurar/",
   "title": "DNS over HTTPS: cómo activarlo en el navegador con seguridad",
-  "description": "Entiende DNS over HTTPS, configura la resolución DNS cifrada en el navegador y conoce los límites de privacidad, la compatibilidad y las políticas de red.",
+  "description": "En el DNS tradicional, las consultas pueden viajar sin cifrado.",
   "publishedAt": "2026-12-08",
   "category": "Privacidad y seguridad",
   "contentType": "Tutorial",
@@ -866,7 +866,7 @@
  {
   "url": "/es/blog/como-limpar-cache-celular-android-liberar-espaco/",
   "title": "Cómo limpiar la caché del celular Android y liberar espacio",
-  "description": "La caché es un conjunto de archivos temporales que las aplicaciones guardan en el celular para abrir más rápido y consumir menos datos. Imágenes de portada...",
+  "description": "La caché es un conjunto de archivos temporales que las aplicaciones guardan en el celular para abrir más rápido y consumir menos datos.",
   "publishedAt": "2026-12-08",
   "category": "Herramientas digitales",
   "contentType": "Tutorial",
@@ -899,7 +899,7 @@
  {
   "url": "/es/blog/android-depuracao-usb-desativar-seguranca/",
   "title": "Depuración USB en Android: cómo activarla y usarla de forma segura",
-  "description": "Aprende a activar la depuración USB en Android para desarrollo, autorizar equipos de confianza y desactivar la función al terminar las pruebas.",
+  "description": "Entra en Sistema o Ajustes adicionales, abre Opciones de desarrollador y activa Depuración USB.",
   "publishedAt": "2026-12-08",
   "category": "Juegos",
   "contentType": "Comparativa",
@@ -1023,7 +1023,7 @@
  {
   "url": "/es/blog/ativar-xmp-expo-memoria-ram/",
   "title": "XMP y EXPO: cómo activar el perfil correcto de la memoria RAM",
-  "description": "Entiende XMP y AMD EXPO, verifica la compatibilidad de la RAM y aprende a activar perfiles en la BIOS con pruebas de estabilidad y formas de recuperación.",
+  "description": "XMP y AMD EXPO aplican frecuencias y temporizaciones definidas para kits compatibles.",
   "publishedAt": "2026-12-07",
   "category": "Hardware y PC",
   "contentType": "Comparativa",
@@ -1081,7 +1081,7 @@
  {
   "url": "/es/blog/ark-colmeias-vazias-abelha-rainha-single-player/",
   "title": "ARK ASE: ¿colmenas vacías y la Abeja Reina no aparece? Mira cómo corregirlo",
-  "description": "Entiende el bug de las Abejas Reina en ARK Survival Evolved The Island Single Player y mira cómo renovar colmenas vacías con seguridad.",
+  "description": "Esta guía explica la causa, cómo confirmar si existe alguna reina cargada, lo que realmente hacen los comandos y cómo intentar renovar las colmenas.",
   "publishedAt": "2026-12-06",
   "category": "Juegos",
   "franchise": "ARK",
@@ -1556,7 +1556,7 @@
  {
   "url": "/es/blog/ark-domar-direwolf-lobo-caverna-alcateia/",
   "title": "ARK: cómo domesticar al Direwolf y explorar cuevas en manada",
-  "description": "Mira cómo capturar Direwolves, aprovechar el bono de manada, explorar cuevas y elegir atributos para la supervivencia.",
+  "description": "El Direwolf es una montura terrestre orientada a la exploración y el combate en grupo.",
   "publishedAt": "2026-12-03",
   "category": "Juegos",
   "franchise": "ARK",
@@ -1601,7 +1601,7 @@
  {
   "url": "/es/blog/ark-domar-basilisk-ovos-rock-drake/",
   "title": "ARK: cómo domesticar al Basilisk usando huevos fertilizados en Aberration",
-  "description": "Entiende el tame pasivo del Basilisk con huevos fertilizados de Rock Drake, el posicionamiento del cebo y los riesgos de la región.",
+  "description": "El Basilisk se domestica de forma pasiva, pero no basta con acercar cualquier alimento.",
   "publishedAt": "2026-12-03",
   "category": "Juegos",
   "franchise": "ARK",
@@ -1631,7 +1631,7 @@
  {
   "url": "/es/blog/ark-domar-achatina-pasta-cimentante/",
   "title": "ARK: cómo domesticar a la Achatina y producir pasta cementante en la base",
-  "description": "Entiende la domesticación de la Achatina, el uso de Sweet Vegetable Cake y cómo organizar la producción de pasta y polímero orgánico.",
+  "description": "La producción no debe tratarse como infinita ni instantánea.",
   "publishedAt": "2026-12-03",
   "category": "Juegos",
   "franchise": "ARK",

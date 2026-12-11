@@ -759,7 +759,7 @@
  {
   "url": "/en/blog/google-lens-como-usar-pesquisa-imagem/",
   "title": "Google Lens: How to Use It to Search by Image and Translate Text",
-  "description": "Learn how to use Google Lens to identify objects, plants and products from a photo, copy text from images and translate signs and menus.",
+  "description": "Google Lens is a Google tool that understands the content of images: point the camera at an object, a plant, a text or a product and it shows related information.",
   "publishedAt": "2026-12-08",
   "category": "Digital tools",
   "contentType": "Tutorial",
@@ -797,7 +797,7 @@
  {
   "url": "/en/blog/gerenciador-de-senhas-como-usar/",
   "title": "Password Manager: How to Create Strong Passwords and Store Them Securely",
-  "description": "See how a password manager works, how to create strong and unique passwords and why it is safer than writing passwords down or reusing them.",
+  "description": "When the same password is used for several services, a single leak compromises all accounts.",
   "publishedAt": "2026-12-08",
   "category": "Privacy and security",
   "contentType": "Tutorial",
@@ -815,7 +815,7 @@
  {
   "url": "/en/blog/dns-over-https-navegador-configurar/",
   "title": "DNS over HTTPS: How to Enable It in Your Browser Safely",
-  "description": "Understand DNS over HTTPS, set up encrypted DNS resolution in your browser and learn about privacy limits, compatibility and network policies.",
+  "description": "In traditional DNS, queries can travel without encryption.",
   "publishedAt": "2026-12-08",
   "category": "Privacy and security",
   "contentType": "Tutorial",
@@ -835,7 +835,7 @@
  {
   "url": "/en/blog/como-limpar-cache-celular-android-liberar-espaco/",
   "title": "How to Clear the Android Phone Cache and Free Up Space",
-  "description": "Cache is a set of temporary files that apps store on your phone so they open faster and use less data. Cover images...",
+  "description": "Cache is a set of temporary files that apps store on your phone so they open faster and use less data.",
   "publishedAt": "2026-12-08",
   "category": "Digital tools",
   "contentType": "Tutorial",
@@ -868,7 +868,7 @@
  {
   "url": "/en/blog/android-depuracao-usb-desativar-seguranca/",
   "title": "USB Debugging on Android: How to Enable and Use It Safely",
-  "description": "Learn how to enable USB debugging on Android for development, authorize trusted computers, and turn the feature off after testing.",
+  "description": "Open System or Additional settings, go to Developer options, and enable USB debugging.",
   "publishedAt": "2026-12-08",
   "category": "Games",
   "contentType": "Comparison",
@@ -992,7 +992,7 @@
  {
   "url": "/en/blog/ativar-xmp-expo-memoria-ram/",
   "title": "XMP and EXPO: How to Enable the Right RAM Memory Profile",
-  "description": "Understand XMP and AMD EXPO, check RAM compatibility and learn how to enable profiles in the BIOS, with stability tests and recovery options.",
+  "description": "XMP and AMD EXPO apply defined frequencies and timings for compatible kits.",
   "publishedAt": "2026-12-07",
   "category": "Hardware and PC",
   "contentType": "Comparison",
@@ -1050,7 +1050,7 @@
  {
   "url": "/en/blog/ark-colmeias-vazias-abelha-rainha-single-player/",
   "title": "ARK ASE: empty hives and no Queen Bee appearing? Here's how to fix it",
-  "description": "Understand the Queen Bee bug in ARK Survival Evolved The Island Single Player and see how to safely refresh empty hives.",
+  "description": "The behavior is especially confusing because the structure still looks like a normal hive.",
   "publishedAt": "2026-12-06",
   "category": "Games",
   "franchise": "ARK",
@@ -1525,7 +1525,7 @@
  {
   "url": "/en/blog/ark-domar-direwolf-lobo-caverna-alcateia/",
   "title": "ARK: how to tame the Direwolf and explore caves in a pack",
-  "description": "See how to capture Direwolves, take advantage of the pack bonus, explore caves and choose stats for survival.",
+  "description": "The Direwolf is a land mount focused on exploration and group combat.",
   "publishedAt": "2026-12-03",
   "category": "Games",
   "franchise": "ARK",
@@ -1570,7 +1570,7 @@
  {
   "url": "/en/blog/ark-domar-basilisk-ovos-rock-drake/",
   "title": "ARK: how to tame the Basilisk using fertilized eggs in Aberration",
-  "description": "Understand the Basilisk's passive tame with fertilized Rock Drake eggs, bait positioning and the risks of the region.",
+  "description": "The Basilisk is tamed passively, but just bringing any food is not enough.",
   "publishedAt": "2026-12-03",
   "category": "Games",
   "franchise": "ARK",
@@ -1600,7 +1600,7 @@
  {
   "url": "/en/blog/ark-domar-achatina-pasta-cimentante/",
   "title": "ARK: how to tame the Achatina and produce cementing paste at your base",
-  "description": "Understand Achatina taming, the use of Sweet Vegetable Cake, and how to organize cementing paste and organic polymer production.",
+  "description": "Production should not be treated as infinite or instant.",
   "publishedAt": "2026-12-03",
   "category": "Games",
   "franchise": "ARK",
