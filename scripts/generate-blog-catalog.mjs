@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { generateSitemap } from "./generate-sitemap.mjs";
 
 const root = process.cwd();
 const blogDir = path.join(root, "blog");
@@ -143,3 +144,10 @@ blogIndex = blogIndex.replace(/(<div class="blog-grid" id="blog-results"[^>]*>)[
 blogIndex = blogIndex.replace("Carregando artigos...", "Artigos disponíveis no catálogo. Use a pesquisa e os filtros para refinar a lista.");
 fs.writeFileSync(blogIndexPath, blogIndex);
 console.log(JSON.stringify({articles:articles.length,staticFeatured:recent.length,staticAlphabetical:alphabetical.length,articlesWithCover:articles.filter(item=>item.image).length,catalogBytes:Buffer.byteLength(JSON.stringify(articles))},null,2));
+
+// Mantém o sitemap completo e atualizado (pt-BR + traduções) a cada
+// regeneração do catálogo. O workflow curate-blog.yml commita o
+// sitemap.xml junto (git add -A); o workflow generate-blog-catalog.yml
+// commita só o catálogo, então o sitemap gerado ali aparece no próximo
+// push com curadoria.
+generateSitemap();

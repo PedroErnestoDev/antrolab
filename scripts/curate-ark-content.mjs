@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { generateSitemap } from "./generate-sitemap.mjs";
 
 const ROOT = process.cwd();
 const BLOG = path.join(ROOT, "blog");
@@ -240,3 +241,8 @@ console.log(JSON.stringify({
   removedArticleImages: removedImageCount,
   removedVectorImages: removedVectorCount
 }, null, 2));
+
+// Re-sincroniza o sitemap depois da curadoria ARK (que pode ter tirado
+// artigos do índice): garante que nenhuma URL noindex fique no sitemap
+// antes da validação do workflow.
+generateSitemap();
