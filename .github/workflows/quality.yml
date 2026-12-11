@@ -5,10 +5,13 @@ on:
     branches:
       - main
       - "redesign/**"
+      - "audit/**"
   pull_request:
     branches:
       - main
 
+permissions:
+  contents: read
 jobs:
   javascript-syntax:
     name: JavaScript syntax
@@ -30,3 +33,15 @@ jobs:
         run: node scripts/validate-site.mjs
       - name: Validate localized catalogs and sitemap coverage
         run: node scripts/validate-localized-site.mjs
+
+      - name: Audit content, local links and images
+        run: node scripts/audit-deep-seo.mjs
+      - name: Audit sitewide SEO across languages
+        run: node scripts/audit-sitewide-seo.mjs
+      - name: Upload sitewide SEO report
+        uses: actions/upload-artifact@v4
+        with:
+          name: sitewide-seo-audit
+          path: |
+            reports/sitewide-seo-audit.json
+            reports/deep-seo-audit.json
