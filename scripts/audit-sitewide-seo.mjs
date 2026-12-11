@@ -41,5 +41,6 @@ for(const [url,page] of pages){
 for(const url of sitemap)if(!pages.has(url))add("sitemap-target-review",url);
 const summary={pages:pages.size,indexable:[...pages.values()].filter(p=>!p.excluded).length,issues:issues.reduce((a,i)=>(a[i.type]=(a[i.type]||0)+1,a),{})};
 console.log(JSON.stringify(summary,null,2));
+console.log("SEO_ISSUES="+JSON.stringify(issues));
 fs.mkdirSync("reports",{recursive:true});
 fs.writeFileSync("reports/sitewide-seo-audit.json",JSON.stringify({summary,issues},null,2)+"\n");
