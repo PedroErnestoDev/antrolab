@@ -42,6 +42,8 @@ jobs:
         run: node scripts/optimize-blog-seo.mjs
       - name: Curate ARK articles, remove vector artwork and filter indexation
         run: node scripts/curate-ark-content.mjs
+      - name: Generate original local covers for every indexable article
+        run: node scripts/generate-original-article-covers.mjs
       - name: Audit external image licensing evidence
         run: node scripts/audit-media-licenses.mjs
       - name: Run full SEO and editorial quality audit
