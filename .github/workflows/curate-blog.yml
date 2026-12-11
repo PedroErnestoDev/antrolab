@@ -50,6 +50,8 @@ jobs:
         run: node scripts/generate-blog-catalog.mjs
       - name: Audit external image licensing evidence
         run: node scripts/audit-media-licenses.mjs
+      - name: Audit repeated paragraphs between articles
+        run: node scripts/audit-cross-article-duplicates.mjs
       - name: Run full SEO and editorial quality audit
         run: node scripts/audit-blog-seo.mjs
       - name: Validate generated catalog and indexation
