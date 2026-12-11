@@ -39,6 +39,9 @@ jobs:
       - name: Repair hreflang on audit branch
         if: github.event_name == 'push' && github.ref == 'refs/heads/audit/seo-sitewide-20261211'
         run: node scripts/repair-hreflang.mjs
+      - name: Audit content, local links and images
+        if: github.event_name == 'push' && github.ref == 'refs/heads/audit/seo-sitewide-20261211'
+        run: node scripts/audit-deep-seo.mjs
       - name: Audit sitewide SEO across languages
         run: node scripts/audit-sitewide-seo.mjs
       - name: Commit validated hreflang repairs on audit branch
@@ -55,4 +58,6 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: sitewide-seo-audit
-          path: reports/sitewide-seo-audit.json
+          path: |
+            reports/sitewide-seo-audit.json
+            reports/deep-seo-audit.json
