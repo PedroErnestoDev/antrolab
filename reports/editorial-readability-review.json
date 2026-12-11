@@ -1,6 +1,6 @@
 {
   "scanned": 2330,
-  "changed": 187,
+  "changed": 16,
   "articles": [
     {
       "file": "blog/007-first-light-guia-jogo-james-bond/index.html",
@@ -200,8 +200,8 @@
       "title": "Carcharodontosaurus: domesticação e combate",
       "words": 1423,
       "duplicatesRemoved": 0,
-      "paragraphsSplit": 2,
-      "changed": true,
+      "paragraphsSplit": 0,
+      "changed": false,
       "flags": []
     },
     {
@@ -308,8 +308,8 @@
       "title": "Cryopods: armazenamento e regras de liberação",
       "words": 1431,
       "duplicatesRemoved": 0,
-      "paragraphsSplit": 2,
-      "changed": true,
+      "paragraphsSplit": 0,
+      "changed": false,
       "flags": []
     },
     {
@@ -925,8 +925,8 @@
       "title": "Giganotosaurus: captura e controle de risco",
       "words": 1436,
       "duplicatesRemoved": 0,
-      "paragraphsSplit": 2,
-      "changed": true,
+      "paragraphsSplit": 0,
+      "changed": false,
       "flags": []
     },
     {
@@ -943,8 +943,8 @@
       "title": "Gigantoraptor: criação e cuidado de filhotes",
       "words": 1437,
       "duplicatesRemoved": 0,
-      "paragraphsSplit": 2,
-      "changed": true,
+      "paragraphsSplit": 0,
+      "changed": false,
       "flags": []
     },
     {
@@ -988,8 +988,8 @@
       "title": "Incubação de ovos: temperatura e estabilidade",
       "words": 1435,
       "duplicatesRemoved": 0,
-      "paragraphsSplit": 2,
-      "changed": true,
+      "paragraphsSplit": 0,
+      "changed": false,
       "flags": []
     },
     {
@@ -1150,8 +1150,8 @@
       "title": "Mutações: linhagens e atributos herdados",
       "words": 1427,
       "duplicatesRemoved": 0,
-      "paragraphsSplit": 1,
-      "changed": true,
+      "paragraphsSplit": 0,
+      "changed": false,
       "flags": []
     },
     {
@@ -1187,7 +1187,7 @@
       "words": 1684,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": []
     },
     {
@@ -1366,8 +1366,8 @@
       "title": "Reprodução: intervalo e gestão de casais",
       "words": 1433,
       "duplicatesRemoved": 0,
-      "paragraphsSplit": 1,
-      "changed": true,
+      "paragraphsSplit": 0,
+      "changed": false,
       "flags": []
     },
     {
@@ -1483,8 +1483,8 @@
       "title": "ARK Survival Ascended vs Evolved: diferenças, o que mudou e vale a pena migrar?",
       "words": 1323,
       "duplicatesRemoved": 0,
-      "paragraphsSplit": 1,
-      "changed": true,
+      "paragraphsSplit": 0,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -1548,8 +1548,8 @@
       "title": "Therizinosaurus: especializações de coleta",
       "words": 1421,
       "duplicatesRemoved": 0,
-      "paragraphsSplit": 1,
-      "changed": true,
+      "paragraphsSplit": 0,
+      "changed": false,
       "flags": []
     },
     {
@@ -1690,8 +1690,8 @@
       "title": "BioShock: Memento Mori é anunciado no The Game Awards 2026 — e o remake do primeiro BioShock também",
       "words": 1500,
       "duplicatesRemoved": 0,
-      "paragraphsSplit": 1,
-      "changed": true,
+      "paragraphsSplit": 0,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -1700,9 +1700,9 @@
       "file": "blog/bmp-arquivos-grandes/index.html",
       "title": "BMP: por que esse formato gera arquivos grandes",
       "words": 248,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -1743,9 +1743,9 @@
       "file": "blog/cdn-de-imagens/index.html",
       "title": "O que é CDN de imagens e quando vale a pena",
       "words": 363,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -1783,9 +1783,9 @@
       "file": "blog/checklist-compartilhar-pdf/index.html",
       "title": "Checklist antes de compartilhar um arquivo PDF",
       "words": 377,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -1794,9 +1794,9 @@
       "file": "blog/checklist-enviar-arquivos-clientes/index.html",
       "title": "Checklist para enviar arquivos a clientes",
       "words": 307,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -1805,9 +1805,9 @@
       "file": "blog/checklist-revisao-publicar-texto/index.html",
       "title": "Checklist de revisão antes de publicar um texto",
       "words": 330,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -4184,9 +4184,9 @@
       "file": "blog/como-limpar-cache-celular-android-liberar-espaco/index.html",
       "title": "Como limpar o cache do celular Android e liberar espaço",
       "words": 509,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -13039,9 +13039,9 @@
       "file": "blog/comparar-dois-textos/index.html",
       "title": "Como comparar dois textos e encontrar diferenças",
       "words": 325,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -13050,9 +13050,9 @@
       "file": "blog/comparar-versoes-imagem/index.html",
       "title": "Como comparar duas versões de uma imagem",
       "words": 268,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -13061,13 +13061,11 @@
     {
       "file": "blog/compressao-com-perdas-sem-perdas/index.html",
       "title": "O que é compressão com perdas e sem perdas",
-      "words": 352,
-      "duplicatesRemoved": 1,
+      "words": 350,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "no-external-reference"
-      ]
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/computex-2027-data-temas-hardware-ia/index.html",
@@ -13094,9 +13092,9 @@
       "file": "blog/contar-caracteres-com-sem-espacos/index.html",
       "title": "Como contar caracteres com e sem espaços",
       "words": 332,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -13116,9 +13114,9 @@
       "file": "blog/converter-imagem-sem-alterar-dimensoes/index.html",
       "title": "Como converter uma imagem sem alterar suas dimensões",
       "words": 250,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -13127,22 +13125,21 @@
     {
       "file": "blog/converter-jpg-para-webp/index.html",
       "title": "Como converter JPG para WebP",
-      "words": 252,
-      "duplicatesRemoved": 1,
+      "words": 257,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
-        "short-content",
-        "no-external-reference"
+        "short-content"
       ]
     },
     {
       "file": "blog/converter-png-para-jpg/index.html",
       "title": "Como converter PNG para JPG e o que muda",
       "words": 248,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -13152,9 +13149,9 @@
       "file": "blog/converter-texto-maiusculas/index.html",
       "title": "Como converter texto para maiúsculas rapidamente",
       "words": 321,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -13163,9 +13160,9 @@
       "file": "blog/cortar-imagem-enquadramento/index.html",
       "title": "Como cortar uma imagem sem perder o enquadramento",
       "words": 342,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -13174,9 +13171,9 @@
       "file": "blog/criar-miniaturas-leves/index.html",
       "title": "Como criar miniaturas leves para páginas",
       "words": 343,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -13194,9 +13191,9 @@
       "file": "blog/cuidados-compartilhar-documentos/index.html",
       "title": "Cuidados ao compartilhar documentos pessoais",
       "words": 308,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -13205,9 +13202,9 @@
       "file": "blog/descobrir-dimensoes-pixels-imagem/index.html",
       "title": "Como descobrir o tamanho em pixels de uma imagem",
       "words": 345,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -13216,9 +13213,9 @@
       "file": "blog/dimensoes-imagens-layout-shift/index.html",
       "title": "Como definir dimensões para evitar layout shift",
       "words": 259,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -13228,9 +13225,9 @@
       "file": "blog/diminuir-imagens-para-email/index.html",
       "title": "Como diminuir imagens para anexar em e-mails",
       "words": 339,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -13272,9 +13269,9 @@
       "file": "blog/enviar-pdf-por-email/index.html",
       "title": "Como enviar documentos PDF por e-mail",
       "words": 238,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -13284,9 +13281,9 @@
       "file": "blog/erros-otimizacao-imagens-seo/index.html",
       "title": "Erros comuns na otimização de imagens para SEO",
       "words": 263,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -13296,9 +13293,9 @@
       "file": "blog/escolher-extensoes-arquivos/index.html",
       "title": "Como escolher extensões de arquivos com segurança",
       "words": 308,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -13307,9 +13304,9 @@
       "file": "blog/escolher-qualidade-exportar-foto/index.html",
       "title": "Como escolher a qualidade ao exportar uma fotografia",
       "words": 440,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -13318,9 +13315,9 @@
       "file": "blog/escrever-titulos-claros/index.html",
       "title": "Como escrever títulos claros para páginas",
       "words": 334,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -13341,9 +13338,9 @@
       "file": "blog/estrategia-formatos-modernos/index.html",
       "title": "Como criar uma estratégia de formatos modernos",
       "words": 259,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -13353,9 +13350,9 @@
       "file": "blog/estruturar-paragrafos-tela/index.html",
       "title": "Como estruturar parágrafos para leitura na tela",
       "words": 325,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -13364,9 +13361,9 @@
       "file": "blog/evitar-imagens-borradas/index.html",
       "title": "Como evitar imagens borradas ao redimensionar",
       "words": 340,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -13375,9 +13372,9 @@
       "file": "blog/extensao-nao-converte-arquivo/index.html",
       "title": "Por que mudar a extensão não converte um arquivo",
       "words": 355,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -13397,9 +13394,9 @@
       "file": "blog/fontes-incorporadas-pdf/index.html",
       "title": "Fontes incorporadas em PDF: por que são importantes",
       "words": 347,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -13408,9 +13405,9 @@
       "file": "blog/formato-ideal-logotipos/index.html",
       "title": "Como escolher formato para logotipos",
       "words": 250,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -13420,9 +13417,9 @@
       "file": "blog/formato-para-capturas-de-tela/index.html",
       "title": "Qual formato usar para capturas de tela",
       "words": 248,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -13481,9 +13478,9 @@
       "file": "blog/gerenciador-de-senhas-como-usar/index.html",
       "title": "Gerenciador de senhas: como criar senhas fortes e guardar com segurança",
       "words": 478,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -13503,9 +13500,9 @@
       "file": "blog/gif-png-webp-animado/index.html",
       "title": "GIF, PNG e WebP animado: diferenças essenciais",
       "words": 248,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -13546,9 +13543,9 @@
       "file": "blog/google-agenda-organizar-rotina/index.html",
       "title": "Google Agenda: como organizar sua rotina com eventos e lembretes",
       "words": 486,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -13746,9 +13743,9 @@
       "file": "blog/heic-o-que-e-como-abrir/index.html",
       "title": "HEIC: o que é e como abrir fotos do iPhone",
       "words": 350,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -13768,9 +13765,9 @@
       "file": "blog/identificar-arquivos-duplicados/index.html",
       "title": "Como identificar arquivos duplicados",
       "words": 314,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -13846,9 +13843,9 @@
       "file": "blog/jpeg-progressivo-como-funciona/index.html",
       "title": "JPEG progressivo: como funciona",
       "words": 349,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -13877,9 +13874,9 @@
       "file": "blog/limpar-quebras-linha/index.html",
       "title": "Como limpar quebras de linha desnecessárias",
       "words": 325,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -13888,9 +13885,9 @@
       "file": "blog/listas-consistentes-documentos/index.html",
       "title": "Como criar listas consistentes em documentos",
       "words": 323,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -13899,9 +13896,9 @@
       "file": "blog/lorem-ipsum-quando-usar/index.html",
       "title": "O que é texto Lorem Ipsum e quando usar",
       "words": 328,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -13928,9 +13925,9 @@
       "file": "blog/manter-proporcao-imagem/index.html",
       "title": "Como manter a proporção ao alterar dimensões",
       "words": 430,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -13939,9 +13936,9 @@
       "file": "blog/margens-sangria-impressao/index.html",
       "title": "Margens e sangria em documentos para impressão",
       "words": 237,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -13951,9 +13948,9 @@
       "file": "blog/medir-peso-imagens-pagina/index.html",
       "title": "Como medir o peso total das imagens de uma página",
       "words": 261,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -13963,9 +13960,9 @@
       "file": "blog/melhorar-documentos-digitalizados/index.html",
       "title": "Como melhorar a leitura de documentos digitalizados",
       "words": 237,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -13977,16 +13974,16 @@
       "words": 2027,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": []
     },
     {
       "file": "blog/metadados-exif-fotografias/index.html",
       "title": "O que são metadados EXIF em fotografias",
       "words": 441,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -14017,9 +14014,9 @@
       "file": "blog/modelos-documentos-retrabalho/index.html",
       "title": "Como reduzir retrabalho com modelos de documentos",
       "words": 308,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -14089,9 +14086,9 @@
       "file": "blog/nomear-versionar-documentos/index.html",
       "title": "Como nomear e versionar documentos digitais",
       "words": 238,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -14122,9 +14119,9 @@
       "file": "blog/o-que-e-dpi/index.html",
       "title": "O que é DPI e quando ele realmente importa",
       "words": 445,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -14133,9 +14130,9 @@
       "file": "blog/o-que-e-pdfa/index.html",
       "title": "O que é PDF/A e quando utilizar",
       "words": 346,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -14144,9 +14141,9 @@
       "file": "blog/o-que-e-phishing-como-identificar-golpes/index.html",
       "title": "O que é phishing e como identificar golpes por e-mail e WhatsApp",
       "words": 493,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -14177,9 +14174,9 @@
       "file": "blog/organizar-arquivos-pastas/index.html",
       "title": "Como organizar arquivos e pastas no computador",
       "words": 305,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -14188,9 +14185,9 @@
       "file": "blog/organizar-fotos-para-site/index.html",
       "title": "Como organizar fotos antes de publicar em um site",
       "words": 344,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -14199,9 +14196,9 @@
       "file": "blog/organizar-paginas-pdf/index.html",
       "title": "Como organizar páginas de um documento PDF",
       "words": 237,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -14222,9 +14219,9 @@
       "file": "blog/otimizar-fotos-carregamento-celular/index.html",
       "title": "Como otimizar fotos para carregamento no celular",
       "words": 346,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -14233,9 +14230,9 @@
       "file": "blog/padrao-nomes-arquivos-equipes/index.html",
       "title": "Padrão de nomes de arquivos para equipes",
       "words": 310,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -14244,9 +14241,9 @@
       "file": "blog/padronizar-maiusculas-minusculas/index.html",
       "title": "Como padronizar letras maiúsculas e minúsculas",
       "words": 321,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -14255,9 +14252,9 @@
       "file": "blog/palavra-caractere-token/index.html",
       "title": "Diferença entre palavra, caractere e token",
       "words": 333,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -14286,9 +14283,9 @@
       "file": "blog/pdf-digitalizado/index.html",
       "title": "Como reconhecer um PDF digitalizado",
       "words": 343,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -14297,9 +14294,9 @@
       "file": "blog/pdf-ou-docx/index.html",
       "title": "PDF ou DOCX: qual formato enviar",
       "words": 238,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -14309,9 +14306,9 @@
       "file": "blog/pdf-pronto-para-impressao/index.html",
       "title": "Como verificar se um PDF está pronto para impressão",
       "words": 343,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -14331,9 +14328,9 @@
       "file": "blog/pixels-centimetros-resolucao/index.html",
       "title": "Pixels, centímetros e resolução: entenda as diferenças",
       "words": 343,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -14351,9 +14348,9 @@
       "file": "blog/png8-png24-diferenca/index.html",
       "title": "PNG-8 e PNG-24: qual a diferença",
       "words": 251,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -14385,9 +14382,9 @@
       "file": "blog/preparar-arquivos-nuvem/index.html",
       "title": "Como preparar arquivos para compartilhar na nuvem",
       "words": 301,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -14396,9 +14393,9 @@
       "file": "blog/preparar-curriculo-pdf/index.html",
       "title": "Como preparar um currículo em PDF",
       "words": 339,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -14407,9 +14404,9 @@
       "file": "blog/preparar-imagens-apresentacoes/index.html",
       "title": "Como preparar imagens para apresentações",
       "words": 264,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -14419,9 +14416,9 @@
       "file": "blog/preparar-imagens-impressao/index.html",
       "title": "Como preparar imagens para impressão",
       "words": 339,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -14430,9 +14427,9 @@
       "file": "blog/preparar-imagens-lojas-virtuais/index.html",
       "title": "Como preparar imagens para lojas virtuais",
       "words": 338,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -14450,9 +14447,9 @@
       "file": "blog/privacidade-imagens-metadados/index.html",
       "title": "Privacidade em imagens: metadados e compartilhamento",
       "words": 317,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -14472,9 +14469,9 @@
       "file": "blog/proteger-pdf-com-senha/index.html",
       "title": "Como proteger um PDF com senha",
       "words": 349,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -14523,9 +14520,9 @@
       "file": "blog/qr-code-cardapios/index.html",
       "title": "Como usar QR Code em cardápios",
       "words": 342,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -14534,9 +14531,9 @@
       "file": "blog/qr-code-cartao-visita/index.html",
       "title": "Como criar QR Code para cartão de visita",
       "words": 238,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -14546,9 +14543,9 @@
       "file": "blog/qr-code-eventos/index.html",
       "title": "Como gerar QR Code para eventos",
       "words": 240,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -14558,9 +14555,9 @@
       "file": "blog/qr-code-nao-le/index.html",
       "title": "Por que um QR Code não está sendo lido",
       "words": 342,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -14580,9 +14577,9 @@
       "file": "blog/qr-code-pode-expirar/index.html",
       "title": "QR Code pode expirar? Entenda os tipos",
       "words": 349,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -14620,9 +14617,9 @@
       "file": "blog/reduzir-fotos-para-whatsapp/index.html",
       "title": "Como reduzir o tamanho de fotos para enviar pelo WhatsApp",
       "words": 345,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -14640,9 +14637,9 @@
       "file": "blog/reduzir-lcp-imagens/index.html",
       "title": "Como reduzir o LCP de páginas com muitas imagens",
       "words": 262,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -14675,9 +14672,9 @@
       "file": "blog/remover-dados-pessoais-documentos/index.html",
       "title": "Como remover dados pessoais de documentos",
       "words": 314,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -14686,9 +14683,9 @@
       "file": "blog/remover-espacos-duplicados/index.html",
       "title": "Como remover espaços duplicados de um texto",
       "words": 322,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -14697,9 +14694,9 @@
       "file": "blog/remover-localizacao-fotos/index.html",
       "title": "Como remover informações de localização de fotos",
       "words": 271,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -14720,9 +14717,9 @@
       "file": "blog/resolucao-imagens-para-sites/index.html",
       "title": "Qual resolução usar em imagens para sites",
       "words": 341,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -14755,9 +14752,9 @@
       "file": "blog/revisar-textos-formularios/index.html",
       "title": "Como revisar textos para formulários online",
       "words": 328,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -14766,9 +14763,9 @@
       "file": "blog/rotina-otimizacao-imagens/index.html",
       "title": "Como criar uma rotina de otimização de imagens",
       "words": 264,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -14778,9 +14775,9 @@
       "file": "blog/seguranca-ao-escanear-qr-code/index.html",
       "title": "Boas práticas de segurança ao escanear QR Codes",
       "words": 346,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -14799,8 +14796,8 @@
       "title": "Star Wars: Galactic Racer vence Melhor Esporte/Corrida no The Game Awards 2026",
       "words": 1516,
       "duplicatesRemoved": 0,
-      "paragraphsSplit": 1,
-      "changed": true,
+      "paragraphsSplit": 0,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -14829,9 +14826,9 @@
       "file": "blog/svg-ou-png/index.html",
       "title": "SVG ou PNG: quando usar cada formato",
       "words": 250,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -14841,9 +14838,9 @@
       "file": "blog/tamanho-impressao-qr-code/index.html",
       "title": "Como escolher o tamanho de impressão de um QR Code",
       "words": 236,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -14865,9 +14862,9 @@
       "file": "blog/testar-qr-code/index.html",
       "title": "Como testar um QR Code antes de imprimir",
       "words": 343,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -14876,9 +14873,9 @@
       "file": "blog/texto-alternativo-imagens/index.html",
       "title": "Texto alternativo em imagens: boas práticas de acessibilidade",
       "words": 363,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -14910,8 +14907,8 @@
       "title": "The Witcher 4 vence o Mais Aguardado e ganha trailer com Lady Gaga no The Game Awards 2026",
       "words": 1345,
       "duplicatesRemoved": 0,
-      "paragraphsSplit": 1,
-      "changed": true,
+      "paragraphsSplit": 0,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -14931,9 +14928,9 @@
       "file": "blog/tiff-para-que-serve/index.html",
       "title": "TIFF: para que serve esse formato de imagem",
       "words": 249,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -14943,9 +14940,9 @@
       "file": "blog/transferir-arquivos-celular-pc-sem-cabo/index.html",
       "title": "Como transferir arquivos do celular para o PC sem cabo",
       "words": 463,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -14977,9 +14974,9 @@
       "file": "blog/verificar-antes-baixar-arquivo/index.html",
       "title": "O que verificar antes de baixar um arquivo",
       "words": 317,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -15000,9 +14997,9 @@
       "file": "blog/versoes-arquivos-sem-confusao/index.html",
       "title": "Como manter versões de arquivos sem confusão",
       "words": 301,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -15085,7 +15082,7 @@
       "words": 741,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": []
     },
     {
@@ -15161,7 +15158,7 @@
       "words": 3581,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": []
     },
     {
@@ -15206,7 +15203,7 @@
       "words": 541,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-structured-example"
       ]
@@ -15515,7 +15512,7 @@
       "words": 1668,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": []
     },
     {
@@ -15532,8 +15529,8 @@
       "title": "ARK Survival Ascended vs. Evolved: Differences, Changes, and Is It Worth Switching?",
       "words": 1176,
       "duplicatesRemoved": 0,
-      "paragraphsSplit": 1,
-      "changed": true,
+      "paragraphsSplit": 0,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -15565,7 +15562,7 @@
       "words": 441,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -15576,7 +15573,7 @@
       "words": 443,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -15585,9 +15582,9 @@
       "file": "en/blog/bmp-arquivos-grandes/index.html",
       "title": "BMP: why this format creates large files",
       "words": 239,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -15599,7 +15596,7 @@
       "words": 413,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -15619,7 +15616,7 @@
       "words": 441,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -15628,9 +15625,9 @@
       "file": "en/blog/cdn-de-imagens/index.html",
       "title": "What is an image CDN and when is it worth it",
       "words": 349,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -15668,9 +15665,9 @@
       "file": "en/blog/checklist-compartilhar-pdf/index.html",
       "title": "Checklist before sharing a PDF file",
       "words": 242,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -15680,9 +15677,9 @@
       "file": "en/blog/checklist-enviar-arquivos-clientes/index.html",
       "title": "Checklist for sending files to clients",
       "words": 297,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -15692,9 +15689,9 @@
       "file": "en/blog/checklist-revisao-publicar-texto/index.html",
       "title": "Review checklist before publishing a text",
       "words": 325,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -15754,7 +15751,7 @@
       "words": 1247,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": []
     },
     {
@@ -15871,9 +15868,9 @@
       "file": "en/blog/como-limpar-cache-celular-android-liberar-espaco/index.html",
       "title": "How to Clear the Android Phone Cache and Free Up Space",
       "words": 498,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -17347,7 +17344,7 @@
       "words": 720,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -17505,9 +17502,9 @@
       "file": "en/blog/gerenciador-de-senhas-como-usar/index.html",
       "title": "Password Manager: How to Create Strong Passwords and Store Them Securely",
       "words": 473,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -17558,9 +17555,9 @@
       "file": "en/blog/google-agenda-organizar-rotina/index.html",
       "title": "Google Calendar: How to Organize Your Routine with Events and Reminders",
       "words": 467,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -17821,7 +17818,7 @@
       "words": 2043,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": []
     },
     {
@@ -17852,7 +17849,7 @@
       "words": 691,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -17932,9 +17929,9 @@
       "file": "en/blog/o-que-e-phishing-como-identificar-golpes/index.html",
       "title": "What is phishing and how to spot scams by e-mail and WhatsApp",
       "words": 481,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -18076,9 +18073,9 @@
       "file": "en/blog/qr-code-cartao-visita/index.html",
       "title": "How to Create a QR Code for a Business Card",
       "words": 276,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -18088,9 +18085,9 @@
       "file": "en/blog/qr-code-eventos/index.html",
       "title": "How to Create QR Codes for Events",
       "words": 252,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -18185,9 +18182,9 @@
       "file": "en/blog/tamanho-impressao-qr-code/index.html",
       "title": "How to Choose the Print Size of a QR Code",
       "words": 262,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -18199,7 +18196,7 @@
       "words": 281,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -18209,9 +18206,9 @@
       "file": "en/blog/testar-qr-code/index.html",
       "title": "How to test a QR Code before printing",
       "words": 341,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -18242,9 +18239,9 @@
       "file": "en/blog/transferir-arquivos-celular-pc-sem-cabo/index.html",
       "title": "How to transfer files from your phone to your PC without a cable",
       "words": 461,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -18397,9 +18394,9 @@
     {
       "file": "es/blog/ark-checklist-antes-de-entrar-em-uma-arena/index.html",
       "title": "Checklist antes de entrar en una arena",
-      "words": 1451,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 4,
+      "words": 1345,
+      "duplicatesRemoved": 2,
+      "paragraphsSplit": 0,
       "changed": true,
       "flags": []
     },
@@ -18772,7 +18769,7 @@
       "words": 1759,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": []
     },
     {
@@ -18789,8 +18786,8 @@
       "title": "ARK Survival Ascended vs. Evolved: diferencias, cambios y ¿vale la pena migrar?",
       "words": 1252,
       "duplicatesRemoved": 0,
-      "paragraphsSplit": 2,
-      "changed": true,
+      "paragraphsSplit": 0,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -18821,7 +18818,7 @@
       "words": 496,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -18841,9 +18838,9 @@
       "file": "es/blog/bmp-arquivos-grandes/index.html",
       "title": "BMP: por qué este formato genera archivos grandes",
       "words": 272,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -18855,7 +18852,7 @@
       "words": 458,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -18875,7 +18872,7 @@
       "words": 476,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -18884,9 +18881,9 @@
       "file": "es/blog/cdn-de-imagens/index.html",
       "title": "Qué es una CDN de imágenes y cuándo vale la pena",
       "words": 407,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -18924,9 +18921,9 @@
       "file": "es/blog/checklist-compartilhar-pdf/index.html",
       "title": "Checklist antes de compartir un archivo PDF",
       "words": 263,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -18936,9 +18933,9 @@
       "file": "es/blog/checklist-enviar-arquivos-clientes/index.html",
       "title": "Checklist para enviar archivos a clientes",
       "words": 338,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -18947,9 +18944,9 @@
       "file": "es/blog/checklist-revisao-publicar-texto/index.html",
       "title": "Checklist de revisión antes de publicar un texto",
       "words": 359,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -19126,9 +19123,9 @@
       "file": "es/blog/como-limpar-cache-celular-android-liberar-espaco/index.html",
       "title": "Cómo limpiar la caché del celular Android y liberar espacio",
       "words": 520,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -20623,8 +20620,8 @@
       "title": "Cómo recuperar fotos borradas del celular en Android y en iPhone",
       "words": 719,
       "duplicatesRemoved": 0,
-      "paragraphsSplit": 1,
-      "changed": true,
+      "paragraphsSplit": 0,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -20760,9 +20757,9 @@
       "file": "es/blog/gerenciador-de-senhas-como-usar/index.html",
       "title": "Gestor de contraseñas: cómo crear contraseñas seguras y guardarlas con seguridad",
       "words": 477,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -20813,9 +20810,9 @@
       "file": "es/blog/google-agenda-organizar-rotina/index.html",
       "title": "Google Calendar: cómo organizar tu rutina con eventos y recordatorios",
       "words": 487,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -21072,7 +21069,7 @@
       "words": 2126,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": []
     },
     {
@@ -21182,9 +21179,9 @@
       "file": "es/blog/o-que-e-phishing-como-identificar-golpes/index.html",
       "title": "Qué es el phishing y cómo identificar estafas por correo electrónico y WhatsApp",
       "words": 522,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -21324,9 +21321,9 @@
       "file": "es/blog/qr-code-cartao-visita/index.html",
       "title": "Cómo crear un código QR para una tarjeta de visita",
       "words": 287,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -21336,9 +21333,9 @@
       "file": "es/blog/qr-code-eventos/index.html",
       "title": "Cómo generar códigos QR para eventos",
       "words": 259,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -21431,9 +21428,9 @@
       "file": "es/blog/tamanho-impressao-qr-code/index.html",
       "title": "Cómo elegir el tamaño de impresión de un código QR",
       "words": 272,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -21454,9 +21451,9 @@
       "file": "es/blog/testar-qr-code/index.html",
       "title": "Cómo probar un código QR antes de imprimir",
       "words": 357,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -21487,9 +21484,9 @@
       "file": "es/blog/transferir-arquivos-celular-pc-sem-cabo/index.html",
       "title": "Cómo transferir archivos del celular a la PC sin cable",
       "words": 486,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -21659,7 +21656,7 @@
       "words": 211,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content"
       ]
@@ -21670,7 +21667,7 @@
       "words": 748,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": []
     },
     {
@@ -22057,7 +22054,7 @@
       "words": 278,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content"
       ]
@@ -22079,7 +22076,7 @@
       "words": 235,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content"
       ]
@@ -22300,7 +22297,7 @@
       "words": 290,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -22475,9 +22472,9 @@
       "file": "zh/blog/como-limpar-cache-celular-android-liberar-espaco/index.html",
       "title": "如何清理安卓手机缓存并释放空间",
       "words": 31,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -24236,7 +24233,7 @@
       "words": 453,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -24256,9 +24253,9 @@
       "file": "zh/blog/gerenciador-de-senhas-como-usar/index.html",
       "title": "密码管理器：如何创建高强度密码并安全保存",
       "words": 35,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -24315,9 +24312,9 @@
       "file": "zh/blog/google-agenda-organizar-rotina/index.html",
       "title": "Google 日历：如何用活动与提醒安排日常",
       "words": 26,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -24374,7 +24371,7 @@
       "words": 336,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -24609,7 +24606,7 @@
       "words": 515,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": []
     },
     {
@@ -24618,7 +24615,7 @@
       "words": 313,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -24728,9 +24725,9 @@
       "file": "zh/blog/o-que-e-phishing-como-identificar-golpes/index.html",
       "title": "什么是网络钓鱼？如何识别电子邮件和 WhatsApp 诈骗",
       "words": 38,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
@@ -24989,7 +24986,7 @@
       "words": 383,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -25047,7 +25044,7 @@
       "words": 330,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "no-external-reference"
       ]
@@ -25056,9 +25053,9 @@
       "file": "zh/blog/transferir-arquivos-celular-pc-sem-cabo/index.html",
       "title": "如何将文件从手机传输到电脑（无需数据线）",
       "words": 30,
-      "duplicatesRemoved": 1,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference"
