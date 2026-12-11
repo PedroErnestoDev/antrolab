@@ -3,14 +3,14 @@
     "articlePagesScanned": 1406,
     "issueCounts": {
       "description-length": 3,
-      "thin-content-review": 16,
+      "thin-content-review": 22,
       "no-images-review": 200
     },
     "noindexPages": 334,
     "pagesMissingFromSitemap": 0,
     "noindexPagesCorrectlyExcludedFromSitemap": 334,
     "pagesWithImages": 1072,
-    "pagesBelow250Words": 16,
+    "pagesBelow250Words": 22,
     "duplicateTitleGroups": 0,
     "duplicateDescriptionGroups": 0,
     "duplicateBodyGroups": 0
@@ -34,7 +34,7 @@
     {
       "type": "thin-content-review",
       "url": "/blog/bmp-arquivos-grandes/",
-      "words": 248
+      "words": 193
     },
     {
       "type": "no-images-review",
@@ -838,8 +838,38 @@
     },
     {
       "type": "thin-content-review",
+      "url": "/blog/comparar-versoes-imagem/",
+      "words": 192
+    },
+    {
+      "type": "thin-content-review",
+      "url": "/blog/converter-imagem-sem-alterar-dimensoes/",
+      "words": 198
+    },
+    {
+      "type": "thin-content-review",
       "url": "/blog/converter-png-para-jpg/",
-      "words": 248
+      "words": 196
+    },
+    {
+      "type": "thin-content-review",
+      "url": "/blog/cortar-imagem-enquadramento/",
+      "words": 200
+    },
+    {
+      "type": "thin-content-review",
+      "url": "/blog/criar-miniaturas-leves/",
+      "words": 205
+    },
+    {
+      "type": "thin-content-review",
+      "url": "/blog/descobrir-dimensoes-pixels-imagem/",
+      "words": 203
+    },
+    {
+      "type": "thin-content-review",
+      "url": "/blog/dimensoes-imagens-layout-shift/",
+      "words": 214
     },
     {
       "type": "thin-content-review",
@@ -3665,13 +3695,13 @@
       "description": "Guia prático do AntroLab: bmp: por que esse formato gera arquivos grandes. Entenda os conceitos, siga recomendações e evite erros comuns.",
       "canonical": "https://antrolab.com.br/blog/bmp-arquivos-grandes/",
       "robots": "index,follow",
-      "words": 248,
+      "words": 193,
       "images": 1,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "558a3e9c"
+      "bodyFingerprint": "25bc4d24"
     },
     {
       "url": "/blog/calcular-tempo-leitura-texto/",
@@ -19160,13 +19190,13 @@
       "description": "Guia prático do AntroLab: como comparar duas versões de uma imagem. Entenda os conceitos, siga recomendações e evite erros comuns.",
       "canonical": "https://antrolab.com.br/blog/comparar-versoes-imagem/",
       "robots": "index,follow",
-      "words": 268,
+      "words": 192,
       "images": 1,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "528c581d"
+      "bodyFingerprint": "8e32b3e3"
     },
     {
       "url": "/blog/compressao-com-perdas-sem-perdas/",
@@ -19250,13 +19280,13 @@
       "description": "Guia prático do AntroLab: como converter uma imagem sem alterar suas dimensões. Entenda os conceitos, siga recomendações e evite erros comuns.",
       "canonical": "https://antrolab.com.br/blog/converter-imagem-sem-alterar-dimensoes/",
       "robots": "index,follow",
-      "words": 250,
+      "words": 198,
       "images": 1,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "e314d98e"
+      "bodyFingerprint": "b76baba2"
     },
     {
       "url": "/blog/converter-jpg-para-webp/",
@@ -19280,13 +19310,13 @@
       "description": "Guia prático do AntroLab: como converter png para jpg e o que muda. Entenda os conceitos, siga recomendações e evite erros comuns.",
       "canonical": "https://antrolab.com.br/blog/converter-png-para-jpg/",
       "robots": "index,follow",
-      "words": 248,
+      "words": 196,
       "images": 1,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "43d22262"
+      "bodyFingerprint": "71c88b4"
     },
     {
       "url": "/blog/converter-texto-maiusculas/",
@@ -19310,13 +19340,13 @@
       "description": "Guia prático do AntroLab: como cortar uma imagem sem perder o enquadramento. Entenda os conceitos, siga recomendações e evite erros comuns.",
       "canonical": "https://antrolab.com.br/blog/cortar-imagem-enquadramento/",
       "robots": "index,follow",
-      "words": 342,
+      "words": 200,
       "images": 1,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "6313761"
+      "bodyFingerprint": "b808665"
     },
     {
       "url": "/blog/criar-miniaturas-leves/",
@@ -19325,13 +19355,13 @@
       "description": "Guia prático do AntroLab: como criar miniaturas leves para páginas. Entenda os conceitos, siga recomendações e evite erros comuns.",
       "canonical": "https://antrolab.com.br/blog/criar-miniaturas-leves/",
       "robots": "index,follow",
-      "words": 343,
+      "words": 205,
       "images": 1,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "5ea52d28"
+      "bodyFingerprint": "c0074043"
     },
     {
       "url": "/blog/criar-pendrive-recuperacao-windows/",
@@ -19370,13 +19400,13 @@
       "description": "Guia prático do AntroLab: como descobrir o tamanho em pixels de uma imagem. Entenda os conceitos, siga recomendações e evite erros comuns.",
       "canonical": "https://antrolab.com.br/blog/descobrir-dimensoes-pixels-imagem/",
       "robots": "index,follow",
-      "words": 345,
+      "words": 203,
       "images": 1,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "a918c444"
+      "bodyFingerprint": "34b9c548"
     },
     {
       "url": "/blog/dimensoes-imagens-layout-shift/",
@@ -19385,13 +19415,13 @@
       "description": "Guia prático do AntroLab: como definir dimensões para evitar layout shift. Entenda os conceitos, siga recomendações e evite erros comuns.",
       "canonical": "https://antrolab.com.br/blog/dimensoes-imagens-layout-shift/",
       "robots": "index,follow",
-      "words": 259,
+      "words": 214,
       "images": 1,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "fc99b0d6"
+      "bodyFingerprint": "d16ccbda"
     },
     {
       "url": "/blog/diminuir-imagens-para-email/",

@@ -1,6 +1,6 @@
 {
   "scanned": 2330,
-  "changed": 16,
+  "changed": 15,
   "articles": [
     {
       "file": "blog/007-first-light-guia-jogo-james-bond/index.html",
@@ -1699,13 +1699,12 @@
     {
       "file": "blog/bmp-arquivos-grandes/index.html",
       "title": "BMP: por que esse formato gera arquivos grandes",
-      "words": 248,
+      "words": 193,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
       "flags": [
-        "short-content",
-        "no-external-reference"
+        "short-content"
       ]
     },
     {
@@ -13049,13 +13048,12 @@
     {
       "file": "blog/comparar-versoes-imagem/index.html",
       "title": "Como comparar duas versões de uma imagem",
-      "words": 268,
+      "words": 192,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
       "flags": [
-        "short-content",
-        "no-external-reference"
+        "short-content"
       ]
     },
     {
@@ -13113,13 +13111,12 @@
     {
       "file": "blog/converter-imagem-sem-alterar-dimensoes/index.html",
       "title": "Como converter uma imagem sem alterar suas dimensões",
-      "words": 250,
+      "words": 198,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
       "flags": [
-        "short-content",
-        "no-external-reference"
+        "short-content"
       ]
     },
     {
@@ -13136,13 +13133,12 @@
     {
       "file": "blog/converter-png-para-jpg/index.html",
       "title": "Como converter PNG para JPG e o que muda",
-      "words": 248,
+      "words": 196,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
       "flags": [
-        "short-content",
-        "no-external-reference"
+        "short-content"
       ]
     },
     {
@@ -13159,23 +13155,23 @@
     {
       "file": "blog/cortar-imagem-enquadramento/index.html",
       "title": "Como cortar uma imagem sem perder o enquadramento",
-      "words": 342,
+      "words": 200,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
       "flags": [
-        "no-external-reference"
+        "short-content"
       ]
     },
     {
       "file": "blog/criar-miniaturas-leves/index.html",
       "title": "Como criar miniaturas leves para páginas",
-      "words": 343,
+      "words": 205,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
       "flags": [
-        "no-external-reference"
+        "short-content"
       ]
     },
     {
@@ -13201,24 +13197,23 @@
     {
       "file": "blog/descobrir-dimensoes-pixels-imagem/index.html",
       "title": "Como descobrir o tamanho em pixels de uma imagem",
-      "words": 345,
+      "words": 203,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
       "flags": [
-        "no-external-reference"
+        "short-content"
       ]
     },
     {
       "file": "blog/dimensoes-imagens-layout-shift/index.html",
       "title": "Como definir dimensões para evitar layout shift",
-      "words": 259,
+      "words": 214,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
       "flags": [
-        "short-content",
-        "no-external-reference"
+        "short-content"
       ]
     },
     {
@@ -18395,9 +18390,9 @@
       "file": "es/blog/ark-checklist-antes-de-entrar-em-uma-arena/index.html",
       "title": "Checklist antes de entrar en una arena",
       "words": 1345,
-      "duplicatesRemoved": 2,
+      "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": []
     },
     {

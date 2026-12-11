@@ -1,29 +1,9 @@
 {
   "scanned": 2330,
-  "affected": 1911,
-  "indexableAffected": 1573,
+  "affected": 1903,
+  "indexableAffected": 1565,
   "identicalBodyGroups": [
     [
-      "blog/bmp-arquivos-grandes/index.html",
-      "blog/converter-imagem-sem-alterar-dimensoes/index.html",
-      "blog/converter-png-para-jpg/index.html",
-      "blog/formato-ideal-logotipos/index.html",
-      "blog/formato-para-capturas-de-tela/index.html",
-      "blog/gif-png-webp-animado/index.html",
-      "blog/png8-png24-diferenca/index.html",
-      "blog/svg-ou-png/index.html",
-      "blog/tiff-para-que-serve/index.html"
-    ],
-    [
-      "blog/comparar-versoes-imagem/index.html",
-      "blog/preparar-imagens-apresentacoes/index.html",
-      "blog/remover-localizacao-fotos/index.html",
-      "blog/rotina-otimizacao-imagens/index.html"
-    ],
-    [
-      "blog/cortar-imagem-enquadramento/index.html",
-      "blog/criar-miniaturas-leves/index.html",
-      "blog/descobrir-dimensoes-pixels-imagem/index.html",
       "blog/diminuir-imagens-para-email/index.html",
       "blog/evitar-imagens-borradas/index.html",
       "blog/organizar-fotos-para-site/index.html",
@@ -35,13 +15,6 @@
       "blog/resolucao-imagens-para-sites/index.html"
     ],
     [
-      "blog/dimensoes-imagens-layout-shift/index.html",
-      "blog/erros-otimizacao-imagens-seo/index.html",
-      "blog/estrategia-formatos-modernos/index.html",
-      "blog/medir-peso-imagens-pagina/index.html",
-      "blog/reduzir-lcp-imagens/index.html"
-    ],
-    [
       "blog/enviar-pdf-por-email/index.html",
       "blog/margens-sangria-impressao/index.html",
       "blog/melhorar-documentos-digitalizados/index.html",
@@ -50,100 +23,31 @@
       "blog/pdf-ou-docx/index.html"
     ],
     [
+      "blog/erros-otimizacao-imagens-seo/index.html",
+      "blog/estrategia-formatos-modernos/index.html",
+      "blog/medir-peso-imagens-pagina/index.html",
+      "blog/reduzir-lcp-imagens/index.html"
+    ],
+    [
+      "blog/formato-ideal-logotipos/index.html",
+      "blog/formato-para-capturas-de-tela/index.html",
+      "blog/gif-png-webp-animado/index.html",
+      "blog/png8-png24-diferenca/index.html",
+      "blog/svg-ou-png/index.html",
+      "blog/tiff-para-que-serve/index.html"
+    ],
+    [
+      "blog/preparar-imagens-apresentacoes/index.html",
+      "blog/remover-localizacao-fotos/index.html",
+      "blog/rotina-otimizacao-imagens/index.html"
+    ],
+    [
       "blog/qr-code-cartao-visita/index.html",
       "blog/qr-code-eventos/index.html",
       "blog/tamanho-impressao-qr-code/index.html"
     ]
   ],
   "queue": [
-    {
-      "file": "blog/bmp-arquivos-grandes/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 5,
-      "shared": 5,
-      "emptyHeadings": [
-        "características do formato"
-      ],
-      "sharedRatio": 1
-    },
-    {
-      "file": "blog/comparar-versoes-imagem/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 5,
-      "shared": 5,
-      "emptyHeadings": [
-        "planeje a edição"
-      ],
-      "sharedRatio": 1
-    },
-    {
-      "file": "blog/converter-imagem-sem-alterar-dimensoes/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 5,
-      "shared": 5,
-      "emptyHeadings": [
-        "características do formato"
-      ],
-      "sharedRatio": 1
-    },
-    {
-      "file": "blog/converter-png-para-jpg/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 5,
-      "shared": 5,
-      "emptyHeadings": [
-        "características do formato"
-      ],
-      "sharedRatio": 1
-    },
-    {
-      "file": "blog/cortar-imagem-enquadramento/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 5,
-      "shared": 5,
-      "emptyHeadings": [
-        "entenda o objetivo antes de editar"
-      ],
-      "sharedRatio": 1
-    },
-    {
-      "file": "blog/criar-miniaturas-leves/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 5,
-      "shared": 5,
-      "emptyHeadings": [
-        "entenda o objetivo antes de editar"
-      ],
-      "sharedRatio": 1
-    },
-    {
-      "file": "blog/descobrir-dimensoes-pixels-imagem/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 5,
-      "shared": 5,
-      "emptyHeadings": [
-        "entenda o objetivo antes de editar"
-      ],
-      "sharedRatio": 1
-    },
-    {
-      "file": "blog/dimensoes-imagens-layout-shift/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 5,
-      "shared": 5,
-      "emptyHeadings": [
-        "impacto na experiência"
-      ],
-      "sharedRatio": 1
-    },
     {
       "file": "blog/diminuir-imagens-para-email/index.html",
       "lang": "pt-BR",
@@ -16904,6 +16808,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/bmp-arquivos-grandes/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 5,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/calcular-tempo-leitura-texto/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -17097,6 +17010,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/comparar-versoes-imagem/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 5,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/compressao-com-perdas-sem-perdas/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -17115,10 +17037,64 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/converter-imagem-sem-alterar-dimensoes/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 5,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/converter-jpg-para-webp/index.html",
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 4,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/converter-png-para-jpg/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 5,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/cortar-imagem-enquadramento/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 5,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/criar-miniaturas-leves/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 5,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/descobrir-dimensoes-pixels-imagem/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 5,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/dimensoes-imagens-layout-shift/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 5,
       "shared": 0,
       "emptyHeadings": [],
       "sharedRatio": 0
@@ -32115,19 +32091,14 @@
     {
       "text": "use este roteiro como ponto de partida, adapte as recomendações ao seu contexto e valide o resultado antes de compartilhar ou publicar. quando houver requisitos técnicos específicos, confirme-os com a plataforma, o fornecedor ou o destinatário.",
       "files": [
-        "blog/bmp-arquivos-grandes/index.html",
         "blog/cdn-de-imagens/index.html",
         "blog/checklist-compartilhar-pdf/index.html",
         "blog/checklist-enviar-arquivos-clientes/index.html",
         "blog/checklist-revisao-publicar-texto/index.html",
         "blog/comparar-dois-textos/index.html",
-        "blog/comparar-versoes-imagem/index.html",
         "blog/contar-caracteres-com-sem-espacos/index.html",
-        "blog/converter-imagem-sem-alterar-dimensoes/index.html",
-        "blog/converter-png-para-jpg/index.html",
         "blog/converter-texto-maiusculas/index.html",
         "blog/cuidados-compartilhar-documentos/index.html",
-        "blog/dimensoes-imagens-layout-shift/index.html",
         "blog/enviar-pdf-por-email/index.html",
         "blog/erros-otimizacao-imagens-seo/index.html",
         "blog/escolher-extensoes-arquivos/index.html",
@@ -33067,111 +33038,6 @@
       ]
     },
     {
-      "text": "antes de alterar uma imagem, defina onde ela será utilizada, qual dimensão de exibição é necessária e quais detalhes precisam permanecer nítidos. o melhor resultado depende do destino: uma fotografia para tela, uma miniatura e um arquivo para impressão têm requisitos diferentes. em vez de aplicar a mesma configuração a todos os arquivos, avalie cada caso pelo uso final.",
-      "files": [
-        "blog/cortar-imagem-enquadramento/index.html",
-        "blog/criar-miniaturas-leves/index.html",
-        "blog/descobrir-dimensoes-pixels-imagem/index.html",
-        "blog/diminuir-imagens-para-email/index.html",
-        "blog/escolher-qualidade-exportar-foto/index.html",
-        "blog/evitar-imagens-borradas/index.html",
-        "blog/manter-proporcao-imagem/index.html",
-        "blog/metadados-exif-fotografias/index.html",
-        "blog/o-que-e-dpi/index.html",
-        "blog/organizar-fotos-para-site/index.html",
-        "blog/otimizar-fotos-carregamento-celular/index.html",
-        "blog/pixels-centimetros-resolucao/index.html",
-        "blog/preparar-imagens-impressao/index.html",
-        "blog/preparar-imagens-lojas-virtuais/index.html",
-        "blog/reduzir-fotos-para-whatsapp/index.html",
-        "blog/resolucao-imagens-para-sites/index.html"
-      ]
-    },
-    {
-      "text": "dimensões em pixels indicam a quantidade de pontos que compõem a imagem; qualidade de compressão influencia o peso e pode introduzir artefatos. aumentar artificialmente a resolução não recupera detalhes que não existem no original. preserve uma cópia do arquivo de origem e faça os ajustes em uma versão derivada, para poder comparar e refazer a exportação.",
-      "files": [
-        "blog/cortar-imagem-enquadramento/index.html",
-        "blog/criar-miniaturas-leves/index.html",
-        "blog/descobrir-dimensoes-pixels-imagem/index.html",
-        "blog/diminuir-imagens-para-email/index.html",
-        "blog/escolher-qualidade-exportar-foto/index.html",
-        "blog/evitar-imagens-borradas/index.html",
-        "blog/manter-proporcao-imagem/index.html",
-        "blog/metadados-exif-fotografias/index.html",
-        "blog/o-que-e-dpi/index.html",
-        "blog/organizar-fotos-para-site/index.html",
-        "blog/otimizar-fotos-carregamento-celular/index.html",
-        "blog/pixels-centimetros-resolucao/index.html",
-        "blog/preparar-imagens-impressao/index.html",
-        "blog/preparar-imagens-lojas-virtuais/index.html",
-        "blog/reduzir-fotos-para-whatsapp/index.html",
-        "blog/resolucao-imagens-para-sites/index.html"
-      ]
-    },
-    {
-      "text": "comece verificando as dimensões e o formato do arquivo. ajuste o enquadramento ou as medidas somente quando necessário, escolha uma qualidade compatível com o destino e confira o resultado em escala real. compare o peso antes e depois e observe áreas com linhas finas, texto, gradientes e bordas. se houver perda visível, reverta o último ajuste e teste uma configuração menos agressiva.",
-      "files": [
-        "blog/cortar-imagem-enquadramento/index.html",
-        "blog/criar-miniaturas-leves/index.html",
-        "blog/descobrir-dimensoes-pixels-imagem/index.html",
-        "blog/diminuir-imagens-para-email/index.html",
-        "blog/escolher-qualidade-exportar-foto/index.html",
-        "blog/evitar-imagens-borradas/index.html",
-        "blog/manter-proporcao-imagem/index.html",
-        "blog/metadados-exif-fotografias/index.html",
-        "blog/o-que-e-dpi/index.html",
-        "blog/organizar-fotos-para-site/index.html",
-        "blog/otimizar-fotos-carregamento-celular/index.html",
-        "blog/pixels-centimetros-resolucao/index.html",
-        "blog/preparar-imagens-impressao/index.html",
-        "blog/preparar-imagens-lojas-virtuais/index.html",
-        "blog/reduzir-fotos-para-whatsapp/index.html",
-        "blog/resolucao-imagens-para-sites/index.html"
-      ]
-    },
-    {
-      "text": "evite redimensionar repetidamente arquivos já comprimidos, salvar por cima do original e confiar apenas na pré-visualização reduzida. verifique orientação, proporção, transparência, nitidez e tamanho final. para publicar na web, use nome descritivo e texto alternativo adequado; para impressão, confirme as especificações exigidas pelo fornecedor.",
-      "files": [
-        "blog/cortar-imagem-enquadramento/index.html",
-        "blog/criar-miniaturas-leves/index.html",
-        "blog/descobrir-dimensoes-pixels-imagem/index.html",
-        "blog/diminuir-imagens-para-email/index.html",
-        "blog/escolher-qualidade-exportar-foto/index.html",
-        "blog/evitar-imagens-borradas/index.html",
-        "blog/manter-proporcao-imagem/index.html",
-        "blog/metadados-exif-fotografias/index.html",
-        "blog/o-que-e-dpi/index.html",
-        "blog/organizar-fotos-para-site/index.html",
-        "blog/otimizar-fotos-carregamento-celular/index.html",
-        "blog/pixels-centimetros-resolucao/index.html",
-        "blog/preparar-imagens-impressao/index.html",
-        "blog/preparar-imagens-lojas-virtuais/index.html",
-        "blog/reduzir-fotos-para-whatsapp/index.html",
-        "blog/resolucao-imagens-para-sites/index.html"
-      ]
-    },
-    {
-      "text": "use este roteiro como ponto de partida, adapte as recomendações ao seu contexto e valide o resultado antes de compartilhar ou publicar. quando houver requisitos técnicos específicos, confirme-os com a plataforma, o fornecedor ou o destinatário do arquivo.",
-      "files": [
-        "blog/cortar-imagem-enquadramento/index.html",
-        "blog/criar-miniaturas-leves/index.html",
-        "blog/descobrir-dimensoes-pixels-imagem/index.html",
-        "blog/diminuir-imagens-para-email/index.html",
-        "blog/escolher-qualidade-exportar-foto/index.html",
-        "blog/evitar-imagens-borradas/index.html",
-        "blog/manter-proporcao-imagem/index.html",
-        "blog/metadados-exif-fotografias/index.html",
-        "blog/o-que-e-dpi/index.html",
-        "blog/organizar-fotos-para-site/index.html",
-        "blog/otimizar-fotos-carregamento-celular/index.html",
-        "blog/pixels-centimetros-resolucao/index.html",
-        "blog/preparar-imagens-impressao/index.html",
-        "blog/preparar-imagens-lojas-virtuais/index.html",
-        "blog/reduzir-fotos-para-whatsapp/index.html",
-        "blog/resolucao-imagens-para-sites/index.html"
-      ]
-    },
-    {
       "text": "no pvp, avalie visibilidade, entradas, linhas de tiro e pontos de falha. no pve, priorize fluxo de trabalho, espaço para criaturas e acesso rápido a estações. não construa sobre depósitos importantes nem bloqueie caminhos de reaparecimento de recursos sem considerar o impacto na região. antes de concluir, registre o que foi testado, os recursos consumidos e as limitações observadas. isso transforma uma dica isolada em procedimento verificável e ajuda a revisar o guia quando uma atualização alterar a mecânica.",
       "files": [
         "blog/ark-checklist-antes-de-entrar-em-uma-arena/index.html",
@@ -33456,71 +33322,93 @@
       ]
     },
     {
-      "text": "formatos definem como pixels, cores, transparência e animações são armazenados. a extensão ajuda a identificar o tipo, mas não substitui a leitura da estrutura interna. considere compatibilidade com os programas de destino, qualidade, tamanho e recursos necessários.",
+      "text": "antes de alterar uma imagem, defina onde ela será utilizada, qual dimensão de exibição é necessária e quais detalhes precisam permanecer nítidos. o melhor resultado depende do destino: uma fotografia para tela, uma miniatura e um arquivo para impressão têm requisitos diferentes. em vez de aplicar a mesma configuração a todos os arquivos, avalie cada caso pelo uso final.",
       "files": [
-        "blog/bmp-arquivos-grandes/index.html",
-        "blog/converter-imagem-sem-alterar-dimensoes/index.html",
-        "blog/converter-png-para-jpg/index.html",
-        "blog/extensao-nao-converte-arquivo/index.html",
-        "blog/formato-ideal-logotipos/index.html",
-        "blog/formato-para-capturas-de-tela/index.html",
-        "blog/gif-png-webp-animado/index.html",
-        "blog/heic-o-que-e-como-abrir/index.html",
-        "blog/jpeg-progressivo-como-funciona/index.html",
-        "blog/png8-png24-diferenca/index.html",
-        "blog/svg-ou-png/index.html",
-        "blog/tiff-para-que-serve/index.html"
+        "blog/diminuir-imagens-para-email/index.html",
+        "blog/escolher-qualidade-exportar-foto/index.html",
+        "blog/evitar-imagens-borradas/index.html",
+        "blog/manter-proporcao-imagem/index.html",
+        "blog/metadados-exif-fotografias/index.html",
+        "blog/o-que-e-dpi/index.html",
+        "blog/organizar-fotos-para-site/index.html",
+        "blog/otimizar-fotos-carregamento-celular/index.html",
+        "blog/pixels-centimetros-resolucao/index.html",
+        "blog/preparar-imagens-impressao/index.html",
+        "blog/preparar-imagens-lojas-virtuais/index.html",
+        "blog/reduzir-fotos-para-whatsapp/index.html",
+        "blog/resolucao-imagens-para-sites/index.html"
       ]
     },
     {
-      "text": "avalie se o arquivo precisa de transparência, animação, ampla compatibilidade ou compressão eficiente. fotografias, ilustrações, logotipos e capturas de tela têm características diferentes. um arquivo menor pode ser inadequado se o destino não suportar o formato.",
+      "text": "dimensões em pixels indicam a quantidade de pontos que compõem a imagem; qualidade de compressão influencia o peso e pode introduzir artefatos. aumentar artificialmente a resolução não recupera detalhes que não existem no original. preserve uma cópia do arquivo de origem e faça os ajustes em uma versão derivada, para poder comparar e refazer a exportação.",
       "files": [
-        "blog/bmp-arquivos-grandes/index.html",
-        "blog/converter-imagem-sem-alterar-dimensoes/index.html",
-        "blog/converter-png-para-jpg/index.html",
-        "blog/extensao-nao-converte-arquivo/index.html",
-        "blog/formato-ideal-logotipos/index.html",
-        "blog/formato-para-capturas-de-tela/index.html",
-        "blog/gif-png-webp-animado/index.html",
-        "blog/heic-o-que-e-como-abrir/index.html",
-        "blog/jpeg-progressivo-como-funciona/index.html",
-        "blog/png8-png24-diferenca/index.html",
-        "blog/svg-ou-png/index.html",
-        "blog/tiff-para-que-serve/index.html"
+        "blog/diminuir-imagens-para-email/index.html",
+        "blog/escolher-qualidade-exportar-foto/index.html",
+        "blog/evitar-imagens-borradas/index.html",
+        "blog/manter-proporcao-imagem/index.html",
+        "blog/metadados-exif-fotografias/index.html",
+        "blog/o-que-e-dpi/index.html",
+        "blog/organizar-fotos-para-site/index.html",
+        "blog/otimizar-fotos-carregamento-celular/index.html",
+        "blog/pixels-centimetros-resolucao/index.html",
+        "blog/preparar-imagens-impressao/index.html",
+        "blog/preparar-imagens-lojas-virtuais/index.html",
+        "blog/reduzir-fotos-para-whatsapp/index.html",
+        "blog/resolucao-imagens-para-sites/index.html"
       ]
     },
     {
-      "text": "mantenha o original, decodifique o arquivo em uma ferramenta compatível e escolha o formato de saída conforme o uso. confira dimensões, orientação, transparência e qualidade depois da conversão. alterar apenas a extensão não transforma os dados internos.",
+      "text": "comece verificando as dimensões e o formato do arquivo. ajuste o enquadramento ou as medidas somente quando necessário, escolha uma qualidade compatível com o destino e confira o resultado em escala real. compare o peso antes e depois e observe áreas com linhas finas, texto, gradientes e bordas. se houver perda visível, reverta o último ajuste e teste uma configuração menos agressiva.",
       "files": [
-        "blog/bmp-arquivos-grandes/index.html",
-        "blog/converter-imagem-sem-alterar-dimensoes/index.html",
-        "blog/converter-png-para-jpg/index.html",
-        "blog/extensao-nao-converte-arquivo/index.html",
-        "blog/formato-ideal-logotipos/index.html",
-        "blog/formato-para-capturas-de-tela/index.html",
-        "blog/gif-png-webp-animado/index.html",
-        "blog/heic-o-que-e-como-abrir/index.html",
-        "blog/jpeg-progressivo-como-funciona/index.html",
-        "blog/png8-png24-diferenca/index.html",
-        "blog/svg-ou-png/index.html",
-        "blog/tiff-para-que-serve/index.html"
+        "blog/diminuir-imagens-para-email/index.html",
+        "blog/escolher-qualidade-exportar-foto/index.html",
+        "blog/evitar-imagens-borradas/index.html",
+        "blog/manter-proporcao-imagem/index.html",
+        "blog/metadados-exif-fotografias/index.html",
+        "blog/o-que-e-dpi/index.html",
+        "blog/organizar-fotos-para-site/index.html",
+        "blog/otimizar-fotos-carregamento-celular/index.html",
+        "blog/pixels-centimetros-resolucao/index.html",
+        "blog/preparar-imagens-impressao/index.html",
+        "blog/preparar-imagens-lojas-virtuais/index.html",
+        "blog/reduzir-fotos-para-whatsapp/index.html",
+        "blog/resolucao-imagens-para-sites/index.html"
       ]
     },
     {
-      "text": "teste o arquivo no software e dispositivo de destino. verifique suporte a transparência e animação e mantenha uma versão original. evite conversões em cadeia, pois cada etapa pode introduzir perdas ou eliminar recursos.",
+      "text": "evite redimensionar repetidamente arquivos já comprimidos, salvar por cima do original e confiar apenas na pré-visualização reduzida. verifique orientação, proporção, transparência, nitidez e tamanho final. para publicar na web, use nome descritivo e texto alternativo adequado; para impressão, confirme as especificações exigidas pelo fornecedor.",
       "files": [
-        "blog/bmp-arquivos-grandes/index.html",
-        "blog/converter-imagem-sem-alterar-dimensoes/index.html",
-        "blog/converter-png-para-jpg/index.html",
-        "blog/extensao-nao-converte-arquivo/index.html",
-        "blog/formato-ideal-logotipos/index.html",
-        "blog/formato-para-capturas-de-tela/index.html",
-        "blog/gif-png-webp-animado/index.html",
-        "blog/heic-o-que-e-como-abrir/index.html",
-        "blog/jpeg-progressivo-como-funciona/index.html",
-        "blog/png8-png24-diferenca/index.html",
-        "blog/svg-ou-png/index.html",
-        "blog/tiff-para-que-serve/index.html"
+        "blog/diminuir-imagens-para-email/index.html",
+        "blog/escolher-qualidade-exportar-foto/index.html",
+        "blog/evitar-imagens-borradas/index.html",
+        "blog/manter-proporcao-imagem/index.html",
+        "blog/metadados-exif-fotografias/index.html",
+        "blog/o-que-e-dpi/index.html",
+        "blog/organizar-fotos-para-site/index.html",
+        "blog/otimizar-fotos-carregamento-celular/index.html",
+        "blog/pixels-centimetros-resolucao/index.html",
+        "blog/preparar-imagens-impressao/index.html",
+        "blog/preparar-imagens-lojas-virtuais/index.html",
+        "blog/reduzir-fotos-para-whatsapp/index.html",
+        "blog/resolucao-imagens-para-sites/index.html"
+      ]
+    },
+    {
+      "text": "use este roteiro como ponto de partida, adapte as recomendações ao seu contexto e valide o resultado antes de compartilhar ou publicar. quando houver requisitos técnicos específicos, confirme-os com a plataforma, o fornecedor ou o destinatário do arquivo.",
+      "files": [
+        "blog/diminuir-imagens-para-email/index.html",
+        "blog/escolher-qualidade-exportar-foto/index.html",
+        "blog/evitar-imagens-borradas/index.html",
+        "blog/manter-proporcao-imagem/index.html",
+        "blog/metadados-exif-fotografias/index.html",
+        "blog/o-que-e-dpi/index.html",
+        "blog/organizar-fotos-para-site/index.html",
+        "blog/otimizar-fotos-carregamento-celular/index.html",
+        "blog/pixels-centimetros-resolucao/index.html",
+        "blog/preparar-imagens-impressao/index.html",
+        "blog/preparar-imagens-lojas-virtuais/index.html",
+        "blog/reduzir-fotos-para-whatsapp/index.html",
+        "blog/resolucao-imagens-para-sites/index.html"
       ]
     },
     {
@@ -33996,6 +33884,62 @@
       ]
     },
     {
+      "text": "formatos definem como pixels, cores, transparência e animações são armazenados. a extensão ajuda a identificar o tipo, mas não substitui a leitura da estrutura interna. considere compatibilidade com os programas de destino, qualidade, tamanho e recursos necessários.",
+      "files": [
+        "blog/extensao-nao-converte-arquivo/index.html",
+        "blog/formato-ideal-logotipos/index.html",
+        "blog/formato-para-capturas-de-tela/index.html",
+        "blog/gif-png-webp-animado/index.html",
+        "blog/heic-o-que-e-como-abrir/index.html",
+        "blog/jpeg-progressivo-como-funciona/index.html",
+        "blog/png8-png24-diferenca/index.html",
+        "blog/svg-ou-png/index.html",
+        "blog/tiff-para-que-serve/index.html"
+      ]
+    },
+    {
+      "text": "avalie se o arquivo precisa de transparência, animação, ampla compatibilidade ou compressão eficiente. fotografias, ilustrações, logotipos e capturas de tela têm características diferentes. um arquivo menor pode ser inadequado se o destino não suportar o formato.",
+      "files": [
+        "blog/extensao-nao-converte-arquivo/index.html",
+        "blog/formato-ideal-logotipos/index.html",
+        "blog/formato-para-capturas-de-tela/index.html",
+        "blog/gif-png-webp-animado/index.html",
+        "blog/heic-o-que-e-como-abrir/index.html",
+        "blog/jpeg-progressivo-como-funciona/index.html",
+        "blog/png8-png24-diferenca/index.html",
+        "blog/svg-ou-png/index.html",
+        "blog/tiff-para-que-serve/index.html"
+      ]
+    },
+    {
+      "text": "mantenha o original, decodifique o arquivo em uma ferramenta compatível e escolha o formato de saída conforme o uso. confira dimensões, orientação, transparência e qualidade depois da conversão. alterar apenas a extensão não transforma os dados internos.",
+      "files": [
+        "blog/extensao-nao-converte-arquivo/index.html",
+        "blog/formato-ideal-logotipos/index.html",
+        "blog/formato-para-capturas-de-tela/index.html",
+        "blog/gif-png-webp-animado/index.html",
+        "blog/heic-o-que-e-como-abrir/index.html",
+        "blog/jpeg-progressivo-como-funciona/index.html",
+        "blog/png8-png24-diferenca/index.html",
+        "blog/svg-ou-png/index.html",
+        "blog/tiff-para-que-serve/index.html"
+      ]
+    },
+    {
+      "text": "teste o arquivo no software e dispositivo de destino. verifique suporte a transparência e animação e mantenha uma versão original. evite conversões em cadeia, pois cada etapa pode introduzir perdas ou eliminar recursos.",
+      "files": [
+        "blog/extensao-nao-converte-arquivo/index.html",
+        "blog/formato-ideal-logotipos/index.html",
+        "blog/formato-para-capturas-de-tela/index.html",
+        "blog/gif-png-webp-animado/index.html",
+        "blog/heic-o-que-e-como-abrir/index.html",
+        "blog/jpeg-progressivo-como-funciona/index.html",
+        "blog/png8-png24-diferenca/index.html",
+        "blog/svg-ou-png/index.html",
+        "blog/tiff-para-que-serve/index.html"
+      ]
+    },
+    {
       "text": "escolha a abordagem conforme o ambiente e valide o resultado antes de aplicá-la em produção ou em arquivos importantes. consulte a documentação oficial para diferenças entre versões e configurações. registre mudanças para facilitar diagnóstico e reversão.",
       "files": [
         "blog/android-depuracao-usb-desativar-seguranca/index.html",
@@ -34360,54 +34304,6 @@
       ]
     },
     {
-      "text": "o peso e a entrega das imagens influenciam carregamento, consumo de dados e estabilidade visual. arquivos grandes podem competir com recursos essenciais, sobretudo em conexões móveis. otimize junto com o dimensionamento e a estratégia de carregamento.",
-      "files": [
-        "blog/cdn-de-imagens/index.html",
-        "blog/dimensoes-imagens-layout-shift/index.html",
-        "blog/erros-otimizacao-imagens-seo/index.html",
-        "blog/estrategia-formatos-modernos/index.html",
-        "blog/medir-peso-imagens-pagina/index.html",
-        "blog/reduzir-lcp-imagens/index.html",
-        "blog/texto-alternativo-imagens/index.html"
-      ]
-    },
-    {
-      "text": "identifique imagens da primeira tela, meça os arquivos e compare dimensões com o espaço de exibição. use formatos modernos quando houver suporte, forneça alternativas e defina dimensões explícitas no html. recursos abaixo da dobra podem ser carregados sob demanda.",
-      "files": [
-        "blog/cdn-de-imagens/index.html",
-        "blog/dimensoes-imagens-layout-shift/index.html",
-        "blog/erros-otimizacao-imagens-seo/index.html",
-        "blog/estrategia-formatos-modernos/index.html",
-        "blog/medir-peso-imagens-pagina/index.html",
-        "blog/reduzir-lcp-imagens/index.html",
-        "blog/texto-alternativo-imagens/index.html"
-      ]
-    },
-    {
-      "text": "use auditorias de desempenho para observar lcp, cls e transferência de dados. compare medições em condições semelhantes, pois cache, rede e dispositivo alteram resultados. a melhoria só está concluída quando é mensurável e a imagem continua adequada.",
-      "files": [
-        "blog/cdn-de-imagens/index.html",
-        "blog/dimensoes-imagens-layout-shift/index.html",
-        "blog/erros-otimizacao-imagens-seo/index.html",
-        "blog/estrategia-formatos-modernos/index.html",
-        "blog/medir-peso-imagens-pagina/index.html",
-        "blog/reduzir-lcp-imagens/index.html",
-        "blog/texto-alternativo-imagens/index.html"
-      ]
-    },
-    {
-      "text": "não use o mesmo nível de compressão para tudo, não aplique lazy loading indiscriminadamente à imagem principal e não omita dimensões. valide fallbacks e monitore páginas reais: uma alteração local pode não representar a experiência de todos.",
-      "files": [
-        "blog/cdn-de-imagens/index.html",
-        "blog/dimensoes-imagens-layout-shift/index.html",
-        "blog/erros-otimizacao-imagens-seo/index.html",
-        "blog/estrategia-formatos-modernos/index.html",
-        "blog/medir-peso-imagens-pagina/index.html",
-        "blog/reduzir-lcp-imagens/index.html",
-        "blog/texto-alternativo-imagens/index.html"
-      ]
-    },
-    {
       "text": "make changes gradually, keep copies of important data and validate the result on the device itself. check the official documentation for differences between models, versions and available features.",
       "files": [
         "en/blog/esim-como-ativar-transferir-celular/index.html",
@@ -34529,6 +34425,50 @@
         "blog/ark-megapithecus-terreno-e-posicionamento/index.html",
         "blog/ark-overseer-tek-cave-e-ascensao/index.html",
         "blog/ark-titas-de-extinction-controle-e-uso/index.html"
+      ]
+    },
+    {
+      "text": "o peso e a entrega das imagens influenciam carregamento, consumo de dados e estabilidade visual. arquivos grandes podem competir com recursos essenciais, sobretudo em conexões móveis. otimize junto com o dimensionamento e a estratégia de carregamento.",
+      "files": [
+        "blog/cdn-de-imagens/index.html",
+        "blog/erros-otimizacao-imagens-seo/index.html",
+        "blog/estrategia-formatos-modernos/index.html",
+        "blog/medir-peso-imagens-pagina/index.html",
+        "blog/reduzir-lcp-imagens/index.html",
+        "blog/texto-alternativo-imagens/index.html"
+      ]
+    },
+    {
+      "text": "identifique imagens da primeira tela, meça os arquivos e compare dimensões com o espaço de exibição. use formatos modernos quando houver suporte, forneça alternativas e defina dimensões explícitas no html. recursos abaixo da dobra podem ser carregados sob demanda.",
+      "files": [
+        "blog/cdn-de-imagens/index.html",
+        "blog/erros-otimizacao-imagens-seo/index.html",
+        "blog/estrategia-formatos-modernos/index.html",
+        "blog/medir-peso-imagens-pagina/index.html",
+        "blog/reduzir-lcp-imagens/index.html",
+        "blog/texto-alternativo-imagens/index.html"
+      ]
+    },
+    {
+      "text": "use auditorias de desempenho para observar lcp, cls e transferência de dados. compare medições em condições semelhantes, pois cache, rede e dispositivo alteram resultados. a melhoria só está concluída quando é mensurável e a imagem continua adequada.",
+      "files": [
+        "blog/cdn-de-imagens/index.html",
+        "blog/erros-otimizacao-imagens-seo/index.html",
+        "blog/estrategia-formatos-modernos/index.html",
+        "blog/medir-peso-imagens-pagina/index.html",
+        "blog/reduzir-lcp-imagens/index.html",
+        "blog/texto-alternativo-imagens/index.html"
+      ]
+    },
+    {
+      "text": "não use o mesmo nível de compressão para tudo, não aplique lazy loading indiscriminadamente à imagem principal e não omita dimensões. valide fallbacks e monitore páginas reais: uma alteração local pode não representar a experiência de todos.",
+      "files": [
+        "blog/cdn-de-imagens/index.html",
+        "blog/erros-otimizacao-imagens-seo/index.html",
+        "blog/estrategia-formatos-modernos/index.html",
+        "blog/medir-peso-imagens-pagina/index.html",
+        "blog/reduzir-lcp-imagens/index.html",
+        "blog/texto-alternativo-imagens/index.html"
       ]
     },
     {
@@ -40666,42 +40606,6 @@
       ]
     },
     {
-      "text": "defina primeiro onde o arquivo será utilizado, qual dimensão de exibição é necessária e quais detalhes precisam permanecer nítidos. uma fotografia para tela, uma miniatura e um arquivo para impressão possuem requisitos diferentes. avalie o resultado pelo uso final, não apenas pelo tamanho do arquivo.",
-      "files": [
-        "blog/comparar-versoes-imagem/index.html",
-        "blog/preparar-imagens-apresentacoes/index.html",
-        "blog/remover-localizacao-fotos/index.html",
-        "blog/rotina-otimizacao-imagens/index.html"
-      ]
-    },
-    {
-      "text": "dimensões em pixels indicam a quantidade de pontos da imagem; a compressão influencia o peso e pode introduzir artefatos. aumentar artificialmente a resolução não recupera detalhes ausentes. preserve uma cópia do original e trabalhe em uma versão derivada.",
-      "files": [
-        "blog/comparar-versoes-imagem/index.html",
-        "blog/preparar-imagens-apresentacoes/index.html",
-        "blog/remover-localizacao-fotos/index.html",
-        "blog/rotina-otimizacao-imagens/index.html"
-      ]
-    },
-    {
-      "text": "verifique dimensões e formato, ajuste enquadramento apenas se necessário, escolha qualidade compatível e confira em escala real. compare o peso antes e depois e observe linhas finas, texto, gradientes e bordas. se houver perda visível, reverta e teste uma configuração menos agressiva.",
-      "files": [
-        "blog/comparar-versoes-imagem/index.html",
-        "blog/preparar-imagens-apresentacoes/index.html",
-        "blog/remover-localizacao-fotos/index.html",
-        "blog/rotina-otimizacao-imagens/index.html"
-      ]
-    },
-    {
-      "text": "evite redimensionar repetidamente arquivos comprimidos e salvar por cima do original. confira orientação, proporção, transparência, nitidez e tamanho final. para web, use nome descritivo e texto alternativo; para impressão, confirme as especificações do fornecedor.",
-      "files": [
-        "blog/comparar-versoes-imagem/index.html",
-        "blog/preparar-imagens-apresentacoes/index.html",
-        "blog/remover-localizacao-fotos/index.html",
-        "blog/rotina-otimizacao-imagens/index.html"
-      ]
-    },
-    {
       "text": "verifique origem, destino e necessidade de compartilhar informações. links e documentos podem parecer legítimos e ainda expor dados ou levar a domínios incorretos. não forneça credenciais ou permissões inesperadas.",
       "files": [
         "blog/cuidados-compartilhar-documentos/index.html",
@@ -40780,6 +40684,38 @@
         "es/blog/git-stash-como-salvar-trabalho-temporario/index.html",
         "es/blog/ponto-restauracao-windows-criar-recuperar/index.html",
         "es/blog/proteger-arquivo-env-segredos-git/index.html"
+      ]
+    },
+    {
+      "text": "defina primeiro onde o arquivo será utilizado, qual dimensão de exibição é necessária e quais detalhes precisam permanecer nítidos. uma fotografia para tela, uma miniatura e um arquivo para impressão possuem requisitos diferentes. avalie o resultado pelo uso final, não apenas pelo tamanho do arquivo.",
+      "files": [
+        "blog/preparar-imagens-apresentacoes/index.html",
+        "blog/remover-localizacao-fotos/index.html",
+        "blog/rotina-otimizacao-imagens/index.html"
+      ]
+    },
+    {
+      "text": "dimensões em pixels indicam a quantidade de pontos da imagem; a compressão influencia o peso e pode introduzir artefatos. aumentar artificialmente a resolução não recupera detalhes ausentes. preserve uma cópia do original e trabalhe em uma versão derivada.",
+      "files": [
+        "blog/preparar-imagens-apresentacoes/index.html",
+        "blog/remover-localizacao-fotos/index.html",
+        "blog/rotina-otimizacao-imagens/index.html"
+      ]
+    },
+    {
+      "text": "verifique dimensões e formato, ajuste enquadramento apenas se necessário, escolha qualidade compatível e confira em escala real. compare o peso antes e depois e observe linhas finas, texto, gradientes e bordas. se houver perda visível, reverta e teste uma configuração menos agressiva.",
+      "files": [
+        "blog/preparar-imagens-apresentacoes/index.html",
+        "blog/remover-localizacao-fotos/index.html",
+        "blog/rotina-otimizacao-imagens/index.html"
+      ]
+    },
+    {
+      "text": "evite redimensionar repetidamente arquivos comprimidos e salvar por cima do original. confira orientação, proporção, transparência, nitidez e tamanho final. para web, use nome descritivo e texto alternativo; para impressão, confirme as especificações do fornecedor.",
+      "files": [
+        "blog/preparar-imagens-apresentacoes/index.html",
+        "blog/remover-localizacao-fotos/index.html",
+        "blog/rotina-otimizacao-imagens/index.html"
       ]
     },
     {
