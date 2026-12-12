@@ -1,5 +1,5 @@
 {
-  "scanned": 2350,
+  "scanned": 2355,
   "changed": 183,
   "articles": [
     {
@@ -14234,6 +14234,17 @@
       ]
     },
     {
+      "file": "blog/compartilhar-internet-celular-hotspot/index.html",
+      "title": "Como compartilhar a internet do celular: hotspot, USB e Bluetooth",
+      "words": 606,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/compressao-com-perdas-sem-perdas/index.html",
       "title": "O que é compressão com perdas e sem perdas",
       "words": 350,
@@ -14463,9 +14474,31 @@
       ]
     },
     {
+      "file": "blog/economizar-dados-moveis-celular/index.html",
+      "title": "Como economizar dados móveis no celular sem perder o essencial",
+      "words": 639,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/elden-ring-nightreign-guia-completo/index.html",
       "title": "Elden Ring Nightreign: guia completo — como funciona o co-op, os Nightfarers e as sessões",
       "words": 1107,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/encontrar-celular-perdido-roubado/index.html",
+      "title": "Como encontrar um celular perdido ou roubado no Android e no iPhone",
+      "words": 835,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -14494,6 +14527,17 @@
       "changed": false,
       "flags": [
         "short-content",
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/escanear-documentos-celular/index.html",
+      "title": "Como escanear documentos com o celular e salvar em PDF",
+      "words": 628,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
         "no-external-reference"
       ]
     },
@@ -14698,6 +14742,17 @@
       "file": "blog/gerenciador-de-senhas-como-usar/index.html",
       "title": "Gerenciador de senhas: como criar senhas fortes e guardar com segurança",
       "words": 462,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/gerenciar-notificacoes-celular/index.html",
+      "title": "Como gerenciar notificações no Android e no iPhone",
+      "words": 587,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,

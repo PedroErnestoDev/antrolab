@@ -1,6 +1,6 @@
 {
   "summary": {
-    "articlePagesScanned": 1426,
+    "articlePagesScanned": 1431,
     "issueCounts": {
       "thin-content-review": 1137,
       "description-length": 183,
@@ -10,7 +10,7 @@
     "noindexPages": 334,
     "pagesMissingFromSitemap": 0,
     "noindexPagesCorrectlyExcludedFromSitemap": 334,
-    "pagesWithImages": 1092,
+    "pagesWithImages": 1097,
     "pagesBelow250Words": 1137,
     "duplicateTitleGroups": 0,
     "duplicateDescriptionGroups": 72,
@@ -26674,6 +26674,21 @@
       "bodyFingerprint": "4118f066"
     },
     {
+      "url": "/blog/compartilhar-internet-celular-hotspot/",
+      "title": "Como compartilhar a internet do celular: hotspot, USB e Bluetooth | AntroLab",
+      "h1": "Como compartilhar a internet do celular: hotspot, USB e Bluetooth",
+      "description": "Aprenda a compartilhar a internet do celular com outros aparelhos por hotspot Wi-Fi, cabo USB ou Bluetooth, e saiba quando cada opção vale a pena.",
+      "canonical": "https://antrolab.com.br/blog/compartilhar-internet-celular-hotspot/",
+      "robots": "index,follow",
+      "words": 606,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "9580e45f"
+    },
+    {
       "url": "/blog/compressao-com-perdas-sem-perdas/",
       "title": "O que é compressão com perdas e sem perdas | AntroLab",
       "h1": "O que é compressão com perdas e sem perdas",
@@ -26989,6 +27004,21 @@
       "bodyFingerprint": "39d1c476"
     },
     {
+      "url": "/blog/economizar-dados-moveis-celular/",
+      "title": "Como economizar dados móveis no celular sem perder o essencial | AntroLab",
+      "h1": "Como economizar dados móveis no celular sem perder o essencial",
+      "description": "Veja como economizar dados móveis no Android e no iPhone com ajustes de apps, modo de economia e controle de consumo por aplicativo.",
+      "canonical": "https://antrolab.com.br/blog/economizar-dados-moveis-celular/",
+      "robots": "index,follow",
+      "words": 639,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "9f9252ca"
+    },
+    {
       "url": "/blog/elden-ring-nightreign-guia-completo/",
       "title": "Elden Ring Nightreign: guia completo — como funciona o co-op, os Nightfarers e as sessões | AntroLab",
       "h1": "Elden Ring Nightreign: guia completo — como funciona o co-op, os Nightfarers e as sessões",
@@ -27002,6 +27032,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "3db6581"
+    },
+    {
+      "url": "/blog/encontrar-celular-perdido-roubado/",
+      "title": "Como encontrar um celular perdido ou roubado no Android e no iPhone | AntroLab",
+      "h1": "Como encontrar um celular perdido ou roubado no Android e no iPhone",
+      "description": "Perdeu o celular ou ele foi roubado? Veja como localizar, bloquear e apagar o aparelho à distância no Android e no iPhone, e o que configurar antes.",
+      "canonical": "https://antrolab.com.br/blog/encontrar-celular-perdido-roubado/",
+      "robots": "index,follow",
+      "words": 835,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "13e0133a"
     },
     {
       "url": "/blog/enviar-pdf-por-email/",
@@ -27032,6 +27077,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "c79e05e6"
+    },
+    {
+      "url": "/blog/escanear-documentos-celular/",
+      "title": "Como escanear documentos com o celular e salvar em PDF | AntroLab",
+      "h1": "Como escanear documentos com o celular e salvar em PDF",
+      "description": "Aprenda a escanear documentos com o celular no Android e no iPhone, salvar em PDF com boa qualidade e organizar os arquivos sem instalar nada.",
+      "canonical": "https://antrolab.com.br/blog/escanear-documentos-celular/",
+      "robots": "index,follow",
+      "words": 628,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "7e22229c"
     },
     {
       "url": "/blog/escolher-extensoes-arquivos/",
@@ -27317,6 +27377,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "25dd3216"
+    },
+    {
+      "url": "/blog/gerenciar-notificacoes-celular/",
+      "title": "Como gerenciar notificações no Android e no iPhone | AntroLab",
+      "h1": "Como gerenciar notificações no Android e no iPhone",
+      "description": "Notificações demais atrapalham o foco. Veja como silenciar apps, criar resumos e usar os modos de concentração no Android e no iPhone.",
+      "canonical": "https://antrolab.com.br/blog/gerenciar-notificacoes-celular/",
+      "robots": "index,follow",
+      "words": 587,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "a0e8859a"
     },
     {
       "url": "/blog/ghost-of-yotei-guia-completo/",
