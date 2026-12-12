@@ -1,5 +1,5 @@
 {
-  "scanned": 2345,
+  "scanned": 2350,
   "changed": 183,
   "articles": [
     {
@@ -15318,6 +15318,17 @@
       "flags": []
     },
     {
+      "file": "blog/monster-hunter-wilds-ascendance-beta-aberto-como-jogar/index.html",
+      "title": "Monster Hunter Wilds: Ascendance tem beta aberto gratuito — como jogar antes de 14 de dezembro",
+      "words": 1145,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/mostrar-extensoes-arquivos-windows/index.html",
       "title": "Extensões de arquivos no Windows: como mostrar e conferir",
       "words": 207,
@@ -15537,6 +15548,17 @@
       "changed": false,
       "flags": [
         "short-content"
+      ]
+    },
+    {
+      "file": "blog/path-of-exile-2-gratuito-versao-1-0-guia-comecar/index.html",
+      "title": "Path of Exile 2 ficou gratuito: o que muda na versão 1.0 e como começar",
+      "words": 1140,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
       ]
     },
     {
@@ -15763,6 +15785,17 @@
       "file": "blog/proteger-pdf-com-senha/index.html",
       "title": "Como proteger um PDF com senha",
       "words": 312,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/ps-plus-game-pass-dezembro-2026-jogos/index.html",
+      "title": "PS Plus e Game Pass em dezembro de 2026: todos os jogos, datas e o que sai",
+      "words": 1202,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -16265,9 +16298,31 @@
       ]
     },
     {
+      "file": "blog/tomb-raider-legacy-of-atlantis-data-lancamento-o-que-esperar/index.html",
+      "title": "Tomb Raider: Legacy of Atlantis chega em 12 de fevereiro de 2027 — o que esperar do remake",
+      "words": 1147,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/transferir-arquivos-celular-pc-sem-cabo/index.html",
       "title": "Como transferir arquivos do celular para o PC sem cabo",
       "words": 444,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/until-dawn-2-data-lancamento-historia-o-que-esperar/index.html",
+      "title": "Until Dawn 2 chega em 28 de janeiro de 2027 ao PS5 — história, escolhas e o que esperar",
+      "words": 1025,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
