@@ -1,5 +1,5 @@
 {
-  "scanned": 2335,
+  "scanned": 2345,
   "changed": 183,
   "articles": [
     {
@@ -1908,6 +1908,17 @@
       "file": "blog/bmp-arquivos-grandes/index.html",
       "title": "BMP: por que esse formato gera arquivos grandes",
       "words": 232,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "short-content"
+      ]
+    },
+    {
+      "file": "blog/cache-http-etag-cache-control/index.html",
+      "title": "Cache HTTP: use ETag e Cache-Control do jeito certo",
+      "words": 280,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -14265,6 +14276,17 @@
       ]
     },
     {
+      "file": "blog/content-security-policy-csp-configurar/index.html",
+      "title": "Content Security Policy: proteja seu site contra XSS",
+      "words": 284,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "short-content"
+      ]
+    },
+    {
       "file": "blog/control-resonant-guia-completo/index.html",
       "title": "Control Resonant: guia — história, gameplay, plataformas e o que mudou",
       "words": 1169,
@@ -14319,6 +14341,15 @@
         "short-content",
         "no-external-reference"
       ]
+    },
+    {
+      "file": "blog/cors-api-como-configurar/index.html",
+      "title": "CORS em APIs: entenda e configure sem abrir brechas",
+      "words": 304,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/cortar-imagem-enquadramento/index.html",
@@ -14406,6 +14437,17 @@
       "flags": [
         "short-content",
         "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/docker-healthcheck-container/index.html",
+      "title": "Docker HEALTHCHECK: monitore a saúde dos containers",
+      "words": 291,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "short-content"
       ]
     },
     {
@@ -14687,6 +14729,15 @@
       ]
     },
     {
+      "file": "blog/git-bisect-identificar-regressoes/index.html",
+      "title": "Git bisect: encontre a origem de uma regressão no código",
+      "words": 316,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
+    },
+    {
       "file": "blog/git-rebase-vs-merge-quando-usar/index.html",
       "title": "Git rebase ou merge: quando usar cada estratégia prática",
       "words": 285,
@@ -14708,6 +14759,17 @@
       "flags": [
         "short-content",
         "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/git-worktree-multiplas-branches/index.html",
+      "title": "Git worktree: trabalhe em várias branches sem alternar",
+      "words": 293,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "short-content"
       ]
     },
     {
@@ -14983,6 +15045,15 @@
       "flags": [
         "no-external-reference"
       ]
+    },
+    {
+      "file": "blog/indices-postgresql-como-escolher/index.html",
+      "title": "Índices no PostgreSQL: escolha o tipo certo para consultas",
+      "words": 308,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/ipad-air-m3-vs-galaxy-tab-s10-fe/index.html",
@@ -15458,6 +15529,17 @@
       ]
     },
     {
+      "file": "blog/passkeys-autenticacao-sem-senha/index.html",
+      "title": "Passkeys: como funciona o login sem senha na prática",
+      "words": 296,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "short-content"
+      ]
+    },
+    {
       "file": "blog/pc-gamer-como-escolher-processador-placa-video/index.html",
       "title": "PC gamer: como equilibrar processador e placa de vídeo",
       "words": 689,
@@ -15817,6 +15899,17 @@
       "flags": []
     },
     {
+      "file": "blog/rate-limiting-api-como-implementar/index.html",
+      "title": "Rate limiting em APIs: controle abuso sem bloquear usuários",
+      "words": 290,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "short-content"
+      ]
+    },
+    {
       "file": "blog/redmi-note-14-pro-5g-vs-galaxy-a56-5g/index.html",
       "title": "Redmi Note 14 Pro 5G vs Galaxy A56 5G: qual intermediário vale a pena?",
       "words": 1192,
@@ -15995,6 +16088,17 @@
       "changed": false,
       "flags": [
         "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/service-worker-funcionamento-offline/index.html",
+      "title": "Service Worker: crie recursos offline em aplicações web",
+      "words": 278,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "short-content"
       ]
     },
     {

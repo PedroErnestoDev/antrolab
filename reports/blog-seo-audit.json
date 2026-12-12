@@ -1,6 +1,6 @@
 {
   "summary": {
-    "articlePagesScanned": 1411,
+    "articlePagesScanned": 1421,
     "issueCounts": {
       "thin-content-review": 1137,
       "description-length": 183,
@@ -10,7 +10,7 @@
     "noindexPages": 334,
     "pagesMissingFromSitemap": 0,
     "noindexPagesCorrectlyExcludedFromSitemap": 334,
-    "pagesWithImages": 1077,
+    "pagesWithImages": 1087,
     "pagesBelow250Words": 1137,
     "duplicateTitleGroups": 0,
     "duplicateDescriptionGroups": 72,
@@ -11162,6 +11162,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "68982b3d"
+    },
+    {
+      "url": "/blog/cache-http-etag-cache-control/",
+      "title": "Cache HTTP: use ETag e Cache-Control do jeito certo | AntroLab",
+      "h1": "Cache HTTP: use ETag e Cache-Control do jeito certo",
+      "description": "Aprenda a configurar Cache-Control, ETag e validação condicional para reduzir transferências, acelerar páginas e evitar conteúdo desatualizado no navegador.",
+      "canonical": "https://antrolab.com.br/blog/cache-http-etag-cache-control/",
+      "robots": "index,follow",
+      "words": 280,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "118285"
     },
     {
       "url": "/blog/calcular-tempo-leitura-texto/",
@@ -26719,6 +26734,21 @@
       "bodyFingerprint": "2574ed91"
     },
     {
+      "url": "/blog/content-security-policy-csp-configurar/",
+      "title": "Content Security Policy: proteja seu site contra XSS | AntroLab",
+      "h1": "Content Security Policy: proteja seu site contra XSS",
+      "description": "Entenda como configurar Content Security Policy com cabeçalhos HTTP, diretivas e nonce para reduzir a execução de scripts não autorizados em sites.",
+      "canonical": "https://antrolab.com.br/blog/content-security-policy-csp-configurar/",
+      "robots": "index,follow",
+      "words": 284,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "38e34688"
+    },
+    {
       "url": "/blog/control-resonant-guia-completo/",
       "title": "Control Resonant: guia — história, gameplay, plataformas e o que mudou | AntroLab",
       "h1": "Control Resonant: guia — história, gameplay, plataformas e o que mudou",
@@ -26792,6 +26822,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "b2c6138c"
+    },
+    {
+      "url": "/blog/cors-api-como-configurar/",
+      "title": "CORS em APIs: entenda e configure sem abrir brechas | AntroLab",
+      "h1": "CORS em APIs: entenda e configure sem abrir brechas",
+      "description": "Saiba como funciona CORS, configure origens permitidas, métodos e credenciais em APIs e diagnostique erros de acesso entre domínios no navegador.",
+      "canonical": "https://antrolab.com.br/blog/cors-api-como-configurar/",
+      "robots": "index,follow",
+      "words": 304,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "37f14840"
     },
     {
       "url": "/blog/cortar-imagem-enquadramento/",
@@ -26912,6 +26957,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "85d23f55"
+    },
+    {
+      "url": "/blog/docker-healthcheck-container/",
+      "title": "Docker HEALTHCHECK: monitore a saúde dos containers | AntroLab",
+      "h1": "Docker HEALTHCHECK: monitore a saúde dos containers",
+      "description": "Veja como definir HEALTHCHECK no Dockerfile, interpretar estados healthy e unhealthy e evitar testes que confundem processo ativo com serviço funcional.",
+      "canonical": "https://antrolab.com.br/blog/docker-healthcheck-container/",
+      "robots": "index,follow",
+      "words": 291,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "86d763d2"
     },
     {
       "url": "/blog/docker-volumes-bind-mounts-diferencas/",
@@ -27289,6 +27349,21 @@
       "bodyFingerprint": "e0d2a756"
     },
     {
+      "url": "/blog/git-bisect-identificar-regressoes/",
+      "title": "Git bisect: encontre a origem de uma regressão no código | AntroLab",
+      "h1": "Git bisect: encontre a origem de uma regressão no código",
+      "description": "Aprenda a usar git bisect para localizar o commit que introduziu uma regressão, automatizar testes e encerrar a investigação sem alterar o histórico do projeto.",
+      "canonical": "https://antrolab.com.br/blog/git-bisect-identificar-regressoes/",
+      "robots": "index,follow",
+      "words": 316,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "ff6ed304"
+    },
+    {
       "url": "/blog/git-rebase-vs-merge-quando-usar/",
       "title": "Git rebase ou merge: quando usar cada estratégia prática | AntroLab",
       "h1": "Git rebase ou merge: quando usar cada estratégia prática",
@@ -27317,6 +27392,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "a5c90bac"
+    },
+    {
+      "url": "/blog/git-worktree-multiplas-branches/",
+      "title": "Git worktree: trabalhe em várias branches sem alternar | AntroLab",
+      "h1": "Git worktree: trabalhe em várias branches sem alternar",
+      "description": "Aprenda a usar git worktree para manter diretórios de trabalho independentes, revisar branches em paralelo e remover worktrees sem perder alterações.",
+      "canonical": "https://antrolab.com.br/blog/git-worktree-multiplas-branches/",
+      "robots": "index,follow",
+      "words": 293,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "a64eb528"
     },
     {
       "url": "/blog/github-actions-secrets-variaveis-ambiente/",
@@ -27722,6 +27812,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "f3bba01"
+    },
+    {
+      "url": "/blog/indices-postgresql-como-escolher/",
+      "title": "Índices no PostgreSQL: escolha o tipo certo para consultas | AntroLab",
+      "h1": "Índices no PostgreSQL: escolha o tipo certo para consultas",
+      "description": "Entenda B-tree, GIN, GiST e BRIN no PostgreSQL, identifique consultas candidatas e valide índices com EXPLAIN sem degradar as operações de escrita.",
+      "canonical": "https://antrolab.com.br/blog/indices-postgresql-como-escolher/",
+      "robots": "index,follow",
+      "words": 308,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "115e0402"
     },
     {
       "url": "/blog/ipad-air-m3-vs-galaxy-tab-s10-fe/",
@@ -28384,6 +28489,21 @@
       "bodyFingerprint": "35f6c09b"
     },
     {
+      "url": "/blog/passkeys-autenticacao-sem-senha/",
+      "title": "Passkeys: como funciona o login sem senha na prática | AntroLab",
+      "h1": "Passkeys: como funciona o login sem senha na prática",
+      "description": "Entenda passkeys, WebAuthn e FIDO2, veja como a autenticação por chave pública funciona e conheça cuidados para recuperar e proteger suas contas.",
+      "canonical": "https://antrolab.com.br/blog/passkeys-autenticacao-sem-senha/",
+      "robots": "index,follow",
+      "words": 296,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "60df99d3"
+    },
+    {
       "url": "/blog/pc-gamer-como-escolher-processador-placa-video/",
       "title": "PC gamer: como equilibrar processador e placa de vídeo | AntroLab Games",
       "h1": "PC gamer: como equilibrar processador e placa de vídeo",
@@ -28879,6 +28999,21 @@
       "bodyFingerprint": "b4156908"
     },
     {
+      "url": "/blog/rate-limiting-api-como-implementar/",
+      "title": "Rate limiting em APIs: controle abuso sem bloquear usuários | AntroLab",
+      "h1": "Rate limiting em APIs: controle abuso sem bloquear usuários",
+      "description": "Conheça token bucket, janela deslizante e limites por identidade para proteger APIs, responder com HTTP 429 e reduzir abuso sem penalizar clientes legítimos.",
+      "canonical": "https://antrolab.com.br/blog/rate-limiting-api-como-implementar/",
+      "robots": "index,follow",
+      "words": 290,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "286b9a2e"
+    },
+    {
       "url": "/blog/redmi-note-14-pro-5g-vs-galaxy-a56-5g/",
       "title": "Redmi Note 14 Pro 5G vs Galaxy A56 5G: qual intermediário vale a pena? | AntroLab",
       "h1": "Redmi Note 14 Pro 5G vs Galaxy A56 5G: qual intermediário vale a pena?",
@@ -29117,6 +29252,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "cb62c268"
+    },
+    {
+      "url": "/blog/service-worker-funcionamento-offline/",
+      "title": "Service Worker: crie recursos offline em aplicações web | AntroLab",
+      "h1": "Service Worker: crie recursos offline em aplicações web",
+      "description": "Aprenda a registrar o worker, armazenar recursos no Cache Storage e atualizar uma aplicação web com segurança para oferecer recursos offline.",
+      "canonical": "https://antrolab.com.br/blog/service-worker-funcionamento-offline/",
+      "robots": "index,follow",
+      "words": 278,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "9186997e"
     },
     {
       "url": "/blog/sony-wf-1000xm5-vs-airpods-pro-2/",

@@ -1,5 +1,5 @@
 {
-  "scanned": 2335,
+  "scanned": 2345,
   "affected": 1609,
   "indexableAffected": 1271,
   "identicalBodyGroups": [
@@ -11787,6 +11787,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/cache-http-etag-cache-control/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 5,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/calcular-tempo-leitura-texto/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -12052,6 +12061,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/content-security-policy-csp-configurar/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 7,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/control-resonant-guia-completo/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -12083,6 +12101,15 @@
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 6,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/cors-api-como-configurar/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 5,
       "shared": 0,
       "emptyHeadings": [],
       "sharedRatio": 0
@@ -12137,6 +12164,15 @@
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 4,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/docker-healthcheck-container/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 6,
       "shared": 0,
       "emptyHeadings": [],
       "sharedRatio": 0
@@ -12243,6 +12279,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/git-bisect-identificar-regressoes/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 6,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/git-rebase-vs-merge-quando-usar/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -12256,6 +12301,15 @@
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 4,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/git-worktree-multiplas-branches/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 6,
       "shared": 0,
       "emptyHeadings": [],
       "sharedRatio": 0
@@ -12384,6 +12438,15 @@
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 10,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/indices-postgresql-como-escolher/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 6,
       "shared": 0,
       "emptyHeadings": [],
       "sharedRatio": 0
@@ -12571,6 +12634,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/passkeys-autenticacao-sem-senha/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 7,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/pc-gamer-como-escolher-processador-placa-video/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -12708,6 +12780,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/rate-limiting-api-como-implementar/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 5,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/redmi-note-14-pro-5g-vs-galaxy-a56-5g/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -12766,6 +12847,15 @@
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 3,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/service-worker-funcionamento-offline/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 7,
       "shared": 0,
       "emptyHeadings": [],
       "sharedRatio": 0
