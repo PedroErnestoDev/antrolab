@@ -1,6 +1,6 @@
 {
   "summary": {
-    "articlePagesScanned": 1431,
+    "articlePagesScanned": 1436,
     "issueCounts": {
       "thin-content-review": 1137,
       "description-length": 183,
@@ -10,7 +10,7 @@
     "noindexPages": 334,
     "pagesMissingFromSitemap": 0,
     "noindexPagesCorrectlyExcludedFromSitemap": 334,
-    "pagesWithImages": 1097,
+    "pagesWithImages": 1102,
     "pagesBelow250Words": 1137,
     "duplicateTitleGroups": 0,
     "duplicateDescriptionGroups": 72,
@@ -26959,6 +26959,21 @@
       "bodyFingerprint": "354b94d4"
     },
     {
+      "url": "/blog/dji-osmo-action-5-pro-vs-gopro-hero13-black/",
+      "title": "DJI Osmo Action 5 Pro vs GoPro HERO13 Black: qual câmera de ação vale a pena em 2026? | AntroLab",
+      "h1": "DJI Osmo Action 5 Pro vs GoPro HERO13 Black: qual câmera de ação vale a pena em 2026?",
+      "description": "Compare DJI Osmo Action 5 Pro e GoPro HERO13 Black em sensor, vídeo, bateria, resistência à água e preço para escolher a câmera de ação certa.",
+      "canonical": "https://antrolab.com.br/blog/dji-osmo-action-5-pro-vs-gopro-hero13-black/",
+      "robots": "index,follow",
+      "words": 1131,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "5e2df2b3"
+    },
+    {
       "url": "/blog/dns-over-https-navegador-configurar/",
       "title": "DNS over HTTPS: como ativar no navegador com segurança | AntroLab",
       "h1": "DNS over HTTPS: como ativar no navegador com segurança",
@@ -27302,6 +27317,36 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "fc512845"
+    },
+    {
+      "url": "/blog/galaxy-a36-5g-vs-moto-g86-5g/",
+      "title": "Galaxy A36 5G vs Moto G86 5G: qual celular intermediário vale a pena em 2026? | AntroLab",
+      "h1": "Galaxy A36 5G vs Moto G86 5G: qual celular intermediário vale a pena em 2026?",
+      "description": "Compare Galaxy A36 5G e Moto G86 5G em tela, desempenho, câmeras, bateria e preço no Brasil para escolher o celular intermediário certo.",
+      "canonical": "https://antrolab.com.br/blog/galaxy-a36-5g-vs-moto-g86-5g/",
+      "robots": "index,follow",
+      "words": 1168,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "8f381394"
+    },
+    {
+      "url": "/blog/galaxy-ring-vs-oura-ring-4/",
+      "title": "Galaxy Ring vs Oura Ring 4: qual anel inteligente vale a pena em 2026? | AntroLab",
+      "h1": "Galaxy Ring vs Oura Ring 4: qual anel inteligente vale a pena em 2026?",
+      "description": "Compare Galaxy Ring e Oura Ring 4 em sensores, bateria, assinatura, compatibilidade e preço para decidir qual anel inteligente combina com você.",
+      "canonical": "https://antrolab.com.br/blog/galaxy-ring-vs-oura-ring-4/",
+      "robots": "index,follow",
+      "words": 1190,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "2203e572"
     },
     {
       "url": "/blog/galaxy-s25-fe-vs-pixel-10/",
@@ -27979,6 +28024,21 @@
       "bodyFingerprint": "f1f9ae37"
     },
     {
+      "url": "/blog/jbl-flip-7-vs-bose-soundlink-flex/",
+      "title": "JBL Flip 7 vs Bose SoundLink Flex: qual caixa de som portátil vale a pena em 2026? | AntroLab",
+      "h1": "JBL Flip 7 vs Bose SoundLink Flex: qual caixa de som portátil vale a pena em 2026?",
+      "description": "Compare JBL Flip 7 e Bose SoundLink Flex (2ª geração) em som, bateria, resistência à água, recursos e preço para escolher a caixa portátil certa.",
+      "canonical": "https://antrolab.com.br/blog/jbl-flip-7-vs-bose-soundlink-flex/",
+      "robots": "index,follow",
+      "words": 1071,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "f5c58bf8"
+    },
+    {
       "url": "/blog/jpeg-progressivo-como-funciona/",
       "title": "JPEG progressivo: como funciona | AntroLab",
       "h1": "JPEG progressivo: como funciona",
@@ -28172,6 +28232,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "3f06b907"
+    },
+    {
+      "url": "/blog/meta-quest-3-vs-playstation-vr2/",
+      "title": "Meta Quest 3 vs PlayStation VR2: qual headset de realidade virtual vale a pena em 2026? | AntroLab",
+      "h1": "Meta Quest 3 vs PlayStation VR2: qual headset de realidade virtual vale a pena em 2026?",
+      "description": "Compare Meta Quest 3 e PlayStation VR2 em tela, desempenho, bateria, catálogo de jogos e preço para decidir qual headset de VR combina com você.",
+      "canonical": "https://antrolab.com.br/blog/meta-quest-3-vs-playstation-vr2/",
+      "robots": "index,follow",
+      "words": 1246,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "7b75a10f"
     },
     {
       "url": "/blog/metadados-exif-fotografias/",

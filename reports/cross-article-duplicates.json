@@ -1,5 +1,5 @@
 {
-  "scanned": 2355,
+  "scanned": 2360,
   "affected": 1609,
   "indexableAffected": 1271,
   "identicalBodyGroups": [
@@ -12169,6 +12169,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/dji-osmo-action-5-pro-vs-gopro-hero13-black/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 16,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/dns-over-https-navegador-configurar/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -12265,6 +12274,24 @@
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 21,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/galaxy-a36-5g-vs-moto-g86-5g/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 16,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/galaxy-ring-vs-oura-ring-4/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 16,
       "shared": 0,
       "emptyHeadings": [],
       "sharedRatio": 0
@@ -12526,6 +12553,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/jbl-flip-7-vs-bose-soundlink-flex/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 16,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/kindle-paperwhite-vs-kobo-libra-colour/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -12566,6 +12602,15 @@
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 34,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/meta-quest-3-vs-playstation-vr2/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 16,
       "shared": 0,
       "emptyHeadings": [],
       "sharedRatio": 0
