@@ -1,6 +1,6 @@
 {
   "summary": {
-    "articlePagesScanned": 1441,
+    "articlePagesScanned": 1446,
     "issueCounts": {
       "thin-content-review": 1137,
       "description-length": 183,
@@ -10,7 +10,7 @@
     "noindexPages": 334,
     "pagesMissingFromSitemap": 0,
     "noindexPagesCorrectlyExcludedFromSitemap": 334,
-    "pagesWithImages": 1107,
+    "pagesWithImages": 1112,
     "pagesBelow250Words": 1137,
     "duplicateTitleGroups": 0,
     "duplicateDescriptionGroups": 72,
@@ -11222,6 +11222,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "4820edf7"
+    },
+    {
+      "url": "/blog/carteira-digital-no-celular-como-usar/",
+      "title": "Carteira digital no celular: como pagar por aproximação e usar com segurança | AntroLab",
+      "h1": "Carteira digital no celular: como pagar por aproximação e usar com segurança",
+      "description": "Entenda como funciona a carteira digital no celular, como adicionar seu cartão, pagar por aproximação e os cuidados para manter seus pagamentos protegidos.",
+      "canonical": "https://antrolab.com.br/blog/carteira-digital-no-celular-como-usar/",
+      "robots": "index,follow",
+      "words": 745,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "f312ca8d"
     },
     {
       "url": "/blog/cdn-de-imagens/",
@@ -26689,6 +26704,21 @@
       "bodyFingerprint": "9580e45f"
     },
     {
+      "url": "/blog/compartilhar-localizacao-tempo-real-celular/",
+      "title": "Como compartilhar sua localização em tempo real pelo celular com segurança | AntroLab",
+      "h1": "Como compartilhar sua localização em tempo real pelo celular com segurança",
+      "description": "Veja como compartilhar a localização em tempo real no Android e no iPhone, por tempo limitado, e os cuidados para não expor sua rotina a quem não deve.",
+      "canonical": "https://antrolab.com.br/blog/compartilhar-localizacao-tempo-real-celular/",
+      "robots": "index,follow",
+      "words": 717,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "c49b742a"
+    },
+    {
       "url": "/blog/compressao-com-perdas-sem-perdas/",
       "title": "O que é compressão com perdas e sem perdas | AntroLab",
       "h1": "O que é compressão com perdas e sem perdas",
@@ -26777,6 +26807,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "8f011f6b"
+    },
+    {
+      "url": "/blog/controlar-tempo-de-tela-celular-android-iphone/",
+      "title": "Como controlar o tempo de tela no celular e reduzir o uso sem radicalizar | AntroLab",
+      "h1": "Como controlar o tempo de tela no celular e reduzir o uso sem radicalizar",
+      "description": "Veja onde ver quanto tempo você passa em cada aplicativo no Android e no iPhone, definir limites e criar hábitos mais saudáveis com o celular.",
+      "canonical": "https://antrolab.com.br/blog/controlar-tempo-de-tela-celular-android-iphone/",
+      "robots": "index,follow",
+      "words": 720,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "693a844d"
     },
     {
       "url": "/blog/converter-imagem-sem-alterar-dimensoes/",
@@ -29794,6 +29839,21 @@
       "bodyFingerprint": "72d45473"
     },
     {
+      "url": "/blog/transferir-dados-para-celular-novo/",
+      "title": "Como transferir tudo para o celular novo sem perder fotos, conversas e contas | AntroLab",
+      "h1": "Como transferir tudo para o celular novo sem perder fotos, conversas e contas",
+      "description": "Trocou de celular? Veja o passo a passo para transferir fotos, contatos, conversas e aplicativos do Android ou iPhone antigo para o novo, sem perder nada.",
+      "canonical": "https://antrolab.com.br/blog/transferir-dados-para-celular-novo/",
+      "robots": "index,follow",
+      "words": 737,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "cee14174"
+    },
+    {
       "url": "/blog/until-dawn-2-data-lancamento-historia-o-que-esperar/",
       "title": "Until Dawn 2 chega em 28 de janeiro de 2027 ao PS5 — história, escolhas e o que esperar | AntroLab",
       "h1": "Until Dawn 2 chega em 28 de janeiro de 2027 ao PS5 — história, escolhas e o que esperar",
@@ -29807,6 +29867,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "65c0ef62"
+    },
+    {
+      "url": "/blog/usar-celular-como-webcam-pc/",
+      "title": "Como usar o celular como webcam no PC e melhorar suas videochamadas | AntroLab",
+      "h1": "Como usar o celular como webcam no PC e melhorar suas videochamadas",
+      "description": "A câmera do notebook é fraca? Veja como usar o celular como webcam no PC, com ou sem cabo, e os ajustes de luz, enquadramento e microfone que fazem diferença.",
+      "canonical": "https://antrolab.com.br/blog/usar-celular-como-webcam-pc/",
+      "robots": "index,follow",
+      "words": 803,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "647d7b84"
     },
     {
       "url": "/blog/usar-nfc-com-seguranca-celular/",

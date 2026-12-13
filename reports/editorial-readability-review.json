@@ -1,5 +1,5 @@
 {
-  "scanned": 2365,
+  "scanned": 2370,
   "changed": 183,
   "articles": [
     {
@@ -1950,6 +1950,17 @@
       "file": "blog/caracteres-invisiveis-copiar-texto/index.html",
       "title": "Como evitar caracteres invisíveis ao copiar texto",
       "words": 452,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/carteira-digital-no-celular-como-usar/index.html",
+      "title": "Carteira digital no celular: como pagar por aproximação e usar com segurança",
+      "words": 745,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -14245,6 +14256,17 @@
       ]
     },
     {
+      "file": "blog/compartilhar-localizacao-tempo-real-celular/index.html",
+      "title": "Como compartilhar sua localização em tempo real pelo celular com segurança",
+      "words": 717,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/compressao-com-perdas-sem-perdas/index.html",
       "title": "O que é compressão com perdas e sem perdas",
       "words": 350,
@@ -14301,6 +14323,17 @@
       "file": "blog/control-resonant-guia-completo/index.html",
       "title": "Control Resonant: guia — história, gameplay, plataformas e o que mudou",
       "words": 1169,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/controlar-tempo-de-tela-celular-android-iphone/index.html",
+      "title": "Como controlar o tempo de tela no celular e reduzir o uso sem radicalizar",
+      "words": 720,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -16475,9 +16508,31 @@
       ]
     },
     {
+      "file": "blog/transferir-dados-para-celular-novo/index.html",
+      "title": "Como transferir tudo para o celular novo sem perder fotos, conversas e contas",
+      "words": 737,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/until-dawn-2-data-lancamento-historia-o-que-esperar/index.html",
       "title": "Until Dawn 2 chega em 28 de janeiro de 2027 ao PS5 — história, escolhas e o que esperar",
       "words": 1025,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/usar-celular-como-webcam-pc/index.html",
+      "title": "Como usar o celular como webcam no PC e melhorar suas videochamadas",
+      "words": 803,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
