@@ -1,10 +1,10 @@
 {
   "generatedAt": "2026-12-13",
-  "originalArkPages": 40,
-  "indexableArkPages": 40,
+  "originalArkPages": 45,
+  "indexableArkPages": 45,
   "noindexArkPages": 134,
-  "removedArticleImages": 40,
-  "removedVectorImages": 40,
+  "removedArticleImages": 45,
+  "removedVectorImages": 45,
   "retainedArticles": [
     {
       "slug": "ark-domar-karkinos-catapult-cannon-aberration",
@@ -187,6 +187,21 @@
       "words": 514
     },
     {
+      "slug": "ark-dragontopia-vale-a-pena-comprar",
+      "title": "ARK: Dragontopia vale a pena? O que a expansão de US$ 29,99 entrega",
+      "words": 1731
+    },
+    {
+      "slug": "ark-dragontopia-airships-sky-platforms-guia-construcao",
+      "title": "ARK: Dragontopia: como funcionam os airships e as Sky Platforms?",
+      "words": 1901
+    },
+    {
+      "slug": "ark-dragontopia-todos-os-dragoes-como-domar",
+      "title": "ARK: Dragontopia: quais são os 12 dragões e como domar cada um?",
+      "words": 2487
+    },
+    {
       "slug": "ark-farm-de-xp-matando-filhotes",
       "title": "ARK: por que matar filhotes do próprio dinossauro dá XP?",
       "words": 2185
@@ -197,9 +212,19 @@
       "words": 647
     },
     {
+      "slug": "ark-dragontopia-como-derrotar-drathorak-boss-final",
+      "title": "Como derrotar Drathorak, o boss final de ARK: Dragontopia?",
+      "words": 2008
+    },
+    {
       "slug": "ark-como-derrotar-todos-os-chefes",
       "title": "Como derrotar todos os chefes de ARK Survival Evolved: guia completo por mapa",
       "words": 3621
+    },
+    {
+      "slug": "ark-dragontopia-guia-completo-mapa-novo",
+      "title": "O que é ARK: Dragontopia? Guia completo do novo mapa de Survival Ascended",
+      "words": 2009
     },
     {
       "slug": "ark-oviraptor-para-que-serve-como-domar-e-usar-na-base",
