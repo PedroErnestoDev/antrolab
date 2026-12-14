@@ -44,3 +44,4 @@ console.log(JSON.stringify(summary,null,2));
 console.log("SEO_ISSUES="+JSON.stringify(issues));
 fs.mkdirSync("reports",{recursive:true});
 fs.writeFileSync("reports/sitewide-seo-audit.json",JSON.stringify({summary,issues},null,2)+"\n");
+if (issues.length > 0) process.exitCode = 1;
