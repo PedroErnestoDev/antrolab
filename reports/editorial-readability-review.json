@@ -1,5 +1,5 @@
 {
-  "scanned": 2385,
+  "scanned": 2390,
   "changed": 182,
   "articles": [
     {
@@ -1893,6 +1893,17 @@
       "changed": false,
       "flags": [
         "short-content"
+      ]
+    },
+    {
+      "file": "blog/assinar-documento-gov-br-gratis-como-fazer/index.html",
+      "title": "Como assinar documento pelo gov.br de graça, pelo celular ou computador",
+      "words": 881,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
       ]
     },
     {
@@ -14955,6 +14966,17 @@
       "flags": []
     },
     {
+      "file": "blog/golpe-da-voz-clonada-como-se-proteger/index.html",
+      "title": "Golpe da voz clonada por IA: como funciona e como proteger sua família",
+      "words": 941,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/google-agenda-organizar-rotina/index.html",
       "title": "Google Agenda: como organizar sua rotina com eventos e lembretes",
       "words": 486,
@@ -14978,6 +15000,17 @@
       "file": "blog/google-lens-como-usar-pesquisa-imagem/index.html",
       "title": "Google Lens: como usar para pesquisar por imagem e traduzir textos",
       "words": 525,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/google-maps-offline-como-baixar-mapas-sem-internet/index.html",
+      "title": "Google Maps offline: como baixar mapas e navegar sem internet no celular",
+      "words": 924,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -16414,6 +16447,17 @@
       ]
     },
     {
+      "file": "blog/saude-da-bateria-do-celular-como-verificar/index.html",
+      "title": "Saúde da bateria do celular: como verificar no iPhone e no Android e quando trocar",
+      "words": 1014,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/seguranca-ao-escanear-qr-code/index.html",
       "title": "Boas práticas de segurança ao escanear QR Codes",
       "words": 309,
@@ -16780,6 +16824,17 @@
       "file": "blog/webp-jpg-png-diferencas/index.html",
       "title": "WebP, JPG e PNG: diferenças e quando usar cada formato",
       "words": 364,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/wifi-7-vale-a-pena-trocar-roteador/index.html",
+      "title": "Wi-Fi 7 vale a pena? O que muda, quem aproveita e quando trocar o roteador",
+      "words": 1118,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,

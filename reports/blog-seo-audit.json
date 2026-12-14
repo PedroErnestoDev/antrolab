@@ -1,6 +1,6 @@
 {
   "summary": {
-    "articlePagesScanned": 1461,
+    "articlePagesScanned": 1466,
     "issueCounts": {
       "thin-content-review": 1135,
       "description-length": 182,
@@ -10,7 +10,7 @@
     "noindexPages": 334,
     "pagesMissingFromSitemap": 0,
     "noindexPagesCorrectlyExcludedFromSitemap": 334,
-    "pagesWithImages": 1127,
+    "pagesWithImages": 1132,
     "pagesBelow250Words": 1135,
     "duplicateTitleGroups": 0,
     "duplicateDescriptionGroups": 72,
@@ -11129,6 +11129,21 @@
       "brokenInternalLinks": [],
       "inSitemap": false,
       "bodyFingerprint": "50584947"
+    },
+    {
+      "url": "/blog/assinar-documento-gov-br-gratis-como-fazer/",
+      "title": "Como assinar documento pelo gov.br de graça, pelo celular ou computador | AntroLab",
+      "h1": "Como assinar documento pelo gov.br de graça, pelo celular ou computador",
+      "description": "Precisa assinar um contrato, uma declaração ou um recibo e não tem impressora nem cartório por perto? A assinatura eletrônica do gov.br resolve pelo...",
+      "canonical": "https://antrolab.com.br/blog/assinar-documento-gov-br-gratis-como-fazer/",
+      "robots": "index,follow",
+      "words": 881,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 5,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "478f42e3"
     },
     {
       "url": "/blog/ativar-xmp-expo-memoria-ram/",
@@ -27661,6 +27676,21 @@
       "bodyFingerprint": "f2113b3f"
     },
     {
+      "url": "/blog/golpe-da-voz-clonada-como-se-proteger/",
+      "title": "Golpe da voz clonada por IA: como funciona e como proteger sua família | AntroLab",
+      "h1": "Golpe da voz clonada por IA: como funciona e como proteger sua família",
+      "description": "O telefone toca, a voz é idêntica à do seu filho, e a história é urgente: um acidente, um sequestro, um Pix que precisa sair agora . Cada vez mais, essa...",
+      "canonical": "https://antrolab.com.br/blog/golpe-da-voz-clonada-como-se-proteger/",
+      "robots": "index,follow",
+      "words": 941,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 5,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "1b50855a"
+    },
+    {
       "url": "/blog/google-agenda-organizar-rotina/",
       "title": "Google Agenda: como organizar sua rotina com eventos e lembretes | AntroLab",
       "h1": "Google Agenda: como organizar sua rotina com eventos e lembretes",
@@ -27704,6 +27734,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "c5950598"
+    },
+    {
+      "url": "/blog/google-maps-offline-como-baixar-mapas-sem-internet/",
+      "title": "Google Maps offline: como baixar mapas e navegar sem internet no celular | AntroLab",
+      "h1": "Google Maps offline: como baixar mapas e navegar sem internet no celular",
+      "description": "Estrada sem sinal, viagem para o interior ou pacote de dados no fim: o Google Maps offline resolve boa parte desses casos — desde que você prepare o...",
+      "canonical": "https://antrolab.com.br/blog/google-maps-offline-como-baixar-mapas-sem-internet/",
+      "robots": "index,follow",
+      "words": 924,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 5,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "90985f4d"
     },
     {
       "url": "/blog/gta-5-modo-historia-guia-tres-protagonistas/",
@@ -29701,6 +29746,21 @@
       "bodyFingerprint": "ef61a7eb"
     },
     {
+      "url": "/blog/saude-da-bateria-do-celular-como-verificar/",
+      "title": "Saúde da bateria do celular: como verificar no iPhone e no Android e quando trocar | AntroLab",
+      "h1": "Saúde da bateria do celular: como verificar no iPhone e no Android e quando trocar",
+      "description": "Seu celular já não aguenta o dia como antes? Antes de pensar em trocar de aparelho, vale conferir a saúde da bateria — a comparação entre a capacidade que...",
+      "canonical": "https://antrolab.com.br/blog/saude-da-bateria-do-celular-como-verificar/",
+      "robots": "index,follow",
+      "words": 1014,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 5,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "d9ca3ae3"
+    },
+    {
       "url": "/blog/seguranca-ao-escanear-qr-code/",
       "title": "Boas práticas de segurança ao escanear QR Codes | AntroLab",
       "h1": "Boas práticas de segurança ao escanear QR Codes",
@@ -30209,6 +30269,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "8c05f9"
+    },
+    {
+      "url": "/blog/wifi-7-vale-a-pena-trocar-roteador/",
+      "title": "Wi-Fi 7 vale a pena? O que muda, quem aproveita e quando trocar o roteador | AntroLab",
+      "h1": "Wi-Fi 7 vale a pena? O que muda, quem aproveita e quando trocar o roteador",
+      "description": "Os roteadores Wi-Fi 7 já ocupam as prateleiras e as caixas prometem números impressionantes. Mas a pergunta honesta é outra: a sua casa vai sentir...",
+      "canonical": "https://antrolab.com.br/blog/wifi-7-vale-a-pena-trocar-roteador/",
+      "robots": "index,follow",
+      "words": 1118,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 6,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "db726e4d"
     },
     {
       "url": "/blog/windows-sandbox-testar-aplicativos-isolamento/",
