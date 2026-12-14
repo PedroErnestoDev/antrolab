@@ -58,7 +58,9 @@ const classify = (slug, title, html) => {
     .replace(/\s+/g, " ");
   const text = (slug + " " + title + " " + visible.slice(0, 5000)).toLowerCase();
   const game = /\b(ark|gta|playstation|\bps[456]\b|xbox|minecraft|fortnite|nintendo|pc gamer|steam|the sims|valorant|counter-strike)\b/.test(text);
-  const franchise = /ark/.test(text) ? "ARK"
+  const franchise = slug.startsWith("hollow-knight-silksong-") ? "Hollow Knight"
+    : slug.startsWith("street-fighter-6-") ? "Street Fighter"
+    : /ark/.test(text) ? "ARK"
     : /gta/.test(text) ? "GTA"
     : /playstation|\bps[456]\b/.test(text) ? "PlayStation"
     : /xbox/.test(text) ? "Xbox"
