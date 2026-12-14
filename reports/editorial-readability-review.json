@@ -1,6 +1,6 @@
 {
   "scanned": 2385,
-  "changed": 185,
+  "changed": 182,
   "articles": [
     {
       "file": "blog/007-first-light-guia-jogo-james-bond/index.html",
@@ -4972,7 +4972,7 @@
       "words": 233,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference",
@@ -9766,7 +9766,7 @@
       "words": 267,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
         "no-external-reference",
@@ -11883,7 +11883,7 @@
       "words": 279,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content"
       ]
