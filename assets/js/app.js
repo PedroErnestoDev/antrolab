@@ -3,7 +3,20 @@
 const LANG=(()=>{const m=location.pathname.match(/^\/(en|es|zh)(?:\/|$)/);return m?m[1]:"pt"})();
 const LOCALE={pt:"pt-BR",en:"en",es:"es",zh:"zh-Hans"}[LANG];
 const langPrefix=p=>LANG==="pt"?p:"/"+LANG+(p.startsWith("/")?p:"/"+p);
-const langUrl=lang=>{const path=location.pathname.replace(/^\/(en|es|zh)(?=\/|$)/,"")||"/";const base=lang==="pt"?path:"/"+lang+(path.startsWith("/")?path:"/"+path);return base+location.search+location.hash};
+const localeCodes = {pt: "pt-br", en: "en", es: "es", zh: "zh-hans"};
+const alternatePages = new Map();
+for (const link of document.querySelectorAll('link[rel="alternate"][hreflang]')) {
+  const url = new URL(link.href);
+  if (url.origin === location.origin) alternatePages.set(link.hreflang.toLowerCase(), url.pathname);
+}
+const pagePath = location.pathname.replace(/^\/(en|es|zh)(?=\/|$)/, "") || "/";
+const langUrl = lang => {
+  if (lang === LANG) return location.pathname + location.search + location.hash;
+  const alternate = alternatePages.get(localeCodes[lang]);
+  if (alternate) return alternate + location.search;
+  const fallback = pagePath.startsWith("/blog/") ? "/blog/" : "/";
+  return (lang === "pt" ? "" : "/" + lang) + fallback;
+};
 const I18N={
 pt:{nav:["Início","Ferramentas","Blog","Sobre","Contato"],searchPlaceholder:"Buscar artigos...",searchLabel:"Buscar artigos",cta:"Explorar ferramentas",themeDark:"Ativar tema escuro",themeLight:"Ativar tema claro",menuOpen:"Abrir menu",menuClose:"Fechar menu",footerTagline:"Ferramentas digitais, guias de games e conteúdo de tecnologia em um só lugar.",footerExplore:"Explorar",footerInfo:"Informações",footerTools:"Todas as ferramentas",footerGames:"AntroLab Games e guias",footerAbout:"Sobre o AntroLab",footerContact:"Contato",footerPrivacy:"Privacidade",footerTerms:"Termos de uso",footerCookies:"Cookies",footerRights:"Todos os direitos reservados.",footerMotto:"Ferramentas úteis. Sem complicação.",tools:[{name:"Compressor de imagens",desc:"Reduza o tamanho de JPG, PNG e WebP mantendo o formato original."},{name:"Conversor de imagens",desc:"Converta imagens entre PNG, JPEG e WebP."},{name:"Redimensionador de imagens",desc:"Altere largura e altura com proporção preservada."},{name:"PNG para WebP",desc:"Converta arquivos PNG para WebP com qualidade ajustável."},{name:"JPG para PNG",desc:"Converta imagens JPEG para PNG diretamente no navegador."},{name:"Gerador de QR Code",desc:"Crie códigos QR para links, textos e informações."},{name:"Contador de palavras",desc:"Conte palavras, caracteres, frases e parágrafos em tempo real."},{name:"Formatador de texto",desc:"Ajuste maiúsculas, minúsculas, espaços e linhas."}]},
 en:{nav:["Home","Tools","Blog","About","Contact"],searchPlaceholder:"Search articles...",searchLabel:"Search articles",cta:"Explore tools",themeDark:"Enable dark theme",themeLight:"Enable light theme",menuOpen:"Open menu",menuClose:"Close menu",footerTagline:"Digital tools, game guides and tech content in one place.",footerExplore:"Explore",footerInfo:"Information",footerTools:"All tools",footerGames:"AntroLab Games and guides",footerAbout:"About AntroLab",footerContact:"Contact",footerPrivacy:"Privacy",footerTerms:"Terms of use",footerCookies:"Cookies",footerRights:"All rights reserved.",footerMotto:"Useful tools. No hassle.",tools:[{name:"Image compressor",desc:"Reduce the size of JPG, PNG and WebP files while keeping the original format."},{name:"Image converter",desc:"Convert images between PNG, JPEG and WebP."},{name:"Image resizer",desc:"Change width and height while preserving the aspect ratio."},{name:"PNG to WebP",desc:"Convert PNG files to WebP with adjustable quality."},{name:"JPG to PNG",desc:"Convert JPEG images to PNG right in your browser."},{name:"QR Code generator",desc:"Create QR codes for links, texts and information."},{name:"Word counter",desc:"Count words, characters, sentences and paragraphs in real time."},{name:"Text formatter",desc:"Adjust uppercase, lowercase, spaces and lines."}]},
@@ -24,15 +37,13 @@ if(blogPath.startsWith("/blog/")){
  blogSlug=blogPath.slice(6);
  if(blogSlug.endsWith("/"))blogSlug=blogSlug.slice(0,-1);
 }
-if(blogSlug&&!blogSlug.includes("/")){
- const canonical="https://antrolab.com.br/blog/"+blogSlug+"/";
- document.querySelector('link[rel="canonical"]')?.setAttribute("href",canonical);
- document.querySelector('meta[property="og:url"]')?.setAttribute("content",canonical);
+const articleCanonical = "https://antrolab.com.br/blog/" + blogSlug + "/";
+if (blogSlug && !blogSlug.includes("/") && document.querySelector('link[rel="canonical"]')?.href === articleCanonical) {
  document.querySelectorAll('script[type="application/ld+json"]').forEach(node=>{
   try{const data=JSON.parse(node.textContent);const fix=value=>{
    if(Array.isArray(value))value.forEach(fix);
    else if(value&&typeof value==="object")Object.keys(value).forEach(key=>{
-    if(typeof value[key]==="string"&&value[key]==="https://antrolab.com.br/blog/"+blogSlug+".html")value[key]=canonical;
+    if(typeof value[key]==="string"&&value[key]==="https://antrolab.com.br/blog/"+blogSlug+".html")value[key]=articleCanonical;
     else fix(value[key]);
    });
   };fix(data);node.textContent=JSON.stringify(data);
@@ -54,8 +65,9 @@ const TOOLS=TOOLS_PT.map((t,i)=>LANG==="pt"?t:{...t,name:T.tools[i].name,desc:T.
 const safe=(key,fallback)=>{try{return localStorage.getItem(key)||fallback}catch{return fallback}};
 const write=(key,value)=>{try{localStorage.setItem(key,value)}catch{}};
 const iconRefresh=()=>{if(window.lucide?.createIcons)window.lucide.createIcons()};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const header=document.querySelector("#site-header");
-const langLinks=["pt","en","es","zh"].map(l=>'<a href="'+langUrl(l)+'"'+(l===LANG?' aria-current="true"':"")+'>'+({pt:"PT",en:"EN",es:"ES",zh:"中文"})[l]+"</a>").join(" | ");
+const langLinks=["pt","en","es","zh"].map(l=>'<a href="'+esc(langUrl(l))+'"'+(l===LANG?' aria-current="true"':"")+'>'+({pt:"PT",en:"EN",es:"ES",zh:"中文"})[l]+"</a>").join(" | ");
 if(header){header.innerHTML='<header class="site-header"><div class="wrap nav"><a class="brand" href="'+langPrefix("/")+'" aria-label="AntroLab — página inicial"><span class="brand-mark">A<span>.</span></span> antrolab</a><nav class="nav-links" id="nav-links" aria-label="Navegação principal"><a href="'+langPrefix("/")+'">'+T.nav[0]+'</a><a href="'+langPrefix("/ferramentas/")+'">'+T.nav[1]+'</a><a href="'+langPrefix("/blog/")+'">'+T.nav[2]+'</a><a href="'+langPrefix("/sobre/")+'">'+T.nav[3]+'</a><a href="'+langPrefix("/contato/")+'">'+T.nav[4]+'</a><div class="lang-switcher lang-switcher-menu" aria-label="Idioma">'+langLinks+'</div></nav><nav class="lang-switcher" aria-label="Idioma">'+langLinks+'</nav><div class="nav-actions"><form class="header-search" id="header-search" data-site-search role="search" action="'+langPrefix("/blog/")+'" method="get"><input type="search" name="q" placeholder="'+T.searchPlaceholder+'" aria-label="'+T.searchLabel+'" autocomplete="off"><button type="submit" aria-label="'+T.searchLabel+'"><i data-lucide="search"></i></button></form><a class="nav-cta" href="'+langPrefix("/ferramentas/")+'">'+T.cta+'</a><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar tema"><i data-lucide="moon"></i></button><button class="menu-toggle" id="menu-toggle" type="button" aria-label="'+T.menuOpen+'" aria-expanded="false"><i data-lucide="menu"></i></button></div></div></header>';
 const current=location.pathname;header.querySelectorAll(".nav-links a").forEach(a=>{if(a.getAttribute("href")===current||(current.startsWith(langPrefix("/ferramentas/"))&&a.getAttribute("href")===langPrefix("/ferramentas/")))a.setAttribute("aria-current","page")})}
 const footer=document.querySelector("#site-footer");
@@ -63,7 +75,6 @@ if(footer)footer.innerHTML='<footer class="site-footer"><div class="wrap"><div c
 document.documentElement.dataset.theme=safe("antrolab-theme","dark");
 document.querySelector("#theme-toggle")?.addEventListener("click",()=>{const next=document.documentElement.dataset.theme==="dark"?"light":"dark";document.documentElement.dataset.theme=next;write("antrolab-theme",next);const b=document.querySelector("#theme-toggle");if(b)b.setAttribute("aria-label",next==="dark"?T.themeLight:T.themeDark);iconRefresh()});
 document.querySelector("#menu-toggle")?.addEventListener("click",()=>{const nav=document.querySelector("#nav-links"),btn=document.querySelector("#menu-toggle");const open=nav?.classList.toggle("open");btn?.setAttribute("aria-expanded",String(Boolean(open)));btn?.setAttribute("aria-label",open?T.menuClose:T.menuOpen)});
-const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const isCompactSearch=()=>window.matchMedia("(max-width: 1024px)").matches;
 document.querySelectorAll("form[data-site-search]").forEach(form=>{
  const input=form.querySelector("input[name=q]"),submitBtn=form.querySelector("button[type=submit]");
@@ -93,10 +104,14 @@ function toast(msg){let n=document.querySelector(".toast");if(!n){n=document.cre
 const CONSENT_KEY="antrolab-analytics-consent",ADS_CONSENT_KEY="antrolab-ads-consent";
 function loadAnalytics(){if(window.__antrolabAnalyticsLoaded)return;window.__antrolabAnalyticsLoaded=true;window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments)};window.gtag("js",new Date());window.gtag("config","G-6QDWRHEDKF");const s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-6QDWRHEDKF";document.head.append(s)}
 function adsAllowed(){
- const path=location.pathname.replace(/^\/(en|es|zh)(?=\/|$)/,"").replace(/\/+$/, "/")||"/";
+ const path = pagePath.replace(/\/index\.html$/, "/").replace(/\/+$/, "/");
+ const normalizedPath = path.endsWith("/") || path.endsWith(".html") ? path : path + "/";
+ const blockedByRobots = [...document.querySelectorAll("meta[name][content]")].some(meta =>
+  meta.name.toLowerCase() === "robots" && /(?:^|[\s,])(?:noindex|none)(?:[\s,]|$)/i.test(meta.content)
+ );
  const excluded=new Set(["/sobre/","/contato/","/privacidade/","/cookies/","/termos/","/404.html"]);
  const heading=document.querySelector("main h1")?.textContent||"";
- return !excluded.has(path)&&!/página não foi encontrada|página não encontrada/i.test(heading);
+ return !blockedByRobots && !excluded.has(normalizedPath) && !/página não foi encontrada|página não encontrada/i.test(heading);
 }
 function makeAdSlot(kind){const slot=document.createElement("aside");slot.className="ad-slot";slot.dataset.adKind=kind;slot.setAttribute("aria-label","Publicidade");slot.innerHTML='<span class="ad-label">Publicidade</span><div class="ad-content"></div>';return slot}
 function prepareAdSlots(){
@@ -162,9 +177,9 @@ function showLangBanner(){
  const navLang=(navigator.language||"").toLowerCase();
  const target=navLang.startsWith("en")?"en":navLang.startsWith("es")?"es":navLang.startsWith("zh")?"zh":null;
  if(!target)return;
- const url=langUrl(target);
- fetch(url,{method:"HEAD",credentials:"same-origin"}).then(r=>{if(!r.ok)return;const t=LANG_BANNER_TEXT[target];const banner=document.createElement("section");banner.id="lang-banner";banner.className="cookie-consent";banner.setAttribute("role","region");banner.setAttribute("aria-label",t.cta);banner.innerHTML='<div><strong>'+esc(t.text)+'</strong></div><div class="cookie-actions"><a class="button button-primary" href="'+esc(url)+'">'+esc(t.cta)+'</a><button type="button" class="button button-outline" id="lang-banner-close" aria-label="'+esc(t.close)+'">\u2715</button></div>';document.body.append(banner);banner.querySelector("#lang-banner-close").addEventListener("click",()=>{try{localStorage.setItem(LANG_BANNER_KEY,"1")}catch{}banner.remove()})}).catch(()=>{});
+ const url = alternatePages.get(localeCodes[target]);
+ if (!url || document.querySelector("#cookie-consent")) return;
+ const t=LANG_BANNER_TEXT[target];const banner=document.createElement("section");banner.id="lang-banner";banner.className="cookie-consent";banner.setAttribute("role","region");banner.setAttribute("aria-label",t.cta);banner.innerHTML='<div><strong>'+esc(t.text)+'</strong></div><div class="cookie-actions"><a class="button button-primary" href="'+esc(url)+'">'+esc(t.cta)+'</a><button type="button" class="button button-outline" id="lang-banner-close" aria-label="'+esc(t.close)+'">\u2715</button></div>';document.body.append(banner);banner.querySelector("#lang-banner-close").addEventListener("click",()=>{try{localStorage.setItem(LANG_BANNER_KEY,"1")}catch{}banner.remove()});
 }
-showLangBanner();
-prepareAdSlots();window.AntroLab={TOOLS,toast,icons:iconRefresh,manageConsent};showConsent();iconRefresh();
+prepareAdSlots();window.AntroLab={TOOLS,toast,icons:iconRefresh,manageConsent};showConsent();showLangBanner();iconRefresh();
 })();
