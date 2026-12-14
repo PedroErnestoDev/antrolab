@@ -1,6 +1,6 @@
 {
   "summary": {
-    "articlePagesScanned": 1466,
+    "articlePagesScanned": 1471,
     "issueCounts": {
       "thin-content-review": 1135,
       "description-length": 182,
@@ -10,7 +10,7 @@
     "noindexPages": 334,
     "pagesMissingFromSitemap": 0,
     "noindexPagesCorrectlyExcludedFromSitemap": 334,
-    "pagesWithImages": 1132,
+    "pagesWithImages": 1137,
     "pagesBelow250Words": 1135,
     "duplicateTitleGroups": 0,
     "duplicateDescriptionGroups": 72,
@@ -8399,6 +8399,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "36db4704"
+    },
+    {
+      "url": "/blog/airpods-pro-3-vs-airpods-pro-2/",
+      "title": "AirPods Pro 3 vs AirPods Pro 2: o upgrade vale a pena? | AntroLab",
+      "h1": "AirPods Pro 3 vs AirPods Pro 2: o upgrade vale a pena?",
+      "description": "Compare AirPods Pro 3 e AirPods Pro 2 em cancelamento de ruído, bateria, conforto, sensor cardíaco e preço para decidir se vale trocar.",
+      "canonical": "https://antrolab.com.br/blog/airpods-pro-3-vs-airpods-pro-2/",
+      "robots": "index,follow",
+      "words": 897,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "ad556080"
     },
     {
       "url": "/blog/android-depuracao-usb-desativar-seguranca/",
@@ -27526,6 +27541,21 @@
       "bodyFingerprint": "5e6a27a1"
     },
     {
+      "url": "/blog/galaxy-z-fold-7-vs-pixel-10-pro-fold/",
+      "title": "Galaxy Z Fold 7 vs Pixel 10 Pro Fold: qual dobrável vence? | AntroLab",
+      "h1": "Galaxy Z Fold 7 vs Pixel 10 Pro Fold: qual dobrável vence?",
+      "description": "Compare Galaxy Z Fold 7 e Pixel 10 Pro Fold em design, tela, desempenho, câmeras, bateria e preço para escolher o dobrável certo.",
+      "canonical": "https://antrolab.com.br/blog/galaxy-z-fold-7-vs-pixel-10-pro-fold/",
+      "robots": "index,follow",
+      "words": 953,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "b3d2df89"
+    },
+    {
       "url": "/blog/gamescom-latam-2027-data-local-games/",
       "title": "gamescom latam 2027: datas, local e atrações confirmadas | AntroLab",
       "h1": "gamescom latam 2027: datas, local e atrações confirmadas",
@@ -28216,6 +28246,21 @@
       "bodyFingerprint": "6c5d9a14"
     },
     {
+      "url": "/blog/iphone-air-vs-galaxy-s25-edge/",
+      "title": "iPhone Air vs Galaxy S25 Edge: qual ultrafino vale a pena? | AntroLab",
+      "h1": "iPhone Air vs Galaxy S25 Edge: qual ultrafino vale a pena?",
+      "description": "Compare iPhone Air e Galaxy S25 Edge em espessura, tela, câmeras, bateria, desempenho e preço para decidir qual celular ultrafino comprar.",
+      "canonical": "https://antrolab.com.br/blog/iphone-air-vs-galaxy-s25-edge/",
+      "robots": "index,follow",
+      "words": 991,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "c92b03ad"
+    },
+    {
       "url": "/blog/jbl-charge-6-vs-anker-soundcore-boom-2/",
       "title": "JBL Charge 6 vs Anker Soundcore Boom 2: qual caixa de som vale a pena? | AntroLab",
       "h1": "JBL Charge 6 vs Anker Soundcore Boom 2: qual caixa de som vale a pena?",
@@ -28379,6 +28424,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "42481459"
+    },
+    {
+      "url": "/blog/macbook-air-m5-vs-macbook-pro-m5/",
+      "title": "MacBook Air M5 vs MacBook Pro M5: qual comprar em 2026? | AntroLab",
+      "h1": "MacBook Air M5 vs MacBook Pro M5: qual comprar em 2026?",
+      "description": "Compare MacBook Air M5 e MacBook Pro M5 em tela, desempenho sustentado, bateria, portas, peso e preço para escolher o Mac certo.",
+      "canonical": "https://antrolab.com.br/blog/macbook-air-m5-vs-macbook-pro-m5/",
+      "robots": "index,follow",
+      "words": 965,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "a83f351c"
     },
     {
       "url": "/blog/macbook-pro-m4-vs-dell-xps-14/",
@@ -29729,6 +29789,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "74a1829c"
+    },
+    {
+      "url": "/blog/rog-xbox-ally-x-vs-legion-go-2/",
+      "title": "ROG Xbox Ally X vs Legion Go 2: qual portátil gamer vence? | AntroLab",
+      "h1": "ROG Xbox Ally X vs Legion Go 2: qual portátil gamer vence?",
+      "description": "Compare ROG Xbox Ally X e Legion Go 2 em tela, desempenho, bateria, peso, controles e preço para escolher seu PC gamer portátil.",
+      "canonical": "https://antrolab.com.br/blog/rog-xbox-ally-x-vs-legion-go-2/",
+      "robots": "index,follow",
+      "words": 968,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "27645316"
     },
     {
       "url": "/blog/rotina-otimizacao-imagens/",
