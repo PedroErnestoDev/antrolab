@@ -166,3 +166,13 @@ html:not([data-theme]),html[data-theme=dark]{color-scheme:dark;--bg:#09090c;--su
 .blog-grid>.blog-card>.blog-read{margin:auto 18px 16px;padding:12px 0 0;border-top:1px solid var(--line);min-height:0;font-size:13px}
 @media(max-width:900px){.blog-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}
 @media(max-width:560px){.blog-grid{grid-template-columns:minmax(0,1fr);gap:16px}.blog-grid>.blog-card>h2{font-size:20px}}
+
+/* Seletor de idioma do header. Sem estas regras ele nao tinha estilo e, no
+   mobile, espremia ate quebrar em coluna (PT/EN/ES/ZH empilhados vazando do
+   header). No mobile o seletor sai da barra e aparece dentro do menu. */
+.lang-switcher{display:flex;align-items:center;gap:7px;flex:none;white-space:nowrap;color:var(--muted);font-size:12px;font-weight:700}
+.lang-switcher a{padding:4px 2px;transition:color .18s}
+.lang-switcher a:hover,.lang-switcher a[aria-current=true]{color:var(--brand)}
+.lang-switcher-menu{display:none}
+@media(max-width:1024px){.nav{gap:16px}.nav-links{gap:16px}}
+@media(max-width:760px){.site-header{height:68px}.brand{font-size:20px}.nav-links{display:none;position:absolute;top:67px;left:0;right:0;padding:18px 20px 22px;background:var(--surface);border-bottom:1px solid var(--line);box-shadow:var(--shadow);flex-direction:column;align-items:stretch;gap:14px}.nav-links.open{display:flex}.menu-toggle{display:grid}.nav-cta{display:none}.lang-switcher{display:none}.lang-switcher-menu{display:flex;padding-top:14px;border-top:1px solid var(--line);font-size:13px;gap:10px}.header-search.expanded{top:67px}}
