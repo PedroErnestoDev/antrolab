@@ -869,8 +869,8 @@
   },
   {
     "url": "/blog/ps5-vs-ps5-pro-diferencas-vale-a-pena/",
-    "title": "PS5 vs PS5 Pro: diferenças gráficas, desempenho e como decidir",
-    "description": "Compare PS5 e PS5 Pro considerando resolução, taxa de quadros, armazenamento, tela e custo total.",
+    "title": "PS5 ou PS5 Pro? Diferenças e quando vale a pena trocar",
+    "description": "Compare gráficos, desempenho, SSD e leitor de discos. Veja quando a troca pelo PS5 Pro faz sentido para a sua TV e os jogos que você já tem.",
     "category": "Games",
     "franchise": "PlayStation",
     "platform": [
@@ -904,6 +904,18 @@
     "tags": "ps6 rumores próxima geração"
   },
   {
+    "url": "/blog/xbox-series-x-vs-series-s-qual-escolher/",
+    "title": "Xbox Series X ou S? Como escolher pelo custo total",
+    "description": "Compare o preço do console com o custo dos jogos, do espaço extra e do leitor de discos. Veja qual Xbox combina com sua biblioteca e sua TV.",
+    "category": "Games",
+    "franchise": "Xbox",
+    "platform": [
+      "Xbox Series X|S"
+    ],
+    "contentType": "Comparativo",
+    "tags": "xbox series x series s comparação console microsoft"
+  },
+  {
     "url": "/blog/xbox-series-x-vs-series-s/",
     "title": "Xbox Series X vs Series S: quais são as diferenças na prática?",
     "description": "Compare desempenho, resolução, armazenamento, leitor de discos e perfil de uso dos Xbox Series X e Series S.",
@@ -914,17 +926,5 @@
     ],
     "contentType": "Comparativo",
     "tags": "xbox series x series s"
-  },
-  {
-    "url": "/blog/xbox-series-x-vs-series-s-qual-escolher/",
-    "title": "Xbox Series X vs Series S: qual console combina com seu perfil?",
-    "description": "Entenda as diferenças de proposta entre Xbox Series X e Series S, armazenamento, mídia física e experiência em jogos.",
-    "category": "Games",
-    "franchise": "Xbox",
-    "platform": [
-      "Xbox Series X|S"
-    ],
-    "contentType": "Comparativo",
-    "tags": "xbox series x series s comparação console microsoft"
   }
 ]

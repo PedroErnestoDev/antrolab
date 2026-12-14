@@ -1,6 +1,6 @@
 {
   "scanned": 2385,
-  "changed": 183,
+  "changed": 185,
   "articles": [
     {
       "file": "blog/007-first-light-guia-jogo-james-bond/index.html",
@@ -4968,14 +4968,15 @@
     },
     {
       "file": "blog/como-melhorar-checklists-de-publicacao-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar checklists de publicação: erros comuns e como evitá-los",
-      "words": 136,
+      "title": "5 erros no checklist de publicação e como corrigi-los",
+      "words": 233,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": false,
+      "changed": true,
       "flags": [
         "short-content",
-        "no-external-reference"
+        "no-external-reference",
+        "no-structured-example"
       ]
     },
     {
@@ -9761,14 +9762,15 @@
     },
     {
       "file": "blog/como-preparar-checklists-de-publicacao-um-guia-pratico/index.html",
-      "title": "Como preparar checklists de publicação: um guia prático",
-      "words": 126,
+      "title": "Checklist de publicação para blog com 12 itens para marcar",
+      "words": 267,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": false,
+      "changed": true,
       "flags": [
         "short-content",
-        "no-external-reference"
+        "no-external-reference",
+        "no-structured-example"
       ]
     },
     {
@@ -11877,11 +11879,11 @@
     },
     {
       "file": "blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/index.html",
-      "title": "Como revisar anexos de remetentes desconhecidos: checklist de qualidade",
-      "words": 152,
+      "title": "Recebi um anexo suspeito por e-mail. O que fazer?",
+      "words": 279,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": false,
+      "changed": true,
       "flags": [
         "short-content"
       ]
@@ -12724,8 +12726,8 @@
     },
     {
       "file": "blog/como-revisar-estrutura-de-artigos-longos-checklist-de-qualidade/index.html",
-      "title": "Como revisar estrutura de artigos longos: checklist de qualidade",
-      "words": 152,
+      "title": "Como estruturar um artigo longo sem repetir ideias",
+      "words": 197,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -13968,14 +13970,15 @@
     },
     {
       "file": "blog/como-revisar-relatorios-com-muitas-paginas-checklist-de-qualidade/index.html",
-      "title": "Como revisar relatórios com muitas páginas: checklist de qualidade",
-      "words": 144,
+      "title": "Como revisar um relatório longo antes de enviar o PDF",
+      "words": 220,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
+      "changed": false,
       "flags": [
         "short-content",
-        "no-external-reference"
+        "no-external-reference",
+        "no-structured-example"
       ]
     },
     {
@@ -14910,13 +14913,12 @@
     },
     {
       "file": "blog/git-rebase-vs-merge-quando-usar/index.html",
-      "title": "Git rebase ou merge: quando usar cada estratégia prática",
-      "words": 285,
+      "title": "Git rebase vs merge: quando usar cada um e o que muda",
+      "words": 373,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
       "flags": [
-        "short-content",
         "no-external-reference"
       ]
     },
@@ -16113,8 +16115,8 @@
     },
     {
       "file": "blog/ps5-vs-ps5-pro-diferencas-vale-a-pena/index.html",
-      "title": "PS5 vs PS5 Pro: diferenças gráficas, desempenho e como decidir",
-      "words": 720,
+      "title": "PS5 ou PS5 Pro? Diferenças e quando vale a pena trocar",
+      "words": 794,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -16819,8 +16821,8 @@
     },
     {
       "file": "blog/xbox-series-x-vs-series-s-qual-escolher/index.html",
-      "title": "Xbox Series X vs Series S: qual console combina com seu perfil?",
-      "words": 674,
+      "title": "Xbox Series X ou S? Como escolher pelo custo total",
+      "words": 755,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,

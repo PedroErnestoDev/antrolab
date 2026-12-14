@@ -1,7 +1,7 @@
 {
   "scanned": 2385,
-  "affected": 1614,
-  "indexableAffected": 1276,
+  "affected": 1609,
+  "indexableAffected": 1271,
   "identicalBodyGroups": [
     [
       "blog/diminuir-imagens-para-email/index.html",
@@ -2877,15 +2877,6 @@
     },
     {
       "file": "blog/como-melhorar-certificados-digitais-erros-comuns-e-como-evita-los/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-melhorar-checklists-de-publicacao-erros-comuns-e-como-evita-los/index.html",
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 2,
@@ -6485,15 +6476,6 @@
       "sharedRatio": 0.5
     },
     {
-      "file": "blog/como-preparar-checklists-de-publicacao-um-guia-pratico/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
       "file": "blog/como-preparar-colecoes-de-fotografias-um-guia-pratico/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -8051,15 +8033,6 @@
       "sharedRatio": 0.5
     },
     {
-      "file": "blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
       "file": "blog/como-revisar-anexos-para-envio-checklist-de-qualidade/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -8664,15 +8637,6 @@
     },
     {
       "file": "blog/como-revisar-entrega-de-trabalhos-academicos-checklist-de-qualidade/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-revisar-estrutura-de-artigos-longos-checklist-de-qualidade/index.html",
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 2,
@@ -9600,15 +9564,6 @@
     },
     {
       "file": "blog/como-revisar-redimensionadores-de-imagens-checklist-de-qualidade/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-revisar-relatorios-com-muitas-paginas-checklist-de-qualidade/index.html",
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 2,
@@ -12064,10 +12019,28 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/como-melhorar-checklists-de-publicacao-erros-comuns-e-como-evita-los/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 5,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/como-melhorar-sinal-wifi-em-casa/index.html",
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 14,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-preparar-checklists-de-publicacao-um-guia-pratico/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 3,
       "shared": 0,
       "emptyHeadings": [],
       "sharedRatio": 0
@@ -12095,6 +12068,33 @@
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 7,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 5,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-revisar-estrutura-de-artigos-longos-checklist-de-qualidade/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 2,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-revisar-relatorios-com-muitas-paginas-checklist-de-qualidade/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 3,
       "shared": 0,
       "emptyHeadings": [],
       "sharedRatio": 0
@@ -12464,7 +12464,7 @@
       "file": "blog/git-rebase-vs-merge-quando-usar/index.html",
       "lang": "pt-BR",
       "indexable": true,
-      "paragraphs": 5,
+      "paragraphs": 7,
       "shared": 0,
       "emptyHeadings": [],
       "sharedRatio": 0
@@ -13041,7 +13041,7 @@
       "file": "blog/ps5-vs-ps5-pro-diferencas-vale-a-pena/index.html",
       "lang": "pt-BR",
       "indexable": true,
-      "paragraphs": 18,
+      "paragraphs": 20,
       "shared": 0,
       "emptyHeadings": [],
       "sharedRatio": 0
@@ -13402,7 +13402,7 @@
       "file": "blog/xbox-series-x-vs-series-s-qual-escolher/index.html",
       "lang": "pt-BR",
       "indexable": true,
-      "paragraphs": 17,
+      "paragraphs": 19,
       "shared": 0,
       "emptyHeadings": [],
       "sharedRatio": 0
@@ -22339,36 +22339,6 @@
       ]
     },
     {
-      "text": "quando houver dúvida, peça que a pessoa indique a frase em que se perdeu. corrija o exemplo ou a instrução daquele ponto antes de reescrever o restante.",
-      "files": [
-        "blog/como-melhorar-checklists-de-publicacao-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-comunicacao-entre-equipes-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-curriculos-e-cartas-de-apresentacao-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-estrutura-de-artigos-longos-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-instrucoes-em-ferramentas-online-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-mensagens-profissionais-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-padronizacao-de-processos-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-paginas-com-linguagem-simples-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-paginas-de-categoria-de-um-blog-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-paginas-de-documentacao-tecnica-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-paginas-de-erro-uteis-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-paginas-de-ferramentas-online-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-paragrafos-para-leitura-em-telas-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-pesquisa-e-coleta-de-informacoes-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-planejamento-de-conteudo-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-preparacao-de-apresentacoes-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-processos-de-atendimento-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-rascunhos-de-artigos-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-textos-academicos-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-textos-longos-para-revisao-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-textos-para-documentacao-tecnica-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-textos-para-publicacao-online-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-titulos-para-paginas-da-web-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-transcricoes-de-reunioes-erros-comuns-e-como-evita-los/index.html"
-      ]
-    },
-    {
       "text": "separe o contexto da ação esperada. use títulos que permitam localizar uma resposta específica e mantenha cada exemplo perto da orientação que ele ilustra.",
       "files": [
         "blog/como-organizar-checklists-de-publicacao-passo-a-passo/index.html",
@@ -22399,9 +22369,37 @@
       ]
     },
     {
+      "text": "quando houver dúvida, peça que a pessoa indique a frase em que se perdeu. corrija o exemplo ou a instrução daquele ponto antes de reescrever o restante.",
+      "files": [
+        "blog/como-melhorar-comunicacao-entre-equipes-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-curriculos-e-cartas-de-apresentacao-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-estrutura-de-artigos-longos-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-instrucoes-em-ferramentas-online-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-mensagens-profissionais-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-padronizacao-de-processos-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-paginas-com-linguagem-simples-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-paginas-de-categoria-de-um-blog-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-paginas-de-documentacao-tecnica-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-paginas-de-erro-uteis-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-paginas-de-ferramentas-online-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-paragrafos-para-leitura-em-telas-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-pesquisa-e-coleta-de-informacoes-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-planejamento-de-conteudo-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-preparacao-de-apresentacoes-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-processos-de-atendimento-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-rascunhos-de-artigos-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-textos-academicos-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-textos-longos-para-revisao-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-textos-para-documentacao-tecnica-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-textos-para-publicacao-online-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-titulos-para-paginas-da-web-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-transcricoes-de-reunioes-erros-comuns-e-como-evita-los/index.html"
+      ]
+    },
+    {
       "text": "comece por uma pergunta concreta do público. esboce a resposta em poucas linhas e anote quais exemplos, dados ou decisões ainda precisam ser confirmados.",
       "files": [
-        "blog/como-preparar-checklists-de-publicacao-um-guia-pratico/index.html",
         "blog/como-preparar-comunicacao-entre-equipes-um-guia-pratico/index.html",
         "blog/como-preparar-curriculos-e-cartas-de-apresentacao-um-guia-pratico/index.html",
         "blog/como-preparar-estrutura-de-artigos-longos-um-guia-pratico/index.html",
@@ -22434,7 +22432,6 @@
         "blog/como-revisar-checklists-de-publicacao-checklist-de-qualidade/index.html",
         "blog/como-revisar-comunicacao-entre-equipes-checklist-de-qualidade/index.html",
         "blog/como-revisar-curriculos-e-cartas-de-apresentacao-checklist-de-qualidade/index.html",
-        "blog/como-revisar-estrutura-de-artigos-longos-checklist-de-qualidade/index.html",
         "blog/como-revisar-estrutura-semantica-de-artigos-checklist-de-qualidade/index.html",
         "blog/como-revisar-instrucoes-em-ferramentas-online-checklist-de-qualidade/index.html",
         "blog/como-revisar-mensagens-profissionais-checklist-de-qualidade/index.html",
@@ -23368,24 +23365,6 @@
       ]
     },
     {
-      "text": "examine uma página inicial, uma intermediária e a última. em documentos longos, confira também a transição entre páginas para localizar conteúdo cortado ou fora de ordem.",
-      "files": [
-        "blog/como-revisar-apostilas-para-leitura-em-celular-checklist-de-qualidade/index.html",
-        "blog/como-revisar-apresentacoes-exportadas-em-pdf-checklist-de-qualidade/index.html",
-        "blog/como-revisar-arquivos-pdf-acessiveis-checklist-de-qualidade/index.html",
-        "blog/como-revisar-arquivos-pdf-com-tabelas-checklist-de-qualidade/index.html",
-        "blog/como-revisar-curriculos-em-pdf-checklist-de-qualidade/index.html",
-        "blog/como-revisar-documentos-com-ordem-de-leitura-checklist-de-qualidade/index.html",
-        "blog/como-revisar-documentos-para-impressao-domestica-checklist-de-qualidade/index.html",
-        "blog/como-revisar-documentos-pdf-acessiveis-checklist-de-qualidade/index.html",
-        "blog/como-revisar-formularios-preenchiveis-checklist-de-qualidade/index.html",
-        "blog/como-revisar-manuais-tecnicos-em-pdf-checklist-de-qualidade/index.html",
-        "blog/como-revisar-portfolios-profissionais-em-pdf-checklist-de-qualidade/index.html",
-        "blog/como-revisar-relatorios-com-muitas-paginas-checklist-de-qualidade/index.html",
-        "blog/como-revisar-tabelas-em-documentos-digitais-checklist-de-qualidade/index.html"
-      ]
-    },
-    {
       "text": "faça uma visita com o cache vazio e percorra a primeira ação disponível. depois volte à página e compare o que muda quando os recursos já foram carregados.",
       "files": [
         "blog/como-revisar-arquivos-estaticos-de-um-site-checklist-de-qualidade/index.html",
@@ -23545,6 +23524,23 @@
         "blog/preparar-imagens-lojas-virtuais/index.html",
         "blog/reduzir-fotos-para-whatsapp/index.html",
         "blog/resolucao-imagens-para-sites/index.html"
+      ]
+    },
+    {
+      "text": "examine uma página inicial, uma intermediária e a última. em documentos longos, confira também a transição entre páginas para localizar conteúdo cortado ou fora de ordem.",
+      "files": [
+        "blog/como-revisar-apostilas-para-leitura-em-celular-checklist-de-qualidade/index.html",
+        "blog/como-revisar-apresentacoes-exportadas-em-pdf-checklist-de-qualidade/index.html",
+        "blog/como-revisar-arquivos-pdf-acessiveis-checklist-de-qualidade/index.html",
+        "blog/como-revisar-arquivos-pdf-com-tabelas-checklist-de-qualidade/index.html",
+        "blog/como-revisar-curriculos-em-pdf-checklist-de-qualidade/index.html",
+        "blog/como-revisar-documentos-com-ordem-de-leitura-checklist-de-qualidade/index.html",
+        "blog/como-revisar-documentos-para-impressao-domestica-checklist-de-qualidade/index.html",
+        "blog/como-revisar-documentos-pdf-acessiveis-checklist-de-qualidade/index.html",
+        "blog/como-revisar-formularios-preenchiveis-checklist-de-qualidade/index.html",
+        "blog/como-revisar-manuais-tecnicos-em-pdf-checklist-de-qualidade/index.html",
+        "blog/como-revisar-portfolios-profissionais-em-pdf-checklist-de-qualidade/index.html",
+        "blog/como-revisar-tabelas-em-documentos-digitais-checklist-de-qualidade/index.html"
       ]
     },
     {
@@ -24659,17 +24655,6 @@
       ]
     },
     {
-      "text": "faça a conferência pelo canal que você já usava antes de receber a mensagem. responder dentro da própria conversa pode levar a dúvida de volta à mesma pessoa que fez o pedido.",
-      "files": [
-        "blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/index.html",
-        "blog/como-revisar-arquivos-baixados-da-internet-checklist-de-qualidade/index.html",
-        "blog/como-revisar-arquivos-recebidos-de-terceiros-checklist-de-qualidade/index.html",
-        "blog/como-revisar-arquivos-recebidos-por-e-mail-checklist-de-qualidade/index.html",
-        "blog/como-revisar-contas-usadas-em-computadores-publicos-checklist-de-qualidade/index.html",
-        "blog/como-revisar-links-recebidos-em-mensagens-checklist-de-qualidade/index.html"
-      ]
-    },
-    {
       "text": "illustrative image: image source . credit does not replace permission to use; check the license before commercial reuse.",
       "files": [
         "en/blog/ark-domar-achatina-pasta-cimentante/index.html",
@@ -24761,6 +24746,16 @@
         "blog/como-preparar-formatadores-de-texto-um-guia-pratico/index.html",
         "blog/como-preparar-textos-com-caracteres-especiais-um-guia-pratico/index.html",
         "blog/como-preparar-textos-copiados-de-pdfs-um-guia-pratico/index.html"
+      ]
+    },
+    {
+      "text": "faça a conferência pelo canal que você já usava antes de receber a mensagem. responder dentro da própria conversa pode levar a dúvida de volta à mesma pessoa que fez o pedido.",
+      "files": [
+        "blog/como-revisar-arquivos-baixados-da-internet-checklist-de-qualidade/index.html",
+        "blog/como-revisar-arquivos-recebidos-de-terceiros-checklist-de-qualidade/index.html",
+        "blog/como-revisar-arquivos-recebidos-por-e-mail-checklist-de-qualidade/index.html",
+        "blog/como-revisar-contas-usadas-em-computadores-publicos-checklist-de-qualidade/index.html",
+        "blog/como-revisar-links-recebidos-em-mensagens-checklist-de-qualidade/index.html"
       ]
     },
     {

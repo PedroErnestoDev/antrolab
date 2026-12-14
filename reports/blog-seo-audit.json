@@ -2,8 +2,8 @@
   "summary": {
     "articlePagesScanned": 1461,
     "issueCounts": {
-      "thin-content-review": 1137,
-      "description-length": 183,
+      "thin-content-review": 1135,
+      "description-length": 182,
       "no-images-review": 200,
       "duplicate-description": 72
     },
@@ -11,7 +11,7 @@
     "pagesMissingFromSitemap": 0,
     "noindexPagesCorrectlyExcludedFromSitemap": 334,
     "pagesWithImages": 1127,
-    "pagesBelow250Words": 1137,
+    "pagesBelow250Words": 1135,
     "duplicateTitleGroups": 0,
     "duplicateDescriptionGroups": 72,
     "duplicateBodyGroups": 0
@@ -2780,7 +2780,7 @@
     {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-checklists-de-publicacao-erros-comuns-e-como-evita-los/",
-      "words": 136
+      "words": 233
     },
     {
       "type": "thin-content-review",
@@ -5064,11 +5064,6 @@
     },
     {
       "type": "thin-content-review",
-      "url": "/blog/como-preparar-checklists-de-publicacao-um-guia-pratico/",
-      "words": 126
-    },
-    {
-      "type": "thin-content-review",
       "url": "/blog/como-preparar-colecoes-de-fotografias-um-guia-pratico/",
       "words": 137
     },
@@ -6038,11 +6033,6 @@
       "words": 131
     },
     {
-      "type": "thin-content-review",
-      "url": "/blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/",
-      "words": 152
-    },
-    {
       "type": "description-length",
       "url": "/blog/como-revisar-anexos-para-envio-checklist-de-qualidade/",
       "length": 65
@@ -6445,7 +6435,7 @@
     {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-estrutura-de-artigos-longos-checklist-de-qualidade/",
-      "words": 152
+      "words": 197
     },
     {
       "type": "thin-content-review",
@@ -7058,14 +7048,9 @@
       "words": 138
     },
     {
-      "type": "description-length",
-      "url": "/blog/como-revisar-relatorios-com-muitas-paginas-checklist-de-qualidade/",
-      "length": 67
-    },
-    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-relatorios-com-muitas-paginas-checklist-de-qualidade/",
-      "words": 144
+      "words": 220
     },
     {
       "type": "description-length",
@@ -8058,7 +8043,6 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-preparar-checklists-de-publicacao-um-guia-pratico/",
         "/blog/como-preparar-comunicacao-entre-equipes-um-guia-pratico/",
         "/blog/como-preparar-curriculos-e-cartas-de-apresentacao-um-guia-pratico/",
         "/blog/como-preparar-estrutura-de-artigos-longos-um-guia-pratico/",
@@ -8167,16 +8151,6 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/",
-        "/blog/como-revisar-arquivos-baixados-da-internet-checklist-de-qualidade/",
-        "/blog/como-revisar-arquivos-recebidos-de-terceiros-checklist-de-qualidade/",
-        "/blog/como-revisar-arquivos-recebidos-por-e-mail-checklist-de-qualidade/",
-        "/blog/como-revisar-links-recebidos-em-mensagens-checklist-de-qualidade/"
-      ]
-    },
-    {
-      "type": "duplicate-description",
-      "urls": [
         "/blog/como-revisar-aplicativos-web-gratuitos-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-enviados-a-conversores-online-checklist-de-qualidade/",
         "/blog/como-revisar-ferramentas-de-organizacao-pessoal-checklist-de-qualidade/",
@@ -8221,6 +8195,15 @@
         "/blog/como-revisar-pastas-de-projetos-digitais-checklist-de-qualidade/",
         "/blog/como-revisar-pastas-de-referencia-checklist-de-qualidade/",
         "/blog/como-revisar-versoes-de-documentos-checklist-de-qualidade/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
+        "/blog/como-revisar-arquivos-baixados-da-internet-checklist-de-qualidade/",
+        "/blog/como-revisar-arquivos-recebidos-de-terceiros-checklist-de-qualidade/",
+        "/blog/como-revisar-arquivos-recebidos-por-e-mail-checklist-de-qualidade/",
+        "/blog/como-revisar-links-recebidos-em-mensagens-checklist-de-qualidade/"
       ]
     },
     {
@@ -8280,7 +8263,6 @@
       "urls": [
         "/blog/como-revisar-checklists-de-publicacao-checklist-de-qualidade/",
         "/blog/como-revisar-curriculos-e-cartas-de-apresentacao-checklist-de-qualidade/",
-        "/blog/como-revisar-estrutura-de-artigos-longos-checklist-de-qualidade/",
         "/blog/como-revisar-estrutura-semantica-de-artigos-checklist-de-qualidade/",
         "/blog/como-revisar-instrucoes-em-ferramentas-online-checklist-de-qualidade/",
         "/blog/como-revisar-pesquisa-e-coleta-de-informacoes-checklist-de-qualidade/",
@@ -15065,18 +15047,18 @@
     },
     {
       "url": "/blog/como-melhorar-checklists-de-publicacao-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar checklists de publicação: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar checklists de publicação: erros comuns e como evitá-los",
-      "description": "Marcar uma tarefa como feita antes da exportação deixa escapar erros da versão final.",
+      "title": "5 erros no checklist de publicação e como corrigi-los | AntroLab",
+      "h1": "5 erros no checklist de publicação e como corrigi-los",
+      "description": "Se um erro chegou ao leitor mesmo com todas as caixas marcadas, procure a etapa em que a equipe conferiu uma versão diferente ou aceitou um resultado ambíguo.",
       "canonical": "https://antrolab.com.br/blog/como-melhorar-checklists-de-publicacao-erros-comuns-e-como-evita-los/",
       "robots": "index,follow",
-      "words": 136,
+      "words": 233,
       "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 1,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "b1518431"
+      "bodyFingerprint": "b71a153"
     },
     {
       "url": "/blog/como-melhorar-colecoes-de-fotografias-erros-comuns-e-como-evita-los/",
@@ -21080,18 +21062,18 @@
     },
     {
       "url": "/blog/como-preparar-checklists-de-publicacao-um-guia-pratico/",
-      "title": "Como preparar checklists de publicação: um guia prático | AntroLab",
-      "h1": "Como preparar checklists de publicação: um guia prático",
-      "description": "Comece por uma pergunta concreta do público. Esboce a resposta em poucas linhas e anote quais exemplos, dados ou decisões ainda precisam ser confirmados....",
+      "title": "Checklist de publicação para blog com 12 itens para marcar | AntroLab",
+      "h1": "Checklist de publicação para blog com 12 itens para marcar",
+      "description": "Use os oito primeiros itens na prévia. Depois de publicar, abra a página como visitante e marque os quatro últimos.",
       "canonical": "https://antrolab.com.br/blog/como-preparar-checklists-de-publicacao-um-guia-pratico/",
       "robots": "index,follow",
-      "words": 126,
+      "words": 267,
       "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 2,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "ed0b2f14"
+      "bodyFingerprint": "569d6e24"
     },
     {
       "url": "/blog/como-preparar-colecoes-de-fotografias-um-guia-pratico/",
@@ -23735,18 +23717,18 @@
     },
     {
       "url": "/blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/",
-      "title": "Como revisar anexos de remetentes desconhecidos: checklist de qualidade | AntroLab",
-      "h1": "Como revisar anexos de remetentes desconhecidos: checklist de qualidade",
-      "description": "Faça a conferência pelo canal que você já usava antes de receber a mensagem. Responder dentro da própria conversa pode levar a dúvida de volta à mesma...",
+      "title": "Recebi um anexo suspeito por e-mail. O que fazer? | AntroLab",
+      "h1": "Recebi um anexo suspeito por e-mail. O que fazer?",
+      "description": "Deixe o anexo fechado. Se a mensagem pede uma ação urgente, confirme o pedido por um canal que você já conhecia antes de receber o e-mail.",
       "canonical": "https://antrolab.com.br/blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/",
       "robots": "index,follow",
-      "words": 152,
+      "words": 279,
       "images": 1,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "bf06239c"
+      "bodyFingerprint": "82001636"
     },
     {
       "url": "/blog/como-revisar-anexos-para-envio-checklist-de-qualidade/",
@@ -24800,18 +24782,18 @@
     },
     {
       "url": "/blog/como-revisar-estrutura-de-artigos-longos-checklist-de-qualidade/",
-      "title": "Como revisar estrutura de artigos longos: checklist de qualidade | AntroLab",
-      "h1": "Como revisar estrutura de artigos longos: checklist de qualidade",
-      "description": "Leia o resultado como alguém que chega sem o histórico da equipe. Procure referências vagas como isso, acima ou conforme combinado e esclareça a que se...",
+      "title": "Como estruturar um artigo longo sem repetir ideias | AntroLab",
+      "h1": "Como estruturar um artigo longo sem repetir ideias",
+      "description": "Use o teste dos subtítulos para descobrir onde o texto se repete, reorganize as seções e veja um exemplo de roteiro antes e depois da revisão.",
       "canonical": "https://antrolab.com.br/blog/como-revisar-estrutura-de-artigos-longos-checklist-de-qualidade/",
       "robots": "index,follow",
-      "words": 152,
+      "words": 197,
       "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 1,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "a97f9cc9"
+      "bodyFingerprint": "b0b6a40c"
     },
     {
       "url": "/blog/como-revisar-estrutura-semantica-de-artigos-checklist-de-qualidade/",
@@ -26360,18 +26342,18 @@
     },
     {
       "url": "/blog/como-revisar-relatorios-com-muitas-paginas-checklist-de-qualidade/",
-      "title": "Como revisar relatórios com muitas páginas: checklist de qualidade | AntroLab",
-      "h1": "Como revisar relatórios com muitas páginas: checklist de qualidade",
-      "description": "Teste as referências internas depois de inserir ou excluir páginas.",
+      "title": "Como revisar um relatório longo antes de enviar o PDF | AntroLab",
+      "h1": "Como revisar um relatório longo antes de enviar o PDF",
+      "description": "Confira o sumário, a numeração, as tabelas e os anexos de um relatório longo com uma lista prática e um exemplo de revisão após inserir páginas.",
       "canonical": "https://antrolab.com.br/blog/como-revisar-relatorios-com-muitas-paginas-checklist-de-qualidade/",
       "robots": "index,follow",
-      "words": 144,
+      "words": 220,
       "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 1,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "2ed91a2a"
+      "bodyFingerprint": "80940bd3"
     },
     {
       "url": "/blog/como-revisar-reunioes-remotas-checklist-de-qualidade/",
@@ -27620,18 +27602,18 @@
     },
     {
       "url": "/blog/git-rebase-vs-merge-quando-usar/",
-      "title": "Git rebase ou merge: quando usar cada estratégia prática | AntroLab",
-      "h1": "Git rebase ou merge: quando usar cada estratégia prática",
-      "description": "Compare Git rebase e merge, entenda o histórico resultante e escolha uma estratégia segura para integrar branches sem perder rastreabilidade.",
+      "title": "Git rebase vs merge: quando usar cada um e o que muda | AntroLab",
+      "h1": "Git rebase vs merge: quando usar cada um e o que muda",
+      "description": "Veja como merge e rebase afetam os commits e o histórico do Git. Compare exemplos para uma branch local e uma branch compartilhada pela equipe.",
       "canonical": "https://antrolab.com.br/blog/git-rebase-vs-merge-quando-usar/",
       "robots": "index,follow",
-      "words": 285,
+      "words": 373,
       "images": 1,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "b241113a"
+      "bodyFingerprint": "fc37515e"
     },
     {
       "url": "/blog/git-stash-como-salvar-trabalho-temporario/",
@@ -29315,18 +29297,18 @@
     },
     {
       "url": "/blog/ps5-vs-ps5-pro-diferencas-vale-a-pena/",
-      "title": "PS5 vs PS5 Pro: diferenças gráficas, desempenho e como decidir | AntroLab Games",
-      "h1": "PS5 vs PS5 Pro: diferenças gráficas, desempenho e como decidir",
-      "description": "Compare PS5 e PS5 Pro considerando resolução, taxa de quadros, armazenamento, tela e custo total.",
+      "title": "PS5 ou PS5 Pro? Diferenças e quando vale a pena trocar | AntroLab",
+      "h1": "PS5 ou PS5 Pro? Diferenças e quando vale a pena trocar",
+      "description": "Compare gráficos, desempenho, SSD e leitor de discos. Veja quando a troca pelo PS5 Pro faz sentido para a sua TV e os jogos que você já tem.",
       "canonical": "https://antrolab.com.br/blog/ps5-vs-ps5-pro-diferencas-vale-a-pena/",
       "robots": "index,follow",
-      "words": 720,
+      "words": 794,
       "images": 1,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "2e57f976"
+      "bodyFingerprint": "19d2132d"
     },
     {
       "url": "/blog/ps6-rumores-confirmacoes-guia/",
@@ -30275,18 +30257,18 @@
     },
     {
       "url": "/blog/xbox-series-x-vs-series-s-qual-escolher/",
-      "title": "Xbox Series X vs Series S: qual console combina com seu perfil? | AntroLab Games",
-      "h1": "Xbox Series X vs Series S: qual console combina com seu perfil?",
-      "description": "Entenda as diferenças de proposta entre Xbox Series X e Series S, armazenamento, mídia física e experiência em jogos.",
+      "title": "Xbox Series X ou S? Como escolher pelo custo total | AntroLab",
+      "h1": "Xbox Series X ou S? Como escolher pelo custo total",
+      "description": "Compare o preço do console com o custo dos jogos, do espaço extra e do leitor de discos. Veja qual Xbox combina com sua biblioteca e sua TV.",
       "canonical": "https://antrolab.com.br/blog/xbox-series-x-vs-series-s-qual-escolher/",
       "robots": "index,follow",
-      "words": 674,
+      "words": 755,
       "images": 1,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "9909a26f"
+      "bodyFingerprint": "7339693"
     },
     {
       "url": "/blog/zip-e-rar-diferencas/",

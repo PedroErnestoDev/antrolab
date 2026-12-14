@@ -176,3 +176,22 @@ html:not([data-theme]),html[data-theme=dark]{color-scheme:dark;--bg:#09090c;--su
 .lang-switcher-menu{display:none}
 @media(max-width:1024px){.nav{gap:16px}.nav-links{gap:16px}}
 @media(max-width:760px){.site-header{height:68px}.brand{font-size:20px}.nav-links{display:none;position:absolute;top:67px;left:0;right:0;padding:18px 20px 22px;background:var(--surface);border-bottom:1px solid var(--line);box-shadow:var(--shadow);flex-direction:column;align-items:stretch;gap:14px}.nav-links.open{display:flex}.menu-toggle{display:grid}.nav-cta{display:none}.lang-switcher{display:none}.lang-switcher-menu{display:flex;padding-top:14px;border-top:1px solid var(--line);font-size:13px;gap:10px}.header-search.expanded{top:67px}}
+
+.reader-list label {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+  cursor: pointer;
+}
+.reader-list input[type="checkbox"] {
+  flex: 0 0 1.2rem;
+  width: 1.2rem;
+  height: 1.2rem;
+  margin-top: .3em;
+  accent-color: var(--brand);
+}
+.reader-list input:checked + span { text-decoration: line-through; }
+.reader-list button { margin-top: 16px; }
+@media print { .reader-list button { display: none; } }
