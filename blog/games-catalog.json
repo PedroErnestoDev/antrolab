@@ -904,18 +904,6 @@
     "tags": "ps6 rumores próxima geração"
   },
   {
-    "url": "/blog/xbox-series-x-vs-series-s/",
-    "title": "Xbox Series X vs Series S: quais são as diferenças na prática?",
-    "description": "Compare desempenho, resolução, armazenamento, leitor de discos e perfil de uso dos Xbox Series X e Series S.",
-    "category": "Games",
-    "franchise": "Xbox",
-    "platform": [
-      "Xbox"
-    ],
-    "contentType": "Comparativo",
-    "tags": "xbox series x series s"
-  },
-  {
     "url": "/blog/xbox-series-x-vs-series-s-qual-escolher/",
     "title": "Xbox Series X ou S? Como escolher pelo custo total",
     "description": "Compare o preço do console com o custo dos jogos, do espaço extra e do leitor de discos. Veja qual Xbox combina com sua biblioteca e sua TV.",
@@ -926,5 +914,17 @@
     ],
     "contentType": "Comparativo",
     "tags": "xbox series x series s comparação console microsoft"
+  },
+  {
+    "url": "/blog/xbox-series-x-vs-series-s/",
+    "title": "Xbox Series X vs Series S: quais são as diferenças na prática?",
+    "description": "Compare desempenho, resolução, armazenamento, leitor de discos e perfil de uso dos Xbox Series X e Series S.",
+    "category": "Games",
+    "franchise": "Xbox",
+    "platform": [
+      "Xbox"
+    ],
+    "contentType": "Comparativo",
+    "tags": "xbox series x series s"
   }
 ]
