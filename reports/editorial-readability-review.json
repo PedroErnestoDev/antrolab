@@ -1,5 +1,5 @@
 {
-  "scanned": 2405,
+  "scanned": 2410,
   "changed": 182,
   "articles": [
     {
@@ -15348,6 +15348,17 @@
       "flags": []
     },
     {
+      "file": "blog/ipad-mini-a17-pro-vs-galaxy-tab-s10-fe/index.html",
+      "title": "iPad mini (A17 Pro) vs Galaxy Tab S10 FE: qual tablet vale a pena?",
+      "words": 976,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/ipad-pro-m4-vs-galaxy-tab-s10-ultra/index.html",
       "title": "iPad Pro M4 vs Galaxy Tab S10 Ultra: qual tablet premium vale a pena em 2026?",
       "words": 1303,
@@ -15429,6 +15440,17 @@
       "file": "blog/jpeg-progressivo-como-funciona/index.html",
       "title": "JPEG progressivo: como funciona",
       "words": 312,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/kindle-colorsoft-vs-kobo-libra-colour/index.html",
+      "title": "Kindle Colorsoft vs Kobo Libra Colour: qual e-reader colorido vale a pena?",
+      "words": 981,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -15607,6 +15629,17 @@
       "paragraphsSplit": 0,
       "changed": false,
       "flags": []
+    },
+    {
+      "file": "blog/meta-quest-3s-vs-meta-quest-3/index.html",
+      "title": "Meta Quest 3S vs Meta Quest 3: qual headset de VR vale a pena em 2026?",
+      "words": 957,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
     },
     {
       "file": "blog/metadados-exif-fotografias/index.html",
@@ -16067,6 +16100,17 @@
       "paragraphsSplit": 0,
       "changed": false,
       "flags": []
+    },
+    {
+      "file": "blog/pixel-10-vs-iphone-17/index.html",
+      "title": "Pixel 10 vs iPhone 17: qual flagship vale a pena em 2026?",
+      "words": 1041,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
     },
     {
       "file": "blog/pixels-centimetros-resolucao/index.html",
@@ -16672,6 +16716,17 @@
       "paragraphsSplit": 0,
       "changed": false,
       "flags": []
+    },
+    {
+      "file": "blog/sony-wh-1000xm6-vs-bose-quietcomfort-ultra-2/index.html",
+      "title": "Sony WH-1000XM6 vs Bose QuietComfort Ultra 2: qual fone com ANC vale a pena?",
+      "words": 951,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
     },
     {
       "file": "blog/sony-wh-1000xm6-vs-wh-1000xm5/index.html",
