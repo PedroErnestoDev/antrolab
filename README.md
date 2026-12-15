@@ -1,44 +1,48 @@
 # AntroLab
 
-Portal de ferramentas online gratuitas, desenvolvido com HTML5 semântico, CSS3 e JavaScript Vanilla (ES6+). O projeto é estático e publicado pelo GitHub Pages, sem etapa de build.
+**Ferramentas gratuitas e guias de tecnologia para o dia a dia.** A AntroLab é um projeto independente que reúne utilitários online, tutoriais e comparativos de produtos em um site estático.
 
-## Experiência e arquitetura
+[Acessar o site](https://antrolab.com.br/) · [Explorar as ferramentas](https://antrolab.com.br/ferramentas/) · [Ler o blog](https://antrolab.com.br/blog/)
 
-- Interface responsiva com tema claro/escuro.
-- Catálogo pesquisável e filtros por categoria.
-- Navegação e componentes compartilhados gerados por JavaScript.
-- Ferramentas executadas no navegador sempre que possível.
-- Preferências de tema, histórico e consentimento armazenados localmente.
-- Integrações de Google Analytics 4 e Adsterra carregadas conforme as preferências de consentimento.
+## Como a AntroLab é produzida
+
+**ChatGPT e Muse são as IAs usadas até o momento e têm um papel central na criação e na evolução da AntroLab.** Elas são responsáveis por parte do trabalho técnico e editorial do projeto, desde a elaboração de código e a revisão de melhorias no site até a estruturação de pautas, a redação e a atualização de artigos. A direção do projeto e as decisões de publicação cabem à manutenção do site.
+
+O volume de commits reflete esse ritmo de trabalho. O histórico registra publicações em lote, revisões editoriais, atualizações do catálogo e do sitemap, correções de links e ajustes de interface. Mudanças menores também são registradas separadamente quando isso facilita acompanhar e revisar o que mudou.
+
+## Blog
+
+O blog ajuda o leitor a resolver problemas comuns, entender recursos digitais e comparar produtos antes de decidir. O catálogo reúne conteúdos em português e o projeto mantém versões em [inglês](https://antrolab.com.br/en/) e [espanhol](https://antrolab.com.br/es/).
+
+| O que você encontra | Exemplos |
+| --- | --- |
+| Guias para resolver problemas | [Melhorar o sinal de Wi-Fi em casa](https://antrolab.com.br/blog/como-melhorar-sinal-wifi-em-casa/) e [entender por que o celular esquenta](https://antrolab.com.br/blog/celular-esquentando-causas-o-que-fazer/) |
+| Comparativos de produtos | [Apple Watch Ultra 3 e Garmin Fenix 8](https://antrolab.com.br/blog/apple-watch-ultra-3-vs-garmin-fenix-8/) e [Pixel 10 Pro e iPhone 17 Pro](https://antrolab.com.br/blog/pixel-10-pro-vs-iphone-17-pro/) |
+| Tutoriais para usar com as ferramentas | [Comprimir imagens](https://antrolab.com.br/blog/como-comprimir-imagem-online/), [escolher entre WebP, JPG e PNG](https://antrolab.com.br/blog/webp-jpg-png-diferencas/) e [criar um QR Code](https://antrolab.com.br/blog/como-criar-qr-code/) |
 
 ## Ferramentas
 
-- Compressor de imagens JPG, PNG e WebP, preservando o formato original.
-- Conversor de imagens entre PNG, JPEG e WebP.
-- Redimensionador de imagens com controle de proporção.
-- Conversão PNG para WebP e JPG/JPEG para PNG.
-- Gerador de QR Code.
-- Contador de palavras, caracteres, frases e parágrafos.
-- Formatador de texto.
+| Categoria | Ferramentas |
+| --- | --- |
+| Imagens | [Comprimir](https://antrolab.com.br/ferramentas/compressor-imagem/), [converter](https://antrolab.com.br/ferramentas/conversor-imagem/) e [redimensionar](https://antrolab.com.br/ferramentas/redimensionador/). Conversões diretas de [PNG para WebP](https://antrolab.com.br/ferramentas/png-webp/) e [JPG para PNG](https://antrolab.com.br/ferramentas/jpg-png/). |
+| Texto | [Contar palavras e caracteres](https://antrolab.com.br/ferramentas/contador-palavras/) e [formatar texto](https://antrolab.com.br/ferramentas/formatador-texto/). |
+| Utilidades | [Gerar QR Code](https://antrolab.com.br/ferramentas/qr-code/). |
 
-O recurso de PDF permanece fora do catálogo enquanto não houver implementação funcional.
+O catálogo tem busca, filtros por categoria e interface responsiva com tema claro e escuro. As ferramentas processam os dados no navegador sempre que possível. Preferências de tema, histórico e consentimento são armazenados localmente. Google Analytics 4 e Adsterra são carregados conforme as preferências de consentimento.
 
-## Publicação no GitHub Pages
+## Desenvolvimento local
 
-1. Em **Settings → Pages**, selecione **Deploy from a branch**.
-2. Escolha a branch principal e a pasta **/(root)**.
-3. Confirme o domínio personalizado `antrolab.com.br`.
-4. Configure os registros DNS conforme a documentação oficial do GitHub Pages.
-5. Após a validação, habilite **Enforce HTTPS**.
+O site usa HTML5, CSS3 e JavaScript Vanilla. Para testar em uma cópia do repositório, execute na raiz, com Python 3 instalado:
 
-O arquivo `CNAME` contém `antrolab.com.br`. Consulte: https://docs.github.com/pages/configuring-a-custom-domain-for-your-github-pages-site
+```sh
+python3 -m http.server 8000
+```
 
-## Qualidade e manutenção
+Abra [localhost:8000](http://localhost:8000/). O servidor local permite testar os caminhos absolutos usados pelo site, como `/blog/` e `/ferramentas/`.
 
-- O workflow em `.github/workflows/quality.yml` executa verificações de sintaxe JavaScript.
-- A lista de testes manuais está em `docs/QA-CHECKLIST.md`.
-- Antes de publicar mudanças, testar as ferramentas em navegadores desktop e mobile.
-- Revisar periodicamente políticas de privacidade, cookies e termos. O canal de contato deve refletir um endereço real e monitorado.
-- Bibliotecas externas são carregadas por CDN; fixe versões e avalie hospedagem local se for necessário reduzir dependências de terceiros.
+## Verificações e publicação
 
-Os caminhos absolutos iniciados por `/` pressupõem publicação na raiz do domínio personalizado `antrolab.com.br`.
+- O [workflow de qualidade](.github/workflows/quality.yml) usa Node.js 22 para verificar a sintaxe JavaScript, validar catálogo e sitemap, incluindo versões localizadas, e auditar conteúdo, links internos, imagens e SEO.
+- O [checklist de QA](docs/QA-CHECKLIST.md) cobre testes manuais de navegação, responsividade, ferramentas e consentimento.
+- O GitHub Pages publica os arquivos estáticos da raiz de `main`, sem etapa de build. O [CNAME](CNAME) define o domínio `antrolab.com.br`.
+- Para sugerir uma correção em um artigo ou relatar um problema em uma ferramenta, use a [página de contato](https://antrolab.com.br/contato/) e inclua o endereço da página.
