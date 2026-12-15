@@ -1,5 +1,5 @@
 {
-  "scanned": 2395,
+  "scanned": 2400,
   "changed": 182,
   "articles": [
     {
@@ -2147,6 +2147,17 @@
       "paragraphsSplit": 0,
       "changed": false,
       "flags": []
+    },
+    {
+      "file": "blog/commandos-origins-switch-2-deluxe-edition-ja-disponivel/index.html",
+      "title": "Commandos: Origins já chegou ao Switch 2 — Deluxe Edition, mouse no Joy-Con 2 e expansões à parte",
+      "words": 833,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
     },
     {
       "file": "blog/como-agendar-envio-email-gmail/index.html",
@@ -14826,6 +14837,17 @@
       ]
     },
     {
+      "file": "blog/frostpunk-2-the-surge-expansao-final-ja-disponivel/index.html",
+      "title": "Frostpunk 2: The Surge já está disponível — a expansão final transforma nevascas em energia",
+      "words": 887,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/galaxy-a36-5g-vs-moto-g86-5g/index.html",
       "title": "Galaxy A36 5G vs Moto G86 5G: qual celular intermediário vale a pena em 2026?",
       "words": 1168,
@@ -16299,6 +16321,17 @@
       "flags": []
     },
     {
+      "file": "blog/racionais-mcs-terra-de-ninguem-jogo-gratis-como-jogar/index.html",
+      "title": "Racionais MC&#x27;s: Terra de Ninguém é o jogo grátis do grupo — como jogar no celular e no PC",
+      "words": 837,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/rate-limiting-api-como-implementar/index.html",
       "title": "Rate limiting em APIs: controle abuso sem bloquear usuários",
       "words": 290,
@@ -16498,6 +16531,17 @@
       "changed": false,
       "flags": [
         "short-content",
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/sanitarium-enhanced-ja-disponivel-pc-consoles/index.html",
+      "title": "Sanitarium Enhanced já está disponível — o clássico de terror de 1998 chega aos consoles pela primeira vez",
+      "words": 773,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
         "no-external-reference"
       ]
     },
@@ -16937,6 +16981,17 @@
       "paragraphsSplit": 0,
       "changed": false,
       "flags": []
+    },
+    {
+      "file": "blog/yooka-laylee-impossible-lair-definitive-edition-upgrade-gratis/index.html",
+      "title": "Yooka-Laylee and the Impossible Lair: Definitive Edition já saiu — upgrade grátis e modo 120 fps",
+      "words": 861,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
     },
     {
       "file": "blog/zip-e-rar-diferencas/index.html",
