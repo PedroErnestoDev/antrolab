@@ -1,6 +1,6 @@
 {
   "summary": {
-    "articlePagesScanned": 1476,
+    "articlePagesScanned": 1481,
     "issueCounts": {
       "thin-content-review": 1135,
       "description-length": 182,
@@ -10,7 +10,7 @@
     "noindexPages": 334,
     "pagesMissingFromSitemap": 0,
     "noindexPagesCorrectlyExcludedFromSitemap": 334,
-    "pagesWithImages": 1142,
+    "pagesWithImages": 1147,
     "pagesBelow250Words": 1135,
     "duplicateTitleGroups": 0,
     "duplicateDescriptionGroups": 72,
@@ -27181,6 +27181,21 @@
       "bodyFingerprint": "39d1c476"
     },
     {
+      "url": "/blog/duas-contas-whatsapp-mesmo-celular-como-adicionar/",
+      "title": "Duas contas de WhatsApp no mesmo celular: como adicionar sem gambiarra | AntroLab",
+      "h1": "Duas contas de WhatsApp no mesmo celular: como adicionar sem gambiarra",
+      "description": "Separar o número pessoal do número do trabalho sem carregar dois celulares ficou bem mais simples: o próprio WhatsApp permite duas contas no mesmo...",
+      "canonical": "https://antrolab.com.br/blog/duas-contas-whatsapp-mesmo-celular-como-adicionar/",
+      "robots": "index,follow",
+      "words": 905,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 6,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "301f8421"
+    },
+    {
       "url": "/blog/economizar-dados-moveis-celular/",
       "title": "Como economizar dados móveis no celular sem perder o essencial | AntroLab",
       "h1": "Como economizar dados móveis no celular sem perder o essencial",
@@ -28381,6 +28396,21 @@
       "bodyFingerprint": "8633a845"
     },
     {
+      "url": "/blog/limite-noturno-pix-como-configurar-proteger-conta/",
+      "title": "Limite noturno do Pix: como configurar e proteger sua conta | AntroLab",
+      "h1": "Limite noturno do Pix: como configurar e proteger sua conta",
+      "description": "Você tenta fazer um Pix à noite e o banco recusa, mesmo com saldo na conta. Na maioria das vezes, não é erro: é o limite noturno do Pix , uma trava de...",
+      "canonical": "https://antrolab.com.br/blog/limite-noturno-pix-como-configurar-proteger-conta/",
+      "robots": "index,follow",
+      "words": 986,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 5,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "ea437b35"
+    },
+    {
       "url": "/blog/limpar-quebras-linha/",
       "title": "Como limpar quebras de linha desnecessárias | AntroLab",
       "h1": "Como limpar quebras de linha desnecessárias",
@@ -28621,6 +28651,21 @@
       "bodyFingerprint": "f69123d4"
     },
     {
+      "url": "/blog/microsoft-defender-basta-ou-precisa-antivirus-pago/",
+      "title": "Microsoft Defender basta ou você precisa de um antivírus pago? | AntroLab",
+      "h1": "Microsoft Defender basta ou você precisa de um antivírus pago?",
+      "description": "Toda vez que a assinatura do antivírus vence, surge a dúvida: preciso mesmo pagar , se o Windows já vem com o Microsoft Defender? A resposta curta, para a...",
+      "canonical": "https://antrolab.com.br/blog/microsoft-defender-basta-ou-precisa-antivirus-pago/",
+      "robots": "index,follow",
+      "words": 952,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 6,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "f5de2e8f"
+    },
+    {
       "url": "/blog/modelos-documentos-retrabalho/",
       "title": "Como reduzir retrabalho com modelos de documentos | AntroLab",
       "h1": "Como reduzir retrabalho com modelos de documentos",
@@ -28814,6 +28859,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "43631875"
+    },
+    {
+      "url": "/blog/notebooklm-como-usar-estudar-resumir-documentos/",
+      "title": "NotebookLM: como usar a IA do Google para estudar e resumir documentos | AntroLab",
+      "h1": "NotebookLM: como usar a IA do Google para estudar e resumir documentos",
+      "description": "A maioria das IAs responde com base no que aprenderam da internet inteira — e às vezes inventa. O NotebookLM , do Google, faz o contrário: ele trabalha...",
+      "canonical": "https://antrolab.com.br/blog/notebooklm-como-usar-estudar-resumir-documentos/",
+      "robots": "index,follow",
+      "words": 931,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "c3132fae"
     },
     {
       "url": "/blog/nvidia-gtc-2027-data-ia-gpus/",
@@ -29759,6 +29819,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "9244b603"
+    },
+    {
+      "url": "/blog/repetidor-wifi-ou-rede-mesh-qual-escolher/",
+      "title": "Repetidor Wi-Fi ou rede mesh: qual resolve o sinal fraco da sua casa? | AntroLab",
+      "h1": "Repetidor Wi-Fi ou rede mesh: qual resolve o sinal fraco da sua casa?",
+      "description": "O Wi-Fi é ótimo na sala e some no quarto dos fundos. Para resolver, duas soluções disputam a prateleira: o repetidor de sinal , barato e simples, e o...",
+      "canonical": "https://antrolab.com.br/blog/repetidor-wifi-ou-rede-mesh-qual-escolher/",
+      "robots": "index,follow",
+      "words": 977,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 6,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "2ebe2542"
     },
     {
       "url": "/blog/resident-evil-requiem-guia-completo/",

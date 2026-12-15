@@ -1,5 +1,5 @@
 {
-  "scanned": 2400,
+  "scanned": 2405,
   "changed": 182,
   "articles": [
     {
@@ -14608,6 +14608,17 @@
       ]
     },
     {
+      "file": "blog/duas-contas-whatsapp-mesmo-celular-como-adicionar/index.html",
+      "title": "Duas contas de WhatsApp no mesmo celular: como adicionar sem gambiarra",
+      "words": 905,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/economizar-dados-moveis-celular/index.html",
       "title": "Como economizar dados móveis no celular sem perder o essencial",
       "words": 639,
@@ -15446,6 +15457,17 @@
       ]
     },
     {
+      "file": "blog/limite-noturno-pix-como-configurar-proteger-conta/index.html",
+      "title": "Limite noturno do Pix: como configurar e proteger sua conta",
+      "words": 986,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/limpar-quebras-linha/index.html",
       "title": "Como limpar quebras de linha desnecessárias",
       "words": 288,
@@ -15620,6 +15642,17 @@
       ]
     },
     {
+      "file": "blog/microsoft-defender-basta-ou-precisa-antivirus-pago/index.html",
+      "title": "Microsoft Defender basta ou você precisa de um antivírus pago?",
+      "words": 952,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/modelos-documentos-retrabalho/index.html",
       "title": "Como reduzir retrabalho com modelos de documentos",
       "words": 271,
@@ -15757,6 +15790,17 @@
       "changed": false,
       "flags": [
         "short-content",
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/notebooklm-como-usar-estudar-resumir-documentos/index.html",
+      "title": "NotebookLM: como usar a IA do Google para estudar e resumir documentos",
+      "words": 931,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
         "no-external-reference"
       ]
     },
@@ -16450,6 +16494,17 @@
       "changed": false,
       "flags": [
         "short-content",
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/repetidor-wifi-ou-rede-mesh-qual-escolher/index.html",
+      "title": "Repetidor Wi-Fi ou rede mesh: qual resolve o sinal fraco da sua casa?",
+      "words": 977,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
         "no-external-reference"
       ]
     },
