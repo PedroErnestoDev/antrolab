@@ -1,6 +1,6 @@
 {
   "summary": {
-    "articlePagesScanned": 1491,
+    "articlePagesScanned": 1496,
     "issueCounts": {
       "thin-content-review": 1135,
       "description-length": 182,
@@ -10,7 +10,7 @@
     "noindexPages": 334,
     "pagesMissingFromSitemap": 0,
     "noindexPagesCorrectlyExcludedFromSitemap": 334,
-    "pagesWithImages": 1157,
+    "pagesWithImages": 1162,
     "pagesBelow250Words": 1135,
     "duplicateTitleGroups": 0,
     "duplicateDescriptionGroups": 72,
@@ -11371,6 +11371,21 @@
       "bodyFingerprint": "69f77d37"
     },
     {
+      "url": "/blog/celular-hackeado-sinais-o-que-fazer/",
+      "title": "Celular hackeado? Os sinais que importam e o que fazer agora | AntroLab",
+      "h1": "Celular hackeado? Os sinais que importam e o que fazer agora",
+      "description": "O celular esquentando parado na mesa, a bateria sumindo antes do almoço e um código de verificação que você não pediu: foi hackeado? A resposta honesta é...",
+      "canonical": "https://antrolab.com.br/blog/celular-hackeado-sinais-o-que-fazer/",
+      "robots": "index,follow",
+      "words": 1076,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 7,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "57c2c5f5"
+    },
+    {
       "url": "/blog/ces-2027-data-local-o-que-esperar/",
       "title": "CES 2027: data, local e o que esperar da maior feira de tecnologia | AntroLab",
       "h1": "CES 2027: data, local e o que esperar da maior feira de tecnologia",
@@ -11579,6 +11594,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "d40da839"
+    },
+    {
+      "url": "/blog/como-bloquear-rastreamento-apps-iphone-android/",
+      "title": "Como bloquear o rastreamento de aplicativos no iPhone e no Android | AntroLab",
+      "h1": "Como bloquear o rastreamento de aplicativos no iPhone e no Android",
+      "description": "Você pesquisa um tênis num aplicativo e, minutos depois, ele aparece em outro. Na maioria das vezes não é o microfone escutando: é rastreamento —...",
+      "canonical": "https://antrolab.com.br/blog/como-bloquear-rastreamento-apps-iphone-android/",
+      "robots": "index,follow",
+      "words": 909,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 5,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "ef462a17"
     },
     {
       "url": "/blog/como-comprimir-imagem-online/",
@@ -27376,6 +27406,21 @@
       "bodyFingerprint": "ebd4e184"
     },
     {
+      "url": "/blog/esim-internacional-viagem-como-escolher-ativar/",
+      "title": "eSIM internacional para viagem: como escolher, instalar e ativar sem pagar roaming | AntroLab",
+      "h1": "eSIM internacional para viagem: como escolher, instalar e ativar sem pagar roaming",
+      "description": "Chegar a outro país e já sair do aeroporto com internet — para chamar transporte, abrir o mapa e avisar a família — ficou bem mais simples com o eSIM...",
+      "canonical": "https://antrolab.com.br/blog/esim-internacional-viagem-como-escolher-ativar/",
+      "robots": "index,follow",
+      "words": 1177,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 6,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "100edd02"
+    },
+    {
       "url": "/blog/estrategia-formatos-modernos/",
       "title": "Como criar uma estratégia de formatos modernos | AntroLab",
       "h1": "Como criar uma estratégia de formatos modernos",
@@ -27644,6 +27689,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "cee88e1b"
+    },
+    {
+      "url": "/blog/gemini-no-celular-como-usar-ia-google/",
+      "title": "Gemini no celular: como usar a IA do Google no Android e no iPhone | AntroLab",
+      "h1": "Gemini no celular: como usar a IA do Google no Android e no iPhone",
+      "description": "Se você tem uma conta do Google, já tem acesso ao Gemini , o assistente de inteligência artificial da empresa — sem criar cadastro novo e sem pagar para...",
+      "canonical": "https://antrolab.com.br/blog/gemini-no-celular-como-usar-ia-google/",
+      "robots": "index,follow",
+      "words": 955,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "392591d0"
     },
     {
       "url": "/blog/gerenciador-de-senhas-como-usar/",
@@ -28169,6 +28229,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "cf2b1dd6"
+    },
+    {
+      "url": "/blog/icloud-cheio-como-liberar-espaco-iphone/",
+      "title": "iCloud cheio: como liberar espaço no iPhone sem apagar suas fotos | AntroLab",
+      "h1": "iCloud cheio: como liberar espaço no iPhone sem apagar suas fotos",
+      "description": "“Armazenamento do iCloud cheio” é um dos avisos mais irritantes do iPhone — e um dos mais mal compreendidos. Muita gente apaga fotos correndo ou assina um...",
+      "canonical": "https://antrolab.com.br/blog/icloud-cheio-como-liberar-espaco-iphone/",
+      "robots": "index,follow",
+      "words": 999,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 5,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "aae06c4d"
     },
     {
       "url": "/blog/identificar-arquivos-duplicados/",

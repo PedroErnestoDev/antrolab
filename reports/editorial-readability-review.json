@@ -1,5 +1,5 @@
 {
-  "scanned": 2415,
+  "scanned": 2420,
   "changed": 182,
   "articles": [
     {
@@ -2069,6 +2069,17 @@
       ]
     },
     {
+      "file": "blog/celular-hackeado-sinais-o-que-fazer/index.html",
+      "title": "Celular hackeado? Os sinais que importam e o que fazer agora",
+      "words": 1076,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/ces-2027-data-local-o-que-esperar/index.html",
       "title": "CES 2027: data, local e o que esperar da maior feira de tecnologia",
       "words": 704,
@@ -2205,6 +2216,17 @@
       "file": "blog/como-bloquear-chamadas-spam-android-iphone/index.html",
       "title": "Como bloquear chamadas de spam no Android e no iPhone",
       "words": 562,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/como-bloquear-rastreamento-apps-iphone-android/index.html",
+      "title": "Como bloquear o rastreamento de aplicativos no iPhone e no Android",
+      "words": 909,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -14756,6 +14778,17 @@
       ]
     },
     {
+      "file": "blog/esim-internacional-viagem-como-escolher-ativar/index.html",
+      "title": "eSIM internacional para viagem: como escolher, instalar e ativar sem pagar roaming",
+      "words": 1177,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/estrategia-formatos-modernos/index.html",
       "title": "Como criar uma estratégia de formatos modernos",
       "words": 222,
@@ -14944,6 +14977,17 @@
       "paragraphsSplit": 0,
       "changed": false,
       "flags": []
+    },
+    {
+      "file": "blog/gemini-no-celular-como-usar-ia-google/index.html",
+      "title": "Gemini no celular: como usar a IA do Google no Android e no iPhone",
+      "words": 955,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
     },
     {
       "file": "blog/gerenciador-de-senhas-como-usar/index.html",
@@ -15301,6 +15345,17 @@
       "file": "blog/hollow-knight-silksong-sea-of-sorrow-expansao-gratis-como-comecar/index.html",
       "title": "Silksong: Sea of Sorrow já saiu grátis — como começar a expansão e o que ela adiciona",
       "words": 967,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/icloud-cheio-como-liberar-espaco-iphone/index.html",
+      "title": "iCloud cheio: como liberar espaço no iPhone sem apagar suas fotos",
+      "words": 999,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
