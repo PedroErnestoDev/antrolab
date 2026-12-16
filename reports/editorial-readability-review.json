@@ -1,5 +1,5 @@
 {
-  "scanned": 2410,
+  "scanned": 2415,
   "changed": 182,
   "articles": [
     {
@@ -1926,6 +1926,17 @@
       "changed": false,
       "flags": [
         "short-content",
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/attack-on-titan-3-ja-disponivel-historia-completa-preco/index.html",
+      "title": "Attack on Titan 3 já está disponível: a saga completa, abertura do MAPPA e preço no Brasil",
+      "words": 787,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
         "no-external-reference"
       ]
     },
@@ -14608,6 +14619,17 @@
       ]
     },
     {
+      "file": "blog/dragon-quest-monsters-the-withered-world-ja-disponivel-demo/index.html",
+      "title": "Dragon Quest Monsters: The Withered World já está disponível — demo grátis, preço e plataformas",
+      "words": 723,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/duas-contas-whatsapp-mesmo-celular-como-adicionar/index.html",
       "title": "Duas contas de WhatsApp no mesmo celular: como adicionar sem gambiarra",
       "words": 905,
@@ -15240,6 +15262,17 @@
       "changed": false,
       "flags": [
         "short-content"
+      ]
+    },
+    {
+      "file": "blog/haul-yeah-lancamento-hoje-preco-coop-demo-gratis/index.html",
+      "title": "Haul Yeah! lança hoje: carregar o caminhão é metade do jogo — preço, co-op e demo grátis",
+      "words": 868,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
       ]
     },
     {
@@ -16247,6 +16280,17 @@
       ]
     },
     {
+      "file": "blog/professor-layton-new-world-of-steam-ja-disponivel-enigmas/index.html",
+      "title": "Professor Layton and the New World of Steam já está disponível: Steam Bison, enigmas e plataformas",
+      "words": 730,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/proteger-arquivo-env-segredos-git/index.html",
       "title": "Arquivo .env: proteja segredos e evite vazamentos no Git",
       "words": 268,
@@ -16732,6 +16776,17 @@
       "file": "blog/sony-wh-1000xm6-vs-wh-1000xm5/index.html",
       "title": "Sony WH-1000XM6 vs WH-1000XM5: o upgrade vale a pena?",
       "words": 894,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/stage-tour-ja-disponivel-95-musicas-instrumentos-preco/index.html",
+      "title": "Stage Tour já está disponível: 95 músicas, guitarras Gibson e como jogar sem instrumento",
+      "words": 767,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
