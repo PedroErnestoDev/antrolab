@@ -1,5 +1,5 @@
 {
-  "scanned": 2420,
+  "scanned": 2425,
   "changed": 182,
   "articles": [
     {
@@ -34,6 +34,17 @@
       ]
     },
     {
+      "file": "blog/airpods-pro-3-vs-galaxy-buds4-pro/index.html",
+      "title": "AirPods Pro 3 vs Galaxy Buds4 Pro: qual fone com ANC vale a pena?",
+      "words": 861,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/android-depuracao-usb-desativar-seguranca/index.html",
       "title": "Depuração USB no Android: como ativar e usar com segurança",
       "words": 280,
@@ -53,6 +64,17 @@
       "paragraphsSplit": 0,
       "changed": false,
       "flags": []
+    },
+    {
+      "file": "blog/apple-watch-series-12-vs-garmin-venu-4/index.html",
+      "title": "Apple Watch Series 12 vs Garmin Venu 4: qual smartwatch vale a pena?",
+      "words": 896,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
     },
     {
       "file": "blog/apple-watch-ultra-3-vs-garmin-fenix-8/index.html",
@@ -14941,6 +14963,17 @@
       "flags": []
     },
     {
+      "file": "blog/galaxy-s25-ultra-vs-pixel-10-pro-xl/index.html",
+      "title": "Galaxy S25 Ultra vs Pixel 10 Pro XL: qual Android topo de linha vale a pena?",
+      "words": 917,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/galaxy-watch-8-vs-apple-watch-series-11/index.html",
       "title": "Galaxy Watch 8 vs Apple Watch Series 11: qual smartwatch vale a pena em 2026?",
       "words": 1239,
@@ -15614,6 +15647,17 @@
       ]
     },
     {
+      "file": "blog/macbook-air-m4-vs-dell-xps-13/index.html",
+      "title": "MacBook Air M4 vs Dell XPS 13: qual notebook fino vale a pena?",
+      "words": 860,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/macbook-air-m4-vs-galaxy-book5-pro/index.html",
       "title": "MacBook Air M4 vs Galaxy Book5 Pro: qual notebook vale a pena?",
       "words": 1222,
@@ -15847,6 +15891,17 @@
       "paragraphsSplit": 0,
       "changed": false,
       "flags": []
+    },
+    {
+      "file": "blog/nintendo-switch-2-vs-rog-xbox-ally-x/index.html",
+      "title": "Nintendo Switch 2 vs ROG Xbox Ally X: qual portátil vale a pena?",
+      "words": 904,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
     },
     {
       "file": "blog/nintendo-switch-2-vs-steam-deck-oled/index.html",
