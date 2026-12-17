@@ -1,5 +1,5 @@
 {
-  "scanned": 2425,
+  "scanned": 2430,
   "changed": 182,
   "articles": [
     {
@@ -53,6 +53,17 @@
       "changed": false,
       "flags": [
         "short-content",
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/animal-shelter-2-xbox-ja-disponivel-abrigo-animais-coop/index.html",
+      "title": "Animal Shelter 2 já está disponível no Xbox: cuide do abrigo, adote e jogue em co-op",
+      "words": 740,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
         "no-external-reference"
       ]
     },
@@ -14914,6 +14925,17 @@
       ]
     },
     {
+      "file": "blog/fortnite-winterfest-2026-comeca-hoje-14-presentes-gratis/index.html",
+      "title": "Fortnite Winterfest 2026 começa hoje: 14 presentes grátis, duas skins e até quando vai",
+      "words": 846,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/forza-horizon-6-ps5-data-lancamento-o-que-esperar/index.html",
       "title": "Forza Horizon 6 no PS5: data de lançamento, o que muda e o que esperar",
       "words": 1307,
@@ -16401,6 +16423,17 @@
       ]
     },
     {
+      "file": "blog/promocao-fim-de-ano-steam-2026-comeca-hoje-horario/index.html",
+      "title": "Promoção de Fim de Ano da Steam 2026 começa hoje às 15h: até quando vai e como aproveitar",
+      "words": 780,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/proteger-arquivo-env-segredos-git/index.html",
       "title": "Arquivo .env: proteja segredos e evite vazamentos no Git",
       "words": 268,
@@ -16561,6 +16594,17 @@
       "paragraphsSplit": 0,
       "changed": false,
       "flags": []
+    },
+    {
+      "file": "blog/quasimorph-xbox-ja-disponivel-rpg-extracao-turnos/index.html",
+      "title": "Quasimorph já está disponível no Xbox: o RPG de extração em que morrer custa tudo",
+      "words": 758,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
     },
     {
       "file": "blog/racionais-mcs-terra-de-ninguem-jogo-gratis-como-jogar/index.html",
@@ -17019,6 +17063,17 @@
       "file": "blog/the-game-awards-2026-lista-completa-vencedores/index.html",
       "title": "The Game Awards 2026: lista completa de vencedores",
       "words": 1673,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/the-precinct-switch-2-ja-disponivel-policial-averno-city/index.html",
+      "title": "The Precinct já está disponível no Switch 2: seja a polícia em Averno City nos anos 80",
+      "words": 750,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
