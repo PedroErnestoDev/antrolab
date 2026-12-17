@@ -1,5 +1,5 @@
 {
-  "scanned": 2435,
+  "scanned": 2440,
   "changed": 182,
   "articles": [
     {
@@ -60,6 +60,17 @@
       "file": "blog/animal-shelter-2-xbox-ja-disponivel-abrigo-animais-coop/index.html",
       "title": "Animal Shelter 2 já está disponível no Xbox: cuide do abrigo, adote e jogue em co-op",
       "words": 740,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/apple-tv-4k-vs-fire-tv-stick-4k-max/index.html",
+      "title": "Apple TV 4K vs Fire TV Stick 4K Max: qual aparelho de streaming vale a pena?",
+      "words": 839,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -14672,6 +14683,17 @@
       "flags": []
     },
     {
+      "file": "blog/dji-osmo-pocket-3-vs-insta360-ace-pro-2/index.html",
+      "title": "DJI Osmo Pocket 3 vs Insta360 Ace Pro 2: qual câmera de vlog vale a pena?",
+      "words": 851,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/dns-over-https-navegador-configurar/index.html",
       "title": "DNS over HTTPS: como ativar no navegador com segurança",
       "words": 298,
@@ -15544,6 +15566,17 @@
       "paragraphsSplit": 0,
       "changed": false,
       "flags": []
+    },
+    {
+      "file": "blog/ipad-air-m3-vs-ipad-pro-m4/index.html",
+      "title": "iPad Air M3 vs iPad Pro M4: qual tablet da Apple vale a pena?",
+      "words": 864,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
     },
     {
       "file": "blog/ipad-mini-a17-pro-vs-galaxy-tab-s10-fe/index.html",
@@ -16962,6 +16995,17 @@
       "flags": []
     },
     {
+      "file": "blog/sony-wf-1000xm5-vs-bose-quietcomfort-ultra-earbuds-2/index.html",
+      "title": "Sony WF-1000XM5 vs Bose QuietComfort Ultra Earbuds 2: qual fone com ANC vale a pena?",
+      "words": 828,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/sony-wh-1000xm5-vs-bose-quietcomfort-ultra/index.html",
       "title": "Sony WH-1000XM5 vs Bose QuietComfort Ultra: qual fone com ANC é melhor?",
       "words": 1186,
@@ -17366,6 +17410,17 @@
       "paragraphsSplit": 0,
       "changed": false,
       "flags": []
+    },
+    {
+      "file": "blog/xiaomi-15-ultra-vs-galaxy-s25-ultra/index.html",
+      "title": "Xiaomi 15 Ultra vs Galaxy S25 Ultra: qual Android Ultra vale a pena?",
+      "words": 929,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
     },
     {
       "file": "blog/yooka-laylee-impossible-lair-definitive-edition-upgrade-gratis/index.html",

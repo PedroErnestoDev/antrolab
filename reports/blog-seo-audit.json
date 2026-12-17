@@ -1,6 +1,6 @@
 {
   "summary": {
-    "articlePagesScanned": 1511,
+    "articlePagesScanned": 1516,
     "issueCounts": {
       "thin-content-review": 1135,
       "description-length": 182,
@@ -10,7 +10,7 @@
     "noindexPages": 334,
     "pagesMissingFromSitemap": 0,
     "noindexPagesCorrectlyExcludedFromSitemap": 334,
-    "pagesWithImages": 1177,
+    "pagesWithImages": 1182,
     "pagesBelow250Words": 1135,
     "duplicateTitleGroups": 0,
     "duplicateDescriptionGroups": 72,
@@ -8459,6 +8459,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "49a1fe43"
+    },
+    {
+      "url": "/blog/apple-tv-4k-vs-fire-tv-stick-4k-max/",
+      "title": "Apple TV 4K vs Fire TV Stick 4K Max: qual aparelho de streaming vale a pena? | AntroLab",
+      "h1": "Apple TV 4K vs Fire TV Stick 4K Max: qual aparelho de streaming vale a pena?",
+      "description": "Compare Apple TV 4K e Fire TV Stick 4K Max em desempenho, imagem, armazenamento, controle, ecossistema e preço.",
+      "canonical": "https://antrolab.com.br/blog/apple-tv-4k-vs-fire-tv-stick-4k-max/",
+      "robots": "index,follow",
+      "words": 839,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "12f33c20"
     },
     {
       "url": "/blog/apple-watch-se-3-vs-melhores-smartwatches-mesma-faixa-preco/",
@@ -27271,6 +27286,21 @@
       "bodyFingerprint": "5e2df2b3"
     },
     {
+      "url": "/blog/dji-osmo-pocket-3-vs-insta360-ace-pro-2/",
+      "title": "DJI Osmo Pocket 3 vs Insta360 Ace Pro 2: qual câmera de vlog vale a pena? | AntroLab",
+      "h1": "DJI Osmo Pocket 3 vs Insta360 Ace Pro 2: qual câmera de vlog vale a pena?",
+      "description": "Compare DJI Osmo Pocket 3 e Insta360 Ace Pro 2 em sensor, estabilização, vídeo 8K, resistência à água, bateria e preço.",
+      "canonical": "https://antrolab.com.br/blog/dji-osmo-pocket-3-vs-insta360-ace-pro-2/",
+      "robots": "index,follow",
+      "words": 851,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "6d83e518"
+    },
+    {
       "url": "/blog/dns-over-https-navegador-configurar/",
       "title": "DNS over HTTPS: como ativar no navegador com segurança | AntroLab",
       "h1": "DNS over HTTPS: como ativar no navegador com segurança",
@@ -28499,6 +28529,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "498883af"
+    },
+    {
+      "url": "/blog/ipad-air-m3-vs-ipad-pro-m4/",
+      "title": "iPad Air M3 vs iPad Pro M4: qual tablet da Apple vale a pena? | AntroLab",
+      "h1": "iPad Air M3 vs iPad Pro M4: qual tablet da Apple vale a pena?",
+      "description": "Compare iPad Air M3 e iPad Pro M4 em tela OLED, ProMotion, desempenho, Face ID, portas, armazenamento e preço.",
+      "canonical": "https://antrolab.com.br/blog/ipad-air-m3-vs-ipad-pro-m4/",
+      "robots": "index,follow",
+      "words": 864,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "14b93fa1"
     },
     {
       "url": "/blog/ipad-mini-a17-pro-vs-galaxy-tab-s10-fe/",
@@ -30451,6 +30496,21 @@
       "bodyFingerprint": "f675924"
     },
     {
+      "url": "/blog/sony-wf-1000xm5-vs-bose-quietcomfort-ultra-earbuds-2/",
+      "title": "Sony WF-1000XM5 vs Bose QuietComfort Ultra Earbuds 2: qual fone com ANC vale a pena? | AntroLab",
+      "h1": "Sony WF-1000XM5 vs Bose QuietComfort Ultra Earbuds 2: qual fone com ANC vale a pena?",
+      "description": "Compare Sony WF-1000XM5 e Bose QuietComfort Ultra Earbuds (2ª geração) em cancelamento de ruído, som, bateria, conforto e preço.",
+      "canonical": "https://antrolab.com.br/blog/sony-wf-1000xm5-vs-bose-quietcomfort-ultra-earbuds-2/",
+      "robots": "index,follow",
+      "words": 828,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "2f73e4c3"
+    },
+    {
       "url": "/blog/sony-wh-1000xm5-vs-bose-quietcomfort-ultra/",
       "title": "Sony WH-1000XM5 vs Bose QuietComfort Ultra: qual fone com ANC é melhor? | AntroLab",
       "h1": "Sony WH-1000XM5 vs Bose QuietComfort Ultra: qual fone com ANC é melhor?",
@@ -31004,6 +31064,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "7339693"
+    },
+    {
+      "url": "/blog/xiaomi-15-ultra-vs-galaxy-s25-ultra/",
+      "title": "Xiaomi 15 Ultra vs Galaxy S25 Ultra: qual Android Ultra vale a pena? | AntroLab",
+      "h1": "Xiaomi 15 Ultra vs Galaxy S25 Ultra: qual Android Ultra vale a pena?",
+      "description": "Compare Xiaomi 15 Ultra e Galaxy S25 Ultra em câmeras Leica, tela, bateria, carregamento, S Pen, atualizações e preço no Brasil.",
+      "canonical": "https://antrolab.com.br/blog/xiaomi-15-ultra-vs-galaxy-s25-ultra/",
+      "robots": "index,follow",
+      "words": 929,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "d2d663ef"
     },
     {
       "url": "/blog/yooka-laylee-impossible-lair-definitive-edition-upgrade-gratis/",
