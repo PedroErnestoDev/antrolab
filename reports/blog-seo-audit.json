@@ -1,6 +1,6 @@
 {
   "summary": {
-    "articlePagesScanned": 1521,
+    "articlePagesScanned": 1526,
     "issueCounts": {
       "thin-content-review": 1135,
       "description-length": 182,
@@ -10,7 +10,7 @@
     "noindexPages": 334,
     "pagesMissingFromSitemap": 0,
     "noindexPagesCorrectlyExcludedFromSitemap": 334,
-    "pagesWithImages": 1187,
+    "pagesWithImages": 1192,
     "pagesBelow250Words": 1135,
     "duplicateTitleGroups": 0,
     "duplicateDescriptionGroups": 72,
@@ -11326,6 +11326,21 @@
       "bodyFingerprint": "d05bc6f8"
     },
     {
+      "url": "/blog/bloquear-aplicativos-senha-biometria-android-iphone/",
+      "title": "Como bloquear aplicativos com senha ou biometria no Android e no iPhone | AntroLab",
+      "h1": "Como bloquear aplicativos com senha ou biometria no Android e no iPhone",
+      "description": "Banco, fotos e conversas pedindo Face ID, digital ou senha para abrir: veja o caminho nativo no iPhone e nas principais marcas de Android, sem app duvidoso.",
+      "canonical": "https://antrolab.com.br/blog/bloquear-aplicativos-senha-biometria-android-iphone/",
+      "robots": "index,follow",
+      "words": 982,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 6,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "dcef1d24"
+    },
+    {
       "url": "/blog/bmp-arquivos-grandes/",
       "title": "BMP: por que esse formato gera arquivos grandes | AntroLab",
       "h1": "BMP: por que esse formato gera arquivos grandes",
@@ -14804,6 +14819,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "2d579e2a"
+    },
+    {
+      "url": "/blog/como-imprimir-pelo-celular-android-iphone/",
+      "title": "Como imprimir pelo celular no Android e no iPhone (e o que fazer se a impressora não aparecer) | AntroLab",
+      "h1": "Como imprimir pelo celular no Android e no iPhone (e o que fazer se a impressora não aparecer)",
+      "description": "Foto, PDF ou boleto direto do celular: veja como imprimir pelo Wi-Fi com AirPrint no iPhone e pelo serviço de impressão ou Mopria no Android, sem computador.",
+      "canonical": "https://antrolab.com.br/blog/como-imprimir-pelo-celular-android-iphone/",
+      "robots": "index,follow",
+      "words": 849,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 5,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "76b532be"
     },
     {
       "url": "/blog/como-liberar-espaco-google-fotos-sem-apagar-lembrancas/",
@@ -29671,6 +29701,21 @@
       "bodyFingerprint": "55d30d7a"
     },
     {
+      "url": "/blog/pix-automatico-como-funciona-ativar-cancelar/",
+      "title": "Pix Automático: como funciona, como ativar e como cancelar sem cair em juros | AntroLab",
+      "h1": "Pix Automático: como funciona, como ativar e como cancelar sem cair em juros",
+      "description": "Conta de luz, academia, escola, streaming, condomínio: o Pix Automático foi criado pelo Banco Central para pagar esse tipo de cobrança recorrente sem você...",
+      "canonical": "https://antrolab.com.br/blog/pix-automatico-como-funciona-ativar-cancelar/",
+      "robots": "index,follow",
+      "words": 889,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 5,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "e2d45858"
+    },
+    {
       "url": "/blog/pixel-10-pro-vs-iphone-17-pro/",
       "title": "Pixel 10 Pro vs iPhone 17 Pro: qual flagship compacto vale a pena em 2026? | AntroLab",
       "h1": "Pixel 10 Pro vs iPhone 17 Pro: qual flagship compacto vale a pena em 2026?",
@@ -30886,6 +30931,21 @@
       "bodyFingerprint": "737a1681"
     },
     {
+      "url": "/blog/transcrever-audio-whatsapp-em-texto-como-ativar/",
+      "title": "Como transcrever áudio do WhatsApp em texto: ative a função e leia sem ouvir | AntroLab",
+      "h1": "Como transcrever áudio do WhatsApp em texto: ative a função e leia sem ouvir",
+      "description": "O WhatsApp transforma mensagens de voz em texto no próprio celular, em português. Veja como ativar no Android e no iPhone e o que fazer quando a opção não aparece.",
+      "canonical": "https://antrolab.com.br/blog/transcrever-audio-whatsapp-em-texto-como-ativar/",
+      "robots": "index,follow",
+      "words": 740,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 5,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "7a20a3ac"
+    },
+    {
       "url": "/blog/transferir-arquivos-celular-pc-sem-cabo/",
       "title": "Como transferir arquivos do celular para o PC sem cabo | AntroLab",
       "h1": "Como transferir arquivos do celular para o PC sem cabo",
@@ -30914,6 +30974,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "cee14174"
+    },
+    {
+      "url": "/blog/transformar-foto-em-pdf-celular-android-iphone/",
+      "title": "Como transformar foto em PDF no celular (Android e iPhone), sem instalar nada | AntroLab",
+      "h1": "Como transformar foto em PDF no celular (Android e iPhone), sem instalar nada",
+      "description": "Documento fotografado, comprovante ou várias páginas: veja como juntar fotos em um único PDF no Android e no iPhone usando recursos que já vêm no aparelho.",
+      "canonical": "https://antrolab.com.br/blog/transformar-foto-em-pdf-celular-android-iphone/",
+      "robots": "index,follow",
+      "words": 832,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 6,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "b8a5b6d2"
     },
     {
       "url": "/blog/until-dawn-2-data-lancamento-historia-o-que-esperar/",

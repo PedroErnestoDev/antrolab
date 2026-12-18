@@ -1,5 +1,5 @@
 {
-  "scanned": 2445,
+  "scanned": 2450,
   "changed": 182,
   "articles": [
     {
@@ -2030,6 +2030,17 @@
       "file": "blog/bioshock-memento-mori-anuncio-the-game-awards-2026/index.html",
       "title": "BioShock: Memento Mori é anunciado no The Game Awards 2026 — e o remake do primeiro BioShock também",
       "words": 1500,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/bloquear-aplicativos-senha-biometria-android-iphone/index.html",
+      "title": "Como bloquear aplicativos com senha ou biometria no Android e no iPhone",
+      "words": 982,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -4761,6 +4772,17 @@
       "file": "blog/como-gravar-tela-celular-android-iphone/index.html",
       "title": "Como gravar a tela do celular no Android e no iPhone",
       "words": 563,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/como-imprimir-pelo-celular-android-iphone/index.html",
+      "title": "Como imprimir pelo celular no Android e no iPhone (e o que fazer se a impressora não aparecer)",
+      "words": 849,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -16390,6 +16412,17 @@
       ]
     },
     {
+      "file": "blog/pix-automatico-como-funciona-ativar-cancelar/index.html",
+      "title": "Pix Automático: como funciona, como ativar e como cancelar sem cair em juros",
+      "words": 889,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/pixel-10-pro-vs-iphone-17-pro/index.html",
       "title": "Pixel 10 Pro vs iPhone 17 Pro: qual flagship compacto vale a pena em 2026?",
       "words": 1372,
@@ -17281,6 +17314,17 @@
       ]
     },
     {
+      "file": "blog/transcrever-audio-whatsapp-em-texto-como-ativar/index.html",
+      "title": "Como transcrever áudio do WhatsApp em texto: ative a função e leia sem ouvir",
+      "words": 740,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/transferir-arquivos-celular-pc-sem-cabo/index.html",
       "title": "Como transferir arquivos do celular para o PC sem cabo",
       "words": 444,
@@ -17295,6 +17339,17 @@
       "file": "blog/transferir-dados-para-celular-novo/index.html",
       "title": "Como transferir tudo para o celular novo sem perder fotos, conversas e contas",
       "words": 737,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/transformar-foto-em-pdf-celular-android-iphone/index.html",
+      "title": "Como transformar foto em PDF no celular (Android e iPhone), sem instalar nada",
+      "words": 832,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
