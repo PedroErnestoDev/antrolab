@@ -1,5 +1,5 @@
 {
-  "scanned": 2450,
+  "scanned": 2455,
   "changed": 182,
   "articles": [
     {
@@ -37,6 +37,17 @@
       "file": "blog/airpods-pro-3-vs-galaxy-buds4-pro/index.html",
       "title": "AirPods Pro 3 vs Galaxy Buds4 Pro: qual fone com ANC vale a pena?",
       "words": 861,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/amazfit-balance-2-vs-galaxy-watch-8/index.html",
+      "title": "Amazfit Balance 2 vs Galaxy Watch 8: qual smartwatch vale a pena?",
+      "words": 745,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -15643,6 +15654,17 @@
       "flags": []
     },
     {
+      "file": "blog/iphone-16e-vs-galaxy-s25-fe/index.html",
+      "title": "iPhone 16e vs Galaxy S25 FE: qual premium acessível vale a pena?",
+      "words": 731,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/iphone-17-pro-max-vs-galaxy-s25-ultra/index.html",
       "title": "iPhone 17 Pro Max vs Galaxy S25 Ultra: qual flagship premium vale a pena em 2026?",
       "words": 1416,
@@ -15699,6 +15721,17 @@
       "paragraphsSplit": 0,
       "changed": false,
       "flags": []
+    },
+    {
+      "file": "blog/jbl-tune-770nc-vs-sony-wh-ch720n/index.html",
+      "title": "JBL Tune 770NC vs Sony WH-CH720N: qual fone com ANC vale a pena?",
+      "words": 680,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
     },
     {
       "file": "blog/jogos-gratis-steam-fim-de-semana-palworld-marathon-ark-dezembro-2026/index.html",
@@ -16475,6 +16508,17 @@
       ]
     },
     {
+      "file": "blog/poco-x7-pro-vs-galaxy-a56-5g/index.html",
+      "title": "POCO X7 Pro vs Galaxy A56 5G: qual intermediário vale a pena?",
+      "words": 757,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/pokemon-legends-z-a-guia-comecar/index.html",
       "title": "Pokémon Legends: Z-A — guia para começar: iniciantes, batalhas em tempo real e Lumiose City",
       "words": 1104,
@@ -17117,6 +17161,17 @@
       "file": "blog/sony-wh-1000xm6-vs-wh-1000xm5/index.html",
       "title": "Sony WH-1000XM6 vs WH-1000XM5: o upgrade vale a pena?",
       "words": 894,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/sony-zv-e10-ii-vs-canon-eos-r50/index.html",
+      "title": "Sony ZV-E10 II vs Canon EOS R50: qual câmera vale a pena?",
+      "words": 822,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
