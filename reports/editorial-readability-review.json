@@ -1,5 +1,5 @@
 {
-  "scanned": 2460,
+  "scanned": 2465,
   "changed": 182,
   "articles": [
     {
@@ -2138,6 +2138,17 @@
       "file": "blog/cdn-de-imagens/index.html",
       "title": "O que é CDN de imagens e quando vale a pena",
       "words": 326,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/celular-caiu-na-agua-o-que-fazer-sem-arroz/index.html",
+      "title": "Celular caiu na água: o que fazer nos primeiros minutos (e por que arroz não resolve)",
+      "words": 917,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -15022,6 +15033,17 @@
       ]
     },
     {
+      "file": "blog/formatar-celular-antes-de-vender-apagar-dados/index.html",
+      "title": "Como formatar o celular antes de vender: apague seus dados sem travar o aparelho",
+      "words": 896,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/formato-ideal-logotipos/index.html",
       "title": "Como escolher formato para logotipos",
       "words": 213,
@@ -16518,6 +16540,17 @@
       "flags": []
     },
     {
+      "file": "blog/planilha-de-gastos-google-planilhas-controle-financeiro/index.html",
+      "title": "Planilha de gastos no Google Planilhas: monte seu controle financeiro grátis",
+      "words": 858,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/plateup-gratis-epic-games-store-ate-hoje-13h/index.html",
       "title": "PlateUp! está grátis na Epic só até hoje às 13h: monte seu restaurante com até 4 amigos",
       "words": 797,
@@ -17162,6 +17195,17 @@
       ]
     },
     {
+      "file": "blog/som-do-celular-abafado-como-limpar-alto-falante/index.html",
+      "title": "Som do celular abafado ou baixo: como limpar o alto-falante sem danificar",
+      "words": 917,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/sony-wf-1000xm5-vs-airpods-pro-2/index.html",
       "title": "Sony WF-1000XM5 vs AirPods Pro 2: qual fone com ANC vale a pena em 2026?",
       "words": 1234,
@@ -17316,6 +17360,17 @@
       "file": "blog/testar-qr-code/index.html",
       "title": "Como testar um QR Code antes de imprimir",
       "words": 306,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/teste-de-velocidade-internet-como-interpretar-download-upload-ping/index.html",
+      "title": "Teste de velocidade da internet: como interpretar download, upload, ping e jitter",
+      "words": 959,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
