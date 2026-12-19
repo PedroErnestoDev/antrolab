@@ -1,11 +1,22 @@
 {
-  "scanned": 2455,
+  "scanned": 2460,
   "changed": 182,
   "articles": [
     {
       "file": "blog/007-first-light-guia-jogo-james-bond/index.html",
       "title": "007 First Light: guia do jogo do James Bond — história, gameplay e plataformas",
       "words": 1244,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/ace-combat-8-demo-gratis-quatro-missoes-ps5-xbox-steam/index.html",
+      "title": "Ace Combat 8 libera demo grátis com as 4 primeiras missões no PS5, Xbox e Steam — e o progresso continua no jogo completo",
+      "words": 818,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -2228,6 +2239,17 @@
       "paragraphsSplit": 0,
       "changed": false,
       "flags": []
+    },
+    {
+      "file": "blog/circle-empires-gratis-gog-ate-21-dezembro-sem-drm/index.html",
+      "title": "Circle Empires está grátis na GOG até segunda (21) às 11h: estratégia em tempo real, sem DRM e para sempre na biblioteca",
+      "words": 744,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
     },
     {
       "file": "blog/clair-obscur-expedition-33-guia-comecar/index.html",
@@ -16496,6 +16518,17 @@
       "flags": []
     },
     {
+      "file": "blog/plateup-gratis-epic-games-store-ate-hoje-13h/index.html",
+      "title": "PlateUp! está grátis na Epic só até hoje às 13h: monte seu restaurante com até 4 amigos",
+      "words": 797,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/png8-png24-diferenca/index.html",
       "title": "PNG-8 e PNG-24: qual a diferença",
       "words": 214,
@@ -16511,6 +16544,17 @@
       "file": "blog/poco-x7-pro-vs-galaxy-a56-5g/index.html",
       "title": "POCO X7 Pro vs Galaxy A56 5G: qual intermediário vale a pena?",
       "words": 757,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/pokemon-go-clone-raid-day-hoje-mewtwo-armadura-horario/index.html",
+      "title": "Pokémon GO hoje: Clone Raid Day traz clones de volta e Mewtwo de Armadura das 14h às 17h, sem shiny",
+      "words": 756,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -17361,6 +17405,17 @@
       "file": "blog/tomb-raider-legacy-of-atlantis-data-lancamento-o-que-esperar/index.html",
       "title": "Tomb Raider: Legacy of Atlantis chega em 12 de fevereiro de 2027 — o que esperar do remake",
       "words": 1147,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/trails-beyond-the-horizon-2-remakes-sky-3rd-zero-anunciados/index.html",
+      "title": "Falcom anuncia Trails beyond the Horizon II para 2027 e remakes completos de Sky the 3rd e Trails from Zero",
+      "words": 825,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
