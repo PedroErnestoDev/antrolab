@@ -1,6 +1,6 @@
 {
   "summary": {
-    "articlePagesScanned": 1556,
+    "articlePagesScanned": 1561,
     "issueCounts": {
       "thin-content-review": 1135,
       "description-length": 182,
@@ -10,7 +10,7 @@
     "noindexPages": 334,
     "pagesMissingFromSitemap": 0,
     "noindexPagesCorrectlyExcludedFromSitemap": 334,
-    "pagesWithImages": 1222,
+    "pagesWithImages": 1227,
     "pagesBelow250Words": 1135,
     "duplicateTitleGroups": 0,
     "duplicateDescriptionGroups": 72,
@@ -8414,6 +8414,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "fe1aa8d0"
+    },
+    {
+      "url": "/blog/airpods-4-vs-galaxy-buds3/",
+      "title": "AirPods 4 vs Galaxy Buds3: qual fone sem fio vale a pena? | AntroLab",
+      "h1": "AirPods 4 vs Galaxy Buds3: qual fone sem fio vale a pena?",
+      "description": "AirPods 4 com ANC conversa melhor com iPhone; Galaxy Buds3 dura mais por carga, tem IP57 e controle de volume na haste. Compare ANC, bateria, conforto e ecossistema.",
+      "canonical": "https://antrolab.com.br/blog/airpods-4-vs-galaxy-buds3/",
+      "robots": "index,follow",
+      "words": 746,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "ca59eb1d"
     },
     {
       "url": "/blog/airpods-pro-2-vs-galaxy-buds3-pro/",
@@ -27991,6 +28006,21 @@
       "bodyFingerprint": "1560a410"
     },
     {
+      "url": "/blog/galaxy-tab-s10-plus-vs-ipad-air-m3/",
+      "title": "Galaxy Tab S10+ vs iPad Air M3: qual tablet premium vale a pena? | AntroLab",
+      "h1": "Galaxy Tab S10+ vs iPad Air M3: qual tablet premium vale a pena?",
+      "description": "Galaxy Tab S10+ e iPad Air M3 são os tablets premium de Samsung e Apple para quem não quer pagar o preço dos modelos Pro e Ultra. No papel, o Samsung...",
+      "canonical": "https://antrolab.com.br/blog/galaxy-tab-s10-plus-vs-ipad-air-m3/",
+      "robots": "index,follow",
+      "words": 807,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "be0f0a4d"
+    },
+    {
       "url": "/blog/galaxy-watch-8-vs-apple-watch-series-11/",
       "title": "Galaxy Watch 8 vs Apple Watch Series 11: qual smartwatch vale a pena em 2026? | AntroLab",
       "h1": "Galaxy Watch 8 vs Apple Watch Series 11: qual smartwatch vale a pena em 2026?",
@@ -28994,6 +29024,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "b5573fc"
+    },
+    {
+      "url": "/blog/kindle-paperwhite-vs-kindle-colorsoft/",
+      "title": "Kindle Paperwhite vs Kindle Colorsoft: a tela colorida vale a pena? | AntroLab",
+      "h1": "Kindle Paperwhite vs Kindle Colorsoft: a tela colorida vale a pena?",
+      "description": "Kindle Paperwhite e Kindle Colorsoft têm o mesmo tamanho de tela, a mesma resistência à água e a mesma luz quente ajustável. A diferença real é uma só: o...",
+      "canonical": "https://antrolab.com.br/blog/kindle-paperwhite-vs-kindle-colorsoft/",
+      "robots": "index,follow",
+      "words": 758,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "afb3320e"
     },
     {
       "url": "/blog/kindle-paperwhite-vs-kobo-libra-colour/",
@@ -30016,6 +30061,21 @@
       "bodyFingerprint": "523f1ecb"
     },
     {
+      "url": "/blog/pixel-watch-4-vs-galaxy-watch-8/",
+      "title": "Pixel Watch 4 vs Galaxy Watch 8: qual smartwatch Android vale a pena? | AntroLab",
+      "h1": "Pixel Watch 4 vs Galaxy Watch 8: qual smartwatch Android vale a pena?",
+      "description": "Pixel Watch 4 e Galaxy Watch 8 são os dois smartwatches Wear OS mais completos para quem usa Android, mas eles resolvem problemas diferentes. O Google...",
+      "canonical": "https://antrolab.com.br/blog/pixel-watch-4-vs-galaxy-watch-8/",
+      "robots": "index,follow",
+      "words": 856,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "ce3362f9"
+    },
+    {
       "url": "/blog/pixels-centimetros-resolucao/",
       "title": "Pixels, centímetros e resolução: entenda as diferenças | AntroLab",
       "h1": "Pixels, centímetros e resolução: entenda as diferenças",
@@ -30839,6 +30899,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "ef61a7eb"
+    },
+    {
+      "url": "/blog/rtx-5070-vs-rx-9070-xt/",
+      "title": "RTX 5070 vs RX 9070 XT: qual placa de vídeo vale a pena para jogar em 1440p? | AntroLab",
+      "h1": "RTX 5070 vs RX 9070 XT: qual placa de vídeo vale a pena para jogar em 1440p?",
+      "description": "RTX 5070 e RX 9070 XT disputam o mesmo bolso de quem monta PC para jogar em 1440p, mas não são placas equivalentes: em desempenho bruto de rasterização, a...",
+      "canonical": "https://antrolab.com.br/blog/rtx-5070-vs-rx-9070-xt/",
+      "robots": "index,follow",
+      "words": 832,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 4,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "58136328"
     },
     {
       "url": "/blog/sanitarium-enhanced-ja-disponivel-pc-consoles/",

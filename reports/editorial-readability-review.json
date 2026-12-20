@@ -1,5 +1,5 @@
 {
-  "scanned": 2480,
+  "scanned": 2485,
   "changed": 182,
   "articles": [
     {
@@ -28,6 +28,17 @@
       "file": "blog/ace-combat-8-demo-gratis-quatro-missoes-ps5-xbox-steam/index.html",
       "title": "Ace Combat 8 libera demo grátis com as 4 primeiras missões no PS5, Xbox e Steam — e o progresso continua no jogo completo",
       "words": 818,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/airpods-4-vs-galaxy-buds3/index.html",
+      "title": "AirPods 4 vs Galaxy Buds3: qual fone sem fio vale a pena?",
+      "words": 746,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -15205,6 +15216,17 @@
       ]
     },
     {
+      "file": "blog/galaxy-tab-s10-plus-vs-ipad-air-m3/index.html",
+      "title": "Galaxy Tab S10+ vs iPad Air M3: qual tablet premium vale a pena?",
+      "words": 807,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/galaxy-watch-8-vs-apple-watch-series-11/index.html",
       "title": "Galaxy Watch 8 vs Apple Watch Series 11: qual smartwatch vale a pena em 2026?",
       "words": 1239,
@@ -15891,6 +15913,17 @@
       "file": "blog/kindle-colorsoft-vs-kobo-libra-colour/index.html",
       "title": "Kindle Colorsoft vs Kobo Libra Colour: qual e-reader colorido vale a pena?",
       "words": 981,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/kindle-paperwhite-vs-kindle-colorsoft/index.html",
+      "title": "Kindle Paperwhite vs Kindle Colorsoft: a tela colorida vale a pena?",
+      "words": 758,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -16641,6 +16674,17 @@
       ]
     },
     {
+      "file": "blog/pixel-watch-4-vs-galaxy-watch-8/index.html",
+      "title": "Pixel Watch 4 vs Galaxy Watch 8: qual smartwatch Android vale a pena?",
+      "words": 856,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/pixels-centimetros-resolucao/index.html",
       "title": "Pixels, centímetros e resolução: entenda as diferenças",
       "words": 304,
@@ -17246,6 +17290,17 @@
       "changed": false,
       "flags": [
         "short-content",
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/rtx-5070-vs-rx-9070-xt/index.html",
+      "title": "RTX 5070 vs RX 9070 XT: qual placa de vídeo vale a pena para jogar em 1440p?",
+      "words": 832,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
         "no-external-reference"
       ]
     },
