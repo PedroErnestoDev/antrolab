@@ -1,6 +1,6 @@
 {
   "summary": {
-    "articlePagesScanned": 1541,
+    "articlePagesScanned": 1546,
     "issueCounts": {
       "thin-content-review": 1135,
       "description-length": 182,
@@ -10,7 +10,7 @@
     "noindexPages": 334,
     "pagesMissingFromSitemap": 0,
     "noindexPagesCorrectlyExcludedFromSitemap": 334,
-    "pagesWithImages": 1207,
+    "pagesWithImages": 1212,
     "pagesBelow250Words": 1135,
     "duplicateTitleGroups": 0,
     "duplicateDescriptionGroups": 72,
@@ -27976,6 +27976,21 @@
       "bodyFingerprint": "cee88e1b"
     },
     {
+      "url": "/blog/garmin-forerunner-570-vs-apple-watch-series-12/",
+      "title": "Garmin Forerunner 570 vs Apple Watch Series 12: qual escolher? | AntroLab",
+      "h1": "Garmin Forerunner 570 vs Apple Watch Series 12: qual escolher?",
+      "description": "Forerunner 570 é relógio de corrida com GPS multibanda e bateria de dias; Apple Watch Series 12 é smartwatch completo com saúde avançada. Compare e decida.",
+      "canonical": "https://antrolab.com.br/blog/garmin-forerunner-570-vs-apple-watch-series-12/",
+      "robots": "index,follow",
+      "words": 718,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 2,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "11ecffd1"
+    },
+    {
       "url": "/blog/gemini-no-celular-como-usar-ia-google/",
       "title": "Gemini no celular: como usar a IA do Google no Android e no iPhone | AntroLab",
       "h1": "Gemini no celular: como usar a IA do Google no Android e no iPhone",
@@ -28651,6 +28666,21 @@
       "bodyFingerprint": "3111e358"
     },
     {
+      "url": "/blog/ipad-11-a16-vs-galaxy-tab-s10-fe/",
+      "title": "iPad 11 (A16) vs Galaxy Tab S10 FE: qual tablet vale a pena? | AntroLab",
+      "h1": "iPad 11 (A16) vs Galaxy Tab S10 FE: qual tablet vale a pena?",
+      "description": "iPad 11 com chip A16 é mais rápido; Galaxy Tab S10 FE traz S Pen na caixa, tela de 90 Hz, IP68 e microSD. Compare desempenho, bateria e custo total.",
+      "canonical": "https://antrolab.com.br/blog/ipad-11-a16-vs-galaxy-tab-s10-fe/",
+      "robots": "index,follow",
+      "words": 684,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 2,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "d13dbeb6"
+    },
+    {
       "url": "/blog/ipad-air-m3-vs-galaxy-tab-s10-fe/",
       "title": "iPad Air M3 vs Galaxy Tab S10 FE: qual tablet vale a pena? | AntroLab",
       "h1": "iPad Air M3 vs Galaxy Tab S10 FE: qual tablet vale a pena?",
@@ -29309,6 +29339,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "9a5794db"
+    },
+    {
+      "url": "/blog/moto-g86-5g-vs-redmi-note-14-pro-5g/",
+      "title": "Moto G86 5G vs Redmi Note 14 Pro 5G: qual intermediário vale a pena? | AntroLab",
+      "h1": "Moto G86 5G vs Redmi Note 14 Pro 5G: qual intermediário vale a pena?",
+      "description": "Moto G86 5G e Redmi Note 14 Pro 5G usam chips quase iguais. Compare tela, câmeras, bateria, carregamento e preço para decidir sem cair no número maior.",
+      "canonical": "https://antrolab.com.br/blog/moto-g86-5g-vs-redmi-note-14-pro-5g/",
+      "robots": "index,follow",
+      "words": 719,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 2,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "c27c796f"
     },
     {
       "url": "/blog/mwc-barcelona-2027-data-temas-conectividade/",
@@ -30826,6 +30871,21 @@
       "bodyFingerprint": "7527de3b"
     },
     {
+      "url": "/blog/sony-wh-1000xm6-vs-airpods-max-2/",
+      "title": "Sony WH-1000XM6 vs AirPods Max 2: qual fone premium vale a pena? | AntroLab",
+      "h1": "Sony WH-1000XM6 vs AirPods Max 2: qual fone premium vale a pena?",
+      "description": "WH-1000XM6 é mais leve, dobra e dura 30 horas; AirPods Max 2 aposta em construção, som espacial e ecossistema Apple. Compare ANC, bateria e preço.",
+      "canonical": "https://antrolab.com.br/blog/sony-wh-1000xm6-vs-airpods-max-2/",
+      "robots": "index,follow",
+      "words": 695,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 2,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "cbacfb1b"
+    },
+    {
       "url": "/blog/sony-wh-1000xm6-vs-bose-quietcomfort-ultra-2/",
       "title": "Sony WH-1000XM6 vs Bose QuietComfort Ultra 2: qual fone com ANC vale a pena? | AntroLab",
       "h1": "Sony WH-1000XM6 vs Bose QuietComfort Ultra 2: qual fone com ANC vale a pena?",
@@ -30899,6 +30959,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "314b202b"
+    },
+    {
+      "url": "/blog/steam-deck-oled-vs-legion-go-s/",
+      "title": "Steam Deck OLED vs Legion Go S: qual portátil gamer vale a pena? | AntroLab",
+      "h1": "Steam Deck OLED vs Legion Go S: qual portátil gamer vale a pena?",
+      "description": "Steam Deck OLED tem a tela mais bonita e trackpads; Legion Go S tem tela maior de 120 Hz e versões mais fortes. Compare desempenho, bateria e sistema.",
+      "canonical": "https://antrolab.com.br/blog/steam-deck-oled-vs-legion-go-s/",
+      "robots": "index,follow",
+      "words": 721,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 2,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "c990871d"
     },
     {
       "url": "/blog/steam-deck-oled-vs-rog-ally-x/",

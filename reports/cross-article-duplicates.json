@@ -1,5 +1,5 @@
 {
-  "scanned": 2465,
+  "scanned": 2470,
   "affected": 1609,
   "indexableAffected": 1271,
   "identicalBodyGroups": [
@@ -12709,6 +12709,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/garmin-forerunner-570-vs-apple-watch-series-12/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 12,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/gemini-no-celular-como-usar-ia-google/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -12987,6 +12996,15 @@
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 14,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/ipad-11-a16-vs-galaxy-tab-s10-fe/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 10,
       "shared": 0,
       "emptyHeadings": [],
       "sharedRatio": 0
@@ -13297,6 +13315,15 @@
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 2,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/moto-g86-5g-vs-redmi-note-14-pro-5g/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 12,
       "shared": 0,
       "emptyHeadings": [],
       "sharedRatio": 0
@@ -13876,6 +13903,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/sony-wh-1000xm6-vs-airpods-max-2/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 12,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/sony-wh-1000xm6-vs-bose-quietcomfort-ultra-2/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -13922,6 +13958,15 @@
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 30,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/steam-deck-oled-vs-legion-go-s/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 12,
       "shared": 0,
       "emptyHeadings": [],
       "sharedRatio": 0

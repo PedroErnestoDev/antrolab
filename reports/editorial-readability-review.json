@@ -1,5 +1,5 @@
 {
-  "scanned": 2465,
+  "scanned": 2470,
   "changed": 182,
   "articles": [
     {
@@ -15188,6 +15188,17 @@
       "flags": []
     },
     {
+      "file": "blog/garmin-forerunner-570-vs-apple-watch-series-12/index.html",
+      "title": "Garmin Forerunner 570 vs Apple Watch Series 12: qual escolher?",
+      "words": 718,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/gemini-no-celular-como-usar-ia-google/index.html",
       "title": "Gemini no celular: como usar a IA do Google no Android e no iPhone",
       "words": 955,
@@ -15650,6 +15661,17 @@
       "file": "blog/instagram-hackeado-como-recuperar-conta/index.html",
       "title": "Instagram hackeado: como recuperar a conta, mesmo sem e-mail e telefone",
       "words": 820,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/ipad-11-a16-vs-galaxy-tab-s10-fe/index.html",
+      "title": "iPad 11 (A16) vs Galaxy Tab S10 FE: qual tablet vale a pena?",
+      "words": 684,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -16122,6 +16144,17 @@
       "changed": false,
       "flags": [
         "short-content",
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/moto-g86-5g-vs-redmi-note-14-pro-5g/index.html",
+      "title": "Moto G86 5G vs Redmi Note 14 Pro 5G: qual intermediário vale a pena?",
+      "words": 719,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
         "no-external-reference"
       ]
     },
@@ -17235,6 +17268,17 @@
       "flags": []
     },
     {
+      "file": "blog/sony-wh-1000xm6-vs-airpods-max-2/index.html",
+      "title": "Sony WH-1000XM6 vs AirPods Max 2: qual fone premium vale a pena?",
+      "words": 695,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/sony-wh-1000xm6-vs-bose-quietcomfort-ultra-2/index.html",
       "title": "Sony WH-1000XM6 vs Bose QuietComfort Ultra 2: qual fone com ANC vale a pena?",
       "words": 951,
@@ -17282,6 +17326,17 @@
       "file": "blog/star-wars-galactic-racer-the-game-awards-2026/index.html",
       "title": "Star Wars: Galactic Racer vence Melhor Esporte/Corrida no The Game Awards 2026",
       "words": 1516,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/steam-deck-oled-vs-legion-go-s/index.html",
+      "title": "Steam Deck OLED vs Legion Go S: qual portátil gamer vale a pena?",
+      "words": 721,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
