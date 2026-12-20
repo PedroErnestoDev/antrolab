@@ -1,6 +1,6 @@
 {
   "summary": {
-    "articlePagesScanned": 1551,
+    "articlePagesScanned": 1556,
     "issueCounts": {
       "thin-content-review": 1135,
       "description-length": 182,
@@ -10,7 +10,7 @@
     "noindexPages": 334,
     "pagesMissingFromSitemap": 0,
     "noindexPagesCorrectlyExcludedFromSitemap": 334,
-    "pagesWithImages": 1217,
+    "pagesWithImages": 1222,
     "pagesBelow250Words": 1135,
     "duplicateTitleGroups": 0,
     "duplicateDescriptionGroups": 72,
@@ -11461,6 +11461,21 @@
       "bodyFingerprint": "4820edf7"
     },
     {
+      "url": "/blog/cartao-virtual-compras-online-como-criar-usar/",
+      "title": "Cartão virtual para compras online: como criar, usar e apagar sem expor seu cartão físico | AntroLab",
+      "h1": "Cartão virtual para compras online: como criar, usar e apagar sem expor seu cartão físico",
+      "description": "Digitar o número do cartão físico em cada loja da internet é entregar a chave principal da sua fatura para dezenas de sites. O cartão virtual resolve isso...",
+      "canonical": "https://antrolab.com.br/blog/cartao-virtual-compras-online-como-criar-usar/",
+      "robots": "index,follow",
+      "words": 916,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "7bb0171a"
+    },
+    {
       "url": "/blog/carteira-digital-no-celular-como-usar/",
       "title": "Carteira digital no celular: como pagar por aproximação e usar com segurança | AntroLab",
       "h1": "Carteira digital no celular: como pagar por aproximação e usar com segurança",
@@ -11519,6 +11534,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "ddc872e4"
+    },
+    {
+      "url": "/blog/celular-controle-remoto-smart-tv-como-usar/",
+      "title": "Como usar o celular como controle remoto da Smart TV (Samsung, LG, Roku e Android TV) | AntroLab",
+      "h1": "Como usar o celular como controle remoto da Smart TV (Samsung, LG, Roku e Android TV)",
+      "description": "Controle sumiu, pilha acabou ou digitar busca na TV é um sofrimento? Veja o app certo para cada marca e como parear o celular com a TV pelo Wi-Fi.",
+      "canonical": "https://antrolab.com.br/blog/celular-controle-remoto-smart-tv-como-usar/",
+      "robots": "index,follow",
+      "words": 935,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "dada739b"
     },
     {
       "url": "/blog/celular-esquentando-causas-o-que-fazer/",
@@ -27766,6 +27796,21 @@
       "bodyFingerprint": "2e7ba3b0"
     },
     {
+      "url": "/blog/fone-bluetooth-nao-conecta-como-resolver/",
+      "title": "Fone Bluetooth não conecta? Como resolver no celular e no PC, do teste simples ao reset | AntroLab",
+      "h1": "Fone Bluetooth não conecta? Como resolver no celular e no PC, do teste simples ao reset",
+      "description": "Fone que não aparece na lista, conecta e cai ou só toca de um lado: siga a ordem certa de testes antes de concluir que ele estragou.",
+      "canonical": "https://antrolab.com.br/blog/fone-bluetooth-nao-conecta-como-resolver/",
+      "robots": "index,follow",
+      "words": 1002,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "cc09e880"
+    },
+    {
       "url": "/blog/fontes-incorporadas-pdf/",
       "title": "Fontes incorporadas em PDF: por que são importantes | AntroLab",
       "h1": "Fontes incorporadas em PDF: por que são importantes",
@@ -29519,6 +29564,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "e12c4a49"
+    },
+    {
+      "url": "/blog/notebook-lento-o-que-fazer-sem-formatar/",
+      "title": "Notebook lento: o que fazer para deixar o Windows mais rápido sem formatar | AntroLab",
+      "h1": "Notebook lento: o que fazer para deixar o Windows mais rápido sem formatar",
+      "description": "Antes de formatar ou trocar de máquina, veja os ajustes gratuitos que mais pesam: programas que abrem sozinhos, disco cheio, atualizações e o gargalo real do seu PC.",
+      "canonical": "https://antrolab.com.br/blog/notebook-lento-o-que-fazer-sem-formatar/",
+      "robots": "index,follow",
+      "words": 905,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "ad01f3e9"
     },
     {
       "url": "/blog/notebook-superaquecendo-diagnosticar-temperatura/",
@@ -31394,6 +31454,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "c8b850e4"
+    },
+    {
+      "url": "/blog/ver-senhas-salvas-celular-chrome-apagar/",
+      "title": "Como ver as senhas salvas no celular e no Chrome (e apagar as que você não usa) | AntroLab",
+      "h1": "Como ver as senhas salvas no celular e no Chrome (e apagar as que você não usa)",
+      "description": "Esqueceu uma senha que o navegador guardou? Veja onde encontrar as senhas salvas no Android, no iPhone e no computador, e como fazer a limpeza com segurança.",
+      "canonical": "https://antrolab.com.br/blog/ver-senhas-salvas-celular-chrome-apagar/",
+      "robots": "index,follow",
+      "words": 951,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "2feb5966"
     },
     {
       "url": "/blog/verificacao-em-duas-etapas-ativar-google-whatsapp-instagram/",

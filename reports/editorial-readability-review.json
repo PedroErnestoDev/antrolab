@@ -1,5 +1,5 @@
 {
-  "scanned": 2475,
+  "scanned": 2480,
   "changed": 182,
   "articles": [
     {
@@ -2135,6 +2135,17 @@
       ]
     },
     {
+      "file": "blog/cartao-virtual-compras-online-como-criar-usar/index.html",
+      "title": "Cartão virtual para compras online: como criar, usar e apagar sem expor seu cartão físico",
+      "words": 916,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/carteira-digital-no-celular-como-usar/index.html",
       "title": "Carteira digital no celular: como pagar por aproximação e usar com segurança",
       "words": 745,
@@ -2171,6 +2182,17 @@
       "file": "blog/celular-caiu-na-agua-o-que-fazer-sem-arroz/index.html",
       "title": "Celular caiu na água: o que fazer nos primeiros minutos (e por que arroz não resolve)",
       "words": 917,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/celular-controle-remoto-smart-tv-como-usar/index.html",
+      "title": "Como usar o celular como controle remoto da Smart TV (Samsung, LG, Roku e Android TV)",
+      "words": 935,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -15044,6 +15066,17 @@
       ]
     },
     {
+      "file": "blog/fone-bluetooth-nao-conecta-como-resolver/index.html",
+      "title": "Fone Bluetooth não conecta? Como resolver no celular e no PC, do teste simples ao reset",
+      "words": 1002,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/fontes-incorporadas-pdf/index.html",
       "title": "Fontes incorporadas em PDF: por que são importantes",
       "words": 310,
@@ -16273,6 +16306,17 @@
       "changed": false,
       "flags": [
         "short-content",
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/notebook-lento-o-que-fazer-sem-formatar/index.html",
+      "title": "Notebook lento: o que fazer para deixar o Windows mais rápido sem formatar",
+      "words": 905,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
         "no-external-reference"
       ]
     },
@@ -17652,6 +17696,17 @@
       "changed": false,
       "flags": [
         "short-content",
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/ver-senhas-salvas-celular-chrome-apagar/index.html",
+      "title": "Como ver as senhas salvas no celular e no Chrome (e apagar as que você não usa)",
+      "words": 951,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
         "no-external-reference"
       ]
     },
