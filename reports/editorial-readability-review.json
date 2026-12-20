@@ -1,11 +1,22 @@
 {
-  "scanned": 2470,
+  "scanned": 2475,
   "changed": 182,
   "articles": [
     {
       "file": "blog/007-first-light-guia-jogo-james-bond/index.html",
       "title": "007 First Light: guia do jogo do James Bond — história, gameplay e plataformas",
       "words": 1244,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/1000xresist-gratis-epic-games-store-ate-hoje-13h/index.html",
+      "title": "1000xRESIST está grátis na Epic só até hoje às 13h: a aventura sci-fi que emocionou a crítica",
+      "words": 776,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -2127,6 +2138,17 @@
       "file": "blog/carteira-digital-no-celular-como-usar/index.html",
       "title": "Carteira digital no celular: como pagar por aproximação e usar com segurança",
       "words": 745,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/cast-n-chill-ps5-xbox-21-dezembro-pesca-coop-local/index.html",
+      "title": "Cast n Chill chega ao PS5 e ao Xbox amanhã (21): pesca relaxante com co-op local e modo idle",
+      "words": 704,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -15800,6 +15822,17 @@
       ]
     },
     {
+      "file": "blog/jigokuraku-celestial-clash-hoje-21h-tres-times-hells-paradise/index.html",
+      "title": "Jigokuraku ganha hoje o modo Celestial Clash: três times, três batalhas e missões por tempo limitado",
+      "words": 715,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/jogos-gratis-steam-fim-de-semana-palworld-marathon-ark-dezembro-2026/index.html",
       "title": "Palworld, Marathon e ARK grátis para jogar na Steam neste fim de semana — prazos e horários",
       "words": 935,
@@ -16323,6 +16356,17 @@
       "file": "blog/ocr-em-pdf/index.html",
       "title": "OCR em PDF: como transformar imagem em texto",
       "words": 429,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/oneshot-the-pancake-episode-gratis-steam-22-dezembro-niko/index.html",
+      "title": "OneShot: The Pancake Episode chega grátis à Steam em 22 de dezembro — Niko ensina a receita da mãe",
+      "words": 686,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -17682,6 +17726,17 @@
       "file": "blog/webp-jpg-png-diferencas/index.html",
       "title": "WebP, JPG e PNG: diferenças e quando usar cada formato",
       "words": 364,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/where-winds-meet-jiangnan-expansao-gratis-25-dezembro-hangzhou/index.html",
+      "title": "Where Winds Meet: expansão Jiangnan chega grátis em 25 de dezembro com a cidade de Hangzhou",
+      "words": 718,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
