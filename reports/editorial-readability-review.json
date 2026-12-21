@@ -1,5 +1,5 @@
 {
-  "scanned": 2490,
+  "scanned": 2495,
   "changed": 182,
   "articles": [
     {
@@ -2071,6 +2071,17 @@
       ]
     },
     {
+      "file": "blog/bateria-inchada-celular-sinais-o-que-fazer/index.html",
+      "title": "Bateria inchada no celular: sinais, riscos e o que fazer (e o que nunca fazer)",
+      "words": 908,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/bioshock-memento-mori-anuncio-the-game-awards-2026/index.html",
       "title": "BioShock: Memento Mori é anunciado no The Game Awards 2026 — e o remake do primeiro BioShock também",
       "words": 1500,
@@ -2133,6 +2144,17 @@
       "paragraphsSplit": 0,
       "changed": false,
       "flags": []
+    },
+    {
+      "file": "blog/camera-celular-embacada-como-limpar-lente/index.html",
+      "title": "Câmera do celular embaçada: como limpar a lente sem arranhar e quando é defeito",
+      "words": 848,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
     },
     {
       "file": "blog/caracteres-invisiveis-copiar-texto/index.html",
@@ -15737,6 +15759,17 @@
       ]
     },
     {
+      "file": "blog/impressora-wifi-nao-imprime-como-resolver/index.html",
+      "title": "Impressora Wi-Fi não imprime ou aparece offline: como resolver sem chamar técnico",
+      "words": 869,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/indices-postgresql-como-escolher/index.html",
       "title": "Índices no PostgreSQL: escolha o tipo certo para consultas",
       "words": 308,
@@ -16181,6 +16214,17 @@
       ]
     },
     {
+      "file": "blog/microfone-celular-nao-funciona-como-resolver/index.html",
+      "title": "Microfone do celular não funciona? Como testar e resolver no Android e no iPhone",
+      "words": 873,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/microsoft-defender-basta-ou-precisa-antivirus-pago/index.html",
       "title": "Microsoft Defender basta ou você precisa de um antivírus pago?",
       "words": 952,
@@ -16218,6 +16262,17 @@
       "file": "blog/modo-aviao-para-que-serve-quando-usar/index.html",
       "title": "Modo avião: para que serve e quando usar no celular",
       "words": 705,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/modo-foco-celular-como-usar-android-iphone/index.html",
+      "title": "Modo Foco no celular: como usar no Android e no iPhone para silenciar sem sumir",
+      "words": 819,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,

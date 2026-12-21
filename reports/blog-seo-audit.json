@@ -1,6 +1,6 @@
 {
   "summary": {
-    "articlePagesScanned": 1566,
+    "articlePagesScanned": 1571,
     "issueCounts": {
       "thin-content-review": 1135,
       "description-length": 182,
@@ -10,7 +10,7 @@
     "noindexPages": 334,
     "pagesMissingFromSitemap": 0,
     "noindexPagesCorrectlyExcludedFromSitemap": 334,
-    "pagesWithImages": 1232,
+    "pagesWithImages": 1237,
     "pagesBelow250Words": 1135,
     "duplicateTitleGroups": 0,
     "duplicateDescriptionGroups": 72,
@@ -11371,6 +11371,21 @@
       "bodyFingerprint": "3b67cacb"
     },
     {
+      "url": "/blog/bateria-inchada-celular-sinais-o-que-fazer/",
+      "title": "Bateria inchada no celular: sinais, riscos e o que fazer (e o que nunca fazer) | AntroLab",
+      "h1": "Bateria inchada no celular: sinais, riscos e o que fazer (e o que nunca fazer)",
+      "description": "Tela levantando, tampa descolando ou celular balançando na mesa? Veja como reconhecer a bateria inchada, o que fazer na hora e por que não dá para esperar.",
+      "canonical": "https://antrolab.com.br/blog/bateria-inchada-celular-sinais-o-que-fazer/",
+      "robots": "index,follow",
+      "words": 908,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "a7d1649f"
+    },
+    {
       "url": "/blog/bioshock-memento-mori-anuncio-the-game-awards-2026/",
       "title": "BioShock: Memento Mori é anunciado no The Game Awards 2026 — e o remake do primeiro BioShock também | AntroLab",
       "h1": "BioShock: Memento Mori é anunciado no The Game Awards 2026 — e o remake do primeiro BioShock também",
@@ -11459,6 +11474,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "7b40886c"
+    },
+    {
+      "url": "/blog/camera-celular-embacada-como-limpar-lente/",
+      "title": "Câmera do celular embaçada: como limpar a lente sem arranhar e quando é defeito | AntroLab",
+      "h1": "Câmera do celular embaçada: como limpar a lente sem arranhar e quando é defeito",
+      "description": "Foto com névoa, brilho estourado contra a luz ou imagem sem nitidez? Na maioria dos casos é gordura na lente. Veja a limpeza certa e os sinais de umidade interna.",
+      "canonical": "https://antrolab.com.br/blog/camera-celular-embacada-como-limpar-lente/",
+      "robots": "index,follow",
+      "words": 848,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "650946d7"
     },
     {
       "url": "/blog/caracteres-invisiveis-copiar-texto/",
@@ -28756,6 +28786,21 @@
       "bodyFingerprint": "f3bba01"
     },
     {
+      "url": "/blog/impressora-wifi-nao-imprime-como-resolver/",
+      "title": "Impressora Wi-Fi não imprime ou aparece offline: como resolver sem chamar técnico | AntroLab",
+      "h1": "Impressora Wi-Fi não imprime ou aparece offline: como resolver sem chamar técnico",
+      "description": "A impressora sumiu da rede, aparece offline ou a fila travou? Veja a ordem certa de checagem: rede 2,4 GHz, mesma rede, fila, driver e o IP que muda sozinho.",
+      "canonical": "https://antrolab.com.br/blog/impressora-wifi-nao-imprime-como-resolver/",
+      "robots": "index,follow",
+      "words": 869,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "55a4ced1"
+    },
+    {
       "url": "/blog/indices-postgresql-como-escolher/",
       "title": "Índices no PostgreSQL: escolha o tipo certo para consultas | AntroLab",
       "h1": "Índices no PostgreSQL: escolha o tipo certo para consultas",
@@ -29386,6 +29431,21 @@
       "bodyFingerprint": "f69123d4"
     },
     {
+      "url": "/blog/microfone-celular-nao-funciona-como-resolver/",
+      "title": "Microfone do celular não funciona? Como testar e resolver no Android e no iPhone | AntroLab",
+      "h1": "Microfone do celular não funciona? Como testar e resolver no Android e no iPhone",
+      "description": "Ninguém te ouve na ligação ou o áudio do WhatsApp sai mudo? Veja como testar cada microfone, conferir permissões e separar defeito de ajuste errado.",
+      "canonical": "https://antrolab.com.br/blog/microfone-celular-nao-funciona-como-resolver/",
+      "robots": "index,follow",
+      "words": 873,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "89cf9b9b"
+    },
+    {
       "url": "/blog/microsoft-defender-basta-ou-precisa-antivirus-pago/",
       "title": "Microsoft Defender basta ou você precisa de um antivírus pago? | AntroLab",
       "h1": "Microsoft Defender basta ou você precisa de um antivírus pago?",
@@ -29444,6 +29504,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "4dd879f5"
+    },
+    {
+      "url": "/blog/modo-foco-celular-como-usar-android-iphone/",
+      "title": "Modo Foco no celular: como usar no Android e no iPhone para silenciar sem sumir | AntroLab",
+      "h1": "Modo Foco no celular: como usar no Android e no iPhone para silenciar sem sumir",
+      "description": "Trabalho, estudo e sono sem interrupção, mas com as pessoas certas podendo te chamar. Veja como configurar o Modo Foco, exceções e horários nos dois sistemas.",
+      "canonical": "https://antrolab.com.br/blog/modo-foco-celular-como-usar-android-iphone/",
+      "robots": "index,follow",
+      "words": 819,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "318f8ecb"
     },
     {
       "url": "/blog/modo-nao-perturbe-android-iphone-configurar/",
