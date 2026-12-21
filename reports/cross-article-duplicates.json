@@ -1,5 +1,5 @@
 {
-  "scanned": 2495,
+  "scanned": 2500,
   "affected": 1609,
   "indexableAffected": 1271,
   "identicalBodyGroups": [
@@ -12530,6 +12530,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/dji-neo-2-vs-dji-mini-4k/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 12,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/dji-osmo-action-5-pro-vs-gopro-hero13-black/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -12590,6 +12599,15 @@
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 17,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/echo-dot-5-geracao-vs-google-nest-mini/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 12,
       "shared": 0,
       "emptyHeadings": [],
       "sharedRatio": 0
@@ -12745,6 +12763,15 @@
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 21,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/galaxy-s25-plus-vs-iphone-17/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 12,
       "shared": 0,
       "emptyHeadings": [],
       "sharedRatio": 0
@@ -13316,6 +13343,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/macbook-air-m4-vs-macbook-pro-m5/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 12,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/macbook-air-m5-vs-macbook-pro-m5/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -13820,6 +13856,15 @@
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 20,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/ps5-slim-vs-xbox-series-s/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 12,
       "shared": 0,
       "emptyHeadings": [],
       "sharedRatio": 0

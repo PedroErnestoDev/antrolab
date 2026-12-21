@@ -1,6 +1,6 @@
 {
   "summary": {
-    "articlePagesScanned": 1571,
+    "articlePagesScanned": 1576,
     "issueCounts": {
       "thin-content-review": 1135,
       "description-length": 182,
@@ -10,7 +10,7 @@
     "noindexPages": 334,
     "pagesMissingFromSitemap": 0,
     "noindexPagesCorrectlyExcludedFromSitemap": 334,
-    "pagesWithImages": 1237,
+    "pagesWithImages": 1242,
     "pagesBelow250Words": 1135,
     "duplicateTitleGroups": 0,
     "duplicateDescriptionGroups": 72,
@@ -27496,6 +27496,21 @@
       "bodyFingerprint": "1d93dc99"
     },
     {
+      "url": "/blog/dji-neo-2-vs-dji-mini-4k/",
+      "title": "DJI Neo 2 vs DJI Mini 4K: drone que filma você ou drone para pilotar? | AntroLab",
+      "h1": "DJI Neo 2 vs DJI Mini 4K: drone que filma você ou drone para pilotar?",
+      "description": "DJI Neo 2 e DJI Mini 4K comparados em câmera, autonomia, sensores, controle e preço para escolher o primeiro drone certo.",
+      "canonical": "https://antrolab.com.br/blog/dji-neo-2-vs-dji-mini-4k/",
+      "robots": "index,follow",
+      "words": 749,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 2,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "cbf59bca"
+    },
+    {
       "url": "/blog/dji-osmo-action-5-pro-vs-gopro-hero13-black/",
       "title": "DJI Osmo Action 5 Pro vs GoPro HERO13 Black: qual câmera de ação vale a pena em 2026? | AntroLab",
       "h1": "DJI Osmo Action 5 Pro vs GoPro HERO13 Black: qual câmera de ação vale a pena em 2026?",
@@ -27599,6 +27614,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "301f8421"
+    },
+    {
+      "url": "/blog/echo-dot-5-geracao-vs-google-nest-mini/",
+      "title": "Echo Dot (5ª geração) vs Google Nest Mini: qual caixa inteligente comprar? | AntroLab",
+      "h1": "Echo Dot (5ª geração) vs Google Nest Mini: qual caixa inteligente comprar?",
+      "description": "Echo Dot de 5ª geração e Google Nest Mini comparados em som, assistente de voz, casa inteligente e disponibilidade no Brasil.",
+      "canonical": "https://antrolab.com.br/blog/echo-dot-5-geracao-vs-google-nest-mini/",
+      "robots": "index,follow",
+      "words": 647,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 2,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "1d42fd9a"
     },
     {
       "url": "/blog/echoes-of-aincrad-genesis-maidens-expansao-ja-disponivel-mito/",
@@ -28034,6 +28064,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "cb0b9186"
+    },
+    {
+      "url": "/blog/galaxy-s25-plus-vs-iphone-17/",
+      "title": "Galaxy S25 Plus vs iPhone 17: tela maior ou ecossistema Apple? | AntroLab",
+      "h1": "Galaxy S25 Plus vs iPhone 17: tela maior ou ecossistema Apple?",
+      "description": "Galaxy S25 Plus e iPhone 17 comparados em tela, desempenho, câmeras, bateria e preço para decidir qual flagship vale mais a pena para o seu uso.",
+      "canonical": "https://antrolab.com.br/blog/galaxy-s25-plus-vs-iphone-17/",
+      "robots": "index,follow",
+      "words": 784,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 2,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "b6fe8a43"
     },
     {
       "url": "/blog/galaxy-s25-ultra-vs-pixel-10-pro-xl/",
@@ -29249,6 +29294,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "42481459"
+    },
+    {
+      "url": "/blog/macbook-air-m4-vs-macbook-pro-m5/",
+      "title": "MacBook Air M4 vs MacBook Pro M5: leveza ou tela e fôlego? | AntroLab",
+      "h1": "MacBook Air M4 vs MacBook Pro M5: leveza ou tela e fôlego?",
+      "description": "MacBook Air M4 e MacBook Pro M5 de 14 polegadas comparados em desempenho, tela, bateria, portas e preço para decidir qual Mac comprar.",
+      "canonical": "https://antrolab.com.br/blog/macbook-air-m4-vs-macbook-pro-m5/",
+      "robots": "index,follow",
+      "words": 757,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 2,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "566ce1d8"
     },
     {
       "url": "/blog/macbook-air-m5-vs-macbook-pro-m5/",
@@ -30539,6 +30599,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "944c4dd9"
+    },
+    {
+      "url": "/blog/ps5-slim-vs-xbox-series-s/",
+      "title": "PS5 Slim vs Xbox Series S: potência e exclusivos ou Game Pass? | AntroLab",
+      "h1": "PS5 Slim vs Xbox Series S: potência e exclusivos ou Game Pass?",
+      "description": "PS5 Slim e Xbox Series S comparados em desempenho, resolução, armazenamento, catálogo de jogos e preço para escolher o console certo no Brasil.",
+      "canonical": "https://antrolab.com.br/blog/ps5-slim-vs-xbox-series-s/",
+      "robots": "index,follow",
+      "words": 784,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 2,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "31835f14"
     },
     {
       "url": "/blog/ps5-vs-ps5-pro-diferencas-vale-a-pena/",
