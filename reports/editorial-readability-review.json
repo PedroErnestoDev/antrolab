@@ -1,5 +1,5 @@
 {
-  "scanned": 2500,
+  "scanned": 2505,
   "changed": 182,
   "articles": [
     {
@@ -2047,6 +2047,17 @@
       "paragraphsSplit": 0,
       "changed": false,
       "flags": []
+    },
+    {
+      "file": "blog/avatar-legends-patch-5-0-tagah-gratis-crossplay-switch-2/index.html",
+      "title": "Avatar Legends ganha patch 5.0: lutador Tagah grátis até 27 de dezembro e crossplay no Switch 2",
+      "words": 611,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
     },
     {
       "file": "blog/avif-ou-webp/index.html",
@@ -14784,6 +14795,17 @@
       ]
     },
     {
+      "file": "blog/demonic-mahjong-gratis-epic-games-store-ate-hoje-13h/index.html",
+      "title": "Demonic Mahjong está grátis na Epic só até hoje às 13h: o roguelike estilo Balatro com peças de mahjong",
+      "words": 741,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/descobrir-dimensoes-pixels-imagem/index.html",
       "title": "Como descobrir o tamanho em pixels de uma imagem",
       "words": 236,
@@ -15448,6 +15470,17 @@
       "paragraphsSplit": 0,
       "changed": false,
       "flags": []
+    },
+    {
+      "file": "blog/gold-mining-simulator-definitive-edition-xbox-hoje/index.html",
+      "title": "Gold Mining Simulator: Definitive Edition chega hoje ao Xbox com todas as expansões",
+      "words": 619,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
     },
     {
       "file": "blog/golpe-da-voz-clonada-como-se-proteger/index.html",
@@ -16391,6 +16424,17 @@
       "file": "blog/my-time-at-sandrock-gratis-epic-games-store-ate-hoje-13h/index.html",
       "title": "My Time at Sandrock está grátis na Epic só até hoje às 13h: resgate e fique com o jogo",
       "words": 647,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/nintendo-direct-filme-zelda-hoje-11h-primeiras-cenas/index.html",
+      "title": "Direct do filme de Zelda é hoje às 11h: onde assistir às primeiras cenas do live-action",
+      "words": 595,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -18048,6 +18092,17 @@
       "changed": false,
       "flags": [
         "short-content",
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/wuthering-waves-4-0-hoje-nova-regiao-mecha-voador/index.html",
+      "title": "Wuthering Waves 4.0 chega hoje grátis: nova região, mecha voador e cidade debaixo d&#x27;água",
+      "words": 701,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
         "no-external-reference"
       ]
     },
