@@ -1,5 +1,5 @@
 {
-  "scanned": 2505,
+  "scanned": 2510,
   "changed": 182,
   "articles": [
     {
@@ -2171,6 +2171,17 @@
       "file": "blog/caracteres-invisiveis-copiar-texto/index.html",
       "title": "Como evitar caracteres invisíveis ao copiar texto",
       "words": 452,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/carregador-turbo-estraga-bateria-celular/index.html",
+      "title": "Carregador turbo estraga a bateria do celular? O que realmente desgasta",
+      "words": 819,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -15187,6 +15198,17 @@
       ]
     },
     {
+      "file": "blog/formatar-notebook-windows-11-sem-perder-arquivos/index.html",
+      "title": "Como formatar o notebook com Windows 11 sem perder seus arquivos",
+      "words": 789,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/formato-ideal-logotipos/index.html",
       "title": "Como escolher formato para logotipos",
       "words": 213,
@@ -15486,6 +15508,17 @@
       "file": "blog/golpe-da-voz-clonada-como-se-proteger/index.html",
       "title": "Golpe da voz clonada por IA: como funciona e como proteger sua família",
       "words": 941,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/golpe-qr-code-pix-como-identificar-se-proteger/index.html",
+      "title": "Golpe do QR Code no Pix: como identificar o código falso antes de pagar",
+      "words": 870,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -17753,6 +17786,17 @@
       ]
     },
     {
+      "file": "blog/tela-celular-quebrada-trocar-ou-comprar-outro/index.html",
+      "title": "Tela do celular quebrada: trocar a tela ou comprar outro aparelho?",
+      "words": 862,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/testar-qr-code/index.html",
       "title": "Como testar um QR Code antes de imprimir",
       "words": 306,
@@ -18045,6 +18089,17 @@
       "file": "blog/webp-jpg-png-diferencas/index.html",
       "title": "WebP, JPG e PNG: diferenças e quando usar cada formato",
       "words": 364,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/whatsapp-clonado-sinais-como-recuperar-conta/index.html",
+      "title": "WhatsApp clonado: sinais de que tomaram sua conta e como recuperar",
+      "words": 870,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,

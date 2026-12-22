@@ -1,6 +1,6 @@
 {
   "summary": {
-    "articlePagesScanned": 1581,
+    "articlePagesScanned": 1586,
     "issueCounts": {
       "thin-content-review": 1135,
       "description-length": 182,
@@ -10,7 +10,7 @@
     "noindexPages": 334,
     "pagesMissingFromSitemap": 0,
     "noindexPagesCorrectlyExcludedFromSitemap": 334,
-    "pagesWithImages": 1247,
+    "pagesWithImages": 1252,
     "pagesBelow250Words": 1135,
     "duplicateTitleGroups": 0,
     "duplicateDescriptionGroups": 72,
@@ -11519,6 +11519,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "4820edf7"
+    },
+    {
+      "url": "/blog/carregador-turbo-estraga-bateria-celular/",
+      "title": "Carregador turbo estraga a bateria do celular? O que realmente desgasta | AntroLab",
+      "h1": "Carregador turbo estraga a bateria do celular? O que realmente desgasta",
+      "description": "Carregar rápido vicia ou detona a bateria? Entenda quem manda na potência, por que o calor é o vilão e quando o acessório vira risco de verdade.",
+      "canonical": "https://antrolab.com.br/blog/carregador-turbo-estraga-bateria-celular/",
+      "robots": "index,follow",
+      "words": 819,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "df24baa5"
     },
     {
       "url": "/blog/cartao-virtual-compras-online-como-criar-usar/",
@@ -27961,6 +27976,21 @@
       "bodyFingerprint": "5fc4be81"
     },
     {
+      "url": "/blog/formatar-notebook-windows-11-sem-perder-arquivos/",
+      "title": "Como formatar o notebook com Windows 11 sem perder seus arquivos | AntroLab",
+      "h1": "Como formatar o notebook com Windows 11 sem perder seus arquivos",
+      "description": "Redefinir o PC mantendo os arquivos resolve lentidão e erros sem pendrive. Veja o preparo certo, o passo a passo e o que some mesmo nessa opção.",
+      "canonical": "https://antrolab.com.br/blog/formatar-notebook-windows-11-sem-perder-arquivos/",
+      "robots": "index,follow",
+      "words": 789,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "4f296587"
+    },
+    {
       "url": "/blog/formato-ideal-logotipos/",
       "title": "Como escolher formato para logotipos | AntroLab",
       "h1": "Como escolher formato para logotipos",
@@ -28394,6 +28424,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "1b50855a"
+    },
+    {
+      "url": "/blog/golpe-qr-code-pix-como-identificar-se-proteger/",
+      "title": "Golpe do QR Code no Pix: como identificar o código falso antes de pagar | AntroLab",
+      "h1": "Golpe do QR Code no Pix: como identificar o código falso antes de pagar",
+      "description": "Adesivo colado sobre o QR Code da mesa, do balcão ou do boleto pode mandar seu Pix para o golpista. Veja a conferência de segundos que evita o prejuízo.",
+      "canonical": "https://antrolab.com.br/blog/golpe-qr-code-pix-como-identificar-se-proteger/",
+      "robots": "index,follow",
+      "words": 870,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "7872f2d9"
     },
     {
       "url": "/blog/google-agenda-organizar-rotina/",
@@ -31531,6 +31576,21 @@
       "bodyFingerprint": "bddf8536"
     },
     {
+      "url": "/blog/tela-celular-quebrada-trocar-ou-comprar-outro/",
+      "title": "Tela do celular quebrada: trocar a tela ou comprar outro aparelho? | AntroLab",
+      "h1": "Tela do celular quebrada: trocar a tela ou comprar outro aparelho?",
+      "description": "Trincou a tela e bateu a dúvida? Veja como avaliar o dano, fazer a conta do conserto e decidir entre reparar e trocar sem gastar à toa.",
+      "canonical": "https://antrolab.com.br/blog/tela-celular-quebrada-trocar-ou-comprar-outro/",
+      "robots": "index,follow",
+      "words": 862,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "6966a63b"
+    },
+    {
       "url": "/blog/testar-qr-code/",
       "title": "Como testar um QR Code antes de imprimir | AntroLab",
       "h1": "Como testar um QR Code antes de imprimir",
@@ -31934,6 +31994,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "8c05f9"
+    },
+    {
+      "url": "/blog/whatsapp-clonado-sinais-como-recuperar-conta/",
+      "title": "WhatsApp clonado: sinais de que tomaram sua conta e como recuperar | AntroLab",
+      "h1": "WhatsApp clonado: sinais de que tomaram sua conta e como recuperar",
+      "description": "Seu WhatsApp desconectou do nada ou contatos receberam pedido de Pix no seu nome? Veja como retomar a conta com o código do SMS e expulsar o golpista.",
+      "canonical": "https://antrolab.com.br/blog/whatsapp-clonado-sinais-como-recuperar-conta/",
+      "robots": "index,follow",
+      "words": 870,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "b645a31f"
     },
     {
       "url": "/blog/where-winds-meet-jiangnan-expansao-gratis-25-dezembro-hangzhou/",
