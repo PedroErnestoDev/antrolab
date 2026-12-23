@@ -1,6 +1,6 @@
 {
   "summary": {
-    "articlePagesScanned": 1586,
+    "articlePagesScanned": 1591,
     "issueCounts": {
       "thin-content-review": 1135,
       "description-length": 182,
@@ -10,7 +10,7 @@
     "noindexPages": 334,
     "pagesMissingFromSitemap": 0,
     "noindexPagesCorrectlyExcludedFromSitemap": 334,
-    "pagesWithImages": 1252,
+    "pagesWithImages": 1257,
     "pagesBelow250Words": 1135,
     "duplicateTitleGroups": 0,
     "duplicateDescriptionGroups": 72,
@@ -8474,6 +8474,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "6f5aa52e"
+    },
+    {
+      "url": "/blog/airpods-pro-3-vs-sony-wf-1000xm5/",
+      "title": "AirPods Pro 3 vs Sony WF-1000XM5: qual fone com ANC vale a pena? | AntroLab",
+      "h1": "AirPods Pro 3 vs Sony WF-1000XM5: qual fone com ANC vale a pena?",
+      "description": "AirPods Pro 3 e Sony WF-1000XM5 comparados em cancelamento de ruído, som, bateria, codecs, recursos e compatibilidade com iPhone e Android.",
+      "canonical": "https://antrolab.com.br/blog/airpods-pro-3-vs-sony-wf-1000xm5/",
+      "robots": "index,follow",
+      "words": 741,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "c4b15c4d"
     },
     {
       "url": "/blog/amazfit-balance-2-vs-galaxy-watch-8/",
@@ -28231,6 +28246,21 @@
       "bodyFingerprint": "cee88e1b"
     },
     {
+      "url": "/blog/garmin-forerunner-265-vs-coros-pace-3/",
+      "title": "Garmin Forerunner 265 vs COROS Pace 3: qual relógio de corrida comprar? | AntroLab",
+      "h1": "Garmin Forerunner 265 vs COROS Pace 3: qual relógio de corrida comprar?",
+      "description": "Garmin Forerunner 265 e COROS Pace 3 comparados em tela, GPS, bateria, peso, métricas de treino e preço para corredores.",
+      "canonical": "https://antrolab.com.br/blog/garmin-forerunner-265-vs-coros-pace-3/",
+      "robots": "index,follow",
+      "words": 729,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 2,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "727b12fa"
+    },
+    {
       "url": "/blog/garmin-forerunner-570-vs-apple-watch-series-12/",
       "title": "Garmin Forerunner 570 vs Apple Watch Series 12: qual escolher? | AntroLab",
       "h1": "Garmin Forerunner 570 vs Apple Watch Series 12: qual escolher?",
@@ -29219,6 +29249,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "4790482a"
+    },
+    {
+      "url": "/blog/kindle-basico-vs-kobo-clara-bw/",
+      "title": "Kindle básico vs Kobo Clara BW: qual e-reader de 6 polegadas vale a pena? | AntroLab",
+      "h1": "Kindle básico vs Kobo Clara BW: qual e-reader de 6 polegadas vale a pena?",
+      "description": "Kindle básico (2024) e Kobo Clara BW comparados em tela, luz, bateria, resistência à água, formatos e loja de e-books.",
+      "canonical": "https://antrolab.com.br/blog/kindle-basico-vs-kobo-clara-bw/",
+      "robots": "index,follow",
+      "words": 715,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 2,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "47fca4c0"
     },
     {
       "url": "/blog/kindle-colorsoft-vs-kobo-libra-colour/",
@@ -31201,6 +31246,21 @@
       "bodyFingerprint": "ef61a7eb"
     },
     {
+      "url": "/blog/rtx-5060-ti-vs-rx-9060-xt/",
+      "title": "RTX 5060 Ti 16 GB vs RX 9060 XT 16 GB: qual placa vale a pena em 1440p? | AntroLab",
+      "h1": "RTX 5060 Ti 16 GB vs RX 9060 XT 16 GB: qual placa vale a pena em 1440p?",
+      "description": "RTX 5060 Ti 16 GB e RX 9060 XT 16 GB comparadas em desempenho em jogos, ray tracing, DLSS, FSR, consumo e custo-benefício.",
+      "canonical": "https://antrolab.com.br/blog/rtx-5060-ti-vs-rx-9060-xt/",
+      "robots": "index,follow",
+      "words": 774,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 2,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "4aaa14fe"
+    },
+    {
       "url": "/blog/rtx-5070-vs-rx-9070-xt/",
       "title": "RTX 5070 vs RX 9070 XT: qual placa de vídeo vale a pena para jogar em 1440p? | AntroLab",
       "h1": "RTX 5070 vs RX 9070 XT: qual placa de vídeo vale a pena para jogar em 1440p?",
@@ -32129,6 +32189,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "d2d663ef"
+    },
+    {
+      "url": "/blog/xiaomi-15-vs-galaxy-s25/",
+      "title": "Xiaomi 15 vs Galaxy S25: qual compacto premium vale mais a pena? | AntroLab",
+      "h1": "Xiaomi 15 vs Galaxy S25: qual compacto premium vale mais a pena?",
+      "description": "Xiaomi 15 e Galaxy S25 comparados em tela, desempenho, câmeras, bateria, recarga e software para escolher o flagship compacto certo.",
+      "canonical": "https://antrolab.com.br/blog/xiaomi-15-vs-galaxy-s25/",
+      "robots": "index,follow",
+      "words": 976,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "d2fc2549"
     },
     {
       "url": "/blog/yooka-laylee-impossible-lair-definitive-edition-upgrade-gratis/",

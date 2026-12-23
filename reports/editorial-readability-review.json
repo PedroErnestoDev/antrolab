@@ -1,5 +1,5 @@
 {
-  "scanned": 2510,
+  "scanned": 2515,
   "changed": 182,
   "articles": [
     {
@@ -70,6 +70,17 @@
       "file": "blog/airpods-pro-3-vs-galaxy-buds4-pro/index.html",
       "title": "AirPods Pro 3 vs Galaxy Buds4 Pro: qual fone com ANC vale a pena?",
       "words": 861,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/airpods-pro-3-vs-sony-wf-1000xm5/index.html",
+      "title": "AirPods Pro 3 vs Sony WF-1000XM5: qual fone com ANC vale a pena?",
+      "words": 741,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -15375,6 +15386,17 @@
       "flags": []
     },
     {
+      "file": "blog/garmin-forerunner-265-vs-coros-pace-3/index.html",
+      "title": "Garmin Forerunner 265 vs COROS Pace 3: qual relógio de corrida comprar?",
+      "words": 729,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/garmin-forerunner-570-vs-apple-watch-series-12/index.html",
       "title": "Garmin Forerunner 570 vs Apple Watch Series 12: qual escolher?",
       "words": 718,
@@ -16056,6 +16078,17 @@
       "file": "blog/jpeg-progressivo-como-funciona/index.html",
       "title": "JPEG progressivo: como funciona",
       "words": 312,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/kindle-basico-vs-kobo-clara-bw/index.html",
+      "title": "Kindle básico vs Kobo Clara BW: qual e-reader de 6 polegadas vale a pena?",
+      "words": 715,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -17514,6 +17547,17 @@
       ]
     },
     {
+      "file": "blog/rtx-5060-ti-vs-rx-9060-xt/index.html",
+      "title": "RTX 5060 Ti 16 GB vs RX 9060 XT 16 GB: qual placa vale a pena em 1440p?",
+      "words": 774,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/rtx-5070-vs-rx-9070-xt/index.html",
       "title": "RTX 5070 vs RX 9070 XT: qual placa de vídeo vale a pena para jogar em 1440p?",
       "words": 832,
@@ -18185,6 +18229,17 @@
       "file": "blog/xiaomi-15-ultra-vs-galaxy-s25-ultra/index.html",
       "title": "Xiaomi 15 Ultra vs Galaxy S25 Ultra: qual Android Ultra vale a pena?",
       "words": 929,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/xiaomi-15-vs-galaxy-s25/index.html",
+      "title": "Xiaomi 15 vs Galaxy S25: qual compacto premium vale mais a pena?",
+      "words": 976,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
