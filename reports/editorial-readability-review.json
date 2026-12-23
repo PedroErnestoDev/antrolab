@@ -1,5 +1,5 @@
 {
-  "scanned": 2520,
+  "scanned": 2525,
   "changed": 182,
   "articles": [
     {
@@ -2006,6 +2006,17 @@
       ]
     },
     {
+      "file": "blog/armazenamento-celular-cheio-o-que-apagar-primeiro/index.html",
+      "title": "Armazenamento do celular cheio: o que apagar primeiro sem perder fotos",
+      "words": 709,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/assinar-documento-gov-br-gratis-como-fazer/index.html",
       "title": "Como assinar documento pelo gov.br de graça, pelo celular ou computador",
       "words": 881,
@@ -2281,6 +2292,17 @@
       "file": "blog/celular-hackeado-sinais-o-que-fazer/index.html",
       "title": "Celular hackeado? Os sinais que importam e o que fazer agora",
       "words": 1076,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/celular-roubado-ou-perdido-o-que-fazer-primeira-hora/index.html",
+      "title": "Celular roubado ou perdido: o que fazer na primeira hora, na ordem certa",
+      "words": 831,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -14806,6 +14828,17 @@
       ]
     },
     {
+      "file": "blog/deepfake-como-identificar-video-falso-ia/index.html",
+      "title": "Deepfake: como identificar vídeo falso feito com IA antes de compartilhar",
+      "words": 811,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/demon-turf-switch-2-22-dezembro-60fps-modo-mouse/index.html",
       "title": "Demon Turf chega ao Switch 2 amanhã (22) com 60 fps, modo mouse e 75% de desconto para quem tem o Switch",
       "words": 661,
@@ -17399,6 +17432,17 @@
       ]
     },
     {
+      "file": "blog/recuperar-conta-google-esqueci-senha-sem-telefone/index.html",
+      "title": "Esqueci a senha do Google: como recuperar a conta, mesmo sem o telefone",
+      "words": 763,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/redmi-note-14-pro-5g-vs-galaxy-a56-5g/index.html",
       "title": "Redmi Note 14 Pro 5G vs Galaxy A56 5G: qual intermediário vale a pena?",
       "words": 1192,
@@ -18092,6 +18136,17 @@
       "changed": false,
       "flags": [
         "short-content",
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/usar-tv-como-segunda-tela-notebook-hdmi/index.html",
+      "title": "Como usar a TV como segunda tela do notebook (e não só espelhar)",
+      "words": 813,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
         "no-external-reference"
       ]
     },
