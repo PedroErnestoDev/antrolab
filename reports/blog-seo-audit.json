@@ -1,6 +1,6 @@
 {
   "summary": {
-    "articlePagesScanned": 1601,
+    "articlePagesScanned": 1606,
     "issueCounts": {
       "thin-content-review": 1135,
       "description-length": 182,
@@ -10,7 +10,7 @@
     "noindexPages": 334,
     "pagesMissingFromSitemap": 0,
     "noindexPagesCorrectlyExcludedFromSitemap": 334,
-    "pagesWithImages": 1267,
+    "pagesWithImages": 1272,
     "pagesBelow250Words": 1135,
     "duplicateTitleGroups": 0,
     "duplicateDescriptionGroups": 72,
@@ -29086,6 +29086,21 @@
       "bodyFingerprint": "71390ffc"
     },
     {
+      "url": "/blog/insta360-x5-vs-dji-osmo-360/",
+      "title": "Insta360 X5 vs DJI Osmo 360: qual câmera 360 vale a pena? | AntroLab",
+      "h1": "Insta360 X5 vs DJI Osmo 360: qual câmera 360 vale a pena?",
+      "description": "Insta360 X5 e DJI Osmo 360 comparadas em sensores, vídeo 8K, baixa luz, bateria, armazenamento interno, lentes trocáveis, app e resistência à água.",
+      "canonical": "https://antrolab.com.br/blog/insta360-x5-vs-dji-osmo-360/",
+      "robots": "index,follow",
+      "words": 944,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "3cb467fc"
+    },
+    {
       "url": "/blog/instagram-hackeado-como-recuperar-conta/",
       "title": "Instagram hackeado: como recuperar a conta, mesmo sem e-mail e telefone | AntroLab",
       "h1": "Instagram hackeado: como recuperar a conta, mesmo sem e-mail e telefone",
@@ -29174,6 +29189,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "ef6dde18"
+    },
+    {
+      "url": "/blog/ipad-pro-m5-vs-galaxy-tab-s11-ultra/",
+      "title": "iPad Pro M5 vs Galaxy Tab S11 Ultra: potência ou tela gigante com S Pen? | AntroLab",
+      "h1": "iPad Pro M5 vs Galaxy Tab S11 Ultra: potência ou tela gigante com S Pen?",
+      "description": "iPad Pro M5 (13&amp;quot;) e Galaxy Tab S11 Ultra comparados em tela OLED, desempenho, caneta, teclado, bateria, armazenamento e aplicativos.",
+      "canonical": "https://antrolab.com.br/blog/ipad-pro-m5-vs-galaxy-tab-s11-ultra/",
+      "robots": "index,follow",
+      "words": 933,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "65f44e25"
     },
     {
       "url": "/blog/iphone-16e-vs-galaxy-s25-fe/",
@@ -29414,6 +29444,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "8633a845"
+    },
+    {
+      "url": "/blog/lg-oled-c5-vs-samsung-s90f/",
+      "title": "LG OLED C5 vs Samsung S90F: qual TV OLED vale a pena para filmes e jogos? | AntroLab",
+      "h1": "LG OLED C5 vs Samsung S90F: qual TV OLED vale a pena para filmes e jogos?",
+      "description": "LG OLED evo C5 e Samsung OLED S90F comparadas em painel WOLED e QD-OLED, brilho, Dolby Vision e HDR10+, HDMI 2.1, 144 Hz e sistema smart.",
+      "canonical": "https://antrolab.com.br/blog/lg-oled-c5-vs-samsung-s90f/",
+      "robots": "index,follow",
+      "words": 984,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "d52d9d01"
     },
     {
       "url": "/blog/limite-noturno-pix-como-configurar-proteger-conta/",
@@ -30164,6 +30209,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "57d56e9e"
+    },
+    {
+      "url": "/blog/oneplus-15-vs-galaxy-s25-ultra/",
+      "title": "OnePlus 15 vs Galaxy S25 Ultra: bateria gigante ou câmeras e S Pen? | AntroLab",
+      "h1": "OnePlus 15 vs Galaxy S25 Ultra: bateria gigante ou câmeras e S Pen?",
+      "description": "OnePlus 15 e Galaxy S25 Ultra comparados em tela, desempenho, câmeras, bateria de 7.300 mAh, recarga, S Pen e suporte de software.",
+      "canonical": "https://antrolab.com.br/blog/oneplus-15-vs-galaxy-s25-ultra/",
+      "robots": "index,follow",
+      "words": 1017,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "d6eb84bc"
     },
     {
       "url": "/blog/oneshot-the-pancake-episode-gratis-steam-22-dezembro-niko/",
@@ -31394,6 +31454,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "58136328"
+    },
+    {
+      "url": "/blog/ryzen-7-9800x3d-vs-core-ultra-7-265k/",
+      "title": "Ryzen 7 9800X3D vs Core Ultra 7 265K: qual processador vale a pena? | AntroLab",
+      "h1": "Ryzen 7 9800X3D vs Core Ultra 7 265K: qual processador vale a pena?",
+      "description": "Ryzen 7 9800X3D e Core Ultra 7 265K comparados em jogos, produtividade, cache 3D V-Cache, núcleos, consumo, plataforma AM5 e LGA 1851.",
+      "canonical": "https://antrolab.com.br/blog/ryzen-7-9800x3d-vs-core-ultra-7-265k/",
+      "robots": "index,follow",
+      "words": 912,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 2,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "964e227d"
     },
     {
       "url": "/blog/sanitarium-enhanced-ja-disponivel-pc-consoles/",

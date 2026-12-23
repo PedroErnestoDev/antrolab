@@ -1,6 +1,6 @@
 {
-  "scanned": 2525,
-  "changed": 182,
+  "scanned": 2530,
+  "changed": 183,
   "articles": [
     {
       "file": "blog/007-first-light-guia-jogo-james-bond/index.html",
@@ -15977,6 +15977,17 @@
       ]
     },
     {
+      "file": "blog/insta360-x5-vs-dji-osmo-360/index.html",
+      "title": "Insta360 X5 vs DJI Osmo 360: qual câmera 360 vale a pena?",
+      "words": 944,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/instagram-hackeado-como-recuperar-conta/index.html",
       "title": "Instagram hackeado: como recuperar a conta, mesmo sem e-mail e telefone",
       "words": 820,
@@ -16037,6 +16048,17 @@
       "paragraphsSplit": 0,
       "changed": false,
       "flags": []
+    },
+    {
+      "file": "blog/ipad-pro-m5-vs-galaxy-tab-s11-ultra/index.html",
+      "title": "iPad Pro M5 vs Galaxy Tab S11 Ultra: potência ou tela gigante com S Pen?",
+      "words": 933,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": true,
+      "flags": [
+        "no-external-reference"
+      ]
     },
     {
       "file": "blog/iphone-16e-vs-galaxy-s25-fe/index.html",
@@ -16197,6 +16219,17 @@
       "file": "blog/lazy-loading-imagens/index.html",
       "title": "Lazy loading de imagens: quando utilizar",
       "words": 489,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/lg-oled-c5-vs-samsung-s90f/index.html",
+      "title": "LG OLED C5 vs Samsung S90F: qual TV OLED vale a pena para filmes e jogos?",
+      "words": 984,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -16741,6 +16774,17 @@
       "file": "blog/ocr-em-pdf/index.html",
       "title": "OCR em PDF: como transformar imagem em texto",
       "words": 429,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/oneplus-15-vs-galaxy-s25-ultra/index.html",
+      "title": "OnePlus 15 vs Galaxy S25 Ultra: bateria gigante ou câmeras e S Pen?",
+      "words": 1017,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -17649,6 +17693,17 @@
       "file": "blog/rtx-5070-vs-rx-9070-xt/index.html",
       "title": "RTX 5070 vs RX 9070 XT: qual placa de vídeo vale a pena para jogar em 1440p?",
       "words": 832,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/ryzen-7-9800x3d-vs-core-ultra-7-265k/index.html",
+      "title": "Ryzen 7 9800X3D vs Core Ultra 7 265K: qual processador vale a pena?",
+      "words": 912,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
