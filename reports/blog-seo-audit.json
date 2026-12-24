@@ -1,6 +1,6 @@
 {
   "summary": {
-    "articlePagesScanned": 1611,
+    "articlePagesScanned": 1616,
     "issueCounts": {
       "thin-content-review": 1135,
       "description-length": 182,
@@ -10,7 +10,7 @@
     "noindexPages": 334,
     "pagesMissingFromSitemap": 0,
     "noindexPagesCorrectlyExcludedFromSitemap": 334,
-    "pagesWithImages": 1277,
+    "pagesWithImages": 1282,
     "pagesBelow250Words": 1135,
     "duplicateTitleGroups": 0,
     "duplicateDescriptionGroups": 72,
@@ -11504,6 +11504,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "68982b3d"
+    },
+    {
+      "url": "/blog/cabo-usb-c-potencia-dados-video-como-escolher/",
+      "title": "Cabo USB-C: por que um carrega rápido, outro transfere devagar e outro não liga o monitor | AntroLab",
+      "h1": "Cabo USB-C: por que um carrega rápido, outro transfere devagar e outro não liga o monitor",
+      "description": "USB-C é só o formato da ponta. Potência em watts, velocidade de dados e suporte a vídeo são três capacidades separadas — veja como ler a embalagem e escolher certo.",
+      "canonical": "https://antrolab.com.br/blog/cabo-usb-c-potencia-dados-video-como-escolher/",
+      "robots": "index,follow",
+      "words": 1109,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "f2966945"
     },
     {
       "url": "/blog/cache-http-etag-cache-control/",
@@ -29176,6 +29191,21 @@
       "bodyFingerprint": "3111e358"
     },
     {
+      "url": "/blog/internet-fibra-lenta-testar-velocidade-contratada-reclamar/",
+      "title": "Internet fibra lenta: como testar a velocidade contratada e reclamar com prova | AntroLab",
+      "h1": "Internet fibra lenta: como testar a velocidade contratada e reclamar com prova",
+      "description": "Teste no Wi-Fi longe do roteador não prova nada contra a operadora. Veja a medição que vale — com cabo, em horários diferentes — e o caminho da reclamação.",
+      "canonical": "https://antrolab.com.br/blog/internet-fibra-lenta-testar-velocidade-contratada-reclamar/",
+      "robots": "index,follow",
+      "words": 1077,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "8c22a03e"
+    },
+    {
       "url": "/blog/ipad-11-a16-vs-galaxy-tab-s10-fe/",
       "title": "iPad 11 (A16) vs Galaxy Tab S10 FE: qual tablet vale a pena? | AntroLab",
       "h1": "iPad 11 (A16) vs Galaxy Tab S10 FE: qual tablet vale a pena?",
@@ -29896,6 +29926,21 @@
       "bodyFingerprint": "9f7e856b"
     },
     {
+      "url": "/blog/modo-anonimo-navegador-o-que-esconde-o-que-nao-esconde/",
+      "title": "Modo anônimo do navegador: o que ele esconde e o que continua visível | AntroLab",
+      "h1": "Modo anônimo do navegador: o que ele esconde e o que continua visível",
+      "description": "A aba anônima apaga o rastro no seu aparelho, mas não deixa você invisível na internet. Veja quem ainda vê sua navegação e quando o modo realmente ajuda.",
+      "canonical": "https://antrolab.com.br/blog/modo-anonimo-navegador-o-que-esconde-o-que-nao-esconde/",
+      "robots": "index,follow",
+      "words": 1012,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "fff2f6ef"
+    },
+    {
       "url": "/blog/modo-aviao-para-que-serve-quando-usar/",
       "title": "Modo avião: para que serve e quando usar no celular | AntroLab",
       "h1": "Modo avião: para que serve e quando usar no celular",
@@ -30299,6 +30344,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "7e7cea3e"
+    },
+    {
+      "url": "/blog/open-finance-como-funciona-compartilhar-dados-banco-cancelar/",
+      "title": "Open Finance: como funciona compartilhar dados entre bancos — e como cancelar | AntroLab",
+      "h1": "Open Finance: como funciona compartilhar dados entre bancos — e como cancelar",
+      "description": "O sistema do Banco Central deixa outro banco ver seu histórico só com sua autorização, por prazo e finalidade definidos. Veja o fluxo, os riscos e a saída.",
+      "canonical": "https://antrolab.com.br/blog/open-finance-como-funciona-compartilhar-dados-banco-cancelar/",
+      "robots": "index,follow",
+      "words": 1073,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "be98a2b0"
     },
     {
       "url": "/blog/organizar-arquivos-pastas/",
@@ -32369,6 +32429,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "b645a31f"
+    },
+    {
+      "url": "/blog/whatsapp-web-como-usar-pc-desconectar-seguranca/",
+      "title": "WhatsApp Web no PC: como conectar pelo QR Code e desconectar com segurança | AntroLab",
+      "h1": "WhatsApp Web no PC: como conectar pelo QR Code e desconectar com segurança",
+      "description": "Conectar é rápido; o risco é deixar a sessão aberta ou escanear código de outra pessoa. Veja o passo a passo oficial e como encerrar acessos pelo celular.",
+      "canonical": "https://antrolab.com.br/blog/whatsapp-web-como-usar-pc-desconectar-seguranca/",
+      "robots": "index,follow",
+      "words": 1003,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "6429b684"
     },
     {
       "url": "/blog/where-winds-meet-jiangnan-expansao-gratis-25-dezembro-hangzhou/",

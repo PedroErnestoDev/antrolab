@@ -1,5 +1,5 @@
 {
-  "scanned": 2535,
+  "scanned": 2540,
   "changed": 183,
   "articles": [
     {
@@ -2167,6 +2167,17 @@
       "changed": false,
       "flags": [
         "short-content"
+      ]
+    },
+    {
+      "file": "blog/cabo-usb-c-potencia-dados-video-como-escolher/index.html",
+      "title": "Cabo USB-C: por que um carrega rápido, outro transfere devagar e outro não liga o monitor",
+      "words": 1109,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
       ]
     },
     {
@@ -16043,6 +16054,17 @@
       ]
     },
     {
+      "file": "blog/internet-fibra-lenta-testar-velocidade-contratada-reclamar/index.html",
+      "title": "Internet fibra lenta: como testar a velocidade contratada e reclamar com prova",
+      "words": 1077,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/ipad-11-a16-vs-galaxy-tab-s10-fe/index.html",
       "title": "iPad 11 (A16) vs Galaxy Tab S10 FE: qual tablet vale a pena?",
       "words": 684,
@@ -16556,6 +16578,17 @@
       ]
     },
     {
+      "file": "blog/modo-anonimo-navegador-o-que-esconde-o-que-nao-esconde/index.html",
+      "title": "Modo anônimo do navegador: o que ele esconde e o que continua visível",
+      "words": 1012,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/modo-aviao-para-que-serve-quando-usar/index.html",
       "title": "Modo avião: para que serve e quando usar no celular",
       "words": 705,
@@ -16840,6 +16873,17 @@
       "file": "blog/oneshot-the-pancake-episode-gratis-steam-22-dezembro-niko/index.html",
       "title": "OneShot: The Pancake Episode chega grátis à Steam em 22 de dezembro — Niko ensina a receita da mãe",
       "words": 686,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/open-finance-como-funciona-compartilhar-dados-banco-cancelar/index.html",
+      "title": "Open Finance: como funciona compartilhar dados entre bancos — e como cancelar",
+      "words": 1073,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -18364,6 +18408,17 @@
       "file": "blog/whatsapp-clonado-sinais-como-recuperar-conta/index.html",
       "title": "WhatsApp clonado: sinais de que tomaram sua conta e como recuperar",
       "words": 870,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/whatsapp-web-como-usar-pc-desconectar-seguranca/index.html",
+      "title": "WhatsApp Web no PC: como conectar pelo QR Code e desconectar com segurança",
+      "words": 1003,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
