@@ -1,5 +1,5 @@
 {
-  "scanned": 2530,
+  "scanned": 2535,
   "changed": 183,
   "articles": [
     {
@@ -2107,6 +2107,28 @@
       "file": "blog/bateria-inchada-celular-sinais-o-que-fazer/index.html",
       "title": "Bateria inchada no celular: sinais, riscos e o que fazer (e o que nunca fazer)",
       "words": 908,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/battle-realms-atualizacao-1-62-modo-horde-coop-sem-fim/index.html",
+      "title": "Battle Realms ganha modo Horde na atualização 1.62: o RTS de 2001 recebe seu primeiro modo novo em 25 anos",
+      "words": 776,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/big-hops-together-switch-2-hoje-coop-online-8-jogadores/index.html",
+      "title": "Big Hops Together chega hoje ao Switch 2: o plataforma 3D do sapo Hop ganha co-op online para 8",
+      "words": 706,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -14872,6 +14894,17 @@
       ]
     },
     {
+      "file": "blog/die-in-the-dungeon-hoje-xbox-dados-no-lugar-de-cartas/index.html",
+      "title": "Die in the Dungeon chega hoje ao Xbox: o roguelite em que seu baralho é uma bolsa de dados",
+      "words": 709,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/dimensionals-ps5-xbox-ja-disponivel-rpg-turnos-roguelike/index.html",
       "title": "Dimensionals já está disponível no PS5 e no Xbox: RPG de turnos com heróis de outras dimensões",
       "words": 653,
@@ -15302,6 +15335,17 @@
       "file": "blog/fortnite-winterfest-2026-comeca-hoje-14-presentes-gratis/index.html",
       "title": "Fortnite Winterfest 2026 começa hoje: 14 presentes grátis, duas skins e até quando vai",
       "words": 846,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/fortune-seller-gratis-epic-games-store-ate-hoje-13h/index.html",
+      "title": "Fortune Seller está grátis na Epic só até hoje às 13h: a loja de antiguidades gótica com tarô",
+      "words": 830,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -17945,6 +17989,17 @@
       "changed": false,
       "flags": [
         "short-content",
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/sword-flinger-switch-hoje-roguelite-arremesso-armas-demo/index.html",
+      "title": "Sword Flinger chega hoje ao Switch: o roguelite em que você arremessa espadas que ricocheteiam",
+      "words": 661,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
         "no-external-reference"
       ]
     },

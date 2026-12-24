@@ -1,7 +1,7 @@
 {
-  "scanned": 2530,
-  "affected": 1609,
-  "indexableAffected": 1271,
+  "scanned": 2535,
+  "affected": 1611,
+  "indexableAffected": 1273,
   "identicalBodyGroups": [
     [
       "blog/diminuir-imagens-para-email/index.html",
@@ -10736,6 +10736,24 @@
       "sharedRatio": 0.15384615384615385
     },
     {
+      "file": "blog/dungeon-clawler-gratis-epic-games-store-ate-hoje-13h/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 14,
+      "shared": 2,
+      "emptyHeadings": [],
+      "sharedRatio": 0.14285714285714285
+    },
+    {
+      "file": "blog/fortune-seller-gratis-epic-games-store-ate-hoje-13h/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 14,
+      "shared": 2,
+      "emptyHeadings": [],
+      "sharedRatio": 0.14285714285714285
+    },
+    {
       "file": "en/blog/ark-domar-achatina-pasta-cimentante/index.html",
       "lang": "en",
       "indexable": true,
@@ -11933,6 +11951,24 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/battle-realms-atualizacao-1-62-modo-horde-coop-sem-fim/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 13,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/big-hops-together-switch-2-hoje-coop-online-8-jogadores/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 13,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/bioshock-memento-mori-anuncio-the-game-awards-2026/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -12564,6 +12600,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/die-in-the-dungeon-hoje-xbox-dados-no-lugar-de-cartas/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 13,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/dimensionals-ps5-xbox-ja-disponivel-rpg-turnos-roguelike/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -12662,15 +12707,6 @@
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 17,
-      "shared": 0,
-      "emptyHeadings": [],
-      "sharedRatio": 0
-    },
-    {
-      "file": "blog/dungeon-clawler-gratis-epic-games-store-ate-hoje-13h/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 14,
       "shared": 0,
       "emptyHeadings": [],
       "sharedRatio": 0
@@ -14453,6 +14489,15 @@
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 17,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/sword-flinger-switch-hoje-roguelite-arremesso-armas-demo/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 13,
       "shared": 0,
       "emptyHeadings": [],
       "sharedRatio": 0
@@ -26427,6 +26472,20 @@
         "es/blog/qr-code-cartao-visita/index.html",
         "es/blog/qr-code-eventos/index.html",
         "es/blog/tamanho-impressao-qr-code/index.html"
+      ]
+    },
+    {
+      "text": "se eu resgatar, o jogo fica meu para sempre? sim. jogos resgatados na epic games store permanecem na sua biblioteca mesmo depois que a promoção termina.",
+      "files": [
+        "blog/dungeon-clawler-gratis-epic-games-store-ate-hoje-13h/index.html",
+        "blog/fortune-seller-gratis-epic-games-store-ate-hoje-13h/index.html"
+      ]
+    },
+    {
+      "text": "preciso baixar o jogo agora? não. basta concluir o resgate na loja; a instalação pode ser feita depois, quando você quiser jogar.",
+      "files": [
+        "blog/dungeon-clawler-gratis-epic-games-store-ate-hoje-13h/index.html",
+        "blog/fortune-seller-gratis-epic-games-store-ate-hoje-13h/index.html"
       ]
     },
     {
