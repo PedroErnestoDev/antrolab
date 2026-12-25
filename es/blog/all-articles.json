@@ -1,59 +1,59 @@
 [
  {
-  "url": "/es/blog/windows-sandbox-testar-aplicativos-isolamento/",
-  "title": "Windows Sandbox: cómo probar programas con seguridad",
-  "description": "Windows Sandbox inicia una instalación limpia y desechable de Windows en un entorno virtualizado.",
-  "publishedAt": "2026-12-10",
   "category": "Windows y seguridad",
-  "franchise": "",
-  "platform": [],
   "contentType": "Guía",
-  "tags": "",
+  "description": "Windows Sandbox inicia una instalación limpia y desechable de Windows en un entorno virtualizado.",
+  "franchise": "",
   "image": "",
-  "imageAlt": ""
- },
- {
-  "url": "/es/blog/web-summit-rio-2027-data-local-tecnologia/",
-  "title": "Web Summit Rio 2027: fechas, lugar y qué esperar",
-  "description": "El Web Summit Rio 2027 se celebra del 14 al 17 de junio en Riocentro. Descubre qué es el evento y qué información ya se ha divulgado oficialmente.",
+  "imageAlt": "",
+  "platform": [],
   "publishedAt": "2026-12-10",
-  "category": "Tecnología",
-  "franchise": "ARK",
-  "contentType": "Comparativa",
   "tags": "",
-  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Riocentro_-_Rio_de_Janeiro%2C_Brasil.png?width=1280",
-  "imageAlt": "Riocentro, centro de convenciones en Río de Janeiro"
+  "title": "Windows Sandbox: cómo probar programas con seguridad",
+  "url": "/es/blog/windows-sandbox-testar-aplicativos-isolamento/"
  },
  {
-  "url": "/es/blog/stranger-than-heaven-data-lancamento-o-que-esperar/",
-  "title": "Stranger Than Heaven: fecha de lanzamiento, plataformas y qué esperar",
-  "description": "Stranger Than Heaven llega el 15 de enero de 2027 para PlayStation 5, Xbox Series X|S y PC, a través de Steam y Microsoft Store, y se incorpora al catálogo de Xbox...",
+  "category": "Tecnología",
+  "contentType": "Comparativa",
+  "description": "El Web Summit Rio 2027 se celebra del 14 al 17 de junio en Riocentro. Descubre qué es el evento y qué información ya se ha divulgado oficialmente.",
+  "franchise": "ARK",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Riocentro_-_Rio_de_Janeiro%2C_Brasil.png?width=1280",
+  "imageAlt": "Riocentro, centro de convenciones en Río de Janeiro",
   "publishedAt": "2026-12-10",
+  "tags": "",
+  "title": "Web Summit Rio 2027: fechas, lugar y qué esperar",
+  "url": "/es/blog/web-summit-rio-2027-data-local-tecnologia/"
+ },
+ {
   "category": "Juegos",
+  "contentType": "Artículo",
+  "description": "Stranger Than Heaven llega el 15 de enero de 2027 para PlayStation 5, Xbox Series X|S y PC, a través de Steam y Microsoft Store, y se incorpora al catálogo de Xbox...",
   "franchise": "PlayStation",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Colorful_neon_street_signs_in_Kabukich%C5%8D%2C_Shinjuku%2C_Tokyo.jpg/1280px-Colorful_neon_street_signs_in_Kabukich%C5%8D%2C_Shinjuku%2C_Tokyo.jpg",
+  "imageAlt": "Calle de Shinjuku, en Tokio, con letreros de neón de colores por la noche",
   "platform": [
    "PC",
    "PlayStation",
    "Xbox",
    "Nintendo"
   ],
-  "contentType": "Artículo",
+  "publishedAt": "2026-12-10",
   "tags": "",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Colorful_neon_street_signs_in_Kabukich%C5%8D%2C_Shinjuku%2C_Tokyo.jpg/1280px-Colorful_neon_street_signs_in_Kabukich%C5%8D%2C_Shinjuku%2C_Tokyo.jpg",
-  "imageAlt": "Calle de Shinjuku, en Tokio, con letreros de neón de colores por la noche"
+  "title": "Stranger Than Heaven: fecha de lanzamiento, plataformas y qué esperar",
+  "url": "/es/blog/stranger-than-heaven-data-lancamento-o-que-esperar/"
  },
  {
-  "url": "/es/blog/prevenir-burn-in-tv-monitor-oled/",
-  "title": "Burn-in en pantallas OLED: cómo prevenir marcas permanentes",
-  "description": "La retención temporal es una imagen residual que puede desaparecer después de algún tiempo o de un ciclo de compensación.",
-  "publishedAt": "2026-12-10",
   "category": "Hardware y pantallas",
-  "franchise": "",
-  "platform": [],
   "contentType": "Guía",
-  "tags": "",
+  "description": "La retención temporal es una imagen residual que puede desaparecer después de algún tiempo o de un ciclo de compensación.",
+  "franchise": "",
   "image": "",
-  "imageAlt": ""
+  "imageAlt": "",
+  "platform": [],
+  "publishedAt": "2026-12-10",
+  "tags": "",
+  "title": "Burn-in en pantallas OLED: cómo prevenir marcas permanentes",
+  "url": "/es/blog/prevenir-burn-in-tv-monitor-oled/"
  },
  {
   "category": "Juegos",
@@ -71,72 +71,72 @@
   "url": "/es/blog/pokemon-legends-z-a-guia-comecar/"
  },
  {
-  "url": "/es/blog/nvidia-gtc-2027-data-ia-gpus/",
-  "title": "NVIDIA GTC 2027: fechas, IA y computación acelerada",
+  "category": "Tecnología",
+  "contentType": "Guía",
   "description": "La NVIDIA GTC 2027 está prevista del 14 al 18 de marzo, en San José, en formato híbrido. Descubre qué aborda la conferencia y qué aún no se ha anunciado.",
-  "publishedAt": "2026-12-10",
-  "category": "Tecnología",
-  "contentType": "Guía",
-  "tags": "",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/NVIDIA_GPU.jpg?width=1280",
-  "imageAlt": "Tarjeta gráfica NVIDIA fotografiada en detalle"
+  "imageAlt": "Tarjeta gráfica NVIDIA fotografiada en detalle",
+  "publishedAt": "2026-12-10",
+  "tags": "",
+  "title": "NVIDIA GTC 2027: fechas, IA y computación acelerada",
+  "url": "/es/blog/nvidia-gtc-2027-data-ia-gpus/"
  },
  {
-  "url": "/es/blog/mwc-barcelona-2027-data-temas-conectividade/",
-  "title": "MWC Barcelona 2027: fechas, lugar y tendencias de conectividad",
-  "description": "El MWC Barcelona 2027 se celebrará del 1.º al 4 de marzo. Entiende el enfoque del congreso en redes móviles, IA, telecomunicaciones y conectividad.",
-  "publishedAt": "2026-12-10",
   "category": "Tecnología",
   "contentType": "Guía",
-  "tags": "",
+  "description": "El MWC Barcelona 2027 se celebrará del 1.º al 4 de marzo. Entiende el enfoque del congreso en redes móviles, IA, telecomunicaciones y conectividad.",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fira_de_Barcelona_%28Gran_Via%29.jpg?width=1280",
-  "imageAlt": "Complejo Fira Barcelona Gran Via, sede del MWC Barcelona"
+  "imageAlt": "Complejo Fira Barcelona Gran Via, sede del MWC Barcelona",
+  "publishedAt": "2026-12-10",
+  "tags": "",
+  "title": "MWC Barcelona 2027: fechas, lugar y tendencias de conectividad",
+  "url": "/es/blog/mwc-barcelona-2027-data-temas-conectividade/"
  },
  {
-  "url": "/es/blog/metroid-ravenous-data-lancamento-o-que-esperar/",
-  "title": "Metroid Ravenous: fecha de lanzamiento, plataformas y qué esperar",
-  "description": "Metroid Ravenous se lanzará el 28 de enero de 2027, exclusivamente para Nintendo Switch 2. Es el nuevo juego 2D de Samus Aran, desarrollado por...",
-  "publishedAt": "2026-12-10",
   "category": "Juegos",
+  "contentType": "Artículo",
+  "description": "Metroid Ravenous se lanzará el 28 de enero de 2027, exclusivamente para Nintendo Switch 2. Es el nuevo juego 2D de Samus Aran, desarrollado por...",
   "franchise": "PlayStation",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/A_New_View_of_the_Moon.jpg/1280px-A_New_View_of_the_Moon.jpg",
+  "imageAlt": "Superficie de la Luna fotografiada en detalle",
   "platform": [
    "PC",
    "PlayStation",
    "Nintendo"
   ],
-  "contentType": "Artículo",
+  "publishedAt": "2026-12-10",
   "tags": "",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/A_New_View_of_the_Moon.jpg/1280px-A_New_View_of_the_Moon.jpg",
-  "imageAlt": "Superficie de la Luna fotografiada en detalle"
+  "title": "Metroid Ravenous: fecha de lanzamiento, plataformas y qué esperar",
+  "url": "/es/blog/metroid-ravenous-data-lancamento-o-que-esperar/"
  },
  {
-  "url": "/es/blog/metro-2039-data-lancamento-o-que-esperar/",
-  "title": "Metro 2039: fecha de lanzamiento, plataformas y qué esperar",
-  "description": "Metro 2039 se lanzará el 4 de febrero de 2027 para PlayStation 5, Xbox Series X|S y PC, a través de Steam, Epic Games Store y Microsoft Store. Es el cuarto juego...",
-  "publishedAt": "2026-12-10",
   "category": "Juegos",
+  "contentType": "Artículo",
+  "description": "Metro 2039 se lanzará el 4 de febrero de 2027 para PlayStation 5, Xbox Series X|S y PC, a través de Steam, Epic Games Store y Microsoft Store. Es el cuarto juego...",
   "franchise": "PlayStation",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Moscow_Metro%2C_Kievskaya_station.jpg",
+  "imageAlt": "Estación Kievskaya del metro de Moscú, con arcos y lámparas",
   "platform": [
    "PC",
    "PlayStation",
    "Xbox",
    "Nintendo"
   ],
-  "contentType": "Artículo",
+  "publishedAt": "2026-12-10",
   "tags": "",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Moscow_Metro%2C_Kievskaya_station.jpg",
-  "imageAlt": "Estación Kievskaya del metro de Moscú, con arcos y lámparas"
+  "title": "Metro 2039: fecha de lanzamiento, plataformas y qué esperar",
+  "url": "/es/blog/metro-2039-data-lancamento-o-que-esperar/"
  },
  {
-  "url": "/es/blog/ifa-berlin-2027-data-local-eletronicos/",
-  "title": "IFA Berlin 2027: fechas, lugar y tecnologías de la feria",
-  "description": "La IFA Berlin 2027 se celebrará del 3 al 7 de septiembre, en Berlín. Descubre qué es la feria y qué categorías de productos electrónicos forman parte del evento.",
-  "publishedAt": "2026-12-10",
   "category": "Tecnología",
   "contentType": "Guía",
-  "tags": "",
+  "description": "La IFA Berlin 2027 se celebrará del 3 al 7 de septiembre, en Berlín. Descubre qué es la feria y qué categorías de productos electrónicos forman parte del evento.",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Messe_Berlin_mit_Funkturm_2.jpg?width=1280",
-  "imageAlt": "Entrada del complejo Messe Berlin con la torre Funkturm al fondo"
+  "imageAlt": "Entrada del complejo Messe Berlin con la torre Funkturm al fondo",
+  "publishedAt": "2026-12-10",
+  "tags": "",
+  "title": "IFA Berlin 2027: fechas, lugar y tecnologías de la feria",
+  "url": "/es/blog/ifa-berlin-2027-data-local-eletronicos/"
  },
  {
   "category": "Juegos",
@@ -157,28 +157,28 @@
   "url": "/es/blog/hollow-knight-silksong-guia-comecar/"
  },
  {
-  "url": "/es/blog/google-io-2027-data-o-que-esperar/",
-  "title": "Google I/O 2027: qué es, temas y qué ya se ha confirmado",
-  "description": "Google I/O es la conferencia de desarrolladores de la empresa. Descubre para qué sirve, qué áreas suele abordar y por qué la fecha de 2027 aún necesita confirmación.",
-  "publishedAt": "2026-12-10",
   "category": "Tecnología",
   "contentType": "Guía",
-  "tags": "",
+  "description": "Google I/O es la conferencia de desarrolladores de la empresa. Descubre para qué sirve, qué áreas suele abordar y por qué la fecha de 2027 aún necesita confirmación.",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Googleplex_HQ.jpg?width=1280",
-  "imageAlt": "Edificio del Googleplex, sede corporativa de Google en Mountain View"
+  "imageAlt": "Edificio del Googleplex, sede corporativa de Google en Mountain View",
+  "publishedAt": "2026-12-10",
+  "tags": "",
+  "title": "Google I/O 2027: qué es, temas y qué ya se ha confirmado",
+  "url": "/es/blog/google-io-2027-data-o-que-esperar/"
  },
  {
-  "url": "/es/blog/github-actions-secrets-variaveis-ambiente/",
-  "title": "GitHub Actions: cómo configurar secrets y variables",
-  "description": "Usa secrets para tokens, contraseñas, claves privadas y credenciales.",
-  "publishedAt": "2026-12-10",
   "category": "Desarrollo web",
-  "franchise": "",
-  "platform": [],
   "contentType": "Tutorial",
-  "tags": "",
+  "description": "Usa secrets para tokens, contraseñas, claves privadas y credenciales.",
+  "franchise": "",
   "image": "",
-  "imageAlt": ""
+  "imageAlt": "",
+  "platform": [],
+  "publishedAt": "2026-12-10",
+  "tags": "",
+  "title": "GitHub Actions: cómo configurar secrets y variables",
+  "url": "/es/blog/github-actions-secrets-variaveis-ambiente/"
  },
  {
   "category": "Juegos",
@@ -199,49 +199,49 @@
   "url": "/es/blog/ghost-of-yotei-guia-completo/"
  },
  {
-  "url": "/es/blog/gamescom-latam-2027-data-local-games/",
-  "title": "gamescom latam 2027: fechas, lugar y atracciones confirmadas",
-  "description": "La gamescom latam 2027 se celebrará del 22 al 25 de abril en el Distrito Anhembi, en São Paulo. Consulta la información confirmada y lo que aún falta por divulgar.",
-  "publishedAt": "2026-12-10",
   "category": "Tecnología",
   "contentType": "Guía",
-  "tags": "",
+  "description": "La gamescom latam 2027 se celebrará del 22 al 25 de abril en el Distrito Anhembi, en São Paulo. Consulta la información confirmada y lo que aún falta por divulgar.",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Projeto-Distrito-Anhembi.jpg?width=1280",
-  "imageAlt": "Imagen ilustrativa del proyecto del Distrito Anhembi, lugar de la gamescom latam 2027"
+  "imageAlt": "Imagen ilustrativa del proyecto del Distrito Anhembi, lugar de la gamescom latam 2027",
+  "publishedAt": "2026-12-10",
+  "tags": "",
+  "title": "gamescom latam 2027: fechas, lugar y atracciones confirmadas",
+  "url": "/es/blog/gamescom-latam-2027-data-local-games/"
  },
  {
-  "url": "/es/blog/forza-horizon-6-ps5-data-lancamento-o-que-esperar/",
-  "title": "Forza Horizon 6 en PS5: fecha de lanzamiento, qué cambia y qué esperar",
+  "category": "Juegos",
+  "contentType": "Artículo",
   "description": "Forza Horizon 6 se lanzará para PlayStation 5 el 26 de enero de 2027, en las ediciones Standard y Deluxe. Quien compre la Premium Edition juega cinco días...",
-  "publishedAt": "2026-12-10",
-  "category": "Juegos",
   "franchise": "PlayStation",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Lake_Kawaguchiko_Sakura_Mount_Fuji_4.JPG/1280px-Lake_Kawaguchiko_Sakura_Mount_Fuji_4.JPG",
+  "imageAlt": "Monte Fuji al fondo del lago Kawaguchi, en Japón, con cerezos en flor",
   "platform": [
    "PC",
    "PlayStation",
    "Xbox"
   ],
-  "contentType": "Artículo",
+  "publishedAt": "2026-12-10",
   "tags": "",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Lake_Kawaguchiko_Sakura_Mount_Fuji_4.JPG/1280px-Lake_Kawaguchiko_Sakura_Mount_Fuji_4.JPG",
-  "imageAlt": "Monte Fuji al fondo del lago Kawaguchi, en Japón, con cerezos en flor"
+  "title": "Forza Horizon 6 en PS5: fecha de lanzamiento, qué cambia y qué esperar",
+  "url": "/es/blog/forza-horizon-6-ps5-data-lancamento-o-que-esperar/"
  },
  {
-  "url": "/es/blog/fable-2027-data-lancamento-o-que-esperar/",
-  "title": "Fable 2027: fecha de lanzamiento, plataformas y qué esperar",
-  "description": "Fable se lanzará el 23 de febrero de 2027 para Xbox Series X|S, Windows PC y PlayStation 5, con entrada en Xbox Game Pass ya el primer día. Es el...",
-  "publishedAt": "2026-12-10",
   "category": "Juegos",
+  "contentType": "Artículo",
+  "description": "Fable se lanzará el 23 de febrero de 2027 para Xbox Series X|S, Windows PC y PlayStation 5, con entrada en Xbox Game Pass ya el primer día. Es el...",
   "franchise": "PlayStation",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Dover_Castle_from_the_north.jpg/1280px-Dover_Castle_from_the_north.jpg",
+  "imageAlt": "Castillo de Dover, en Inglaterra, visto desde el norte",
   "platform": [
    "PC",
    "PlayStation",
    "Xbox"
   ],
-  "contentType": "Artículo",
+  "publishedAt": "2026-12-10",
   "tags": "",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Dover_Castle_from_the_north.jpg/1280px-Dover_Castle_from_the_north.jpg",
-  "imageAlt": "Castillo de Dover, en Inglaterra, visto desde el norte"
+  "title": "Fable 2027: fecha de lanzamiento, plataformas y qué esperar",
+  "url": "/es/blog/fable-2027-data-lancamento-o-que-esperar/"
  },
  {
   "category": "Juegos",
@@ -261,57 +261,57 @@
   "url": "/es/blog/elden-ring-nightreign-guia-completo/"
  },
  {
-  "url": "/es/blog/criar-pendrive-recuperacao-windows/",
-  "title": "Pendrive de recuperación de Windows: cómo crearlo y usarlo",
-  "description": "Separa un pendrive con capacidad compatible con el asistente y copia a otro lugar todo lo que haya en él.",
-  "publishedAt": "2026-12-10",
   "category": "Windows",
-  "franchise": "",
-  "platform": [],
   "contentType": "Tutorial",
-  "tags": "",
+  "description": "Separa un pendrive con capacidad compatible con el asistente y copia a otro lugar todo lo que haya en él.",
+  "franchise": "",
   "image": "",
-  "imageAlt": ""
+  "imageAlt": "",
+  "platform": [],
+  "publishedAt": "2026-12-10",
+  "tags": "",
+  "title": "Pendrive de recuperación de Windows: cómo crearlo y usarlo",
+  "url": "/es/blog/criar-pendrive-recuperacao-windows/"
  },
  {
-  "url": "/es/blog/computex-2027-data-temas-hardware-ia/",
-  "title": "COMPUTEX 2027: fechas, IA, hardware y qué esperar",
-  "description": "La COMPUTEX 2027 se celebra del 1.º al 4 de junio en Taipéi. Consulta los temas oficiales, los recintos de la feria y lo que la edición ya ha confirmado.",
-  "publishedAt": "2026-12-10",
   "category": "Tecnología",
   "contentType": "Guía",
-  "tags": "",
+  "description": "La COMPUTEX 2027 se celebra del 1.º al 4 de junio en Taipéi. Consulta los temas oficiales, los recintos de la feria y lo que la edición ya ha confirmado.",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Above_Ground_Terminus_of_Taipei_Nangang_Exhibition_Center_Station_on_the_Taipei_Metro.jpg?width=1280",
-  "imageAlt": "Estación de metro Taipei Nangang Exhibition Center, cerca de la zona de exposiciones"
- },
- {
-  "url": "/es/blog/codigos-status-http-301-302-404-410/",
-  "title": "Estado HTTP: entiende los códigos 200, 301, 404 y 500",
-  "description": "400 indica petición inválida; 401 falta de autenticación válida; 403 denegación de acceso; 404 recurso no encontrado; 429 exceso de peticiones.",
+  "imageAlt": "Estación de metro Taipei Nangang Exhibition Center, cerca de la zona de exposiciones",
   "publishedAt": "2026-12-10",
-  "category": "Desarrollo web",
-  "franchise": "",
-  "platform": [],
-  "contentType": "Guía",
   "tags": "",
-  "image": "",
-  "imageAlt": ""
+  "title": "COMPUTEX 2027: fechas, IA, hardware y qué esperar",
+  "url": "/es/blog/computex-2027-data-temas-hardware-ia/"
  },
  {
-  "url": "/es/blog/cloud-gaming-rede-latencia-perda-pacotes/",
-  "title": "Cloud gaming: cómo reducir la latencia y los tirones",
-  "description": "Ajusta la red para los juegos en la nube: entiende la latencia, el jitter, la pérdida de paquetes, el Wi-Fi, Ethernet y las pruebas que ayudan a localizar la causa de los tirones.",
+  "category": "Desarrollo web",
+  "contentType": "Guía",
+  "description": "400 indica petición inválida; 401 falta de autenticación válida; 403 denegación de acceso; 404 recurso no encontrado; 429 exceso de peticiones.",
+  "franchise": "",
+  "image": "",
+  "imageAlt": "",
+  "platform": [],
   "publishedAt": "2026-12-10",
+  "tags": "",
+  "title": "Estado HTTP: entiende los códigos 200, 301, 404 y 500",
+  "url": "/es/blog/codigos-status-http-301-302-404-410/"
+ },
+ {
   "category": "Juegos",
+  "contentType": "Guía",
+  "description": "Ajusta la red para los juegos en la nube: entiende la latencia, el jitter, la pérdida de paquetes, el Wi-Fi, Ethernet y las pruebas que ayudan a localizar la causa de los tirones.",
   "franchise": "Xbox",
+  "image": "",
+  "imageAlt": "",
   "platform": [
    "PC",
    "Xbox"
   ],
-  "contentType": "Guía",
+  "publishedAt": "2026-12-10",
   "tags": "",
-  "image": "",
-  "imageAlt": ""
+  "title": "Cloud gaming: cómo reducir la latencia y los tirones",
+  "url": "/es/blog/cloud-gaming-rede-latencia-perda-pacotes/"
  },
  {
   "category": "Juegos",
@@ -332,64 +332,64 @@
   "url": "/es/blog/clair-obscur-expedition-33-guia-comecar/"
  },
  {
-  "url": "/es/blog/chrome-devtools-performance-analisar-pagina/",
-  "title": "Chrome DevTools: cómo analizar el rendimiento de las páginas",
+  "category": "Desarrollo web",
+  "contentType": "Guía",
   "description": "Usa el panel Performance de Chrome DevTools para grabar interacciones, localizar tareas largas e investigar cuellos de botella de JavaScript, renderizado y red.",
-  "publishedAt": "2026-12-10",
-  "category": "Desarrollo web",
   "franchise": "",
-  "platform": [],
-  "contentType": "Guía",
-  "tags": "",
   "image": "",
-  "imageAlt": ""
+  "imageAlt": "",
+  "platform": [],
+  "publishedAt": "2026-12-10",
+  "tags": "",
+  "title": "Chrome DevTools: cómo analizar el rendimiento de las páginas",
+  "url": "/es/blog/chrome-devtools-performance-analisar-pagina/"
  },
  {
-  "url": "/es/blog/chaves-ssh-gerar-adicionar-github-windows/",
-  "title": "Clave SSH en Windows: generar y configurar en GitHub",
+  "category": "Desarrollo web",
+  "contentType": "Guía",
   "description": "Configura una clave SSH en Windows, añade la clave pública a GitHub, prueba la autenticación y protege la clave privada para acceder a repositorios.",
-  "publishedAt": "2026-12-10",
-  "category": "Desarrollo web",
   "franchise": "",
-  "platform": [],
-  "contentType": "Guía",
-  "tags": "",
   "image": "",
-  "imageAlt": ""
+  "imageAlt": "",
+  "platform": [],
+  "publishedAt": "2026-12-10",
+  "tags": "",
+  "title": "Clave SSH en Windows: generar y configurar en GitHub",
+  "url": "/es/blog/chaves-ssh-gerar-adicionar-github-windows/"
  },
  {
-  "url": "/es/blog/ces-2027-data-local-o-que-esperar/",
-  "title": "CES 2027: fecha, lugar y qué esperar de la mayor feria de tecnología",
-  "description": "La CES 2027 se celebra del 6 al 9 de enero en Las Vegas. Consulta qué ya está confirmado sobre fechas, lugar, áreas de tecnología y programación.",
-  "publishedAt": "2026-12-10",
   "category": "Tecnología",
   "contentType": "Guía",
-  "tags": "",
+  "description": "La CES 2027 se celebra del 6 al 9 de enero en Las Vegas. Consulta qué ya está confirmado sobre fechas, lugar, áreas de tecnología y programación.",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Las_Vegas_Convention_Ctr.jpg?width=1280",
-  "imageAlt": "Fachada del Las Vegas Convention Center, lugar que acoge parte de la CES"
+  "imageAlt": "Fachada del Las Vegas Convention Center, lugar que acoge parte de la CES",
+  "publishedAt": "2026-12-10",
+  "tags": "",
+  "title": "CES 2027: fecha, lugar y qué esperar de la mayor feria de tecnología",
+  "url": "/es/blog/ces-2027-data-local-o-que-esperar/"
  },
  {
-  "url": "/es/blog/calibrar-deadzone-controle-analogo-jogos/",
-  "title": "Deadzone del mando: cómo calibrar el analógico en los juegos",
-  "description": "La deadzone interna define cuánto puede moverse el analógico desde el centro sin generar entrada.",
-  "publishedAt": "2026-12-10",
   "category": "Juegos",
+  "contentType": "Guía",
+  "description": "La deadzone interna define cuánto puede moverse el analógico desde el centro sin generar entrada.",
   "franchise": "Xbox",
   "platform": [
    "PC",
    "Xbox"
   ],
-  "contentType": "Guía",
-  "tags": ""
+  "publishedAt": "2026-12-10",
+  "tags": "",
+  "title": "Deadzone del mando: cómo calibrar el analógico en los juegos",
+  "url": "/es/blog/calibrar-deadzone-controle-analogo-jogos/"
  },
  {
-  "url": "/es/blog/atualizar-firmware-roteador-seguranca/",
-  "title": "Firmware del router: cómo actualizar sin perder los ajustes",
-  "description": "Consulta la etiqueta del router y la interfaz administrativa.",
-  "publishedAt": "2026-12-10",
   "category": "Redes y seguridad",
   "contentType": "Guía",
-  "tags": ""
+  "description": "Consulta la etiqueta del router y la interfaz administrativa.",
+  "publishedAt": "2026-12-10",
+  "tags": "",
+  "title": "Firmware del router: cómo actualizar sin perder los ajustes",
+  "url": "/es/blog/atualizar-firmware-roteador-seguranca/"
  },
  {
   "category": "Juegos",
@@ -618,37 +618,37 @@
   "url": "/es/blog/como-bloquear-chamadas-spam-android-iphone/"
  },
  {
-  "url": "/es/blog/como-aumentar-fps-jogos-pc-guia/",
-  "title": "Cómo aumentar los FPS en juegos en PC: guía práctica con 10 ajustes",
-  "description": "¿Tus juegos se traban o van con FPS bajos? Descubre cómo aumentar los FPS en PC con ajustes de gráficos, drivers, resolución y otros consejos que funcionan de verdad.",
-  "publishedAt": "2026-12-09",
   "category": "Juegos",
+  "contentType": "Guía",
+  "description": "¿Tus juegos se traban o van con FPS bajos? Descubre cómo aumentar los FPS en PC con ajustes de gráficos, drivers, resolución y otros consejos que funcionan de verdad.",
   "franchise": "",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Gaming-PC_20240426_HOF2511-HDR_RAW-Export.png/1280px-Gaming-PC_20240426_HOF2511-HDR_RAW-Export.png",
+  "imageAlt": "PC gamer con iluminación RGB, usado para ilustrar la guía de FPS",
   "platform": [
    "PC"
   ],
-  "contentType": "Guía",
+  "publishedAt": "2026-12-09",
   "tags": "",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Gaming-PC_20240426_HOF2511-HDR_RAW-Export.png/1280px-Gaming-PC_20240426_HOF2511-HDR_RAW-Export.png",
-  "imageAlt": "PC gamer con iluminación RGB, usado para ilustrar la guía de FPS"
+  "title": "Cómo aumentar los FPS en juegos en PC: guía práctica con 10 ajustes",
+  "url": "/es/blog/como-aumentar-fps-jogos-pc-guia/"
  },
  {
-  "url": "/es/blog/007-first-light-guia-jogo-james-bond/",
-  "title": "007 First Light: guía del juego de James Bond — historia, gameplay y plataformas",
-  "description": "007 First Light es el juego de James Bond de IO Interactive, estudio de Hitman. Descubre la historia de origen del agente 007, las plataformas y cuándo llega a Switch 2.",
-  "publishedAt": "2026-12-09",
   "category": "Juegos",
+  "contentType": "Guía",
+  "description": "007 First Light es el juego de James Bond de IO Interactive, estudio de Hitman. Descubre la historia de origen del agente 007, las plataformas y cuándo llega a Switch 2.",
   "franchise": "James Bond",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/SIS_Building_and_Vauxhall_Bridge_2026-08-14.jpg/1280px-SIS_Building_and_Vauxhall_Bridge_2026-08-14.jpg",
+  "imageAlt": "Edificio del MI6 en Vauxhall, Londres, sede del servicio secreto británico que inspira 007 First Light",
   "platform": [
    "PC",
    "PlayStation",
    "Xbox",
    "Nintendo"
   ],
-  "contentType": "Guía",
+  "publishedAt": "2026-12-09",
   "tags": "",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/SIS_Building_and_Vauxhall_Bridge_2026-08-14.jpg/1280px-SIS_Building_and_Vauxhall_Bridge_2026-08-14.jpg",
-  "imageAlt": "Edificio del MI6 en Vauxhall, Londres, sede del servicio secreto británico que inspira 007 First Light"
+  "title": "007 First Light: guía del juego de James Bond — historia, gameplay y plataformas",
+  "url": "/es/blog/007-first-light-guia-jogo-james-bond/"
  },
  {
   "category": "Desarrollo web",
@@ -749,13 +749,13 @@
   "url": "/es/blog/nintendo-switch-2-vs-steam-deck-oled/"
  },
  {
-  "url": "/es/blog/modo-nao-perturbe-android-iphone-configurar/",
-  "title": "Modo No molestar: cómo configurarlo en Android y iPhone",
-  "description": "Aprende a configurar el modo No molestar en Android y iPhone, crear excepciones para contactos importantes y programar horarios de silencio.",
-  "publishedAt": "2026-12-08",
   "category": "Productividad",
   "contentType": "Tutorial",
-  "tags": ""
+  "description": "Aprende a configurar el modo No molestar en Android y iPhone, crear excepciones para contactos importantes y programar horarios de silencio.",
+  "publishedAt": "2026-12-08",
+  "tags": "",
+  "title": "Modo No molestar: cómo configurarlo en Android y iPhone",
+  "url": "/es/blog/modo-nao-perturbe-android-iphone-configurar/"
  },
  {
   "category": "Tecnología",
@@ -788,22 +788,22 @@
   "url": "/es/blog/ipad-air-m3-vs-galaxy-tab-s10-fe/"
  },
  {
-  "url": "/es/blog/google-lens-como-usar-pesquisa-imagem/",
-  "title": "Google Lens: cómo usarlo para buscar por imagen y traducir textos",
-  "description": "Google Lens es una herramienta de Google que entiende el contenido de las imágenes: apunta la cámara a un objeto, una planta, un texto o un producto y muestra información relacionada.",
-  "publishedAt": "2026-12-08",
   "category": "Herramientas digitales",
   "contentType": "Tutorial",
-  "tags": ""
+  "description": "Google Lens es una herramienta de Google que entiende el contenido de las imágenes: apunta la cámara a un objeto, una planta, un texto o un producto y muestra información relacionada.",
+  "publishedAt": "2026-12-08",
+  "tags": "",
+  "title": "Google Lens: cómo usarlo para buscar por imagen y traducir textos",
+  "url": "/es/blog/google-lens-como-usar-pesquisa-imagem/"
  },
  {
-  "url": "/es/blog/google-agenda-organizar-rotina/",
-  "title": "Google Calendar: cómo organizar tu rutina con eventos y recordatorios",
-  "description": "Aprende a usar Google Calendar para organizar compromisos, crear eventos recurrentes, definir recordatorios y compartir calendarios con otras personas.",
-  "publishedAt": "2026-12-08",
   "category": "Productividad",
   "contentType": "Tutorial",
-  "tags": ""
+  "description": "Aprende a usar Google Calendar para organizar compromisos, crear eventos recurrentes, definir recordatorios y compartir calendarios con otras personas.",
+  "publishedAt": "2026-12-08",
+  "tags": "",
+  "title": "Google Calendar: cómo organizar tu rutina con eventos y recordatorios",
+  "url": "/es/blog/google-agenda-organizar-rotina/"
  },
  {
   "category": "Desarrollo web",
@@ -826,13 +826,13 @@
   "url": "/es/blog/git-rebase-vs-merge-quando-usar/"
  },
  {
-  "url": "/es/blog/gerenciador-de-senhas-como-usar/",
-  "title": "Gestor de contraseñas: cómo crear contraseñas seguras y guardarlas con seguridad",
-  "description": "Cuando la misma contraseña se usa en varios servicios, una sola filtración compromete todas las cuentas.",
-  "publishedAt": "2026-12-08",
   "category": "Privacidad y seguridad",
   "contentType": "Tutorial",
-  "tags": ""
+  "description": "Cuando la misma contraseña se usa en varios servicios, una sola filtración compromete todas las cuentas.",
+  "publishedAt": "2026-12-08",
+  "tags": "",
+  "title": "Gestor de contraseñas: cómo crear contraseñas seguras y guardarlas con seguridad",
+  "url": "/es/blog/gerenciador-de-senhas-como-usar/"
  },
  {
   "category": "Desarrollo web",
@@ -844,13 +844,13 @@
   "url": "/es/blog/docker-volumes-bind-mounts-diferencas/"
  },
  {
-  "url": "/es/blog/dns-over-https-navegador-configurar/",
-  "title": "DNS over HTTPS: cómo activarlo en el navegador con seguridad",
-  "description": "En el DNS tradicional, las consultas pueden viajar sin cifrado.",
-  "publishedAt": "2026-12-08",
   "category": "Privacidad y seguridad",
   "contentType": "Tutorial",
-  "tags": ""
+  "description": "En el DNS tradicional, las consultas pueden viajar sin cifrado.",
+  "publishedAt": "2026-12-08",
+  "tags": "",
+  "title": "DNS over HTTPS: cómo activarlo en el navegador con seguridad",
+  "url": "/es/blog/dns-over-https-navegador-configurar/"
  },
  {
   "category": "Código QR",
@@ -864,13 +864,13 @@
   "url": "/es/blog/como-qr-code-guarda-link-por-dentro/"
  },
  {
-  "url": "/es/blog/como-limpar-cache-celular-android-liberar-espaco/",
-  "title": "Cómo limpiar la caché del celular Android y liberar espacio",
-  "description": "La caché es un conjunto de archivos temporales que las aplicaciones guardan en el celular para abrir más rápido y consumir menos datos.",
-  "publishedAt": "2026-12-08",
   "category": "Herramientas digitales",
   "contentType": "Tutorial",
-  "tags": ""
+  "description": "La caché es un conjunto de archivos temporales que las aplicaciones guardan en el celular para abrir más rápido y consumir menos datos.",
+  "publishedAt": "2026-12-08",
+  "tags": "",
+  "title": "Cómo limpiar la caché del celular Android y liberar espacio",
+  "url": "/es/blog/como-limpar-cache-celular-android-liberar-espaco/"
  },
  {
   "category": "Productividad",
@@ -882,41 +882,41 @@
   "url": "/es/blog/como-agendar-envio-email-gmail/"
  },
  {
-  "url": "/es/blog/ark-survival-ascended-vs-evolved-diferencas/",
-  "title": "ARK Survival Ascended vs. Evolved: diferencias, cambios y ¿vale la pena migrar?",
-  "description": "Compara ARK Survival Ascended y Evolved: gráficos, rendimiento, mapas, mods, juego cruzado y servidores. Descubre qué cambió, qué se perdió y cuándo conviene migrar.",
-  "publishedAt": "2026-12-08",
   "category": "Juegos",
   "contentType": "Guía",
-  "tags": "ark survival ascended vs evolved diferencas ark survival evolved ascended",
+  "description": "Compara ARK Survival Ascended y Evolved: gráficos, rendimiento, mapas, mods, juego cruzado y servidores. Descubre qué cambió, qué se perdió y cuándo conviene migrar.",
   "franchise": "ARK",
   "platform": [
    "PC",
    "PlayStation",
    "Xbox"
-  ]
+  ],
+  "publishedAt": "2026-12-08",
+  "tags": "ark survival ascended vs evolved diferencas ark survival evolved ascended",
+  "title": "ARK Survival Ascended vs. Evolved: diferencias, cambios y ¿vale la pena migrar?",
+  "url": "/es/blog/ark-survival-ascended-vs-evolved-diferencas/"
  },
  {
-  "url": "/es/blog/android-depuracao-usb-desativar-seguranca/",
-  "title": "Depuración USB en Android: cómo activarla y usarla de forma segura",
-  "description": "Entra en Sistema o Ajustes adicionales, abre Opciones de desarrollador y activa Depuración USB.",
-  "publishedAt": "2026-12-08",
   "category": "Juegos",
   "contentType": "Comparativa",
-  "tags": "",
+  "description": "Entra en Sistema o Ajustes adicionales, abre Opciones de desarrollador y activa Depuración USB.",
   "franchise": "ARK",
   "platform": [
    "PC"
-  ]
+  ],
+  "publishedAt": "2026-12-08",
+  "tags": "",
+  "title": "Depuración USB en Android: cómo activarla y usarla de forma segura",
+  "url": "/es/blog/android-depuracao-usb-desativar-seguranca/"
  },
  {
-  "url": "/es/blog/airpods-pro-2-vs-galaxy-buds3-pro/",
-  "title": "AirPods Pro 2 vs. Galaxy Buds3 Pro: ¿qué auriculares con ANC elegir?",
-  "description": "Compara los AirPods Pro 2 y los Galaxy Buds3 Pro en sonido, cancelación de ruido, batería y funciones para elegir los auriculares adecuados para tu móvil.",
-  "publishedAt": "2026-12-08",
   "category": "Tecnología",
   "contentType": "Comparativa",
-  "tags": ""
+  "description": "Compara los AirPods Pro 2 y los Galaxy Buds3 Pro en sonido, cancelación de ruido, batería y funciones para elegir los auriculares adecuados para tu móvil.",
+  "publishedAt": "2026-12-08",
+  "tags": "",
+  "title": "AirPods Pro 2 vs. Galaxy Buds3 Pro: ¿qué auriculares con ANC elegir?",
+  "url": "/es/blog/airpods-pro-2-vs-galaxy-buds3-pro/"
  },
  {
   "category": "Juegos",
@@ -1021,13 +1021,13 @@
   "url": "/es/blog/esim-como-ativar-transferir-celular/"
  },
  {
-  "url": "/es/blog/ativar-xmp-expo-memoria-ram/",
-  "title": "XMP y EXPO: cómo activar el perfil correcto de la memoria RAM",
-  "description": "XMP y AMD EXPO aplican frecuencias y temporizaciones definidas para kits compatibles.",
-  "publishedAt": "2026-12-07",
   "category": "Hardware y PC",
   "contentType": "Comparativa",
-  "tags": ""
+  "description": "XMP y AMD EXPO aplican frecuencias y temporizaciones definidas para kits compatibles.",
+  "publishedAt": "2026-12-07",
+  "tags": "",
+  "title": "XMP y EXPO: cómo activar el perfil correcto de la memoria RAM",
+  "url": "/es/blog/ativar-xmp-expo-memoria-ram/"
  },
  {
   "category": "Juegos",
@@ -1079,28 +1079,28 @@
   "url": "/es/blog/melhores-smartwatches-baratos-alternativas-redmi-watch-5-active/"
  },
  {
-  "url": "/es/blog/ark-colmeias-vazias-abelha-rainha-single-player/",
-  "title": "ARK ASE: ¿colmenas vacías y la Abeja Reina no aparece? Mira cómo corregirlo",
-  "description": "Esta guía explica la causa, cómo confirmar si existe alguna reina cargada, lo que realmente hacen los comandos y cómo intentar renovar las colmenas.",
-  "publishedAt": "2026-12-06",
   "category": "Juegos",
+  "contentType": "Guía",
+  "description": "Esta guía explica la causa, cómo confirmar si existe alguna reina cargada, lo que realmente hacen los comandos y cómo intentar renovar las colmenas.",
   "franchise": "ARK",
   "platform": [
    "PC",
    "PlayStation",
    "Xbox"
   ],
-  "contentType": "Guía",
-  "tags": "ark colmenas vacias abeja reina single player ark survival evolved ascended"
+  "publishedAt": "2026-12-06",
+  "tags": "ark colmenas vacias abeja reina single player ark survival evolved ascended",
+  "title": "ARK ASE: ¿colmenas vacías y la Abeja Reina no aparece? Mira cómo corregirlo",
+  "url": "/es/blog/ark-colmeias-vazias-abelha-rainha-single-player/"
  },
  {
-  "url": "/es/blog/apple-watch-se-3-vs-melhores-smartwatches-mesma-faixa-preco/",
-  "title": "¿Vale la pena el Apple Watch SE 3? Compáralo con Samsung, Garmin, Huawei y Amazfit",
-  "description": "¿Vale el precio el Apple Watch SE 3? Compáralo con Galaxy Watch8, Garmin Venu 3, Huawei Watch GT 5 Pro y Amazfit Balance 2 en batería, salud, GPS, entrenamiento y compatibilidad.",
-  "publishedAt": "2026-12-06",
   "category": "Tecnología",
   "contentType": "Comparativa",
-  "tags": ""
+  "description": "¿Vale el precio el Apple Watch SE 3? Compáralo con Galaxy Watch8, Garmin Venu 3, Huawei Watch GT 5 Pro y Amazfit Balance 2 en batería, salud, GPS, entrenamiento y compatibilidad.",
+  "publishedAt": "2026-12-06",
+  "tags": "",
+  "title": "¿Vale la pena el Apple Watch SE 3? Compáralo con Samsung, Garmin, Huawei y Amazfit",
+  "url": "/es/blog/apple-watch-se-3-vs-melhores-smartwatches-mesma-faixa-preco/"
  },
  {
   "category": "Tecnología",
@@ -1359,49 +1359,49 @@
   "url": "/es/blog/gta-6-como-explorar-leonida-sem-spoilers/"
  },
  {
-  "url": "/es/blog/ark-rock-drake-ovos-aberration-guia/",
-  "title": "ARK: cómo conseguir un Rock Drake en Aberration y criar a la cría",
+  "category": "Juegos",
+  "contentType": "Guía",
   "description": "Guía de preparación para robar huevos de Rock Drake, escapar de la zona radiactiva y criar a la cría con seguridad.",
-  "publishedAt": "2026-12-03",
-  "category": "Juegos",
   "franchise": "ARK",
   "platform": [
    "PC",
    "PlayStation",
    "Xbox"
   ],
-  "contentType": "Guía",
-  "tags": "ark rock drake huevos aberration guía ark survival evolved ascended"
+  "publishedAt": "2026-12-03",
+  "tags": "ark rock drake huevos aberration guía ark survival evolved ascended",
+  "title": "ARK: cómo conseguir un Rock Drake en Aberration y criar a la cría",
+  "url": "/es/blog/ark-rock-drake-ovos-aberration-guia/"
  },
  {
-  "url": "/es/blog/ark-domar-snow-owl-guia-cura/",
-  "title": "ARK: cómo domesticar a la Snow Owl y aprovechar la curación, la visión térmica y el buceo",
+  "category": "Juegos",
+  "contentType": "Guía",
   "description": "Guía de la Snow Owl: noqueo seguro, alimento preferido, trampa y uso de las habilidades de apoyo y movilidad.",
-  "publishedAt": "2026-12-03",
-  "category": "Juegos",
   "franchise": "ARK",
   "platform": [
    "PC",
    "PlayStation",
    "Xbox"
   ],
-  "contentType": "Guía",
-  "tags": "ark domesticar snow owl guía curación ark survival evolved ascended"
+  "publishedAt": "2026-12-03",
+  "tags": "ark domesticar snow owl guía curación ark survival evolved ascended",
+  "title": "ARK: cómo domesticar a la Snow Owl y aprovechar la curación, la visión térmica y el buceo",
+  "url": "/es/blog/ark-domar-snow-owl-guia-cura/"
  },
  {
-  "url": "/es/blog/ark-domar-otter-lontra-perolas-isolamento/",
-  "title": "ARK: cómo domesticar a la Nutria (Otter), recolectar perlas y ganar aislamiento",
-  "description": "Guía de la Nutria en ARK: domesticación pasiva con peces, transporte en el hombro, recolección de perlas y protección térmica.",
-  "publishedAt": "2026-12-03",
   "category": "Juegos",
+  "contentType": "Guía",
+  "description": "Guía de la Nutria en ARK: domesticación pasiva con peces, transporte en el hombro, recolección de perlas y protección térmica.",
   "franchise": "ARK",
   "platform": [
    "PC",
    "PlayStation",
    "Xbox"
   ],
-  "contentType": "Guía",
-  "tags": "ark domesticar nutria perlas aislamiento ark survival evolved ascended"
+  "publishedAt": "2026-12-03",
+  "tags": "ark domesticar nutria perlas aislamiento ark survival evolved ascended",
+  "title": "ARK: cómo domesticar a la Nutria (Otter), recolectar perlas y ganar aislamiento",
+  "url": "/es/blog/ark-domar-otter-lontra-perolas-isolamento/"
  },
  {
   "category": "Juegos",
@@ -1539,109 +1539,109 @@
   "url": "/es/blog/ark-domar-ferox-element-mutacao/"
  },
  {
-  "url": "/es/blog/ark-domar-equus-cavalo-laco-rocarrout/",
-  "title": "ARK: cómo domesticar al Equus, usar el lazo y aprovechar la coz",
+  "category": "Juegos",
+  "contentType": "Guía",
   "description": "Guía del Equus: domesticación pasiva montada, Rockarrot, control del susto, lazo y montura de mortero.",
-  "publishedAt": "2026-12-03",
-  "category": "Juegos",
   "franchise": "ARK",
   "platform": [
    "PC",
    "PlayStation",
    "Xbox"
   ],
-  "contentType": "Guía",
-  "tags": "ark domesticar equus caballo lazo rockarrot ark survival evolved ascended"
+  "publishedAt": "2026-12-03",
+  "tags": "ark domesticar equus caballo lazo rockarrot ark survival evolved ascended",
+  "title": "ARK: cómo domesticar al Equus, usar el lazo y aprovechar la coz",
+  "url": "/es/blog/ark-domar-equus-cavalo-laco-rocarrout/"
  },
  {
-  "url": "/es/blog/ark-domar-direwolf-lobo-caverna-alcateia/",
-  "title": "ARK: cómo domesticar al Direwolf y explorar cuevas en manada",
+  "category": "Juegos",
+  "contentType": "Guía",
   "description": "El Direwolf es una montura terrestre orientada a la exploración y el combate en grupo.",
-  "publishedAt": "2026-12-03",
-  "category": "Juegos",
   "franchise": "ARK",
   "platform": [
    "PC",
    "PlayStation",
    "Xbox"
   ],
-  "contentType": "Guía",
-  "tags": "ark domesticar direwolf lobo cueva manada ark survival evolved ascended"
+  "publishedAt": "2026-12-03",
+  "tags": "ark domesticar direwolf lobo cueva manada ark survival evolved ascended",
+  "title": "ARK: cómo domesticar al Direwolf y explorar cuevas en manada",
+  "url": "/es/blog/ark-domar-direwolf-lobo-caverna-alcateia/"
  },
  {
-  "url": "/es/blog/ark-domar-castoroides-beaver-madeira/",
-  "title": "ARK: cómo domesticar al Castoroides y farmear madera con eficiencia",
+  "category": "Juegos",
+  "contentType": "Guía",
   "description": "Aprende a noquear al Castoroides, usar su reducción de peso, recolectar madera y aprovechar la montura de banco de trabajo.",
-  "publishedAt": "2026-12-03",
-  "category": "Juegos",
   "franchise": "ARK",
   "platform": [
    "PC",
    "PlayStation",
    "Xbox"
   ],
-  "contentType": "Guía",
-  "tags": "ark domesticar castoroides castor madera ark survival evolved ascended"
+  "publishedAt": "2026-12-03",
+  "tags": "ark domesticar castoroides castor madera ark survival evolved ascended",
+  "title": "ARK: cómo domesticar al Castoroides y farmear madera con eficiencia",
+  "url": "/es/blog/ark-domar-castoroides-beaver-madeira/"
  },
  {
-  "url": "/es/blog/ark-domar-beelzebufo-pasta-cimentante/",
-  "title": "ARK: cómo domesticar al Beelzebufo y farmear pasta cementante",
+  "category": "Juegos",
+  "contentType": "Guía",
   "description": "Aprende a noquear al Beelzebufo, evitar su peligroso torpor y aprovechar la recolección de pasta cementante al cazar insectos.",
-  "publishedAt": "2026-12-03",
-  "category": "Juegos",
   "franchise": "ARK",
   "platform": [
    "PC",
    "PlayStation",
    "Xbox"
   ],
-  "contentType": "Guía",
-  "tags": "ark domesticar beelzebufo pasta cementante ark survival evolved ascended"
+  "publishedAt": "2026-12-03",
+  "tags": "ark domesticar beelzebufo pasta cementante ark survival evolved ascended",
+  "title": "ARK: cómo domesticar al Beelzebufo y farmear pasta cementante",
+  "url": "/es/blog/ark-domar-beelzebufo-pasta-cimentante/"
  },
  {
-  "url": "/es/blog/ark-domar-basilisk-ovos-rock-drake/",
-  "title": "ARK: cómo domesticar al Basilisk usando huevos fertilizados en Aberration",
+  "category": "Juegos",
+  "contentType": "Guía",
   "description": "El Basilisk se domestica de forma pasiva, pero no basta con acercar cualquier alimento.",
-  "publishedAt": "2026-12-03",
-  "category": "Juegos",
   "franchise": "ARK",
   "platform": [
    "PC",
    "PlayStation",
    "Xbox"
   ],
-  "contentType": "Guía",
-  "tags": "ark domesticar basilisk huevos rock drake ark survival evolved ascended"
+  "publishedAt": "2026-12-03",
+  "tags": "ark domesticar basilisk huevos rock drake ark survival evolved ascended",
+  "title": "ARK: cómo domesticar al Basilisk usando huevos fertilizados en Aberration",
+  "url": "/es/blog/ark-domar-basilisk-ovos-rock-drake/"
  },
  {
-  "url": "/es/blog/ark-domar-allosaurus-alcateia-sangramento/",
-  "title": "ARK: cómo domesticar al Allosaurus y usar el bono de manada",
+  "category": "Juegos",
+  "contentType": "Guía",
   "description": "Guía del Allosaurus: noqueo, alimentación, comportamiento en grupo, bono del líder y uso en exploración y combate.",
-  "publishedAt": "2026-12-03",
-  "category": "Juegos",
   "franchise": "ARK",
   "platform": [
    "PC",
    "PlayStation",
    "Xbox"
   ],
-  "contentType": "Guía",
-  "tags": "ark domesticar allosaurus manada sangrado ark survival evolved ascended"
+  "publishedAt": "2026-12-03",
+  "tags": "ark domesticar allosaurus manada sangrado ark survival evolved ascended",
+  "title": "ARK: cómo domesticar al Allosaurus y usar el bono de manada",
+  "url": "/es/blog/ark-domar-allosaurus-alcateia-sangramento/"
  },
  {
-  "url": "/es/blog/ark-domar-achatina-pasta-cimentante/",
-  "title": "ARK: cómo domesticar a la Achatina y producir pasta cementante en la base",
-  "description": "La producción no debe tratarse como infinita ni instantánea.",
-  "publishedAt": "2026-12-03",
   "category": "Juegos",
+  "contentType": "Guía",
+  "description": "La producción no debe tratarse como infinita ni instantánea.",
   "franchise": "ARK",
   "platform": [
    "PC",
    "PlayStation",
    "Xbox"
   ],
-  "contentType": "Guía",
-  "tags": "ark domesticar achatina pasta cementante ark survival evolved ascended"
+  "publishedAt": "2026-12-03",
+  "tags": "ark domesticar achatina pasta cementante ark survival evolved ascended",
+  "title": "ARK: cómo domesticar a la Achatina y producir pasta cementante en la base",
+  "url": "/es/blog/ark-domar-achatina-pasta-cimentante/"
  },
  {
   "category": "Juegos",
@@ -2023,31 +2023,31 @@
   "url": "/es/blog/testar-qr-code/"
  },
  {
-  "url": "/es/blog/tamanho-impressao-qr-code/",
-  "title": "Cómo elegir el tamaño de impresión de un código QR",
+  "category": "Código QR",
+  "contentType": "Tutorial",
   "description": "Guía práctica para elegir el tamaño de impresión de un código QR. Comprende los conceptos, sigue las recomendaciones y evita errores comunes.",
   "publishedAt": "2026-11-27",
-  "category": "Código QR",
-  "contentType": "Tutorial",
-  "tags": ""
+  "tags": "",
+  "title": "Cómo elegir el tamaño de impresión de un código QR",
+  "url": "/es/blog/tamanho-impressao-qr-code/"
  },
  {
-  "url": "/es/blog/qr-code-eventos/",
-  "title": "Cómo generar códigos QR para eventos",
+  "category": "Código QR",
+  "contentType": "Tutorial",
   "description": "Guía práctica para generar códigos QR para eventos. Comprende los conceptos, sigue las recomendaciones y evita errores comunes.",
   "publishedAt": "2026-11-27",
-  "category": "Código QR",
-  "contentType": "Tutorial",
-  "tags": ""
+  "tags": "",
+  "title": "Cómo generar códigos QR para eventos",
+  "url": "/es/blog/qr-code-eventos/"
  },
  {
-  "url": "/es/blog/qr-code-cartao-visita/",
-  "title": "Cómo crear un código QR para una tarjeta de visita",
-  "description": "Guía práctica para crear un código QR para una tarjeta de visita. Comprende los conceptos, sigue las recomendaciones y evita errores comunes.",
-  "publishedAt": "2026-11-27",
   "category": "Código QR",
   "contentType": "Tutorial",
-  "tags": ""
+  "description": "Guía práctica para crear un código QR para una tarjeta de visita. Comprende los conceptos, sigue las recomendaciones y evita errores comunes.",
+  "publishedAt": "2026-11-27",
+  "tags": "",
+  "title": "Cómo crear un código QR para una tarjeta de visita",
+  "url": "/es/blog/qr-code-cartao-visita/"
  },
  {
   "category": "Imágenes",
@@ -2194,15 +2194,6 @@
   "url": "/es/blog/como-melhorar-apostilas-para-leitura-em-celular-erros-comuns-e-como-evita-los/"
  },
  {
-  "category": "PDF y documentos",
-  "contentType": "Comparativa",
-  "description": "Aprende a mejorar presentaciones exportadas en PDF con orientaciones prácticas, pasos de verificación y errores que vale la pena evitar.",
-  "publishedAt": "2026-11-27",
-  "tags": "",
-  "title": "Cómo mejorar presentaciones exportadas en PDF: errores comunes y cómo evitarlos",
-  "url": "/es/blog/como-melhorar-apresentacoes-exportadas-em-pdf-erros-comuns-e-como-evita-los/"
- },
- {
   "category": "Productividad",
   "contentType": "Comparativa",
   "description": "Aprende a mejorar archivo de materiales con orientaciones prácticas, pasos de verificación y errores que vale la pena evitar.",
@@ -2228,15 +2219,6 @@
   "tags": "",
   "title": "Cómo mejorar archivos descargados de internet: errores comunes y cómo evitarlos",
   "url": "/es/blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/"
- },
- {
-  "category": "Archivos y productividad",
-  "contentType": "Comparativa",
-  "description": "Aprende a mejorar archivos ZIP comprimidos con orientaciones prácticas, pasos de verificación y errores que vale la pena evitar.",
-  "publishedAt": "2026-11-27",
-  "tags": "",
-  "title": "Cómo mejorar archivos ZIP comprimidos: errores comunes y cómo evitarlos",
-  "url": "/es/blog/como-melhorar-arquivos-compactados-zip-erros-comuns-e-como-evita-los/"
  },
  {
   "category": "Archivos y productividad",
@@ -2599,15 +2581,6 @@
   "url": "/es/blog/como-melhorar-conteudo-que-nao-depende-so-de-cor-erros-comuns-e-como-evita-los/"
  },
  {
-  "category": "Accesibilidad digital",
-  "contentType": "Comparativa",
-  "description": "Aprende a mejorar contraste de colores en interfaces con orientaciones prácticas, pasos de verificación y errores que vale la pena evitar.",
-  "publishedAt": "2026-11-27",
-  "tags": "",
-  "title": "Cómo mejorar el contraste de colores en interfaces: errores comunes y cómo evitarlos",
-  "url": "/es/blog/como-melhorar-contraste-de-cores-em-interfaces-erros-comuns-e-como-evita-los/"
- },
- {
   "category": "PDF y documentos",
   "contentType": "Comparativa",
   "description": "Aprende a mejorar contratos digitales para revisión con orientaciones prácticas, pasos de verificación y errores que vale la pena evitar.",
@@ -2624,15 +2597,6 @@
   "tags": "",
   "title": "Cómo mejorar el control de versiones: errores comunes y cómo evitarlos",
   "url": "/es/blog/como-melhorar-controle-de-versoes-erros-comuns-e-como-evita-los/"
- },
- {
-  "category": "Herramientas digitales",
-  "contentType": "Comparativa",
-  "description": "Aprende a mejorar conversores de formatos digitales con orientaciones prácticas, pasos de verificación y errores que vale la pena evitar.",
-  "publishedAt": "2026-11-27",
-  "tags": "",
-  "title": "Cómo mejorar los conversores de formatos digitales: errores comunes y cómo evitarlos",
-  "url": "/es/blog/como-melhorar-conversores-de-formatos-digitais-erros-comuns-e-como-evita-los/"
  },
  {
   "category": "Herramientas digitales",
@@ -2696,15 +2660,6 @@
   "tags": "",
   "title": "Cómo mejorar datos personales en PDF: errores comunes y cómo evitarlos",
   "url": "/es/blog/como-melhorar-dados-pessoais-em-pdfs-erros-comuns-e-como-evita-los/"
- },
- {
-  "category": "Texto",
-  "contentType": "Comparativa",
-  "description": "Aprende a mejorar descripciones de productos con orientaciones prácticas, pasos de verificación y errores que vale la pena evitar.",
-  "publishedAt": "2026-11-27",
-  "tags": "",
-  "title": "Cómo mejorar descripciones de productos: errores comunes y cómo evitarlos",
-  "url": "/es/blog/como-melhorar-descricoes-de-produtos-erros-comuns-e-como-evita-los/"
  },
  {
   "category": "Privacidad y seguridad",
@@ -2849,15 +2804,6 @@
   "tags": "",
   "title": "Cómo mejorar estructura de artículos largos: errores comunes y cómo evitarlos",
   "url": "/es/blog/como-melhorar-estrutura-de-artigos-longos-erros-comuns-e-como-evita-los/"
- },
- {
-  "category": "Desarrollo web",
-  "contentType": "Comparativa",
-  "description": "Aprende a mejorar estructura semántica de artículos con orientaciones prácticas, pasos de verificación y errores que vale la pena evitar.",
-  "publishedAt": "2026-11-27",
-  "tags": "",
-  "title": "Cómo mejorar estructura semántica de artículos: errores comunes y cómo evitarlos",
-  "url": "/es/blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/"
  },
  {
   "category": "Herramientas digitales",
@@ -3020,15 +2966,6 @@
   "tags": "",
   "title": "Cómo mejorar fotografías de inmuebles para anuncios: errores comunes y cómo evitarlos",
   "url": "/es/blog/como-melhorar-fotografias-de-imoveis-para-anuncios-erros-comuns-e-como-evita-los/"
- },
- {
-  "category": "Imágenes",
-  "contentType": "Comparativa",
-  "description": "Aprende a mejorar fotografías de productos para tiendas virtuales con orientaciones prácticas, pasos de verificación y errores que vale la pena evitar.",
-  "publishedAt": "2026-11-27",
-  "tags": "",
-  "title": "Cómo mejorar fotografías de productos para tiendas virtuales: errores comunes y cómo evitarlos",
-  "url": "/es/blog/como-melhorar-fotografias-de-produtos-para-lojas-virtuais-erros-comuns-e-como-evita-los/"
  },
  {
   "category": "Imágenes",
@@ -3380,15 +3317,6 @@
   "tags": "",
   "title": "Cómo mejorar organización de estudios: errores comunes y cómo evitarlos",
   "url": "/es/blog/como-melhorar-organizacao-de-estudos-erros-comuns-e-como-evita-los/"
- },
- {
-  "category": "Productividad",
-  "contentType": "Comparativa",
-  "description": "Aprende a mejorar organización de proyectos personales con orientaciones prácticas, pasos de verificación y errores que vale la pena evitar.",
-  "publishedAt": "2026-11-27",
-  "tags": "",
-  "title": "Cómo mejorar organización de proyectos personales: errores comunes y cómo evitarlos",
-  "url": "/es/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/"
  },
  {
   "category": "Productividad",

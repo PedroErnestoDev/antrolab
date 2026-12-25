@@ -718,13 +718,13 @@
   "url": "/en/blog/nintendo-switch-2-vs-steam-deck-oled/"
  },
  {
-  "url": "/en/blog/modo-nao-perturbe-android-iphone-configurar/",
-  "title": "Do Not Disturb: How to Set It Up on Android and iPhone",
-  "description": "Learn how to set up Do Not Disturb on Android and iPhone, allow exceptions for important contacts, and schedule quiet hours.",
-  "publishedAt": "2026-12-08",
   "category": "Productivity",
   "contentType": "Tutorial",
-  "tags": ""
+  "description": "Learn how to set up Do Not Disturb on Android and iPhone, allow exceptions for important contacts, and schedule quiet hours.",
+  "publishedAt": "2026-12-08",
+  "tags": "",
+  "title": "Do Not Disturb: How to Set It Up on Android and iPhone",
+  "url": "/en/blog/modo-nao-perturbe-android-iphone-configurar/"
  },
  {
   "category": "Technology",
@@ -757,22 +757,22 @@
   "url": "/en/blog/ipad-air-m3-vs-galaxy-tab-s10-fe/"
  },
  {
-  "url": "/en/blog/google-lens-como-usar-pesquisa-imagem/",
-  "title": "Google Lens: How to Use It to Search by Image and Translate Text",
-  "description": "Google Lens is a Google tool that understands the content of images: point the camera at an object, a plant, a text or a product and it shows related information.",
-  "publishedAt": "2026-12-08",
   "category": "Digital tools",
   "contentType": "Tutorial",
-  "tags": ""
+  "description": "Google Lens is a Google tool that understands the content of images: point the camera at an object, a plant, a text or a product and it shows related information.",
+  "publishedAt": "2026-12-08",
+  "tags": "",
+  "title": "Google Lens: How to Use It to Search by Image and Translate Text",
+  "url": "/en/blog/google-lens-como-usar-pesquisa-imagem/"
  },
  {
-  "url": "/en/blog/google-agenda-organizar-rotina/",
-  "title": "Google Calendar: How to Organize Your Routine with Events and Reminders",
-  "description": "Learn how to use Google Calendar to organize appointments, create recurring events, set reminders and share calendars with other people.",
-  "publishedAt": "2026-12-08",
   "category": "Productivity",
   "contentType": "Tutorial",
-  "tags": ""
+  "description": "Learn how to use Google Calendar to organize appointments, create recurring events, set reminders and share calendars with other people.",
+  "publishedAt": "2026-12-08",
+  "tags": "",
+  "title": "Google Calendar: How to Organize Your Routine with Events and Reminders",
+  "url": "/en/blog/google-agenda-organizar-rotina/"
  },
  {
   "category": "Web Development",
@@ -795,13 +795,13 @@
   "url": "/en/blog/git-rebase-vs-merge-quando-usar/"
  },
  {
-  "url": "/en/blog/gerenciador-de-senhas-como-usar/",
-  "title": "Password Manager: How to Create Strong Passwords and Store Them Securely",
-  "description": "When the same password is used for several services, a single leak compromises all accounts.",
-  "publishedAt": "2026-12-08",
   "category": "Privacy and security",
   "contentType": "Tutorial",
-  "tags": ""
+  "description": "When the same password is used for several services, a single leak compromises all accounts.",
+  "publishedAt": "2026-12-08",
+  "tags": "",
+  "title": "Password Manager: How to Create Strong Passwords and Store Them Securely",
+  "url": "/en/blog/gerenciador-de-senhas-como-usar/"
  },
  {
   "category": "Web development",
@@ -813,13 +813,13 @@
   "url": "/en/blog/docker-volumes-bind-mounts-diferencas/"
  },
  {
-  "url": "/en/blog/dns-over-https-navegador-configurar/",
-  "title": "DNS over HTTPS: How to Enable It in Your Browser Safely",
-  "description": "In traditional DNS, queries can travel without encryption.",
-  "publishedAt": "2026-12-08",
   "category": "Privacy and security",
   "contentType": "Tutorial",
-  "tags": ""
+  "description": "In traditional DNS, queries can travel without encryption.",
+  "publishedAt": "2026-12-08",
+  "tags": "",
+  "title": "DNS over HTTPS: How to Enable It in Your Browser Safely",
+  "url": "/en/blog/dns-over-https-navegador-configurar/"
  },
  {
   "category": "QR Code",
@@ -833,13 +833,13 @@
   "url": "/en/blog/como-qr-code-guarda-link-por-dentro/"
  },
  {
-  "url": "/en/blog/como-limpar-cache-celular-android-liberar-espaco/",
-  "title": "How to Clear the Android Phone Cache and Free Up Space",
-  "description": "Cache is a set of temporary files that apps store on your phone so they open faster and use less data.",
-  "publishedAt": "2026-12-08",
   "category": "Digital tools",
   "contentType": "Tutorial",
-  "tags": ""
+  "description": "Cache is a set of temporary files that apps store on your phone so they open faster and use less data.",
+  "publishedAt": "2026-12-08",
+  "tags": "",
+  "title": "How to Clear the Android Phone Cache and Free Up Space",
+  "url": "/en/blog/como-limpar-cache-celular-android-liberar-espaco/"
  },
  {
   "category": "Productivity",
@@ -851,41 +851,41 @@
   "url": "/en/blog/como-agendar-envio-email-gmail/"
  },
  {
-  "url": "/en/blog/ark-survival-ascended-vs-evolved-diferencas/",
-  "title": "ARK Survival Ascended vs. Evolved: Differences, Changes, and Is It Worth Switching?",
-  "description": "Compare ARK Survival Ascended and Evolved: graphics, performance, maps, mods, cross-play, and servers. Find out what changed, what was lost, and when switching makes sense.",
-  "publishedAt": "2026-12-08",
   "category": "Games",
   "contentType": "Guide",
-  "tags": "ark survival ascended vs evolved diferencas ark survival evolved ascended",
+  "description": "Compare ARK Survival Ascended and Evolved: graphics, performance, maps, mods, cross-play, and servers. Find out what changed, what was lost, and when switching makes sense.",
   "franchise": "ARK",
   "platform": [
    "PC",
    "PlayStation",
    "Xbox"
-  ]
+  ],
+  "publishedAt": "2026-12-08",
+  "tags": "ark survival ascended vs evolved diferencas ark survival evolved ascended",
+  "title": "ARK Survival Ascended vs. Evolved: Differences, Changes, and Is It Worth Switching?",
+  "url": "/en/blog/ark-survival-ascended-vs-evolved-diferencas/"
  },
  {
-  "url": "/en/blog/android-depuracao-usb-desativar-seguranca/",
-  "title": "USB Debugging on Android: How to Enable and Use It Safely",
-  "description": "Open System or Additional settings, go to Developer options, and enable USB debugging.",
-  "publishedAt": "2026-12-08",
   "category": "Games",
   "contentType": "Comparison",
-  "tags": "",
+  "description": "Open System or Additional settings, go to Developer options, and enable USB debugging.",
   "franchise": "ARK",
   "platform": [
    "PC"
-  ]
+  ],
+  "publishedAt": "2026-12-08",
+  "tags": "",
+  "title": "USB Debugging on Android: How to Enable and Use It Safely",
+  "url": "/en/blog/android-depuracao-usb-desativar-seguranca/"
  },
  {
-  "url": "/en/blog/airpods-pro-2-vs-galaxy-buds3-pro/",
-  "title": "AirPods Pro 2 vs. Galaxy Buds3 Pro: Which ANC Earbuds Should You Choose?",
-  "description": "Compare the AirPods Pro 2 and Galaxy Buds3 Pro in sound quality, noise cancellation, battery life and features to choose the right earbuds for your phone.",
-  "publishedAt": "2026-12-08",
   "category": "Technology",
   "contentType": "Comparison",
-  "tags": ""
+  "description": "Compare the AirPods Pro 2 and Galaxy Buds3 Pro in sound quality, noise cancellation, battery life and features to choose the right earbuds for your phone.",
+  "publishedAt": "2026-12-08",
+  "tags": "",
+  "title": "AirPods Pro 2 vs. Galaxy Buds3 Pro: Which ANC Earbuds Should You Choose?",
+  "url": "/en/blog/airpods-pro-2-vs-galaxy-buds3-pro/"
  },
  {
   "category": "Games",
@@ -990,13 +990,13 @@
   "url": "/en/blog/esim-como-ativar-transferir-celular/"
  },
  {
-  "url": "/en/blog/ativar-xmp-expo-memoria-ram/",
-  "title": "XMP and EXPO: How to Enable the Right RAM Memory Profile",
-  "description": "XMP and AMD EXPO apply defined frequencies and timings for compatible kits.",
-  "publishedAt": "2026-12-07",
   "category": "Hardware and PC",
   "contentType": "Comparison",
-  "tags": ""
+  "description": "XMP and AMD EXPO apply defined frequencies and timings for compatible kits.",
+  "publishedAt": "2026-12-07",
+  "tags": "",
+  "title": "XMP and EXPO: How to Enable the Right RAM Memory Profile",
+  "url": "/en/blog/ativar-xmp-expo-memoria-ram/"
  },
  {
   "category": "Games",
@@ -1048,28 +1048,28 @@
   "url": "/en/blog/melhores-smartwatches-baratos-alternativas-redmi-watch-5-active/"
  },
  {
-  "url": "/en/blog/ark-colmeias-vazias-abelha-rainha-single-player/",
-  "title": "ARK ASE: empty hives and no Queen Bee appearing? Here's how to fix it",
-  "description": "The behavior is especially confusing because the structure still looks like a normal hive.",
-  "publishedAt": "2026-12-06",
   "category": "Games",
+  "contentType": "Guide",
+  "description": "The behavior is especially confusing because the structure still looks like a normal hive.",
   "franchise": "ARK",
   "platform": [
    "PC",
    "PlayStation",
    "Xbox"
   ],
-  "contentType": "Guide",
-  "tags": "ark empty hives queen bee single player ark survival evolved ascended"
+  "publishedAt": "2026-12-06",
+  "tags": "ark empty hives queen bee single player ark survival evolved ascended",
+  "title": "ARK ASE: empty hives and no Queen Bee appearing? Here's how to fix it",
+  "url": "/en/blog/ark-colmeias-vazias-abelha-rainha-single-player/"
  },
  {
-  "url": "/en/blog/apple-watch-se-3-vs-melhores-smartwatches-mesma-faixa-preco/",
-  "title": "Is the Apple Watch SE 3 worth it? Compare with Samsung, Garmin, Huawei and Amazfit",
-  "description": "Is the Apple Watch SE 3 worth its price? Compare with the Galaxy Watch8, Garmin Venu 3, Huawei Watch GT 5 Pro and Amazfit Balance 2 in battery life, health, GPS, training and compatibility.",
-  "publishedAt": "2026-12-06",
   "category": "Technology",
   "contentType": "Comparison",
-  "tags": ""
+  "description": "Is the Apple Watch SE 3 worth its price? Compare with the Galaxy Watch8, Garmin Venu 3, Huawei Watch GT 5 Pro and Amazfit Balance 2 in battery life, health, GPS, training and compatibility.",
+  "publishedAt": "2026-12-06",
+  "tags": "",
+  "title": "Is the Apple Watch SE 3 worth it? Compare with Samsung, Garmin, Huawei and Amazfit",
+  "url": "/en/blog/apple-watch-se-3-vs-melhores-smartwatches-mesma-faixa-preco/"
  },
  {
   "category": "Technology",
@@ -1328,49 +1328,49 @@
   "url": "/en/blog/gta-6-como-explorar-leonida-sem-spoilers/"
  },
  {
-  "url": "/en/blog/ark-rock-drake-ovos-aberration-guia/",
-  "title": "ARK: How to Get a Rock Drake in Aberration and Raise the Baby",
+  "category": "Games",
+  "contentType": "Guide",
   "description": "Preparation guide for stealing Rock Drake eggs, escaping the radioactive zone and raising the baby safely.",
-  "publishedAt": "2026-12-03",
-  "category": "Games",
   "franchise": "ARK",
   "platform": [
    "PC",
    "PlayStation",
    "Xbox"
   ],
-  "contentType": "Guide",
-  "tags": "ark rock drake eggs aberration guide ark survival evolved ascended"
+  "publishedAt": "2026-12-03",
+  "tags": "ark rock drake eggs aberration guide ark survival evolved ascended",
+  "title": "ARK: How to Get a Rock Drake in Aberration and Raise the Baby",
+  "url": "/en/blog/ark-rock-drake-ovos-aberration-guia/"
  },
  {
-  "url": "/en/blog/ark-domar-snow-owl-guia-cura/",
-  "title": "ARK: How to Tame the Snow Owl and Make the Most of Healing, Thermal Vision and Diving",
+  "category": "Games",
+  "contentType": "Guide",
   "description": "Snow Owl guide: safe knockout, preferred food, trap and how to use its support and mobility abilities.",
-  "publishedAt": "2026-12-03",
-  "category": "Games",
   "franchise": "ARK",
   "platform": [
    "PC",
    "PlayStation",
    "Xbox"
   ],
-  "contentType": "Guide",
-  "tags": "ark tame snow owl guide healing ark survival evolved ascended"
+  "publishedAt": "2026-12-03",
+  "tags": "ark tame snow owl guide healing ark survival evolved ascended",
+  "title": "ARK: How to Tame the Snow Owl and Make the Most of Healing, Thermal Vision and Diving",
+  "url": "/en/blog/ark-domar-snow-owl-guia-cura/"
  },
  {
-  "url": "/en/blog/ark-domar-otter-lontra-perolas-isolamento/",
-  "title": "ARK: How to Tame the Otter, Collect Pearls and Gain Insulation",
-  "description": "Otter guide in ARK: passive taming with fish, shoulder transport, pearl harvesting and thermal protection.",
-  "publishedAt": "2026-12-03",
   "category": "Games",
+  "contentType": "Guide",
+  "description": "Otter guide in ARK: passive taming with fish, shoulder transport, pearl harvesting and thermal protection.",
   "franchise": "ARK",
   "platform": [
    "PC",
    "PlayStation",
    "Xbox"
   ],
-  "contentType": "Guide",
-  "tags": "ark tame otter pearls insulation ark survival evolved ascended"
+  "publishedAt": "2026-12-03",
+  "tags": "ark tame otter pearls insulation ark survival evolved ascended",
+  "title": "ARK: How to Tame the Otter, Collect Pearls and Gain Insulation",
+  "url": "/en/blog/ark-domar-otter-lontra-perolas-isolamento/"
  },
  {
   "category": "Games",
@@ -1508,109 +1508,109 @@
   "url": "/en/blog/ark-domar-ferox-element-mutacao/"
  },
  {
-  "url": "/en/blog/ark-domar-equus-cavalo-laco-rocarrout/",
-  "title": "ARK: how to tame the Equus, use the lasso and make the most of the buck kick",
+  "category": "Games",
+  "contentType": "Guide",
   "description": "Equus guide: mounted passive taming, Rockarrot, spook control, lasso and mortar-and-pestle saddle.",
-  "publishedAt": "2026-12-03",
-  "category": "Games",
   "franchise": "ARK",
   "platform": [
    "PC",
    "PlayStation",
    "Xbox"
   ],
-  "contentType": "Guide",
-  "tags": "ark tame equus horse lasso rockarrot ark survival evolved ascended"
+  "publishedAt": "2026-12-03",
+  "tags": "ark tame equus horse lasso rockarrot ark survival evolved ascended",
+  "title": "ARK: how to tame the Equus, use the lasso and make the most of the buck kick",
+  "url": "/en/blog/ark-domar-equus-cavalo-laco-rocarrout/"
  },
  {
-  "url": "/en/blog/ark-domar-direwolf-lobo-caverna-alcateia/",
-  "title": "ARK: how to tame the Direwolf and explore caves in a pack",
+  "category": "Games",
+  "contentType": "Guide",
   "description": "The Direwolf is a land mount focused on exploration and group combat.",
-  "publishedAt": "2026-12-03",
-  "category": "Games",
   "franchise": "ARK",
   "platform": [
    "PC",
    "PlayStation",
    "Xbox"
   ],
-  "contentType": "Guide",
-  "tags": "ark tame direwolf wolf cave pack ark survival evolved ascended"
+  "publishedAt": "2026-12-03",
+  "tags": "ark tame direwolf wolf cave pack ark survival evolved ascended",
+  "title": "ARK: how to tame the Direwolf and explore caves in a pack",
+  "url": "/en/blog/ark-domar-direwolf-lobo-caverna-alcateia/"
  },
  {
-  "url": "/en/blog/ark-domar-castoroides-beaver-madeira/",
-  "title": "ARK: how to tame the Castoroides and farm wood efficiently",
+  "category": "Games",
+  "contentType": "Guide",
   "description": "Learn to knock out the Castoroides, use its weight reduction, gather wood and take advantage of the smithy saddle.",
-  "publishedAt": "2026-12-03",
-  "category": "Games",
   "franchise": "ARK",
   "platform": [
    "PC",
    "PlayStation",
    "Xbox"
   ],
-  "contentType": "Guide",
-  "tags": "ark tame castoroides beaver wood ark survival evolved ascended"
+  "publishedAt": "2026-12-03",
+  "tags": "ark tame castoroides beaver wood ark survival evolved ascended",
+  "title": "ARK: how to tame the Castoroides and farm wood efficiently",
+  "url": "/en/blog/ark-domar-castoroides-beaver-madeira/"
  },
  {
-  "url": "/en/blog/ark-domar-beelzebufo-pasta-cimentante/",
-  "title": "ARK: how to tame the Beelzebufo and farm cementing paste",
+  "category": "Games",
+  "contentType": "Guide",
   "description": "Learn to knock out the Beelzebufo, avoid its dangerous torpor and take advantage of cementing paste gathering while hunting insects.",
-  "publishedAt": "2026-12-03",
-  "category": "Games",
   "franchise": "ARK",
   "platform": [
    "PC",
    "PlayStation",
    "Xbox"
   ],
-  "contentType": "Guide",
-  "tags": "ark tame beelzebufo cementing paste ark survival evolved ascended"
+  "publishedAt": "2026-12-03",
+  "tags": "ark tame beelzebufo cementing paste ark survival evolved ascended",
+  "title": "ARK: how to tame the Beelzebufo and farm cementing paste",
+  "url": "/en/blog/ark-domar-beelzebufo-pasta-cimentante/"
  },
  {
-  "url": "/en/blog/ark-domar-basilisk-ovos-rock-drake/",
-  "title": "ARK: how to tame the Basilisk using fertilized eggs in Aberration",
+  "category": "Games",
+  "contentType": "Guide",
   "description": "The Basilisk is tamed passively, but just bringing any food is not enough.",
-  "publishedAt": "2026-12-03",
-  "category": "Games",
   "franchise": "ARK",
   "platform": [
    "PC",
    "PlayStation",
    "Xbox"
   ],
-  "contentType": "Guide",
-  "tags": "ark tame basilisk eggs rock drake ark survival evolved ascended"
+  "publishedAt": "2026-12-03",
+  "tags": "ark tame basilisk eggs rock drake ark survival evolved ascended",
+  "title": "ARK: how to tame the Basilisk using fertilized eggs in Aberration",
+  "url": "/en/blog/ark-domar-basilisk-ovos-rock-drake/"
  },
  {
-  "url": "/en/blog/ark-domar-allosaurus-alcateia-sangramento/",
-  "title": "ARK: how to tame the Allosaurus and use the pack bonus",
+  "category": "Games",
+  "contentType": "Guide",
   "description": "Allosaurus guide: knockout, feeding, pack behavior, alpha bonus and use in exploration and combat.",
-  "publishedAt": "2026-12-03",
-  "category": "Games",
   "franchise": "ARK",
   "platform": [
    "PC",
    "PlayStation",
    "Xbox"
   ],
-  "contentType": "Guide",
-  "tags": "ark tame allosaurus pack bleed ark survival evolved ascended"
+  "publishedAt": "2026-12-03",
+  "tags": "ark tame allosaurus pack bleed ark survival evolved ascended",
+  "title": "ARK: how to tame the Allosaurus and use the pack bonus",
+  "url": "/en/blog/ark-domar-allosaurus-alcateia-sangramento/"
  },
  {
-  "url": "/en/blog/ark-domar-achatina-pasta-cimentante/",
-  "title": "ARK: how to tame the Achatina and produce cementing paste at your base",
-  "description": "Production should not be treated as infinite or instant.",
-  "publishedAt": "2026-12-03",
   "category": "Games",
+  "contentType": "Guide",
+  "description": "Production should not be treated as infinite or instant.",
   "franchise": "ARK",
   "platform": [
    "PC",
    "PlayStation",
    "Xbox"
   ],
-  "contentType": "Guide",
-  "tags": "ark tame achatina cementing paste ark survival evolved ascended"
+  "publishedAt": "2026-12-03",
+  "tags": "ark tame achatina cementing paste ark survival evolved ascended",
+  "title": "ARK: how to tame the Achatina and produce cementing paste at your base",
+  "url": "/en/blog/ark-domar-achatina-pasta-cimentante/"
  },
  {
   "category": "Games",
@@ -1992,31 +1992,31 @@
   "url": "/en/blog/testar-qr-code/"
  },
  {
-  "url": "/en/blog/tamanho-impressao-qr-code/",
-  "title": "How to Choose the Print Size of a QR Code",
+  "category": "QR Code",
+  "contentType": "Tutorial",
   "description": "A practical guide to choosing the print size of a QR Code. Understand the basics, follow recommendations and avoid common mistakes.",
   "publishedAt": "2026-11-27",
-  "category": "QR Code",
-  "contentType": "Tutorial",
-  "tags": ""
+  "tags": "",
+  "title": "How to Choose the Print Size of a QR Code",
+  "url": "/en/blog/tamanho-impressao-qr-code/"
  },
  {
-  "url": "/en/blog/qr-code-eventos/",
-  "title": "How to Create QR Codes for Events",
+  "category": "QR Code",
+  "contentType": "Tutorial",
   "description": "A practical guide to creating QR codes for events. Understand the basics, follow recommendations and avoid common mistakes.",
   "publishedAt": "2026-11-27",
-  "category": "QR Code",
-  "contentType": "Tutorial",
-  "tags": ""
+  "tags": "",
+  "title": "How to Create QR Codes for Events",
+  "url": "/en/blog/qr-code-eventos/"
  },
  {
-  "url": "/en/blog/qr-code-cartao-visita/",
-  "title": "How to Create a QR Code for a Business Card",
-  "description": "A practical guide to creating a QR code for a business card. Understand the basics, follow recommendations and avoid common mistakes.",
-  "publishedAt": "2026-11-27",
   "category": "QR Code",
   "contentType": "Tutorial",
-  "tags": ""
+  "description": "A practical guide to creating a QR code for a business card. Understand the basics, follow recommendations and avoid common mistakes.",
+  "publishedAt": "2026-11-27",
+  "tags": "",
+  "title": "How to Create a QR Code for a Business Card",
+  "url": "/en/blog/qr-code-cartao-visita/"
  },
  {
   "category": "Images",
@@ -2163,15 +2163,6 @@
   "url": "/en/blog/como-melhorar-apostilas-para-leitura-em-celular-erros-comuns-e-como-evita-los/"
  },
  {
-  "category": "PDF and documents",
-  "contentType": "Comparison",
-  "description": "Learn how to improve presentations exported as PDF with practical guidance, verification steps and mistakes worth avoiding.",
-  "publishedAt": "2026-11-27",
-  "tags": "",
-  "title": "How to improve presentations exported as PDF: common mistakes and how to avoid them",
-  "url": "/en/blog/como-melhorar-apresentacoes-exportadas-em-pdf-erros-comuns-e-como-evita-los/"
- },
- {
   "category": "Productivity",
   "contentType": "Comparison",
   "description": "Learn how to improve archiving materials with practical guidance, verification steps and mistakes worth avoiding.",
@@ -2197,15 +2188,6 @@
   "tags": "",
   "title": "How to improve files downloaded from the internet: common mistakes and how to avoid them",
   "url": "/en/blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/"
- },
- {
-  "category": "Files and productivity",
-  "contentType": "Comparison",
-  "description": "Learn how to improve compressed ZIP files with practical guidance, verification steps and mistakes worth avoiding.",
-  "publishedAt": "2026-11-27",
-  "tags": "",
-  "title": "How to improve compressed ZIP files: common mistakes and how to avoid them",
-  "url": "/en/blog/como-melhorar-arquivos-compactados-zip-erros-comuns-e-como-evita-los/"
  },
  {
   "category": "Files and productivity",
@@ -2568,15 +2550,6 @@
   "url": "/en/blog/como-melhorar-conteudo-que-nao-depende-so-de-cor-erros-comuns-e-como-evita-los/"
  },
  {
-  "category": "Digital accessibility",
-  "contentType": "Comparison",
-  "description": "Learn how to improve color contrast in interfaces with practical guidance, verification steps and mistakes worth avoiding.",
-  "publishedAt": "2026-11-27",
-  "tags": "",
-  "title": "How to improve color contrast in interfaces: common mistakes and how to avoid them",
-  "url": "/en/blog/como-melhorar-contraste-de-cores-em-interfaces-erros-comuns-e-como-evita-los/"
- },
- {
   "category": "PDF and documents",
   "contentType": "Comparison",
   "description": "Learn how to improve digital contracts for review with practical guidance, verification steps and mistakes worth avoiding.",
@@ -2593,15 +2566,6 @@
   "tags": "",
   "title": "How to improve version control: common mistakes and how to avoid them",
   "url": "/en/blog/como-melhorar-controle-de-versoes-erros-comuns-e-como-evita-los/"
- },
- {
-  "category": "Digital tools",
-  "contentType": "Comparison",
-  "description": "Learn how to improve digital format converters with practical guidance, verification steps and mistakes worth avoiding.",
-  "publishedAt": "2026-11-27",
-  "tags": "",
-  "title": "How to improve digital format converters: common mistakes and how to avoid them",
-  "url": "/en/blog/como-melhorar-conversores-de-formatos-digitais-erros-comuns-e-como-evita-los/"
  },
  {
   "category": "Digital tools",
@@ -2665,15 +2629,6 @@
   "tags": "",
   "title": "How to improve personal data in PDFs: common mistakes and how to avoid them",
   "url": "/en/blog/como-melhorar-dados-pessoais-em-pdfs-erros-comuns-e-como-evita-los/"
- },
- {
-  "category": "Text",
-  "contentType": "Comparison",
-  "description": "Learn how to improve product descriptions with practical guidance, verification steps and mistakes worth avoiding.",
-  "publishedAt": "2026-11-27",
-  "tags": "",
-  "title": "How to improve product descriptions: common mistakes and how to avoid them",
-  "url": "/en/blog/como-melhorar-descricoes-de-produtos-erros-comuns-e-como-evita-los/"
  },
  {
   "category": "Privacy and security",
@@ -2818,15 +2773,6 @@
   "tags": "",
   "title": "How to improve the structure of long articles: common mistakes and how to avoid them",
   "url": "/en/blog/como-melhorar-estrutura-de-artigos-longos-erros-comuns-e-como-evita-los/"
- },
- {
-  "category": "Web development",
-  "contentType": "Comparison",
-  "description": "Learn how to improve the semantic structure of articles with practical guidance, verification steps and mistakes worth avoiding.",
-  "publishedAt": "2026-11-27",
-  "tags": "",
-  "title": "How to improve the semantic structure of articles: common mistakes and how to avoid them",
-  "url": "/en/blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/"
  },
  {
   "category": "Digital tools",
@@ -2989,15 +2935,6 @@
   "tags": "",
   "title": "How to improve property photographs for ads: common mistakes and how to avoid them",
   "url": "/en/blog/como-melhorar-fotografias-de-imoveis-para-anuncios-erros-comuns-e-como-evita-los/"
- },
- {
-  "category": "Images",
-  "contentType": "Comparison",
-  "description": "Learn how to improve product photographs for online stores with practical guidance, verification steps and mistakes worth avoiding.",
-  "publishedAt": "2026-11-27",
-  "tags": "",
-  "title": "How to improve product photographs for online stores: common mistakes and how to avoid them",
-  "url": "/en/blog/como-melhorar-fotografias-de-produtos-para-lojas-virtuais-erros-comuns-e-como-evita-los/"
  },
  {
   "category": "Images",
@@ -3349,15 +3286,6 @@
   "tags": "",
   "title": "How to improve study organization: common mistakes and how to avoid them",
   "url": "/en/blog/como-melhorar-organizacao-de-estudos-erros-comuns-e-como-evita-los/"
- },
- {
-  "category": "Productivity",
-  "contentType": "Comparison",
-  "description": "Learn how to improve organization of personal projects with practical guidance, verification steps and mistakes worth avoiding.",
-  "publishedAt": "2026-11-27",
-  "tags": "",
-  "title": "How to improve organization of personal projects: common mistakes and how to avoid them",
-  "url": "/en/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/"
  },
  {
   "category": "Productivity",
