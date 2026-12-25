@@ -1,6 +1,6 @@
 {
   "scanned": 2555,
-  "changed": 183,
+  "changed": 174,
   "articles": [
     {
       "file": "blog/007-first-light-guia-jogo-james-bond/index.html",
@@ -2610,14 +2610,7 @@
     },
     {
       "file": "blog/como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher anexos de remetentes desconhecidos: critérios para escolher a melhor solução",
-      "words": 155,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-escolher-anexos-para-envio-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -2657,13 +2650,12 @@
     },
     {
       "file": "blog/como-escolher-apresentacoes-exportadas-em-pdf-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher apresentações exportadas em PDF: critérios para escolher a melhor solução",
-      "words": 144,
+      "title": "Apresentação em PDF sem quebrar o layout: guia prático",
+      "words": 1300,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
       "flags": [
-        "short-content",
         "no-external-reference"
       ]
     },
@@ -2705,13 +2697,12 @@
     },
     {
       "file": "blog/como-escolher-arquivos-compactados-zip-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher arquivos compactados ZIP: critérios para escolher a melhor solução",
-      "words": 154,
+      "title": "ZIP sem mistério: compactar, abrir, senha e limites",
+      "words": 1323,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
       "flags": [
-        "short-content",
         "no-external-reference"
       ]
     },
@@ -3134,15 +3125,12 @@
     },
     {
       "file": "blog/como-escolher-contraste-de-cores-em-interfaces-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher contraste de cores em interfaces: critérios para escolher a melhor solução",
-      "words": 147,
+      "title": "Contraste de cores em interfaces: WCAG AA sem juridiquês",
+      "words": 1336,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/como-escolher-contratos-digitais-para-revisao-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3170,13 +3158,12 @@
     },
     {
       "file": "blog/como-escolher-conversores-de-formatos-digitais-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher conversores de formatos digitais: critérios para escolher a melhor solução",
-      "words": 145,
+      "title": "Conversor de arquivos: online ou local, sem perder qualidade",
+      "words": 1330,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
       "flags": [
-        "short-content",
         "no-external-reference"
       ]
     },
@@ -3265,13 +3252,12 @@
     },
     {
       "file": "blog/como-escolher-descricoes-de-produtos-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher descrições de produtos: critérios para escolher a melhor solução",
-      "words": 145,
+      "title": "Descrição de produto que vende sem exagerar",
+      "words": 1295,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
       "flags": [
-        "short-content",
         "no-external-reference"
       ]
     },
@@ -3469,15 +3455,12 @@
     },
     {
       "file": "blog/como-escolher-estrutura-semantica-de-artigos-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher estrutura semântica de artigos: critérios para escolher a melhor solução",
-      "words": 146,
+      "title": "HTML semântico em artigos: estrutura que ajuda o leitor",
+      "words": 1317,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-ferramentas-de-organizacao-pessoal-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3695,13 +3678,12 @@
     },
     {
       "file": "blog/como-escolher-fotografias-de-produtos-para-lojas-virtuais-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher fotografias de produtos para lojas virtuais: critérios para escolher a melhor solução",
-      "words": 146,
+      "title": "Fotografar produto com celular para sua loja virtual",
+      "words": 1270,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
       "flags": [
-        "short-content",
         "no-external-reference"
       ]
     },
@@ -4174,13 +4156,12 @@
     },
     {
       "file": "blog/como-escolher-organizacao-de-projetos-pessoais-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher organização de projetos pessoais: critérios para escolher a melhor solução",
-      "words": 145,
+      "title": "Organizar projeto pessoal: do resultado à próxima ação",
+      "words": 1335,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
       "flags": [
-        "short-content",
         "no-external-reference"
       ]
     },
@@ -4449,13 +4430,12 @@
     },
     {
       "file": "blog/como-escolher-qr-codes-em-cardapios-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher QR Codes em cardápios: critérios para escolher a melhor solução",
-      "words": 156,
+      "title": "QR Code em cardápio: como fazer sem travar o cliente",
+      "words": 1323,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
       "flags": [
-        "short-content",
         "no-external-reference"
       ]
     },
@@ -5056,13 +5036,13 @@
     },
     {
       "file": "blog/como-melhorar-anexos-de-remetentes-desconhecidos-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar anexos de remetentes desconhecidos: erros comuns e como evitá-los",
-      "words": 144,
+      "title": "Anexo de desconhecido: como avaliar sem abrir o arquivo",
+      "words": 1340,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
       "flags": [
-        "short-content"
+        "no-external-reference"
       ]
     },
     {
@@ -5103,15 +5083,7 @@
     },
     {
       "file": "blog/como-melhorar-apresentacoes-exportadas-em-pdf-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar apresentações exportadas em PDF: erros comuns e como evitá-los",
-      "words": 143,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-arquivamento-de-materiais-erros-comuns-e-como-evita-los/index.html",
@@ -5151,15 +5123,7 @@
     },
     {
       "file": "blog/como-melhorar-arquivos-compactados-zip-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar arquivos compactados ZIP: erros comuns e como evitá-los",
-      "words": 149,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-arquivos-compartilhados-na-nuvem-erros-comuns-e-como-evita-los/index.html",
@@ -5581,15 +5545,7 @@
     },
     {
       "file": "blog/como-melhorar-contraste-de-cores-em-interfaces-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar contraste de cores em interfaces: erros comuns e como evitá-los",
-      "words": 143,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-contratos-digitais-para-revisao-erros-comuns-e-como-evita-los/index.html",
@@ -5617,15 +5573,7 @@
     },
     {
       "file": "blog/como-melhorar-conversores-de-formatos-digitais-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar conversores de formatos digitais: erros comuns e como evitá-los",
-      "words": 140,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-conversores-de-midia-erros-comuns-e-como-evita-los/index.html",
@@ -5712,15 +5660,7 @@
     },
     {
       "file": "blog/como-melhorar-descricoes-de-produtos-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar descrições de produtos: erros comuns e como evitá-los",
-      "words": 137,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-documentos-antes-de-compartilhar-erros-comuns-e-como-evita-los/index.html",
@@ -5916,15 +5856,7 @@
     },
     {
       "file": "blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar estrutura semântica de artigos: erros comuns e como evitá-los",
-      "words": 140,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-ferramentas-de-organizacao-pessoal-erros-comuns-e-como-evita-los/index.html",
@@ -6142,15 +6074,7 @@
     },
     {
       "file": "blog/como-melhorar-fotografias-de-produtos-para-lojas-virtuais-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar fotografias de produtos para lojas virtuais: erros comuns e como evitá-los",
-      "words": 140,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-fotografias-para-catalogos-impressos-erros-comuns-e-como-evita-los/index.html",
@@ -6621,15 +6545,7 @@
     },
     {
       "file": "blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar organização de projetos pessoais: erros comuns e como evitá-los",
-      "words": 145,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-padronizacao-de-processos-erros-comuns-e-como-evita-los/index.html",
@@ -6896,15 +6812,7 @@
     },
     {
       "file": "blog/como-melhorar-qr-codes-em-cardapios-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar QR Codes em cardápios: erros comuns e como evitá-los",
-      "words": 151,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-qr-codes-em-cartoes-de-visita-erros-comuns-e-como-evita-los/index.html",
@@ -7459,14 +7367,7 @@
     },
     {
       "file": "blog/como-organizar-anexos-de-remetentes-desconhecidos-passo-a-passo/index.html",
-      "title": "Como organizar anexos de remetentes desconhecidos: passo a passo",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-anexos-para-envio-passo-a-passo/index.html",
@@ -7506,15 +7407,7 @@
     },
     {
       "file": "blog/como-organizar-apresentacoes-exportadas-em-pdf-passo-a-passo/index.html",
-      "title": "Como organizar apresentações exportadas em PDF: passo a passo",
-      "words": 142,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-arquivamento-de-materiais-passo-a-passo/index.html",
@@ -7554,15 +7447,7 @@
     },
     {
       "file": "blog/como-organizar-arquivos-compactados-zip-passo-a-passo/index.html",
-      "title": "Como organizar arquivos compactados ZIP: passo a passo",
-      "words": 145,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-arquivos-compartilhados-na-nuvem-passo-a-passo/index.html",
@@ -7983,15 +7868,7 @@
     },
     {
       "file": "blog/como-organizar-contraste-de-cores-em-interfaces-passo-a-passo/index.html",
-      "title": "Como organizar contraste de cores em interfaces: passo a passo",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-contratos-digitais-para-revisao-passo-a-passo/index.html",
@@ -8019,15 +7896,7 @@
     },
     {
       "file": "blog/como-organizar-conversores-de-formatos-digitais-passo-a-passo/index.html",
-      "title": "Como organizar conversores de formatos digitais: passo a passo",
-      "words": 141,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-conversores-de-midia-passo-a-passo/index.html",
@@ -8114,15 +7983,7 @@
     },
     {
       "file": "blog/como-organizar-descricoes-de-produtos-passo-a-passo/index.html",
-      "title": "Como organizar descrições de produtos: passo a passo",
-      "words": 138,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-documentos-antes-de-compartilhar-passo-a-passo/index.html",
@@ -8318,15 +8179,7 @@
     },
     {
       "file": "blog/como-organizar-estrutura-semantica-de-artigos-passo-a-passo/index.html",
-      "title": "Como organizar estrutura semântica de artigos: passo a passo",
-      "words": 139,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-ferramentas-de-organizacao-pessoal-passo-a-passo/index.html",
@@ -8544,15 +8397,7 @@
     },
     {
       "file": "blog/como-organizar-fotografias-de-produtos-para-lojas-virtuais-passo-a-passo/index.html",
-      "title": "Como organizar fotografias de produtos para lojas virtuais: passo a passo",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-fotografias-para-catalogos-impressos-passo-a-passo/index.html",
@@ -9023,15 +8868,7 @@
     },
     {
       "file": "blog/como-organizar-organizacao-de-projetos-pessoais-passo-a-passo/index.html",
-      "title": "Como organizar organização de projetos pessoais: passo a passo",
-      "words": 142,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-padronizacao-de-processos-passo-a-passo/index.html",
@@ -9298,15 +9135,7 @@
     },
     {
       "file": "blog/como-organizar-qr-codes-em-cardapios-passo-a-passo/index.html",
-      "title": "Como organizar QR Codes em cardápios: passo a passo",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-qr-codes-em-cartoes-de-visita-passo-a-passo/index.html",
@@ -9850,14 +9679,7 @@
     },
     {
       "file": "blog/como-preparar-anexos-de-remetentes-desconhecidos-um-guia-pratico/index.html",
-      "title": "Como preparar anexos de remetentes desconhecidos: um guia prático",
-      "words": 140,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-anexos-para-envio-um-guia-pratico/index.html",
@@ -9897,15 +9719,7 @@
     },
     {
       "file": "blog/como-preparar-apresentacoes-exportadas-em-pdf-um-guia-pratico/index.html",
-      "title": "Como preparar apresentações exportadas em PDF: um guia prático",
-      "words": 136,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-arquivamento-de-materiais-um-guia-pratico/index.html",
@@ -9945,15 +9759,7 @@
     },
     {
       "file": "blog/como-preparar-arquivos-compactados-zip-um-guia-pratico/index.html",
-      "title": "Como preparar arquivos compactados ZIP: um guia prático",
-      "words": 141,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-arquivos-compartilhados-na-nuvem-um-guia-pratico/index.html",
@@ -10375,15 +10181,7 @@
     },
     {
       "file": "blog/como-preparar-contraste-de-cores-em-interfaces-um-guia-pratico/index.html",
-      "title": "Como preparar contraste de cores em interfaces: um guia prático",
-      "words": 135,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-contratos-digitais-para-revisao-um-guia-pratico/index.html",
@@ -10411,15 +10209,7 @@
     },
     {
       "file": "blog/como-preparar-conversores-de-formatos-digitais-um-guia-pratico/index.html",
-      "title": "Como preparar conversores de formatos digitais: um guia prático",
-      "words": 137,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-conversores-de-midia-um-guia-pratico/index.html",
@@ -10506,15 +10296,7 @@
     },
     {
       "file": "blog/como-preparar-descricoes-de-produtos-um-guia-pratico/index.html",
-      "title": "Como preparar descrições de produtos: um guia prático",
-      "words": 129,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-documentos-antes-de-compartilhar-um-guia-pratico/index.html",
@@ -10710,15 +10492,7 @@
     },
     {
       "file": "blog/como-preparar-estrutura-semantica-de-artigos-um-guia-pratico/index.html",
-      "title": "Como preparar estrutura semântica de artigos: um guia prático",
-      "words": 131,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-ferramentas-de-organizacao-pessoal-um-guia-pratico/index.html",
@@ -10936,15 +10710,7 @@
     },
     {
       "file": "blog/como-preparar-fotografias-de-produtos-para-lojas-virtuais-um-guia-pratico/index.html",
-      "title": "Como preparar fotografias de produtos para lojas virtuais: um guia prático",
-      "words": 139,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-fotografias-para-catalogos-impressos-um-guia-pratico/index.html",
@@ -11415,15 +11181,7 @@
     },
     {
       "file": "blog/como-preparar-organizacao-de-projetos-pessoais-um-guia-pratico/index.html",
-      "title": "Como preparar organização de projetos pessoais: um guia prático",
-      "words": 138,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-padronizacao-de-processos-um-guia-pratico/index.html",
@@ -11690,15 +11448,7 @@
     },
     {
       "file": "blog/como-preparar-qr-codes-em-cardapios-um-guia-pratico/index.html",
-      "title": "Como preparar QR Codes em cardápios: um guia prático",
-      "words": 136,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-qr-codes-em-cartoes-de-visita-um-guia-pratico/index.html",
@@ -12275,14 +12025,7 @@
     },
     {
       "file": "blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/index.html",
-      "title": "Recebi um anexo suspeito por e-mail. O que fazer?",
-      "words": 279,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-anexos-para-envio-checklist-de-qualidade/index.html",
@@ -12322,15 +12065,7 @@
     },
     {
       "file": "blog/como-revisar-apresentacoes-exportadas-em-pdf-checklist-de-qualidade/index.html",
-      "title": "Como revisar apresentações exportadas em PDF: checklist de qualidade",
-      "words": 135,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-arquivamento-de-materiais-checklist-de-qualidade/index.html",
@@ -12370,15 +12105,7 @@
     },
     {
       "file": "blog/como-revisar-arquivos-compactados-zip-checklist-de-qualidade/index.html",
-      "title": "Como revisar arquivos compactados ZIP: checklist de qualidade",
-      "words": 145,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-arquivos-compartilhados-na-nuvem-checklist-de-qualidade/index.html",
@@ -12799,15 +12526,7 @@
     },
     {
       "file": "blog/como-revisar-contraste-de-cores-em-interfaces-checklist-de-qualidade/index.html",
-      "title": "Como revisar contraste de cores em interfaces: checklist de qualidade",
-      "words": 148,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-contratos-digitais-para-revisao-checklist-de-qualidade/index.html",
@@ -12835,15 +12554,7 @@
     },
     {
       "file": "blog/como-revisar-conversores-de-formatos-digitais-checklist-de-qualidade/index.html",
-      "title": "Como revisar conversores de formatos digitais: checklist de qualidade",
-      "words": 137,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-conversores-de-midia-checklist-de-qualidade/index.html",
@@ -12930,15 +12641,7 @@
     },
     {
       "file": "blog/como-revisar-descricoes-de-produtos-checklist-de-qualidade/index.html",
-      "title": "Como revisar descrições de produtos: checklist de qualidade",
-      "words": 141,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-documentos-antes-de-compartilhar-checklist-de-qualidade/index.html",
@@ -13134,15 +12837,7 @@
     },
     {
       "file": "blog/como-revisar-estrutura-semantica-de-artigos-checklist-de-qualidade/index.html",
-      "title": "Como revisar estrutura semântica de artigos: checklist de qualidade",
-      "words": 144,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-ferramentas-de-organizacao-pessoal-checklist-de-qualidade/index.html",
@@ -13360,15 +13055,7 @@
     },
     {
       "file": "blog/como-revisar-fotografias-de-produtos-para-lojas-virtuais-checklist-de-qualidade/index.html",
-      "title": "Como revisar fotografias de produtos para lojas virtuais: checklist de qualidade",
-      "words": 150,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-fotografias-para-catalogos-impressos-checklist-de-qualidade/index.html",
@@ -13839,15 +13526,7 @@
     },
     {
       "file": "blog/como-revisar-organizacao-de-projetos-pessoais-checklist-de-qualidade/index.html",
-      "title": "Como revisar organização de projetos pessoais: checklist de qualidade",
-      "words": 141,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-padronizacao-de-processos-checklist-de-qualidade/index.html",
@@ -14114,15 +13793,7 @@
     },
     {
       "file": "blog/como-revisar-qr-codes-em-cardapios-checklist-de-qualidade/index.html",
-      "title": "Como revisar QR Codes em cardápios: checklist de qualidade",
-      "words": 143,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-qr-codes-em-cartoes-de-visita-checklist-de-qualidade/index.html",
@@ -19547,15 +19218,7 @@
     },
     {
       "file": "en/blog/como-melhorar-apresentacoes-exportadas-em-pdf-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve presentations exported as PDF: common mistakes and how to avoid them",
-      "words": 124,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-arquivamento-de-materiais-erros-comuns-e-como-evita-los/index.html",
@@ -19595,15 +19258,7 @@
     },
     {
       "file": "en/blog/como-melhorar-arquivos-compactados-zip-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve compressed ZIP files: common mistakes and how to avoid them",
-      "words": 131,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-arquivos-compartilhados-na-nuvem-erros-comuns-e-como-evita-los/index.html",
@@ -20024,15 +19679,7 @@
     },
     {
       "file": "en/blog/como-melhorar-contraste-de-cores-em-interfaces-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve color contrast in interfaces: common mistakes and how to avoid them",
-      "words": 117,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-contratos-digitais-para-revisao-erros-comuns-e-como-evita-los/index.html",
@@ -20060,15 +19707,7 @@
     },
     {
       "file": "en/blog/como-melhorar-conversores-de-formatos-digitais-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve digital format converters: common mistakes and how to avoid them",
-      "words": 125,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-conversores-de-midia-erros-comuns-e-como-evita-los/index.html",
@@ -20155,15 +19794,7 @@
     },
     {
       "file": "en/blog/como-melhorar-descricoes-de-produtos-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve product descriptions: common mistakes and how to avoid them",
-      "words": 118,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-documentos-antes-de-compartilhar-erros-comuns-e-como-evita-los/index.html",
@@ -20359,15 +19990,7 @@
     },
     {
       "file": "en/blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve the semantic structure of articles: common mistakes and how to avoid them",
-      "words": 122,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-ferramentas-de-organizacao-pessoal-erros-comuns-e-como-evita-los/index.html",
@@ -20585,15 +20208,7 @@
     },
     {
       "file": "en/blog/como-melhorar-fotografias-de-produtos-para-lojas-virtuais-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve product photographs for online stores: common mistakes and how to avoid them",
-      "words": 121,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-fotografias-para-catalogos-impressos-erros-comuns-e-como-evita-los/index.html",
@@ -21064,15 +20679,7 @@
     },
     {
       "file": "en/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve organization of personal projects: common mistakes and how to avoid them",
-      "words": 93,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-padronizacao-de-processos-erros-comuns-e-como-evita-los/index.html",
@@ -22937,15 +22544,7 @@
     },
     {
       "file": "es/blog/como-melhorar-apresentacoes-exportadas-em-pdf-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar presentaciones exportadas en PDF: errores comunes y cómo evitarlos",
-      "words": 111,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-arquivamento-de-materiais-erros-comuns-e-como-evita-los/index.html",
@@ -22985,15 +22584,7 @@
     },
     {
       "file": "es/blog/como-melhorar-arquivos-compactados-zip-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar archivos ZIP comprimidos: errores comunes y cómo evitarlos",
-      "words": 120,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-arquivos-compartilhados-na-nuvem-erros-comuns-e-como-evita-los/index.html",
@@ -23414,15 +23005,7 @@
     },
     {
       "file": "es/blog/como-melhorar-contraste-de-cores-em-interfaces-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar el contraste de colores en interfaces: errores comunes y cómo evitarlos",
-      "words": 113,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-contratos-digitais-para-revisao-erros-comuns-e-como-evita-los/index.html",
@@ -23450,15 +23033,7 @@
     },
     {
       "file": "es/blog/como-melhorar-conversores-de-formatos-digitais-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar los conversores de formatos digitales: errores comunes y cómo evitarlos",
-      "words": 115,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-conversores-de-midia-erros-comuns-e-como-evita-los/index.html",
@@ -23545,15 +23120,7 @@
     },
     {
       "file": "es/blog/como-melhorar-descricoes-de-produtos-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar descripciones de productos: errores comunes y cómo evitarlos",
-      "words": 116,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-documentos-antes-de-compartilhar-erros-comuns-e-como-evita-los/index.html",
@@ -23749,15 +23316,7 @@
     },
     {
       "file": "es/blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar estructura semántica de artículos: errores comunes y cómo evitarlos",
-      "words": 116,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-ferramentas-de-organizacao-pessoal-erros-comuns-e-como-evita-los/index.html",
@@ -23975,15 +23534,7 @@
     },
     {
       "file": "es/blog/como-melhorar-fotografias-de-produtos-para-lojas-virtuais-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar fotografías de productos para tiendas virtuales: errores comunes y cómo evitarlos",
-      "words": 113,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-fotografias-para-catalogos-impressos-erros-comuns-e-como-evita-los/index.html",
@@ -24454,15 +24005,7 @@
     },
     {
       "file": "es/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar organización de proyectos personales: errores comunes y cómo evitarlos",
-      "words": 89,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-padronizacao-de-processos-erros-comuns-e-como-evita-los/index.html",
@@ -26426,15 +25969,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-apresentacoes-exportadas-em-pdf-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进导出为 PDF 的演示文稿：常见错误及如何避免",
-      "words": 25,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-arquivamento-de-materiais-erros-comuns-e-como-evita-los/index.html",
@@ -26474,15 +26009,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-arquivos-compactados-zip-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进压缩的 ZIP 文件：常见错误及避免方法",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-arquivos-compartilhados-na-nuvem-erros-comuns-e-como-evita-los/index.html",
@@ -26903,15 +26430,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-contraste-de-cores-em-interfaces-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进界面中的色彩对比：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-contratos-digitais-para-revisao-erros-comuns-e-como-evita-los/index.html",
@@ -26939,15 +26458,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-conversores-de-formatos-digitais-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进数字格式转换器：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-conversores-de-midia-erros-comuns-e-como-evita-los/index.html",
@@ -27034,15 +26545,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-descricoes-de-produtos-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进产品描述：常见错误及如何避免",
-      "words": 19,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-documentos-antes-de-compartilhar-erros-comuns-e-como-evita-los/index.html",
@@ -27238,15 +26741,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进文章的语义结构：常见错误及如何避免",
-      "words": 20,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-ferramentas-de-organizacao-pessoal-erros-comuns-e-como-evita-los/index.html",
@@ -27464,15 +26959,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-fotografias-de-produtos-para-lojas-virtuais-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进用于网店的产品照片：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-fotografias-para-catalogos-impressos-erros-comuns-e-como-evita-los/index.html",
@@ -27943,15 +27430,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进个人项目的整理：常见错误及如何避免",
-      "words": 17,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-padronizacao-de-processos-erros-comuns-e-como-evita-los/index.html",

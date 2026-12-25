@@ -2,19 +2,23 @@
   "summary": {
     "articlePagesScanned": 1631,
     "issueCounts": {
-      "thin-content-review": 1135,
-      "description-length": 182,
-      "no-images-review": 200,
-      "duplicate-description": 72
+      "thin-content-review": 1126,
+      "description-length": 173,
+      "article-content-missing": 40,
+      "no-images-review": 230,
+      "no-internal-blog-links": 40,
+      "duplicate-title": 1,
+      "duplicate-description": 81,
+      "duplicate-body": 1
     },
-    "noindexPages": 334,
+    "noindexPages": 373,
     "pagesMissingFromSitemap": 0,
-    "noindexPagesCorrectlyExcludedFromSitemap": 334,
-    "pagesWithImages": 1297,
-    "pagesBelow250Words": 1135,
-    "duplicateTitleGroups": 0,
-    "duplicateDescriptionGroups": 72,
-    "duplicateBodyGroups": 0
+    "noindexPagesCorrectlyExcludedFromSitemap": 373,
+    "pagesWithImages": 1267,
+    "pagesBelow250Words": 1126,
+    "duplicateTitleGroups": 1,
+    "duplicateDescriptionGroups": 81,
+    "duplicateBodyGroups": 1
   },
   "issues": [
     {
@@ -628,13 +632,21 @@
       "length": 68
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
       "type": "no-images-review",
       "url": "/blog/como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao/",
-      "words": 155
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao/"
     },
     {
       "type": "no-images-review",
@@ -662,15 +674,6 @@
       "type": "thin-content-review",
       "url": "/blog/como-escolher-apostilas-para-leitura-em-celular-criterios-para-escolher-a-melhor-solucao/",
       "words": 145
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-apresentacoes-exportadas-em-pdf-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-apresentacoes-exportadas-em-pdf-criterios-para-escolher-a-melhor-solucao/",
-      "words": 144
     },
     {
       "type": "no-images-review",
@@ -702,15 +705,6 @@
     {
       "type": "thin-content-review",
       "url": "/blog/como-escolher-arquivos-baixados-da-internet-criterios-para-escolher-a-melhor-solucao/",
-      "words": 154
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-arquivos-compactados-zip-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-arquivos-compactados-zip-criterios-para-escolher-a-melhor-solucao/",
       "words": 154
     },
     {
@@ -1055,20 +1049,6 @@
     },
     {
       "type": "description-length",
-      "url": "/blog/como-escolher-contraste-de-cores-em-interfaces-criterios-para-escolher-a-melhor-solucao/",
-      "length": 68
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-contraste-de-cores-em-interfaces-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-contraste-de-cores-em-interfaces-criterios-para-escolher-a-melhor-solucao/",
-      "words": 147
-    },
-    {
-      "type": "description-length",
       "url": "/blog/como-escolher-contratos-digitais-para-revisao-criterios-para-escolher-a-melhor-solucao/",
       "length": 66
     },
@@ -1089,15 +1069,6 @@
       "type": "thin-content-review",
       "url": "/blog/como-escolher-controle-de-versoes-criterios-para-escolher-a-melhor-solucao/",
       "words": 146
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-conversores-de-formatos-digitais-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-conversores-de-formatos-digitais-criterios-para-escolher-a-melhor-solucao/",
-      "words": 145
     },
     {
       "type": "no-images-review",
@@ -1166,15 +1137,6 @@
       "type": "thin-content-review",
       "url": "/blog/como-escolher-dados-pessoais-em-pdfs-criterios-para-escolher-a-melhor-solucao/",
       "words": 156
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-descricoes-de-produtos-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-descricoes-de-produtos-criterios-para-escolher-a-melhor-solucao/",
-      "words": 145
     },
     {
       "type": "no-images-review",
@@ -1334,15 +1296,6 @@
       "type": "thin-content-review",
       "url": "/blog/como-escolher-estrutura-de-artigos-longos-criterios-para-escolher-a-melhor-solucao/",
       "words": 153
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-estrutura-semantica-de-artigos-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-estrutura-semantica-de-artigos-criterios-para-escolher-a-melhor-solucao/",
-      "words": 146
     },
     {
       "type": "no-images-review",
@@ -1525,15 +1478,6 @@
       "type": "thin-content-review",
       "url": "/blog/como-escolher-fotografias-de-imoveis-para-anuncios-criterios-para-escolher-a-melhor-solucao/",
       "words": 155
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-fotografias-de-produtos-para-lojas-virtuais-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-fotografias-de-produtos-para-lojas-virtuais-criterios-para-escolher-a-melhor-solucao/",
-      "words": 146
     },
     {
       "type": "no-images-review",
@@ -1938,15 +1882,6 @@
     },
     {
       "type": "no-images-review",
-      "url": "/blog/como-escolher-organizacao-de-projetos-pessoais-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-organizacao-de-projetos-pessoais-criterios-para-escolher-a-melhor-solucao/",
-      "words": 145
-    },
-    {
-      "type": "no-images-review",
       "url": "/blog/como-escolher-padronizacao-de-processos-criterios-para-escolher-a-melhor-solucao/"
     },
     {
@@ -2172,15 +2107,6 @@
       "type": "thin-content-review",
       "url": "/blog/como-escolher-qr-codes-em-campanhas-promocionais-criterios-para-escolher-a-melhor-solucao/",
       "words": 157
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-qr-codes-em-cardapios-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-qr-codes-em-cardapios-criterios-para-escolher-a-melhor-solucao/",
-      "words": 156
     },
     {
       "type": "no-images-review",
@@ -2644,11 +2570,6 @@
     },
     {
       "type": "thin-content-review",
-      "url": "/blog/como-melhorar-anexos-de-remetentes-desconhecidos-erros-comuns-e-como-evita-los/",
-      "words": 144
-    },
-    {
-      "type": "thin-content-review",
       "url": "/blog/como-melhorar-anexos-para-envio-erros-comuns-e-como-evita-los/",
       "words": 144
     },
@@ -2663,9 +2584,21 @@
       "words": 144
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-apresentacoes-exportadas-em-pdf-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-apresentacoes-exportadas-em-pdf-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-apresentacoes-exportadas-em-pdf-erros-comuns-e-como-evita-los/",
-      "words": 143
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-apresentacoes-exportadas-em-pdf-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -2688,9 +2621,21 @@
       "words": 143
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-arquivos-compactados-zip-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-arquivos-compactados-zip-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-arquivos-compactados-zip-erros-comuns-e-como-evita-los/",
-      "words": 149
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-arquivos-compactados-zip-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -2878,9 +2823,21 @@
       "words": 152
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-contraste-de-cores-em-interfaces-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-contraste-de-cores-em-interfaces-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-contraste-de-cores-em-interfaces-erros-comuns-e-como-evita-los/",
-      "words": 143
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-contraste-de-cores-em-interfaces-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -2898,9 +2855,21 @@
       "words": 137
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-conversores-de-formatos-digitais-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-conversores-de-formatos-digitais-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-conversores-de-formatos-digitais-erros-comuns-e-como-evita-los/",
-      "words": 140
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-conversores-de-formatos-digitais-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -2943,9 +2912,21 @@
       "words": 153
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-descricoes-de-produtos-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-descricoes-de-produtos-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-descricoes-de-produtos-erros-comuns-e-como-evita-los/",
-      "words": 137
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-descricoes-de-produtos-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -3033,9 +3014,21 @@
       "words": 147
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/",
-      "words": 140
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -3138,14 +3131,21 @@
       "words": 149
     },
     {
-      "type": "description-length",
-      "url": "/blog/como-melhorar-fotografias-de-produtos-para-lojas-virtuais-erros-comuns-e-como-evita-los/",
-      "length": 69
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-fotografias-de-produtos-para-lojas-virtuais-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-fotografias-de-produtos-para-lojas-virtuais-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-fotografias-de-produtos-para-lojas-virtuais-erros-comuns-e-como-evita-los/",
-      "words": 140
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-fotografias-de-produtos-para-lojas-virtuais-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -3388,9 +3388,21 @@
       "words": 144
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/",
-      "words": 145
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -3518,14 +3530,21 @@
       "words": 152
     },
     {
-      "type": "description-length",
-      "url": "/blog/como-melhorar-qr-codes-em-cardapios-erros-comuns-e-como-evita-los/",
-      "length": 69
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-qr-codes-em-cardapios-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-qr-codes-em-cardapios-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-qr-codes-em-cardapios-erros-comuns-e-como-evita-los/",
-      "words": 151
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-qr-codes-em-cardapios-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -3788,9 +3807,21 @@
       "words": 140
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-anexos-de-remetentes-desconhecidos-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-anexos-de-remetentes-desconhecidos-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-anexos-de-remetentes-desconhecidos-passo-a-passo/",
-      "words": 146
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-anexos-de-remetentes-desconhecidos-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -3808,9 +3839,21 @@
       "words": 145
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-apresentacoes-exportadas-em-pdf-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-apresentacoes-exportadas-em-pdf-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-apresentacoes-exportadas-em-pdf-passo-a-passo/",
-      "words": 142
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-apresentacoes-exportadas-em-pdf-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -3828,14 +3871,21 @@
       "words": 145
     },
     {
-      "type": "description-length",
-      "url": "/blog/como-organizar-arquivos-compactados-zip-passo-a-passo/",
-      "length": 69
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-arquivos-compactados-zip-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-arquivos-compactados-zip-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-arquivos-compactados-zip-passo-a-passo/",
-      "words": 145
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-arquivos-compactados-zip-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -4033,9 +4083,21 @@
       "words": 156
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-contraste-de-cores-em-interfaces-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-contraste-de-cores-em-interfaces-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-contraste-de-cores-em-interfaces-passo-a-passo/",
-      "words": 146
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-contraste-de-cores-em-interfaces-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -4053,9 +4115,21 @@
       "words": 141
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-conversores-de-formatos-digitais-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-conversores-de-formatos-digitais-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-conversores-de-formatos-digitais-passo-a-passo/",
-      "words": 141
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-conversores-de-formatos-digitais-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -4098,9 +4172,21 @@
       "words": 150
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-descricoes-de-produtos-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-descricoes-de-produtos-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-descricoes-de-produtos-passo-a-passo/",
-      "words": 138
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-descricoes-de-produtos-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -4188,9 +4274,21 @@
       "words": 145
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-estrutura-semantica-de-artigos-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-estrutura-semantica-de-artigos-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-estrutura-semantica-de-artigos-passo-a-passo/",
-      "words": 139
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-estrutura-semantica-de-artigos-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -4288,9 +4386,21 @@
       "words": 151
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-fotografias-de-produtos-para-lojas-virtuais-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-fotografias-de-produtos-para-lojas-virtuais-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-fotografias-de-produtos-para-lojas-virtuais-passo-a-passo/",
-      "words": 146
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-fotografias-de-produtos-para-lojas-virtuais-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -4513,9 +4623,21 @@
       "words": 138
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-organizacao-de-projetos-pessoais-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-organizacao-de-projetos-pessoais-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-organizacao-de-projetos-pessoais-passo-a-passo/",
-      "words": 142
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-organizacao-de-projetos-pessoais-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -4638,14 +4760,21 @@
       "words": 149
     },
     {
-      "type": "description-length",
-      "url": "/blog/como-organizar-qr-codes-em-cardapios-passo-a-passo/",
-      "length": 66
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-qr-codes-em-cardapios-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-qr-codes-em-cardapios-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-qr-codes-em-cardapios-passo-a-passo/",
-      "words": 146
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-qr-codes-em-cardapios-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -4913,14 +5042,21 @@
       "words": 143
     },
     {
-      "type": "description-length",
-      "url": "/blog/como-preparar-anexos-de-remetentes-desconhecidos-um-guia-pratico/",
-      "length": 66
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-anexos-de-remetentes-desconhecidos-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-anexos-de-remetentes-desconhecidos-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-anexos-de-remetentes-desconhecidos-um-guia-pratico/",
-      "words": 140
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-anexos-de-remetentes-desconhecidos-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -4938,14 +5074,21 @@
       "words": 139
     },
     {
-      "type": "description-length",
-      "url": "/blog/como-preparar-apresentacoes-exportadas-em-pdf-um-guia-pratico/",
-      "length": 68
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-apresentacoes-exportadas-em-pdf-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-apresentacoes-exportadas-em-pdf-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-apresentacoes-exportadas-em-pdf-um-guia-pratico/",
-      "words": 136
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-apresentacoes-exportadas-em-pdf-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -4963,9 +5106,21 @@
       "words": 139
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-arquivos-compactados-zip-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-arquivos-compactados-zip-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-arquivos-compactados-zip-um-guia-pratico/",
-      "words": 141
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-arquivos-compactados-zip-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -5153,9 +5308,21 @@
       "words": 145
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-contraste-de-cores-em-interfaces-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-contraste-de-cores-em-interfaces-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-contraste-de-cores-em-interfaces-um-guia-pratico/",
-      "words": 135
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-contraste-de-cores-em-interfaces-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -5168,9 +5335,21 @@
       "words": 133
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-conversores-de-formatos-digitais-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-conversores-de-formatos-digitais-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-conversores-de-formatos-digitais-um-guia-pratico/",
-      "words": 137
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-conversores-de-formatos-digitais-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -5213,14 +5392,21 @@
       "words": 138
     },
     {
-      "type": "description-length",
-      "url": "/blog/como-preparar-descricoes-de-produtos-um-guia-pratico/",
-      "length": 65
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-descricoes-de-produtos-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-descricoes-de-produtos-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-descricoes-de-produtos-um-guia-pratico/",
-      "words": 129
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-descricoes-de-produtos-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -5313,9 +5499,21 @@
       "words": 137
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-estrutura-semantica-de-artigos-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-estrutura-semantica-de-artigos-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-estrutura-semantica-de-artigos-um-guia-pratico/",
-      "words": 131
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-estrutura-semantica-de-artigos-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -5413,9 +5611,21 @@
       "words": 144
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-fotografias-de-produtos-para-lojas-virtuais-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-fotografias-de-produtos-para-lojas-virtuais-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-fotografias-de-produtos-para-lojas-virtuais-um-guia-pratico/",
-      "words": 139
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-fotografias-de-produtos-para-lojas-virtuais-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -5638,9 +5848,21 @@
       "words": 134
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-organizacao-de-projetos-pessoais-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-organizacao-de-projetos-pessoais-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-organizacao-de-projetos-pessoais-um-guia-pratico/",
-      "words": 138
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-organizacao-de-projetos-pessoais-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -5768,9 +5990,21 @@
       "words": 143
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-qr-codes-em-cardapios-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-qr-codes-em-cardapios-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-qr-codes-em-cardapios-um-guia-pratico/",
-      "words": 136
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-qr-codes-em-cardapios-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -6033,6 +6267,23 @@
       "words": 131
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/"
+    },
+    {
+      "type": "thin-content-review",
+      "url": "/blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/",
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/"
+    },
+    {
       "type": "description-length",
       "url": "/blog/como-revisar-anexos-para-envio-checklist-de-qualidade/",
       "length": 65
@@ -6053,9 +6304,21 @@
       "words": 152
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-apresentacoes-exportadas-em-pdf-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-apresentacoes-exportadas-em-pdf-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-apresentacoes-exportadas-em-pdf-checklist-de-qualidade/",
-      "words": 135
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-apresentacoes-exportadas-em-pdf-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -6073,9 +6336,21 @@
       "words": 146
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-arquivos-compactados-zip-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-arquivos-compactados-zip-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-arquivos-compactados-zip-checklist-de-qualidade/",
-      "words": 145
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-arquivos-compactados-zip-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -6288,9 +6563,21 @@
       "words": 157
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-contraste-de-cores-em-interfaces-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-contraste-de-cores-em-interfaces-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-contraste-de-cores-em-interfaces-checklist-de-qualidade/",
-      "words": 148
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-contraste-de-cores-em-interfaces-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -6303,14 +6590,21 @@
       "words": 139
     },
     {
-      "type": "description-length",
-      "url": "/blog/como-revisar-conversores-de-formatos-digitais-checklist-de-qualidade/",
-      "length": 66
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-conversores-de-formatos-digitais-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-conversores-de-formatos-digitais-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-conversores-de-formatos-digitais-checklist-de-qualidade/",
-      "words": 137
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-conversores-de-formatos-digitais-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -6348,9 +6642,21 @@
       "words": 151
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-descricoes-de-produtos-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-descricoes-de-produtos-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-descricoes-de-produtos-checklist-de-qualidade/",
-      "words": 141
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-descricoes-de-produtos-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -6438,9 +6744,21 @@
       "words": 197
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-estrutura-semantica-de-artigos-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-estrutura-semantica-de-artigos-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-estrutura-semantica-de-artigos-checklist-de-qualidade/",
-      "words": 144
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-estrutura-semantica-de-artigos-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -6543,9 +6861,21 @@
       "words": 145
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-fotografias-de-produtos-para-lojas-virtuais-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-fotografias-de-produtos-para-lojas-virtuais-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-fotografias-de-produtos-para-lojas-virtuais-checklist-de-qualidade/",
-      "words": 150
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-fotografias-de-produtos-para-lojas-virtuais-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -6768,9 +7098,21 @@
       "words": 134
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-organizacao-de-projetos-pessoais-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-organizacao-de-projetos-pessoais-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-organizacao-de-projetos-pessoais-checklist-de-qualidade/",
-      "words": 141
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-organizacao-de-projetos-pessoais-checklist-de-qualidade/"
     },
     {
       "type": "description-length",
@@ -6918,9 +7260,21 @@
       "words": 144
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-qr-codes-em-cardapios-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-qr-codes-em-cardapios-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-qr-codes-em-cardapios-checklist-de-qualidade/",
-      "words": 143
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-qr-codes-em-cardapios-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -7403,6 +7757,51 @@
       "words": 198
     },
     {
+      "type": "duplicate-title",
+      "urls": [
+        "/blog/como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-melhorar-apresentacoes-exportadas-em-pdf-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-arquivos-compactados-zip-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-contraste-de-cores-em-interfaces-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-conversores-de-formatos-digitais-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-descricoes-de-produtos-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-fotografias-de-produtos-para-lojas-virtuais-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-qr-codes-em-cardapios-erros-comuns-e-como-evita-los/",
+        "/blog/como-organizar-anexos-de-remetentes-desconhecidos-passo-a-passo/",
+        "/blog/como-organizar-apresentacoes-exportadas-em-pdf-passo-a-passo/",
+        "/blog/como-organizar-arquivos-compactados-zip-passo-a-passo/",
+        "/blog/como-organizar-contraste-de-cores-em-interfaces-passo-a-passo/",
+        "/blog/como-organizar-conversores-de-formatos-digitais-passo-a-passo/",
+        "/blog/como-organizar-descricoes-de-produtos-passo-a-passo/",
+        "/blog/como-organizar-estrutura-semantica-de-artigos-passo-a-passo/",
+        "/blog/como-organizar-fotografias-de-produtos-para-lojas-virtuais-passo-a-passo/",
+        "/blog/como-organizar-organizacao-de-projetos-pessoais-passo-a-passo/",
+        "/blog/como-organizar-qr-codes-em-cardapios-passo-a-passo/",
+        "/blog/como-preparar-anexos-de-remetentes-desconhecidos-um-guia-pratico/",
+        "/blog/como-preparar-apresentacoes-exportadas-em-pdf-um-guia-pratico/",
+        "/blog/como-preparar-arquivos-compactados-zip-um-guia-pratico/",
+        "/blog/como-preparar-contraste-de-cores-em-interfaces-um-guia-pratico/",
+        "/blog/como-preparar-conversores-de-formatos-digitais-um-guia-pratico/",
+        "/blog/como-preparar-descricoes-de-produtos-um-guia-pratico/",
+        "/blog/como-preparar-estrutura-semantica-de-artigos-um-guia-pratico/",
+        "/blog/como-preparar-fotografias-de-produtos-para-lojas-virtuais-um-guia-pratico/",
+        "/blog/como-preparar-organizacao-de-projetos-pessoais-um-guia-pratico/",
+        "/blog/como-preparar-qr-codes-em-cardapios-um-guia-pratico/",
+        "/blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/",
+        "/blog/como-revisar-apresentacoes-exportadas-em-pdf-checklist-de-qualidade/",
+        "/blog/como-revisar-arquivos-compactados-zip-checklist-de-qualidade/",
+        "/blog/como-revisar-contraste-de-cores-em-interfaces-checklist-de-qualidade/",
+        "/blog/como-revisar-conversores-de-formatos-digitais-checklist-de-qualidade/",
+        "/blog/como-revisar-descricoes-de-produtos-checklist-de-qualidade/",
+        "/blog/como-revisar-estrutura-semantica-de-artigos-checklist-de-qualidade/",
+        "/blog/como-revisar-fotografias-de-produtos-para-lojas-virtuais-checklist-de-qualidade/",
+        "/blog/como-revisar-organizacao-de-projetos-pessoais-checklist-de-qualidade/",
+        "/blog/como-revisar-qr-codes-em-cardapios-checklist-de-qualidade/"
+      ]
+    },
+    {
       "type": "duplicate-description",
       "urls": [
         "/blog/ark-cristal-e-obsidiana-mineracao/",
@@ -7424,10 +7823,9 @@
       "type": "duplicate-description",
       "urls": [
         "/blog/como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-arquivos-baixados-da-internet-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-arquivos-recebidos-de-terceiros-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-arquivos-recebidos-por-e-mail-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-links-recebidos-em-mensagens-criterios-para-escolher-a-melhor-solucao/"
+        "/blog/como-organizar-anexos-de-remetentes-desconhecidos-passo-a-passo/",
+        "/blog/como-preparar-anexos-de-remetentes-desconhecidos-um-guia-pratico/",
+        "/blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/"
       ]
     },
     {
@@ -7450,7 +7848,6 @@
       "type": "duplicate-description",
       "urls": [
         "/blog/como-escolher-apostilas-para-leitura-em-celular-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-apresentacoes-exportadas-em-pdf-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-arquivos-pdf-acessiveis-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-documentos-para-impressao-domestica-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-manuais-tecnicos-em-pdf-criterios-para-escolher-a-melhor-solucao/"
@@ -7473,10 +7870,10 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-escolher-arquivos-compactados-zip-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-arquivos-para-transferencia-entre-dispositivos-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-conversores-de-midia-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-servicos-de-compartilhamento-de-arquivos-criterios-para-escolher-a-melhor-solucao/"
+        "/blog/como-escolher-arquivos-baixados-da-internet-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-arquivos-recebidos-de-terceiros-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-arquivos-recebidos-por-e-mail-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-links-recebidos-em-mensagens-criterios-para-escolher-a-melhor-solucao/"
       ]
     },
     {
@@ -7497,7 +7894,6 @@
         "/blog/como-escolher-fotografias-antigas-digitalizadas-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-fotografias-de-eventos-para-compartilhar-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-fotografias-de-imoveis-para-anuncios-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-fotografias-de-produtos-para-lojas-virtuais-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-fotos-de-perfil-profissional-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-fotos-para-anuncios-classificados-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-fotos-para-documentos-academicos-criterios-para-escolher-a-melhor-solucao/",
@@ -7515,6 +7911,14 @@
         "/blog/como-escolher-folhas-de-estilo-css-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-fontes-web-em-projetos-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-imagens-acima-da-dobra-criterios-para-escolher-a-melhor-solucao/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
+        "/blog/como-escolher-arquivos-para-transferencia-entre-dispositivos-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-conversores-de-midia-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-servicos-de-compartilhamento-de-arquivos-criterios-para-escolher-a-melhor-solucao/"
       ]
     },
     {
@@ -7566,7 +7970,6 @@
       "urls": [
         "/blog/como-escolher-conteudo-de-newsletters-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-conteudo-multilingue-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-descricoes-de-produtos-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-imagens-para-campanhas-de-e-mail-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-legendas-para-redes-sociais-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-links-internos-de-um-portal-criterios-para-escolher-a-melhor-solucao/"
@@ -7606,7 +8009,6 @@
       "type": "duplicate-description",
       "urls": [
         "/blog/como-escolher-listas-de-tarefas-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-organizacao-de-projetos-pessoais-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-reunioes-remotas-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-tarefas-repetitivas-no-escritorio-criterios-para-escolher-a-melhor-solucao/"
       ]
@@ -7614,8 +8016,37 @@
     {
       "type": "duplicate-description",
       "urls": [
+        "/blog/como-melhorar-apresentacoes-exportadas-em-pdf-erros-comuns-e-como-evita-los/",
+        "/blog/como-organizar-apresentacoes-exportadas-em-pdf-passo-a-passo/",
+        "/blog/como-preparar-apresentacoes-exportadas-em-pdf-um-guia-pratico/",
+        "/blog/como-revisar-apresentacoes-exportadas-em-pdf-checklist-de-qualidade/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
+        "/blog/como-melhorar-arquivos-compactados-zip-erros-comuns-e-como-evita-los/",
+        "/blog/como-organizar-arquivos-compactados-zip-passo-a-passo/",
+        "/blog/como-preparar-arquivos-compactados-zip-um-guia-pratico/",
+        "/blog/como-revisar-arquivos-compactados-zip-checklist-de-qualidade/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
+        "/blog/como-melhorar-contraste-de-cores-em-interfaces-erros-comuns-e-como-evita-los/",
+        "/blog/como-organizar-contraste-de-cores-em-interfaces-passo-a-passo/",
+        "/blog/como-preparar-contraste-de-cores-em-interfaces-um-guia-pratico/",
+        "/blog/como-revisar-contraste-de-cores-em-interfaces-checklist-de-qualidade/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
         "/blog/como-melhorar-conversores-de-formatos-digitais-erros-comuns-e-como-evita-los/",
-        "/blog/como-melhorar-utilitarios-para-documentos-erros-comuns-e-como-evita-los/"
+        "/blog/como-organizar-conversores-de-formatos-digitais-passo-a-passo/",
+        "/blog/como-preparar-conversores-de-formatos-digitais-um-guia-pratico/",
+        "/blog/como-revisar-conversores-de-formatos-digitais-checklist-de-qualidade/"
       ]
     },
     {
@@ -7632,9 +8063,27 @@
     {
       "type": "duplicate-description",
       "urls": [
+        "/blog/como-melhorar-descricoes-de-produtos-erros-comuns-e-como-evita-los/",
+        "/blog/como-organizar-descricoes-de-produtos-passo-a-passo/",
+        "/blog/como-preparar-descricoes-de-produtos-um-guia-pratico/",
+        "/blog/como-revisar-descricoes-de-produtos-checklist-de-qualidade/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
         "/blog/como-melhorar-documentos-com-assinaturas-digitais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-documentos-com-informacoes-financeiras-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-documentos-fiscais-digitais-erros-comuns-e-como-evita-los/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
+        "/blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/",
+        "/blog/como-organizar-estrutura-semantica-de-artigos-passo-a-passo/",
+        "/blog/como-preparar-estrutura-semantica-de-artigos-um-guia-pratico/",
+        "/blog/como-revisar-estrutura-semantica-de-artigos-checklist-de-qualidade/"
       ]
     },
     {
@@ -7655,8 +8104,26 @@
     {
       "type": "duplicate-description",
       "urls": [
+        "/blog/como-melhorar-fotografias-de-produtos-para-lojas-virtuais-erros-comuns-e-como-evita-los/",
+        "/blog/como-organizar-fotografias-de-produtos-para-lojas-virtuais-passo-a-passo/",
+        "/blog/como-preparar-fotografias-de-produtos-para-lojas-virtuais-um-guia-pratico/",
+        "/blog/como-revisar-fotografias-de-produtos-para-lojas-virtuais-checklist-de-qualidade/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
         "/blog/como-melhorar-imagens-para-newsletters-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-legendas-para-redes-sociais-erros-comuns-e-como-evita-los/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
+        "/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/",
+        "/blog/como-organizar-organizacao-de-projetos-pessoais-passo-a-passo/",
+        "/blog/como-preparar-organizacao-de-projetos-pessoais-um-guia-pratico/",
+        "/blog/como-revisar-organizacao-de-projetos-pessoais-checklist-de-qualidade/"
       ]
     },
     {
@@ -7671,12 +8138,10 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-organizar-anexos-de-remetentes-desconhecidos-passo-a-passo/",
-        "/blog/como-organizar-arquivos-baixados-da-internet-passo-a-passo/",
-        "/blog/como-organizar-arquivos-recebidos-de-terceiros-passo-a-passo/",
-        "/blog/como-organizar-arquivos-recebidos-por-e-mail-passo-a-passo/",
-        "/blog/como-organizar-contas-usadas-em-computadores-publicos-passo-a-passo/",
-        "/blog/como-organizar-links-recebidos-em-mensagens-passo-a-passo/"
+        "/blog/como-melhorar-qr-codes-em-cardapios-erros-comuns-e-como-evita-los/",
+        "/blog/como-organizar-qr-codes-em-cardapios-passo-a-passo/",
+        "/blog/como-preparar-qr-codes-em-cardapios-um-guia-pratico/",
+        "/blog/como-revisar-qr-codes-em-cardapios-checklist-de-qualidade/"
       ]
     },
     {
@@ -7684,7 +8149,6 @@
       "urls": [
         "/blog/como-organizar-anexos-para-envio-passo-a-passo/",
         "/blog/como-organizar-compressores-de-arquivos-online-passo-a-passo/",
-        "/blog/como-organizar-conversores-de-formatos-digitais-passo-a-passo/",
         "/blog/como-organizar-conversores-de-midia-passo-a-passo/",
         "/blog/como-organizar-documentos-pdf-para-envio-por-e-mail-passo-a-passo/",
         "/blog/como-organizar-servicos-de-compartilhamento-de-arquivos-passo-a-passo/",
@@ -7712,7 +8176,6 @@
       "type": "duplicate-description",
       "urls": [
         "/blog/como-organizar-apostilas-para-leitura-em-celular-passo-a-passo/",
-        "/blog/como-organizar-apresentacoes-exportadas-em-pdf-passo-a-passo/",
         "/blog/como-organizar-arquivos-pdf-acessiveis-passo-a-passo/",
         "/blog/como-organizar-arquivos-pdf-com-tabelas-passo-a-passo/",
         "/blog/como-organizar-documentos-com-ordem-de-leitura-passo-a-passo/",
@@ -7737,6 +8200,16 @@
     {
       "type": "duplicate-description",
       "urls": [
+        "/blog/como-organizar-arquivos-baixados-da-internet-passo-a-passo/",
+        "/blog/como-organizar-arquivos-recebidos-de-terceiros-passo-a-passo/",
+        "/blog/como-organizar-arquivos-recebidos-por-e-mail-passo-a-passo/",
+        "/blog/como-organizar-contas-usadas-em-computadores-publicos-passo-a-passo/",
+        "/blog/como-organizar-links-recebidos-em-mensagens-passo-a-passo/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
         "/blog/como-organizar-arquivos-compartilhados-na-nuvem-passo-a-passo/",
         "/blog/como-organizar-compartilhamento-de-pastas-passo-a-passo/",
         "/blog/como-organizar-documentos-antes-de-compartilhar-passo-a-passo/",
@@ -7755,7 +8228,6 @@
         "/blog/como-organizar-fotografias-antigas-digitalizadas-passo-a-passo/",
         "/blog/como-organizar-fotografias-de-eventos-para-compartilhar-passo-a-passo/",
         "/blog/como-organizar-fotografias-de-imoveis-para-anuncios-passo-a-passo/",
-        "/blog/como-organizar-fotografias-de-produtos-para-lojas-virtuais-passo-a-passo/",
         "/blog/como-organizar-fotografias-para-catalogos-impressos-passo-a-passo/",
         "/blog/como-organizar-fotos-para-anuncios-classificados-passo-a-passo/",
         "/blog/como-organizar-fotos-para-documentos-academicos-passo-a-passo/",
@@ -7795,7 +8267,6 @@
         "/blog/como-organizar-campos-de-formulario-identificados-passo-a-passo/",
         "/blog/como-organizar-conteudo-para-navegacao-por-teclado-passo-a-passo/",
         "/blog/como-organizar-conteudo-que-nao-depende-so-de-cor-passo-a-passo/",
-        "/blog/como-organizar-contraste-de-cores-em-interfaces-passo-a-passo/",
         "/blog/como-organizar-formularios-acessiveis-passo-a-passo/",
         "/blog/como-organizar-formularios-com-limite-de-caracteres-passo-a-passo/",
         "/blog/como-organizar-formularios-para-leitores-de-tela-passo-a-passo/",
@@ -7827,7 +8298,6 @@
         "/blog/como-organizar-comunicacao-entre-equipes-passo-a-passo/",
         "/blog/como-organizar-curriculos-e-cartas-de-apresentacao-passo-a-passo/",
         "/blog/como-organizar-estrutura-de-artigos-longos-passo-a-passo/",
-        "/blog/como-organizar-estrutura-semantica-de-artigos-passo-a-passo/",
         "/blog/como-organizar-instrucoes-em-ferramentas-online-passo-a-passo/",
         "/blog/como-organizar-mensagens-profissionais-passo-a-passo/",
         "/blog/como-organizar-padronizacao-de-processos-passo-a-passo/",
@@ -7858,7 +8328,6 @@
       "type": "duplicate-description",
       "urls": [
         "/blog/como-organizar-conteudo-de-newsletters-passo-a-passo/",
-        "/blog/como-organizar-descricoes-de-produtos-passo-a-passo/",
         "/blog/como-organizar-imagens-para-campanhas-de-e-mail-passo-a-passo/",
         "/blog/como-organizar-imagens-para-newsletters-passo-a-passo/",
         "/blog/como-organizar-legendas-em-materiais-audiovisuais-passo-a-passo/",
@@ -7904,7 +8373,6 @@
       "type": "duplicate-description",
       "urls": [
         "/blog/como-organizar-listas-de-tarefas-passo-a-passo/",
-        "/blog/como-organizar-organizacao-de-projetos-pessoais-passo-a-passo/",
         "/blog/como-organizar-planejamento-semanal-passo-a-passo/",
         "/blog/como-organizar-reunioes-remotas-passo-a-passo/",
         "/blog/como-organizar-rotinas-administrativas-passo-a-passo/",
@@ -7916,9 +8384,7 @@
       "type": "duplicate-description",
       "urls": [
         "/blog/como-preparar-anexos-para-envio-um-guia-pratico/",
-        "/blog/como-preparar-arquivos-compactados-zip-um-guia-pratico/",
         "/blog/como-preparar-arquivos-para-transferencia-entre-dispositivos-um-guia-pratico/",
-        "/blog/como-preparar-conversores-de-formatos-digitais-um-guia-pratico/",
         "/blog/como-preparar-conversores-de-midia-um-guia-pratico/",
         "/blog/como-preparar-documentos-pdf-para-envio-por-e-mail-um-guia-pratico/",
         "/blog/como-preparar-servicos-de-compartilhamento-de-arquivos-um-guia-pratico/",
@@ -8017,7 +8483,6 @@
         "/blog/como-preparar-conteudo-para-baixa-visao-um-guia-pratico/",
         "/blog/como-preparar-conteudo-para-navegacao-por-teclado-um-guia-pratico/",
         "/blog/como-preparar-conteudo-que-nao-depende-so-de-cor-um-guia-pratico/",
-        "/blog/como-preparar-contraste-de-cores-em-interfaces-um-guia-pratico/",
         "/blog/como-preparar-formularios-acessiveis-um-guia-pratico/",
         "/blog/como-preparar-formularios-com-limite-de-caracteres-um-guia-pratico/",
         "/blog/como-preparar-formularios-para-leitores-de-tela-um-guia-pratico/",
@@ -8046,7 +8511,6 @@
         "/blog/como-preparar-comunicacao-entre-equipes-um-guia-pratico/",
         "/blog/como-preparar-curriculos-e-cartas-de-apresentacao-um-guia-pratico/",
         "/blog/como-preparar-estrutura-de-artigos-longos-um-guia-pratico/",
-        "/blog/como-preparar-estrutura-semantica-de-artigos-um-guia-pratico/",
         "/blog/como-preparar-instrucoes-em-ferramentas-online-um-guia-pratico/",
         "/blog/como-preparar-mensagens-profissionais-um-guia-pratico/",
         "/blog/como-preparar-padronizacao-de-processos-um-guia-pratico/",
@@ -8099,7 +8563,6 @@
         "/blog/como-preparar-fotografias-antigas-digitalizadas-um-guia-pratico/",
         "/blog/como-preparar-fotografias-de-eventos-para-compartilhar-um-guia-pratico/",
         "/blog/como-preparar-fotografias-de-imoveis-para-anuncios-um-guia-pratico/",
-        "/blog/como-preparar-fotografias-de-produtos-para-lojas-virtuais-um-guia-pratico/",
         "/blog/como-preparar-fotografias-para-catalogos-impressos-um-guia-pratico/",
         "/blog/como-preparar-fotos-de-perfil-profissional-um-guia-pratico/",
         "/blog/como-preparar-fotos-para-anuncios-classificados-um-guia-pratico/",
@@ -8126,7 +8589,6 @@
       "type": "duplicate-description",
       "urls": [
         "/blog/como-preparar-listas-de-tarefas-um-guia-pratico/",
-        "/blog/como-preparar-organizacao-de-projetos-pessoais-um-guia-pratico/",
         "/blog/como-preparar-planejamento-semanal-um-guia-pratico/",
         "/blog/como-preparar-reunioes-remotas-um-guia-pratico/",
         "/blog/como-preparar-rotinas-administrativas-um-guia-pratico/",
@@ -8168,7 +8630,6 @@
       "type": "duplicate-description",
       "urls": [
         "/blog/como-revisar-apostilas-para-leitura-em-celular-checklist-de-qualidade/",
-        "/blog/como-revisar-apresentacoes-exportadas-em-pdf-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-pdf-acessiveis-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-pdf-com-tabelas-checklist-de-qualidade/",
         "/blog/como-revisar-curriculos-em-pdf-checklist-de-qualidade/",
@@ -8209,23 +8670,10 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-revisar-arquivos-compactados-zip-checklist-de-qualidade/",
-        "/blog/como-revisar-arquivos-para-transferencia-entre-dispositivos-checklist-de-qualidade/",
-        "/blog/como-revisar-compressores-de-arquivos-online-checklist-de-qualidade/",
-        "/blog/como-revisar-conversores-de-midia-checklist-de-qualidade/",
-        "/blog/como-revisar-documentos-pdf-para-envio-por-e-mail-checklist-de-qualidade/",
-        "/blog/como-revisar-servicos-de-compartilhamento-de-arquivos-checklist-de-qualidade/",
-        "/blog/como-revisar-utilitarios-para-documentos-checklist-de-qualidade/"
-      ]
-    },
-    {
-      "type": "duplicate-description",
-      "urls": [
         "/blog/como-revisar-arquivos-digitais-para-impressao-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-antigas-digitalizadas-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-de-eventos-para-compartilhar-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-de-imoveis-para-anuncios-checklist-de-qualidade/",
-        "/blog/como-revisar-fotografias-de-produtos-para-lojas-virtuais-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-para-catalogos-impressos-checklist-de-qualidade/",
         "/blog/como-revisar-fotos-de-perfil-profissional-checklist-de-qualidade/",
         "/blog/como-revisar-fotos-para-anuncios-classificados-checklist-de-qualidade/",
@@ -8261,9 +8709,19 @@
     {
       "type": "duplicate-description",
       "urls": [
+        "/blog/como-revisar-arquivos-para-transferencia-entre-dispositivos-checklist-de-qualidade/",
+        "/blog/como-revisar-compressores-de-arquivos-online-checklist-de-qualidade/",
+        "/blog/como-revisar-conversores-de-midia-checklist-de-qualidade/",
+        "/blog/como-revisar-documentos-pdf-para-envio-por-e-mail-checklist-de-qualidade/",
+        "/blog/como-revisar-servicos-de-compartilhamento-de-arquivos-checklist-de-qualidade/",
+        "/blog/como-revisar-utilitarios-para-documentos-checklist-de-qualidade/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
         "/blog/como-revisar-checklists-de-publicacao-checklist-de-qualidade/",
         "/blog/como-revisar-curriculos-e-cartas-de-apresentacao-checklist-de-qualidade/",
-        "/blog/como-revisar-estrutura-semantica-de-artigos-checklist-de-qualidade/",
         "/blog/como-revisar-instrucoes-em-ferramentas-online-checklist-de-qualidade/",
         "/blog/como-revisar-pesquisa-e-coleta-de-informacoes-checklist-de-qualidade/",
         "/blog/como-revisar-planejamento-de-conteudo-checklist-de-qualidade/",
@@ -8301,7 +8759,6 @@
       "urls": [
         "/blog/como-revisar-conteudo-de-newsletters-checklist-de-qualidade/",
         "/blog/como-revisar-conteudo-multilingue-checklist-de-qualidade/",
-        "/blog/como-revisar-descricoes-de-produtos-checklist-de-qualidade/",
         "/blog/como-revisar-imagens-para-newsletters-checklist-de-qualidade/",
         "/blog/como-revisar-legendas-para-redes-sociais-checklist-de-qualidade/",
         "/blog/como-revisar-links-internos-de-um-portal-checklist-de-qualidade/"
@@ -8312,7 +8769,6 @@
       "urls": [
         "/blog/como-revisar-conteudo-para-baixa-visao-checklist-de-qualidade/",
         "/blog/como-revisar-conteudo-para-navegacao-por-teclado-checklist-de-qualidade/",
-        "/blog/como-revisar-contraste-de-cores-em-interfaces-checklist-de-qualidade/",
         "/blog/como-revisar-formularios-acessiveis-checklist-de-qualidade/",
         "/blog/como-revisar-formularios-com-limite-de-caracteres-checklist-de-qualidade/",
         "/blog/como-revisar-icones-acompanhados-de-texto-checklist-de-qualidade/",
@@ -8342,7 +8798,6 @@
         "/blog/como-revisar-qr-codes-em-ambientes-de-trabalho-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-apresentacoes-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-campanhas-promocionais-checklist-de-qualidade/",
-        "/blog/como-revisar-qr-codes-em-cardapios-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-cartoes-de-visita-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-embalagens-de-produtos-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-locais-publicos-checklist-de-qualidade/",
@@ -8362,10 +8817,54 @@
       "urls": [
         "/blog/como-revisar-listas-de-tarefas-checklist-de-qualidade/",
         "/blog/como-revisar-organizacao-de-estudos-checklist-de-qualidade/",
-        "/blog/como-revisar-organizacao-de-projetos-pessoais-checklist-de-qualidade/",
         "/blog/como-revisar-planejamento-semanal-checklist-de-qualidade/",
         "/blog/como-revisar-rotinas-administrativas-checklist-de-qualidade/",
         "/blog/como-revisar-tarefas-repetitivas-no-escritorio-checklist-de-qualidade/"
+      ]
+    },
+    {
+      "type": "duplicate-body",
+      "urls": [
+        "/blog/como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-melhorar-apresentacoes-exportadas-em-pdf-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-arquivos-compactados-zip-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-contraste-de-cores-em-interfaces-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-conversores-de-formatos-digitais-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-descricoes-de-produtos-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-fotografias-de-produtos-para-lojas-virtuais-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-qr-codes-em-cardapios-erros-comuns-e-como-evita-los/",
+        "/blog/como-organizar-anexos-de-remetentes-desconhecidos-passo-a-passo/",
+        "/blog/como-organizar-apresentacoes-exportadas-em-pdf-passo-a-passo/",
+        "/blog/como-organizar-arquivos-compactados-zip-passo-a-passo/",
+        "/blog/como-organizar-contraste-de-cores-em-interfaces-passo-a-passo/",
+        "/blog/como-organizar-conversores-de-formatos-digitais-passo-a-passo/",
+        "/blog/como-organizar-descricoes-de-produtos-passo-a-passo/",
+        "/blog/como-organizar-estrutura-semantica-de-artigos-passo-a-passo/",
+        "/blog/como-organizar-fotografias-de-produtos-para-lojas-virtuais-passo-a-passo/",
+        "/blog/como-organizar-organizacao-de-projetos-pessoais-passo-a-passo/",
+        "/blog/como-organizar-qr-codes-em-cardapios-passo-a-passo/",
+        "/blog/como-preparar-anexos-de-remetentes-desconhecidos-um-guia-pratico/",
+        "/blog/como-preparar-apresentacoes-exportadas-em-pdf-um-guia-pratico/",
+        "/blog/como-preparar-arquivos-compactados-zip-um-guia-pratico/",
+        "/blog/como-preparar-contraste-de-cores-em-interfaces-um-guia-pratico/",
+        "/blog/como-preparar-conversores-de-formatos-digitais-um-guia-pratico/",
+        "/blog/como-preparar-descricoes-de-produtos-um-guia-pratico/",
+        "/blog/como-preparar-estrutura-semantica-de-artigos-um-guia-pratico/",
+        "/blog/como-preparar-fotografias-de-produtos-para-lojas-virtuais-um-guia-pratico/",
+        "/blog/como-preparar-organizacao-de-projetos-pessoais-um-guia-pratico/",
+        "/blog/como-preparar-qr-codes-em-cardapios-um-guia-pratico/",
+        "/blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/",
+        "/blog/como-revisar-apresentacoes-exportadas-em-pdf-checklist-de-qualidade/",
+        "/blog/como-revisar-arquivos-compactados-zip-checklist-de-qualidade/",
+        "/blog/como-revisar-contraste-de-cores-em-interfaces-checklist-de-qualidade/",
+        "/blog/como-revisar-conversores-de-formatos-digitais-checklist-de-qualidade/",
+        "/blog/como-revisar-descricoes-de-produtos-checklist-de-qualidade/",
+        "/blog/como-revisar-estrutura-semantica-de-artigos-checklist-de-qualidade/",
+        "/blog/como-revisar-fotografias-de-produtos-para-lojas-virtuais-checklist-de-qualidade/",
+        "/blog/como-revisar-organizacao-de-projetos-pessoais-checklist-de-qualidade/",
+        "/blog/como-revisar-qr-codes-em-cardapios-checklist-de-qualidade/"
       ]
     }
   ],
@@ -12122,18 +12621,18 @@
     },
     {
       "url": "/blog/como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher anexos de remetentes desconhecidos: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher anexos de remetentes desconhecidos: critérios para escolher a melhor solução",
-      "description": "Se duas formas de obter o material estiverem disponíveis, avalie em qual delas você consegue identificar quem o publicou e verificar o acesso sem usar...",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Anexo de desconhecido: como avaliar sem abrir o arquivo .",
       "canonical": "https://antrolab.com.br/blog/como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao/",
       "robots": "noindex,follow",
-      "words": 155,
+      "words": 0,
       "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "9651082b"
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-escolher-anexos-para-envio-criterios-para-escolher-a-melhor-solucao/",
@@ -12182,18 +12681,18 @@
     },
     {
       "url": "/blog/como-escolher-apresentacoes-exportadas-em-pdf-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher apresentações exportadas em PDF: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher apresentações exportadas em PDF: critérios para escolher a melhor solução",
-      "description": "Compare dois formatos no aparelho ou suporte de destino. Uma versão pode favorecer a leitura contínua e outra preservar melhor a posição exata de cada...",
+      "title": "Apresentação em PDF sem quebrar o layout: guia prático | AntroLab",
+      "h1": "Apresentação em PDF sem quebrar o layout: guia prático",
+      "description": "Exporte PowerPoint, Google Slides ou Keynote para PDF mantendo fontes, links e proporção, com arquivo leve e texto acessível para quem recebe.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-apresentacoes-exportadas-em-pdf-criterios-para-escolher-a-melhor-solucao/",
       "robots": "noindex,follow",
-      "words": 144,
-      "images": 0,
+      "words": 1300,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 9,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "5156d415"
+      "bodyFingerprint": "9903dd3d"
     },
     {
       "url": "/blog/como-escolher-arquivamento-de-materiais-criterios-para-escolher-a-melhor-solucao/",
@@ -12242,18 +12741,18 @@
     },
     {
       "url": "/blog/como-escolher-arquivos-compactados-zip-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher arquivos compactados ZIP: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher arquivos compactados ZIP: critérios para escolher a melhor solução",
-      "description": "Compare as alternativas com o mesmo arquivo. Anote o tamanho final, o tempo de espera e quais elementos do original continuam disponíveis depois de baixar...",
+      "title": "ZIP sem mistério: compactar, abrir, senha e limites | AntroLab",
+      "h1": "ZIP sem mistério: compactar, abrir, senha e limites",
+      "description": "Quando o ZIP realmente economiza espaço, como criar e abrir no Windows, macOS, Android e iPhone, e também os limites de senha, e-mail e segurança.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-compactados-zip-criterios-para-escolher-a-melhor-solucao/",
       "robots": "noindex,follow",
-      "words": 154,
-      "images": 0,
+      "words": 1323,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 9,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "c5c47489"
+      "bodyFingerprint": "ed37a7d7"
     },
     {
       "url": "/blog/como-escolher-arquivos-compartilhados-na-nuvem-criterios-para-escolher-a-melhor-solucao/",
@@ -12782,18 +13281,18 @@
     },
     {
       "url": "/blog/como-escolher-contraste-de-cores-em-interfaces-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher contraste de cores em interfaces: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher contraste de cores em interfaces: critérios para escolher a melhor solução",
-      "description": "Compare o contraste usando as cores reais de primeiro plano e fundo.",
+      "title": "Contraste de cores em interfaces: WCAG AA sem juridiquês | AntroLab",
+      "h1": "Contraste de cores em interfaces: WCAG AA sem juridiquês",
+      "description": "Entenda a razão de contraste, os critérios WCAG 2.2 AA e AAA, texto sobre imagem, modo escuro e como testar e corrigir sem perder a identidade visual.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-contraste-de-cores-em-interfaces-criterios-para-escolher-a-melhor-solucao/",
       "robots": "noindex,follow",
-      "words": 147,
-      "images": 0,
+      "words": 1336,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 5,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "43f577c7"
+      "bodyFingerprint": "7ade8833"
     },
     {
       "url": "/blog/como-escolher-contratos-digitais-para-revisao-criterios-para-escolher-a-melhor-solucao/",
@@ -12827,18 +13326,18 @@
     },
     {
       "url": "/blog/como-escolher-conversores-de-formatos-digitais-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher conversores de formatos digitais: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher conversores de formatos digitais: critérios para escolher a melhor solução",
-      "description": "Compare os formatos pelo uso final, como edição, impressão ou reprodução.",
+      "title": "Conversor de arquivos: online ou local, sem perder qualidade | AntroLab",
+      "h1": "Conversor de arquivos: online ou local, sem perder qualidade",
+      "description": "Como escolher entre conversor online e programa local: privacidade, perda de qualidade, metadados, limites de tamanho e sinais de site ruim.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-conversores-de-formatos-digitais-criterios-para-escolher-a-melhor-solucao/",
       "robots": "noindex,follow",
-      "words": 145,
-      "images": 0,
+      "words": 1330,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "659a22c7"
+      "bodyFingerprint": "96866f0b"
     },
     {
       "url": "/blog/como-escolher-conversores-de-midia-criterios-para-escolher-a-melhor-solucao/",
@@ -12947,18 +13446,18 @@
     },
     {
       "url": "/blog/como-escolher-descricoes-de-produtos-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher descrições de produtos: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher descrições de produtos: critérios para escolher a melhor solução",
-      "description": "Compare as opções no próprio canal de leitura. Observe se o público entende a mensagem com imagens bloqueadas, em tela pequena ou sem o contexto da página...",
+      "title": "Descrição de produto que vende sem exagerar | AntroLab",
+      "h1": "Descrição de produto que vende sem exagerar",
+      "description": "Estruture título e descrição de produto com benefícios, medidas e compatibilidade, responda objeções e evite promessas falsas que geram devolução.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-descricoes-de-produtos-criterios-para-escolher-a-melhor-solucao/",
       "robots": "noindex,follow",
-      "words": 145,
-      "images": 0,
+      "words": 1295,
+      "images": 1,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "279282b9"
+      "bodyFingerprint": "67da4bde"
     },
     {
       "url": "/blog/como-escolher-documentos-antes-de-compartilhar-criterios-para-escolher-a-melhor-solucao/",
@@ -13202,18 +13701,18 @@
     },
     {
       "url": "/blog/como-escolher-estrutura-semantica-de-artigos-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher estrutura semântica de artigos: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher estrutura semântica de artigos: critérios para escolher a melhor solução",
-      "description": "Use uma lista para itens do mesmo conjunto e uma tabela para comparar campos.",
+      "title": "HTML semântico em artigos: estrutura que ajuda o leitor | AntroLab",
+      "h1": "HTML semântico em artigos: estrutura que ajuda o leitor",
+      "description": "Use article, header, main, nav e aside do jeito certo, organize h1 a h3, time e figure, e melhore leitura por leitor de tela, busca e manutenção.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-estrutura-semantica-de-artigos-criterios-para-escolher-a-melhor-solucao/",
       "robots": "noindex,follow",
-      "words": 146,
-      "images": 0,
+      "words": 1317,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 7,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "86b59c57"
+      "bodyFingerprint": "a6fdfd51"
     },
     {
       "url": "/blog/como-escolher-ferramentas-de-organizacao-pessoal-criterios-para-escolher-a-melhor-solucao/",
@@ -13487,18 +13986,18 @@
     },
     {
       "url": "/blog/como-escolher-fotografias-de-produtos-para-lojas-virtuais-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher fotografias de produtos para lojas virtuais: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher fotografias de produtos para lojas virtuais: critérios para escolher a melhor solução",
-      "description": "Compare os candidatos lado a lado no tamanho de publicação. Verifique se o detalhe que motivou a escolha da foto sobrevive ao corte e à redução. Considere...",
+      "title": "Fotografar produto com celular para sua loja virtual | AntroLab",
+      "h1": "Fotografar produto com celular para sua loja virtual",
+      "description": "Luz de janela, fundo limpo, ângulos que respondem dúvidas e cor fiel: fotografe produtos com o celular sem exagerar no filtro nem enganar o cliente.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-fotografias-de-produtos-para-lojas-virtuais-criterios-para-escolher-a-melhor-solucao/",
       "robots": "noindex,follow",
-      "words": 146,
-      "images": 0,
+      "words": 1270,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 5,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "65352ca0"
+      "bodyFingerprint": "34509014"
     },
     {
       "url": "/blog/como-escolher-fotografias-para-catalogos-impressos-criterios-para-escolher-a-melhor-solucao/",
@@ -14087,18 +14586,18 @@
     },
     {
       "url": "/blog/como-escolher-organizacao-de-projetos-pessoais-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher organização de projetos pessoais: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher organização de projetos pessoais: critérios para escolher a melhor solução",
-      "description": "Experimente a opção durante um ciclo real. Compare o esforço de manter os registros com o tempo que eles economizam quando você retoma a tarefa. Considere...",
+      "title": "Organizar projeto pessoal: do resultado à próxima ação | AntroLab",
+      "h1": "Organizar projeto pessoal: do resultado à próxima ação",
+      "description": "Defina resultado e prazo, quebre o projeto em ações físicas, centralize arquivos e faça uma revisão semanal curta para não deixar tudo parado no meio.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-organizacao-de-projetos-pessoais-criterios-para-escolher-a-melhor-solucao/",
       "robots": "noindex,follow",
-      "words": 145,
-      "images": 0,
+      "words": 1335,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 4,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "d186a1c1"
+      "bodyFingerprint": "42dc3db0"
     },
     {
       "url": "/blog/como-escolher-padronizacao-de-processos-criterios-para-escolher-a-melhor-solucao/",
@@ -14432,18 +14931,18 @@
     },
     {
       "url": "/blog/como-escolher-qr-codes-em-cardapios-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher QR Codes em cardápios: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher QR Codes em cardápios: critérios para escolher a melhor solução",
-      "description": "Prefira um endereço estável ao link direto de um PDF substituído com frequência.",
+      "title": "QR Code em cardápio: como fazer sem travar o cliente | AntroLab",
+      "h1": "QR Code em cardápio: como fazer sem travar o cliente",
+      "description": "QR Code no cardápio sem dor de cabeça: link estável ou PDF, tamanho, contraste, testes no salão e como atualizar preços sem reimprimir tudo.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-em-cardapios-criterios-para-escolher-a-melhor-solucao/",
       "robots": "noindex,follow",
-      "words": 156,
-      "images": 0,
+      "words": 1323,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
       "inSitemap": false,
-      "bodyFingerprint": "e731580e"
+      "bodyFingerprint": "c6cc578f"
     },
     {
       "url": "/blog/como-escolher-qr-codes-em-cartoes-de-visita-criterios-para-escolher-a-melhor-solucao/",
@@ -15197,18 +15696,18 @@
     },
     {
       "url": "/blog/como-melhorar-anexos-de-remetentes-desconhecidos-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar anexos de remetentes desconhecidos: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar anexos de remetentes desconhecidos: erros comuns e como evitá-los",
-      "description": "Um nome familiar na caixa de entrada pode esconder um endereço diferente.",
+      "title": "Anexo de desconhecido: como avaliar sem abrir o arquivo | AntroLab",
+      "h1": "Anexo de desconhecido: como avaliar sem abrir o arquivo",
+      "description": "Recebeu anexo de quem você não conhece? Veja como avaliar remetente, extensão e contexto sem abrir, e o que fazer se o arquivo já foi aberto.",
       "canonical": "https://antrolab.com.br/blog/como-melhorar-anexos-de-remetentes-desconhecidos-erros-comuns-e-como-evita-los/",
       "robots": "index,follow",
-      "words": 144,
+      "words": 1340,
       "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 8,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "722a11f6"
+      "bodyFingerprint": "8a8838d7"
     },
     {
       "url": "/blog/como-melhorar-anexos-para-envio-erros-comuns-e-como-evita-los/",
@@ -15257,18 +15756,18 @@
     },
     {
       "url": "/blog/como-melhorar-apresentacoes-exportadas-em-pdf-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar apresentações exportadas em PDF: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar apresentações exportadas em PDF: erros comuns e como evitá-los",
-      "description": "Uma sobreposição que surge aos poucos na apresentação pode cobrir o conteúdo na exportação.",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Apresentação em PDF sem quebrar o layout: guia prático .",
       "canonical": "https://antrolab.com.br/blog/como-melhorar-apresentacoes-exportadas-em-pdf-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow",
-      "words": 143,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "a0e72105"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-arquivamento-de-materiais-erros-comuns-e-como-evita-los/",
@@ -15317,18 +15816,18 @@
     },
     {
       "url": "/blog/como-melhorar-arquivos-compactados-zip-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar arquivos compactados ZIP: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar arquivos compactados ZIP: erros comuns e como evitá-los",
-      "description": "Enviar apenas um atalho dentro do ZIP deixa o conteúdo original de fora.",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: ZIP sem mistério: compactar, abrir, senha e limites .",
       "canonical": "https://antrolab.com.br/blog/como-melhorar-arquivos-compactados-zip-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow",
-      "words": 149,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "c247363d"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-arquivos-compartilhados-na-nuvem-erros-comuns-e-como-evita-los/",
@@ -15857,18 +16356,18 @@
     },
     {
       "url": "/blog/como-melhorar-contraste-de-cores-em-interfaces-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar contraste de cores em interfaces: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar contraste de cores em interfaces: erros comuns e como evitá-los",
-      "description": "Medir apenas a cor principal ignora textos secundários e campos desabilitados.",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Contraste de cores em interfaces: WCAG AA sem juridiquês .",
       "canonical": "https://antrolab.com.br/blog/como-melhorar-contraste-de-cores-em-interfaces-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow",
-      "words": 143,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "c75e5388"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-contratos-digitais-para-revisao-erros-comuns-e-como-evita-los/",
@@ -15902,18 +16401,18 @@
     },
     {
       "url": "/blog/como-melhorar-conversores-de-formatos-digitais-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar conversores de formatos digitais: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar conversores de formatos digitais: erros comuns e como evitá-los",
-      "description": "Volte à última cópia íntegra e refaça apenas a etapa em que a diferença aparece. Converter uma segunda vez uma saída já degradada tende a dificultar o...",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Conversor de arquivos: online ou local, sem perder qualidade .",
       "canonical": "https://antrolab.com.br/blog/como-melhorar-conversores-de-formatos-digitais-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow",
-      "words": 140,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "b5627661"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-conversores-de-midia-erros-comuns-e-como-evita-los/",
@@ -16022,18 +16521,18 @@
     },
     {
       "url": "/blog/como-melhorar-descricoes-de-produtos-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar descrições de produtos: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar descrições de produtos: erros comuns e como evitá-los",
-      "description": "Copiar a ficha de outra variante pode anunciar um acessório que não acompanha o produto.",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Descrição de produto que vende sem exagerar .",
       "canonical": "https://antrolab.com.br/blog/como-melhorar-descricoes-de-produtos-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow",
-      "words": 137,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "2b1c30f"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-documentos-antes-de-compartilhar-erros-comuns-e-como-evita-los/",
@@ -16277,18 +16776,18 @@
     },
     {
       "url": "/blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar estrutura semântica de artigos: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar estrutura semântica de artigos: erros comuns e como evitá-los",
-      "description": "Aumentar o tamanho da fonte não transforma uma frase em título semântico.",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: HTML semântico em artigos: estrutura que ajuda o leitor .",
       "canonical": "https://antrolab.com.br/blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow",
-      "words": 140,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "76543a7c"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-ferramentas-de-organizacao-pessoal-erros-comuns-e-como-evita-los/",
@@ -16562,18 +17061,18 @@
     },
     {
       "url": "/blog/como-melhorar-fotografias-de-produtos-para-lojas-virtuais-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar fotografias de produtos para lojas virtuais: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar fotografias de produtos para lojas virtuais: erros comuns e como evitá-los",
-      "description": "Uma foto de conjunto pode sugerir que todos os itens estão incluídos.",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Fotografar produto com celular para sua loja virtual .",
       "canonical": "https://antrolab.com.br/blog/como-melhorar-fotografias-de-produtos-para-lojas-virtuais-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow",
-      "words": 140,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "9977b6c1"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-fotografias-para-catalogos-impressos-erros-comuns-e-como-evita-los/",
@@ -17162,18 +17661,18 @@
     },
     {
       "url": "/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar organização de projetos pessoais: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar organização de projetos pessoais: erros comuns e como evitá-los",
-      "description": "Misturar ideias e compromissos pode tornar a lista impossível de priorizar.",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Organizar projeto pessoal: do resultado à próxima ação .",
       "canonical": "https://antrolab.com.br/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow",
-      "words": 145,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "50d325a2"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-padronizacao-de-processos-erros-comuns-e-como-evita-los/",
@@ -17507,18 +18006,18 @@
     },
     {
       "url": "/blog/como-melhorar-qr-codes-em-cardapios-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar QR Codes em cardápios: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar QR Codes em cardápios: erros comuns e como evitá-los",
-      "description": "Um código sob plástico brilhante pode refletir a iluminação do salão.",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: QR Code em cardápio: como fazer sem travar o cliente .",
       "canonical": "https://antrolab.com.br/blog/como-melhorar-qr-codes-em-cardapios-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow",
-      "words": 151,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "24219bca"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-qr-codes-em-cartoes-de-visita-erros-comuns-e-como-evita-los/",
@@ -18212,18 +18711,18 @@
     },
     {
       "url": "/blog/como-organizar-anexos-de-remetentes-desconhecidos-passo-a-passo/",
-      "title": "Como organizar anexos de remetentes desconhecidos: passo a passo | AntroLab",
-      "h1": "Como organizar anexos de remetentes desconhecidos: passo a passo",
-      "description": "Registre a origem junto ao material que decidir guardar. Isso permite voltar à mensagem original quando outra pessoa recebe uma cópia sem o contexto da...",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Anexo de desconhecido: como avaliar sem abrir o arquivo .",
       "canonical": "https://antrolab.com.br/blog/como-organizar-anexos-de-remetentes-desconhecidos-passo-a-passo/",
-      "robots": "index,follow",
-      "words": 146,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "1107ebc"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-anexos-para-envio-passo-a-passo/",
@@ -18272,18 +18771,18 @@
     },
     {
       "url": "/blog/como-organizar-apresentacoes-exportadas-em-pdf-passo-a-passo/",
-      "title": "Como organizar apresentações exportadas em PDF: passo a passo | AntroLab",
-      "h1": "Como organizar apresentações exportadas em PDF: passo a passo",
-      "description": "Use estilos consistentes para títulos e guarde uma cópia editável. Se a paginação mudar, você poderá corrigir a origem e exportar de novo sem remendar...",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Apresentação em PDF sem quebrar o layout: guia prático .",
       "canonical": "https://antrolab.com.br/blog/como-organizar-apresentacoes-exportadas-em-pdf-passo-a-passo/",
-      "robots": "index,follow",
-      "words": 142,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "75d69af4"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-arquivamento-de-materiais-passo-a-passo/",
@@ -18332,18 +18831,18 @@
     },
     {
       "url": "/blog/como-organizar-arquivos-compactados-zip-passo-a-passo/",
-      "title": "Como organizar arquivos compactados ZIP: passo a passo | AntroLab",
-      "h1": "Como organizar arquivos compactados ZIP: passo a passo",
-      "description": "Preserve a hierarquia quando documentos dependem de imagens externas.",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: ZIP sem mistério: compactar, abrir, senha e limites .",
       "canonical": "https://antrolab.com.br/blog/como-organizar-arquivos-compactados-zip-passo-a-passo/",
-      "robots": "index,follow",
-      "words": 145,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "7eb35a2e"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-arquivos-compartilhados-na-nuvem-passo-a-passo/",
@@ -18872,18 +19371,18 @@
     },
     {
       "url": "/blog/como-organizar-contraste-de-cores-em-interfaces-passo-a-passo/",
-      "title": "Como organizar contraste de cores em interfaces: passo a passo | AntroLab",
-      "h1": "Como organizar contraste de cores em interfaces: passo a passo",
-      "description": "Mantenha a mesma ação com o mesmo nome ao longo do percurso. Aproxime a instrução do elemento correspondente para reduzir a necessidade de procurar sua...",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Contraste de cores em interfaces: WCAG AA sem juridiquês .",
       "canonical": "https://antrolab.com.br/blog/como-organizar-contraste-de-cores-em-interfaces-passo-a-passo/",
-      "robots": "index,follow",
-      "words": 146,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "15ac42ef"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-contratos-digitais-para-revisao-passo-a-passo/",
@@ -18917,18 +19416,18 @@
     },
     {
       "url": "/blog/como-organizar-conversores-de-formatos-digitais-passo-a-passo/",
-      "title": "Como organizar conversores de formatos digitais: passo a passo | AntroLab",
-      "h1": "Como organizar conversores de formatos digitais: passo a passo",
-      "description": "Separe entrada e saída em duas pastas. Depois de conferir a quantidade de itens, abra um arquivo de cada formato diretamente na pasta que será entregue....",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Conversor de arquivos: online ou local, sem perder qualidade .",
       "canonical": "https://antrolab.com.br/blog/como-organizar-conversores-de-formatos-digitais-passo-a-passo/",
-      "robots": "index,follow",
-      "words": 141,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "20da9c0"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-conversores-de-midia-passo-a-passo/",
@@ -19037,18 +19536,18 @@
     },
     {
       "url": "/blog/como-organizar-descricoes-de-produtos-passo-a-passo/",
-      "title": "Como organizar descrições de produtos: passo a passo | AntroLab",
-      "h1": "Como organizar descrições de produtos: passo a passo",
-      "description": "Mantenha uma relação entre o conteúdo, o público e a versão publicada. Isso evita que um texto atualizado continue acompanhado de uma legenda ou link...",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Descrição de produto que vende sem exagerar .",
       "canonical": "https://antrolab.com.br/blog/como-organizar-descricoes-de-produtos-passo-a-passo/",
-      "robots": "index,follow",
-      "words": 138,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "7e5efb1b"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-documentos-antes-de-compartilhar-passo-a-passo/",
@@ -19292,18 +19791,18 @@
     },
     {
       "url": "/blog/como-organizar-estrutura-semantica-de-artigos-passo-a-passo/",
-      "title": "Como organizar estrutura semântica de artigos: passo a passo | AntroLab",
-      "h1": "Como organizar estrutura semântica de artigos: passo a passo",
-      "description": "Separe o contexto da ação esperada. Use títulos que permitam localizar uma resposta específica e mantenha cada exemplo perto da orientação que ele...",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: HTML semântico em artigos: estrutura que ajuda o leitor .",
       "canonical": "https://antrolab.com.br/blog/como-organizar-estrutura-semantica-de-artigos-passo-a-passo/",
-      "robots": "index,follow",
-      "words": 139,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "c465a245"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-ferramentas-de-organizacao-pessoal-passo-a-passo/",
@@ -19577,18 +20076,18 @@
     },
     {
       "url": "/blog/como-organizar-fotografias-de-produtos-para-lojas-virtuais-passo-a-passo/",
-      "title": "Como organizar fotografias de produtos para lojas virtuais: passo a passo | AntroLab",
-      "h1": "Como organizar fotografias de produtos para lojas virtuais: passo a passo",
-      "description": "Identifique o original e derive dele as versões de uso. Inclua a finalidade no nome das exportações para distinguir uma imagem de impressão de uma...",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Fotografar produto com celular para sua loja virtual .",
       "canonical": "https://antrolab.com.br/blog/como-organizar-fotografias-de-produtos-para-lojas-virtuais-passo-a-passo/",
-      "robots": "index,follow",
-      "words": 146,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "5cabb512"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-fotografias-para-catalogos-impressos-passo-a-passo/",
@@ -20177,18 +20676,18 @@
     },
     {
       "url": "/blog/como-organizar-organizacao-de-projetos-pessoais-passo-a-passo/",
-      "title": "Como organizar organização de projetos pessoais: passo a passo | AntroLab",
-      "h1": "Como organizar organização de projetos pessoais: passo a passo",
-      "description": "Registre a próxima ação e a pessoa que pode executá-la. Deixe os itens bloqueados em uma lista separada com a informação necessária para retomá-los. Ao...",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Organizar projeto pessoal: do resultado à próxima ação .",
       "canonical": "https://antrolab.com.br/blog/como-organizar-organizacao-de-projetos-pessoais-passo-a-passo/",
-      "robots": "index,follow",
-      "words": 142,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "93d6a168"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-padronizacao-de-processos-passo-a-passo/",
@@ -20522,18 +21021,18 @@
     },
     {
       "url": "/blog/como-organizar-qr-codes-em-cardapios-passo-a-passo/",
-      "title": "Como organizar QR Codes em cardápios: passo a passo | AntroLab",
-      "h1": "Como organizar QR Codes em cardápios: passo a passo",
-      "description": "Identifique unidades e idiomas quando houver cardápios diferentes.",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: QR Code em cardápio: como fazer sem travar o cliente .",
       "canonical": "https://antrolab.com.br/blog/como-organizar-qr-codes-em-cardapios-passo-a-passo/",
-      "robots": "index,follow",
-      "words": 146,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "33039682"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-qr-codes-em-cartoes-de-visita-passo-a-passo/",
@@ -21212,18 +21711,18 @@
     },
     {
       "url": "/blog/como-preparar-anexos-de-remetentes-desconhecidos-um-guia-pratico/",
-      "title": "Como preparar anexos de remetentes desconhecidos: um guia prático | AntroLab",
-      "h1": "Como preparar anexos de remetentes desconhecidos: um guia prático",
-      "description": "Confirme com o remetente, por outro canal, que ele enviou o anexo.",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Anexo de desconhecido: como avaliar sem abrir o arquivo .",
       "canonical": "https://antrolab.com.br/blog/como-preparar-anexos-de-remetentes-desconhecidos-um-guia-pratico/",
-      "robots": "index,follow",
-      "words": 140,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "92844ec"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-anexos-para-envio-um-guia-pratico/",
@@ -21272,18 +21771,18 @@
     },
     {
       "url": "/blog/como-preparar-apresentacoes-exportadas-em-pdf-um-guia-pratico/",
-      "title": "Como preparar apresentações exportadas em PDF: um guia prático | AntroLab",
-      "h1": "Como preparar apresentações exportadas em PDF: um guia prático",
-      "description": "Defina se o público precisa dos slides ou das notas do apresentador.",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Apresentação em PDF sem quebrar o layout: guia prático .",
       "canonical": "https://antrolab.com.br/blog/como-preparar-apresentacoes-exportadas-em-pdf-um-guia-pratico/",
-      "robots": "index,follow",
-      "words": 136,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "f1041363"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-arquivamento-de-materiais-um-guia-pratico/",
@@ -21332,18 +21831,18 @@
     },
     {
       "url": "/blog/como-preparar-arquivos-compactados-zip-um-guia-pratico/",
-      "title": "Como preparar arquivos compactados ZIP: um guia prático | AntroLab",
-      "h1": "Como preparar arquivos compactados ZIP: um guia prático",
-      "description": "Monte uma amostra com um arquivo pequeno e outro próximo do tamanho que pretende usar. Assim você identifica tanto erros de formato quanto limites que só...",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: ZIP sem mistério: compactar, abrir, senha e limites .",
       "canonical": "https://antrolab.com.br/blog/como-preparar-arquivos-compactados-zip-um-guia-pratico/",
-      "robots": "index,follow",
-      "words": 141,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "ac6a6d79"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-arquivos-compartilhados-na-nuvem-um-guia-pratico/",
@@ -21872,18 +22371,18 @@
     },
     {
       "url": "/blog/como-preparar-contraste-de-cores-em-interfaces-um-guia-pratico/",
-      "title": "Como preparar contraste de cores em interfaces: um guia prático | AntroLab",
-      "h1": "Como preparar contraste de cores em interfaces: um guia prático",
-      "description": "Escolha uma tarefa completa, por exemplo localizar uma instrução e acionar seu controle. Observe de que informações visuais e textuais cada etapa depende....",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Contraste de cores em interfaces: WCAG AA sem juridiquês .",
       "canonical": "https://antrolab.com.br/blog/como-preparar-contraste-de-cores-em-interfaces-um-guia-pratico/",
-      "robots": "index,follow",
-      "words": 135,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "8549954e"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-contratos-digitais-para-revisao-um-guia-pratico/",
@@ -21917,18 +22416,18 @@
     },
     {
       "url": "/blog/como-preparar-conversores-de-formatos-digitais-um-guia-pratico/",
-      "title": "Como preparar conversores de formatos digitais: um guia prático | AntroLab",
-      "h1": "Como preparar conversores de formatos digitais: um guia prático",
-      "description": "Monte uma amostra com um arquivo pequeno e outro próximo do tamanho que pretende usar. Assim você identifica tanto erros de formato quanto limites que só...",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Conversor de arquivos: online ou local, sem perder qualidade .",
       "canonical": "https://antrolab.com.br/blog/como-preparar-conversores-de-formatos-digitais-um-guia-pratico/",
-      "robots": "index,follow",
-      "words": 137,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "77aa128f"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-conversores-de-midia-um-guia-pratico/",
@@ -22037,18 +22536,18 @@
     },
     {
       "url": "/blog/como-preparar-descricoes-de-produtos-um-guia-pratico/",
-      "title": "Como preparar descrições de produtos: um guia prático | AntroLab",
-      "h1": "Como preparar descrições de produtos: um guia prático",
-      "description": "Reúna medidas, material, compatibilidade e conteúdo da embalagem.",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Descrição de produto que vende sem exagerar .",
       "canonical": "https://antrolab.com.br/blog/como-preparar-descricoes-de-produtos-um-guia-pratico/",
-      "robots": "index,follow",
-      "words": 129,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "9b3de481"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-documentos-antes-de-compartilhar-um-guia-pratico/",
@@ -22292,18 +22791,18 @@
     },
     {
       "url": "/blog/como-preparar-estrutura-semantica-de-artigos-um-guia-pratico/",
-      "title": "Como preparar estrutura semântica de artigos: um guia prático | AntroLab",
-      "h1": "Como preparar estrutura semântica de artigos: um guia prático",
-      "description": "Comece por uma pergunta concreta do público. Esboce a resposta em poucas linhas e anote quais exemplos, dados ou decisões ainda precisam ser confirmados....",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: HTML semântico em artigos: estrutura que ajuda o leitor .",
       "canonical": "https://antrolab.com.br/blog/como-preparar-estrutura-semantica-de-artigos-um-guia-pratico/",
-      "robots": "index,follow",
-      "words": 131,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "5b6fa8cd"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-ferramentas-de-organizacao-pessoal-um-guia-pratico/",
@@ -22577,18 +23076,18 @@
     },
     {
       "url": "/blog/como-preparar-fotografias-de-produtos-para-lojas-virtuais-um-guia-pratico/",
-      "title": "Como preparar fotografias de produtos para lojas virtuais: um guia prático | AntroLab",
-      "h1": "Como preparar fotografias de produtos para lojas virtuais: um guia prático",
-      "description": "Prepare uma prova com o enquadramento e o tamanho de destino. Escolha um detalhe que precise continuar reconhecível, como uma inscrição pequena ou a borda...",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Fotografar produto com celular para sua loja virtual .",
       "canonical": "https://antrolab.com.br/blog/como-preparar-fotografias-de-produtos-para-lojas-virtuais-um-guia-pratico/",
-      "robots": "index,follow",
-      "words": 139,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "a910cd85"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-fotografias-para-catalogos-impressos-um-guia-pratico/",
@@ -23177,18 +23676,18 @@
     },
     {
       "url": "/blog/como-preparar-organizacao-de-projetos-pessoais-um-guia-pratico/",
-      "title": "Como preparar organização de projetos pessoais: um guia prático | AntroLab",
-      "h1": "Como preparar organização de projetos pessoais: um guia prático",
-      "description": "Escolha um ciclo curto que você possa acompanhar do início ao fim. Anote o que inicia o trabalho, o que precisa estar disponível e como reconhecer a...",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Organizar projeto pessoal: do resultado à próxima ação .",
       "canonical": "https://antrolab.com.br/blog/como-preparar-organizacao-de-projetos-pessoais-um-guia-pratico/",
-      "robots": "index,follow",
-      "words": 138,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "48be0f3e"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-padronizacao-de-processos-um-guia-pratico/",
@@ -23522,18 +24021,18 @@
     },
     {
       "url": "/blog/como-preparar-qr-codes-em-cardapios-um-guia-pratico/",
-      "title": "Como preparar QR Codes em cardápios: um guia prático | AntroLab",
-      "h1": "Como preparar QR Codes em cardápios: um guia prático",
-      "description": "Prepare o destino antes de distribuir o código ou link. Percorra a ação até o fim com as mesmas permissões de quem vai receber o material. Separe a mesa...",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: QR Code em cardápio: como fazer sem travar o cliente .",
       "canonical": "https://antrolab.com.br/blog/como-preparar-qr-codes-em-cardapios-um-guia-pratico/",
-      "robots": "index,follow",
-      "words": 136,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "9fa995ba"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-qr-codes-em-cartoes-de-visita-um-guia-pratico/",
@@ -24257,18 +24756,18 @@
     },
     {
       "url": "/blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/",
-      "title": "Recebi um anexo suspeito por e-mail. O que fazer? | AntroLab",
-      "h1": "Recebi um anexo suspeito por e-mail. O que fazer?",
-      "description": "Deixe o anexo fechado. Se a mensagem pede uma ação urgente, confirme o pedido por um canal que você já conhecia antes de receber o e-mail.",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Anexo de desconhecido: como avaliar sem abrir o arquivo .",
       "canonical": "https://antrolab.com.br/blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/",
-      "robots": "index,follow",
-      "words": 279,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "82001636"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-anexos-para-envio-checklist-de-qualidade/",
@@ -24317,18 +24816,18 @@
     },
     {
       "url": "/blog/como-revisar-apresentacoes-exportadas-em-pdf-checklist-de-qualidade/",
-      "title": "Como revisar apresentações exportadas em PDF: checklist de qualidade | AntroLab",
-      "h1": "Como revisar apresentações exportadas em PDF: checklist de qualidade",
-      "description": "Examine uma página inicial, uma intermediária e a última. Em documentos longos, confira também a transição entre páginas para localizar conteúdo cortado...",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Apresentação em PDF sem quebrar o layout: guia prático .",
       "canonical": "https://antrolab.com.br/blog/como-revisar-apresentacoes-exportadas-em-pdf-checklist-de-qualidade/",
-      "robots": "index,follow",
-      "words": 135,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "6d4fa442"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-arquivamento-de-materiais-checklist-de-qualidade/",
@@ -24377,18 +24876,18 @@
     },
     {
       "url": "/blog/como-revisar-arquivos-compactados-zip-checklist-de-qualidade/",
-      "title": "Como revisar arquivos compactados ZIP: checklist de qualidade | AntroLab",
-      "h1": "Como revisar arquivos compactados ZIP: checklist de qualidade",
-      "description": "Reproduza o caminho de quem recebe o material, desde abrir o link ou anexo até usar seu conteúdo. Um download concluído ainda pode conter a versão errada....",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: ZIP sem mistério: compactar, abrir, senha e limites .",
       "canonical": "https://antrolab.com.br/blog/como-revisar-arquivos-compactados-zip-checklist-de-qualidade/",
-      "robots": "index,follow",
-      "words": 145,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "353dee89"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-arquivos-compartilhados-na-nuvem-checklist-de-qualidade/",
@@ -24917,18 +25416,18 @@
     },
     {
       "url": "/blog/como-revisar-contraste-de-cores-em-interfaces-checklist-de-qualidade/",
-      "title": "Como revisar contraste de cores em interfaces: checklist de qualidade | AntroLab",
-      "h1": "Como revisar contraste de cores em interfaces: checklist de qualidade",
-      "description": "Comece fora do componente e tente entrar, agir e sair. Verifique se o nome, a posição e o resultado da ação permanecem compreensíveis ao longo do...",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Contraste de cores em interfaces: WCAG AA sem juridiquês .",
       "canonical": "https://antrolab.com.br/blog/como-revisar-contraste-de-cores-em-interfaces-checklist-de-qualidade/",
-      "robots": "index,follow",
-      "words": 148,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "834046c5"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-contratos-digitais-para-revisao-checklist-de-qualidade/",
@@ -24962,18 +25461,18 @@
     },
     {
       "url": "/blog/como-revisar-conversores-de-formatos-digitais-checklist-de-qualidade/",
-      "title": "Como revisar conversores de formatos digitais: checklist de qualidade | AntroLab",
-      "h1": "Como revisar conversores de formatos digitais: checklist de qualidade",
-      "description": "Abra no destino uma amostra com acentos, imagens ou transparência.",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Conversor de arquivos: online ou local, sem perder qualidade .",
       "canonical": "https://antrolab.com.br/blog/como-revisar-conversores-de-formatos-digitais-checklist-de-qualidade/",
-      "robots": "index,follow",
-      "words": 137,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "e0bb731b"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-conversores-de-midia-checklist-de-qualidade/",
@@ -25082,18 +25581,18 @@
     },
     {
       "url": "/blog/como-revisar-descricoes-de-produtos-checklist-de-qualidade/",
-      "title": "Como revisar descrições de produtos: checklist de qualidade | AntroLab",
-      "h1": "Como revisar descrições de produtos: checklist de qualidade",
-      "description": "Siga uma chamada até o destino e confira se a promessa do texto corresponde ao que se encontra lá. Faça a leitura também no dispositivo mais utilizado...",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Descrição de produto que vende sem exagerar .",
       "canonical": "https://antrolab.com.br/blog/como-revisar-descricoes-de-produtos-checklist-de-qualidade/",
-      "robots": "index,follow",
-      "words": 141,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "88a34e0d"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-documentos-antes-de-compartilhar-checklist-de-qualidade/",
@@ -25337,18 +25836,18 @@
     },
     {
       "url": "/blog/como-revisar-estrutura-semantica-de-artigos-checklist-de-qualidade/",
-      "title": "Como revisar estrutura semântica de artigos: checklist de qualidade | AntroLab",
-      "h1": "Como revisar estrutura semântica de artigos: checklist de qualidade",
-      "description": "Leia o resultado como alguém que chega sem o histórico da equipe. Procure referências vagas como isso, acima ou conforme combinado e esclareça a que se...",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: HTML semântico em artigos: estrutura que ajuda o leitor .",
       "canonical": "https://antrolab.com.br/blog/como-revisar-estrutura-semantica-de-artigos-checklist-de-qualidade/",
-      "robots": "index,follow",
-      "words": 144,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "96749fd2"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-ferramentas-de-organizacao-pessoal-checklist-de-qualidade/",
@@ -25622,18 +26121,18 @@
     },
     {
       "url": "/blog/como-revisar-fotografias-de-produtos-para-lojas-virtuais-checklist-de-qualidade/",
-      "title": "Como revisar fotografias de produtos para lojas virtuais: checklist de qualidade | AntroLab",
-      "h1": "Como revisar fotografias de produtos para lojas virtuais: checklist de qualidade",
-      "description": "Examine primeiro a imagem inteira e depois amplie as regiões importantes. Procure cortes que mudem o sentido da cena e confirme a correspondência entre...",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Fotografar produto com celular para sua loja virtual .",
       "canonical": "https://antrolab.com.br/blog/como-revisar-fotografias-de-produtos-para-lojas-virtuais-checklist-de-qualidade/",
-      "robots": "index,follow",
-      "words": 150,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "80bb42a4"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-fotografias-para-catalogos-impressos-checklist-de-qualidade/",
@@ -26222,18 +26721,18 @@
     },
     {
       "url": "/blog/como-revisar-organizacao-de-projetos-pessoais-checklist-de-qualidade/",
-      "title": "Como revisar organização de projetos pessoais: checklist de qualidade | AntroLab",
-      "h1": "Como revisar organização de projetos pessoais: checklist de qualidade",
-      "description": "Procure atividades que ficaram abertas depois da entrega. Confira se falta executar uma etapa, registrar uma decisão ou apenas atualizar o estado do...",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Organizar projeto pessoal: do resultado à próxima ação .",
       "canonical": "https://antrolab.com.br/blog/como-revisar-organizacao-de-projetos-pessoais-checklist-de-qualidade/",
-      "robots": "index,follow",
-      "words": 141,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "7f50e672"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-padronizacao-de-processos-checklist-de-qualidade/",
@@ -26567,18 +27066,18 @@
     },
     {
       "url": "/blog/como-revisar-qr-codes-em-cardapios-checklist-de-qualidade/",
-      "title": "Como revisar QR Codes em cardápios: checklist de qualidade | AntroLab",
-      "h1": "Como revisar QR Codes em cardápios: checklist de qualidade",
-      "description": "Teste a peça pronta em vez de testar só a imagem ou o endereço copiado. Faça o percurso como visitante e confirme o resultado depois da abertura. Compare...",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: QR Code em cardápio: como fazer sem travar o cliente .",
       "canonical": "https://antrolab.com.br/blog/como-revisar-qr-codes-em-cardapios-checklist-de-qualidade/",
-      "robots": "index,follow",
-      "words": 143,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "c52cf4bd"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-qr-codes-em-cartoes-de-visita-checklist-de-qualidade/",
