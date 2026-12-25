@@ -1,5 +1,5 @@
 {
-  "scanned": 2545,
+  "scanned": 2550,
   "changed": 183,
   "articles": [
     {
@@ -2234,6 +2234,17 @@
       ]
     },
     {
+      "file": "blog/cancelamento-de-ruido-anc-fone-como-funciona-vale-a-pena/index.html",
+      "title": "Cancelamento de ruído (ANC) no fone: como um som apaga o outro — e o que ele não cancela",
+      "words": 1152,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/caracteres-invisiveis-copiar-texto/index.html",
       "title": "Como evitar caracteres invisíveis ao copiar texto",
       "words": 452,
@@ -2248,6 +2259,17 @@
       "file": "blog/carregador-turbo-estraga-bateria-celular/index.html",
       "title": "Carregador turbo estraga a bateria do celular? O que realmente desgasta",
       "words": 819,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/carregamento-sem-fio-qi2-magsafe-diferenca-velocidade/index.html",
+      "title": "Carregamento sem fio Qi, Qi2 e MagSafe: qual a diferença e por que um é o dobro do outro",
+      "words": 1170,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -14644,6 +14666,17 @@
       ]
     },
     {
+      "file": "blog/como-ver-senha-wifi-salva-celular-android-iphone/index.html",
+      "title": "Esqueceu a senha do Wi-Fi? Seu celular já sabe — veja onde ela está salva",
+      "words": 1112,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/comparar-dois-textos/index.html",
       "title": "Como comparar dois textos e encontrar diferenças",
       "words": 288,
@@ -16881,6 +16914,17 @@
       ]
     },
     {
+      "file": "blog/onedrive-liberar-espaco-pc-sem-apagar-nuvem-arquivos-sob-demanda/index.html",
+      "title": "OneDrive ocupando o PC: como liberar espaço sem apagar nada da nuvem",
+      "words": 1074,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/oneplus-15-vs-galaxy-s25-ultra/index.html",
       "title": "OnePlus 15 vs Galaxy S25 Ultra: bateria gigante ou câmeras e S Pen?",
       "words": 1017,
@@ -17545,6 +17589,17 @@
       "file": "blog/racionais-mcs-terra-de-ninguem-jogo-gratis-como-jogar/index.html",
       "title": "Racionais MC&#x27;s: Terra de Ninguém é o jogo grátis do grupo — como jogar no celular e no PC",
       "words": 837,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/rastreador-bluetooth-airtag-smarttag-como-funciona-sem-gps/index.html",
+      "title": "Rastreador Bluetooth (AirTag, SmartTag, Moto Tag): como ele acha sua mala sem ter GPS",
+      "words": 1209,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,

@@ -1,6 +1,6 @@
 {
   "summary": {
-    "articlePagesScanned": 1621,
+    "articlePagesScanned": 1626,
     "issueCounts": {
       "thin-content-review": 1135,
       "description-length": 182,
@@ -10,7 +10,7 @@
     "noindexPages": 334,
     "pagesMissingFromSitemap": 0,
     "noindexPagesCorrectlyExcludedFromSitemap": 334,
-    "pagesWithImages": 1287,
+    "pagesWithImages": 1292,
     "pagesBelow250Words": 1135,
     "duplicateTitleGroups": 0,
     "duplicateDescriptionGroups": 72,
@@ -11596,6 +11596,21 @@
       "bodyFingerprint": "650946d7"
     },
     {
+      "url": "/blog/cancelamento-de-ruido-anc-fone-como-funciona-vale-a-pena/",
+      "title": "Cancelamento de ruído (ANC) no fone: como um som apaga o outro — e o que ele não cancela | AntroLab",
+      "h1": "Cancelamento de ruído (ANC) no fone: como um som apaga o outro — e o que ele não cancela",
+      "description": "Ligar o cancelamento de ruído num avião faz o ronco da turbina sumir como se alguém tivesse abaixado o volume do mundo. O truque é contraintuitivo: o fone...",
+      "canonical": "https://antrolab.com.br/blog/cancelamento-de-ruido-anc-fone-como-funciona-vale-a-pena/",
+      "robots": "index,follow",
+      "words": 1152,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "831e449e"
+    },
+    {
       "url": "/blog/caracteres-invisiveis-copiar-texto/",
       "title": "Caracteres invisíveis no texto: como identificar e remover com segurança | AntroLab",
       "h1": "Como evitar caracteres invisíveis ao copiar texto",
@@ -11624,6 +11639,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "df24baa5"
+    },
+    {
+      "url": "/blog/carregamento-sem-fio-qi2-magsafe-diferenca-velocidade/",
+      "title": "Carregamento sem fio Qi, Qi2 e MagSafe: qual a diferença e por que um é o dobro do outro | AntroLab",
+      "h1": "Carregamento sem fio Qi, Qi2 e MagSafe: qual a diferença e por que um é o dobro do outro",
+      "description": "Dois carregadores magnéticos grudam no celular com o mesmo clique, custam parecido e, ainda assim, um pode carregar na metade da velocidade do outro. A...",
+      "canonical": "https://antrolab.com.br/blog/carregamento-sem-fio-qi2-magsafe-diferenca-velocidade/",
+      "robots": "index,follow",
+      "words": 1170,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "4fbdb71d"
     },
     {
       "url": "/blog/cartao-virtual-compras-online-como-criar-usar/",
@@ -27226,6 +27256,21 @@
       "bodyFingerprint": "af7d7433"
     },
     {
+      "url": "/blog/como-ver-senha-wifi-salva-celular-android-iphone/",
+      "title": "Esqueceu a senha do Wi-Fi? Seu celular já sabe — veja onde ela está salva | AntroLab",
+      "h1": "Esqueceu a senha do Wi-Fi? Seu celular já sabe — veja onde ela está salva",
+      "description": "Visita em casa, celular novo ou uma TV para conectar — e ninguém lembra a senha do Wi-Fi. Antes de resetar o roteador e derrubar a casa inteira, saiba que...",
+      "canonical": "https://antrolab.com.br/blog/como-ver-senha-wifi-salva-celular-android-iphone/",
+      "robots": "index,follow",
+      "words": 1112,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "6744b98d"
+    },
+    {
       "url": "/blog/comparar-dois-textos/",
       "title": "Como comparar dois textos e encontrar diferenças | AntroLab",
       "h1": "Como comparar dois textos e encontrar diferenças",
@@ -30346,6 +30391,21 @@
       "bodyFingerprint": "57d56e9e"
     },
     {
+      "url": "/blog/onedrive-liberar-espaco-pc-sem-apagar-nuvem-arquivos-sob-demanda/",
+      "title": "OneDrive ocupando o PC: como liberar espaço sem apagar nada da nuvem | AntroLab",
+      "h1": "OneDrive ocupando o PC: como liberar espaço sem apagar nada da nuvem",
+      "description": "O disco do notebook lotou, a pasta do OneDrive parece a culpada — e a vontade é selecionar tudo e apagar. Não faça isso: arquivo apagado da pasta...",
+      "canonical": "https://antrolab.com.br/blog/onedrive-liberar-espaco-pc-sem-apagar-nuvem-arquivos-sob-demanda/",
+      "robots": "index,follow",
+      "words": 1074,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "f6cf23e8"
+    },
+    {
       "url": "/blog/oneplus-15-vs-galaxy-s25-ultra/",
       "title": "OnePlus 15 vs Galaxy S25 Ultra: bateria gigante ou câmeras e S Pen? | AntroLab",
       "h1": "OnePlus 15 vs Galaxy S25 Ultra: bateria gigante ou câmeras e S Pen?",
@@ -31259,6 +31319,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "1113da6d"
+    },
+    {
+      "url": "/blog/rastreador-bluetooth-airtag-smarttag-como-funciona-sem-gps/",
+      "title": "Rastreador Bluetooth (AirTag, SmartTag, Moto Tag): como ele acha sua mala sem ter GPS | AntroLab",
+      "h1": "Rastreador Bluetooth (AirTag, SmartTag, Moto Tag): como ele acha sua mala sem ter GPS",
+      "description": "Um rastreador de mala do tamanho de uma moeda mostra no mapa onde sua bagagem foi parar, mesmo do outro lado do país — e, ainda assim, ele não tem GPS...",
+      "canonical": "https://antrolab.com.br/blog/rastreador-bluetooth-airtag-smarttag-como-funciona-sem-gps/",
+      "robots": "index,follow",
+      "words": 1209,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 3,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "f58eceee"
     },
     {
       "url": "/blog/rate-limiting-api-como-implementar/",
