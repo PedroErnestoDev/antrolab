@@ -1,5 +1,5 @@
 {
-  "scanned": 2555,
+  "scanned": 2556,
   "affected": 1548,
   "indexableAffected": 1220,
   "identicalBodyGroups": [
@@ -11368,6 +11368,15 @@
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 16,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/ark-2027-atlantis-galaxy-wars-genesis-parte-2-o-que-preparar/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 17,
       "shared": 0,
       "emptyHeadings": [],
       "sharedRatio": 0

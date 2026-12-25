@@ -1,6 +1,6 @@
 {
   "summary": {
-    "articlePagesScanned": 1631,
+    "articlePagesScanned": 1632,
     "issueCounts": {
       "thin-content-review": 1126,
       "description-length": 173,
@@ -14,7 +14,7 @@
     "noindexPages": 364,
     "pagesMissingFromSitemap": 0,
     "noindexPagesCorrectlyExcludedFromSitemap": 364,
-    "pagesWithImages": 1267,
+    "pagesWithImages": 1268,
     "pagesBelow250Words": 1126,
     "duplicateTitleGroups": 1,
     "duplicateDescriptionGroups": 81,
@@ -9093,6 +9093,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "304c3de"
+    },
+    {
+      "url": "/blog/ark-2027-atlantis-galaxy-wars-genesis-parte-2-o-que-preparar/",
+      "title": "ARK em 2027: Atlantis, Galaxy Wars e Genesis Part 2 — o que preparar agora | AntroLab",
+      "h1": "ARK em 2027: Atlantis, Galaxy Wars e Genesis Part 2 — o que preparar agora",
+      "description": "Dragontopia e Galaxy Wars: Liftoff já estão no ar e o Winter Wonderland acelera o progresso até 11 de janeiro. Veja o que está confirmado, o que ainda é...",
+      "canonical": "https://antrolab.com.br/blog/ark-2027-atlantis-galaxy-wars-genesis-parte-2-o-que-preparar/",
+      "robots": "index,follow",
+      "words": 1579,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 7,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "4008b4f4"
     },
     {
       "url": "/blog/ark-aberration-luz-e-radiacao/",

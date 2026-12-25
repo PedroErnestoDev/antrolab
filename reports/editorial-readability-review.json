@@ -1,5 +1,5 @@
 {
-  "scanned": 2555,
+  "scanned": 2556,
   "changed": 174,
   "articles": [
     {
@@ -157,6 +157,15 @@
       "file": "blog/apple-watch-ultra-3-vs-garmin-fenix-8/index.html",
       "title": "Apple Watch Ultra 3 vs Garmin Fenix 8: qual relógio de aventura vale a pena em 2026?",
       "words": 1320,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
+    },
+    {
+      "file": "blog/ark-2027-atlantis-galaxy-wars-genesis-parte-2-o-que-preparar/index.html",
+      "title": "ARK em 2027: Atlantis, Galaxy Wars e Genesis Part 2 — o que preparar agora",
+      "words": 1579,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
