@@ -1,5 +1,5 @@
 {
-  "scanned": 2540,
+  "scanned": 2545,
   "changed": 183,
   "articles": [
     {
@@ -2140,6 +2140,17 @@
       "file": "blog/bioshock-memento-mori-anuncio-the-game-awards-2026/index.html",
       "title": "BioShock: Memento Mori é anunciado no The Game Awards 2026 — e o remake do primeiro BioShock também",
       "words": 1500,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/blood-axe-acesso-antecipado-steam-rpg-acao-viking-soulslike/index.html",
+      "title": "Blood Axe entra em acesso antecipado na Steam: o RPG de ação viking soulslike de quem fez Them and Us",
+      "words": 941,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -16351,6 +16362,17 @@
       ]
     },
     {
+      "file": "blog/lumi-a-cat-in-the-mist-hoje-pc-playstation-switch-gata-fantasmas/index.html",
+      "title": "Lumi: A Cat in the Mist lança hoje: a gatinha que atravessa a névoa para ajudar os fantasmas da vila",
+      "words": 822,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/macbook-air-m4-vs-dell-xps-13/index.html",
       "title": "MacBook Air M4 vs Dell XPS 13: qual notebook fino vale a pena?",
       "words": 860,
@@ -17755,6 +17777,17 @@
       ]
     },
     {
+      "file": "blog/room-for-homicide-hoje-ps5-misterio-logico-planta-mansao/index.html",
+      "title": "Room for Homicide chega hoje ao PS5: reconstrua a cena do crime retângulo por retângulo e ache o mentiroso",
+      "words": 752,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/rotina-otimizacao-imagens/index.html",
       "title": "Como criar uma rotina de otimização de imagens",
       "words": 227,
@@ -17814,6 +17847,17 @@
       "file": "blog/saude-da-bateria-do-celular-como-verificar/index.html",
       "title": "Saúde da bateria do celular: como verificar no iPhone e no Android e quando trocar",
       "words": 1014,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/sea-of-stars-sunset-edition-gratis-epic-games-store-ate-hoje-13h/index.html",
+      "title": "Sea of Stars: Sunset Edition está grátis na Epic só até hoje às 13h: o RPG por turnos completo, com expansão e co-op para 3",
+      "words": 893,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -18456,6 +18500,17 @@
       "paragraphsSplit": 0,
       "changed": false,
       "flags": []
+    },
+    {
+      "file": "blog/wishknot-hoje-steam-plataforma-fisica-corda-poco-dos-desejos/index.html",
+      "title": "Wishknot chega hoje à Steam: você caiu num poço dos desejos sem fim com uma corda e momento demais",
+      "words": 796,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
     },
     {
       "file": "blog/wsl2-onde-guardar-arquivos-projetos/index.html",
