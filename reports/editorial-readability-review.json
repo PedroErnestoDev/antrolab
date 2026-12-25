@@ -1,5 +1,5 @@
 {
-  "scanned": 2550,
+  "scanned": 2555,
   "changed": 183,
   "articles": [
     {
@@ -15024,6 +15024,17 @@
       "flags": []
     },
     {
+      "file": "blog/dji-osmo-action-6-vs-gopro-hero13-black/index.html",
+      "title": "DJI Osmo Action 6 vs GoPro HERO13 Black: sensor gigante ou ecossistema GoPro?",
+      "words": 1204,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/dji-osmo-pocket-3-vs-insta360-ace-pro-2/index.html",
       "title": "DJI Osmo Pocket 3 vs Insta360 Ace Pro 2: qual câmera de vlog vale a pena?",
       "words": 851,
@@ -15073,6 +15084,17 @@
       "file": "blog/dragon-quest-monsters-the-withered-world-ja-disponivel-demo/index.html",
       "title": "Dragon Quest Monsters: The Withered World já está disponível — demo grátis, preço e plataformas",
       "words": 723,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/dualsense-edge-vs-xbox-elite-series-2/index.html",
+      "title": "DualSense Edge vs Xbox Elite Series 2: qual controle pro vale a pena?",
+      "words": 1195,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -15498,6 +15520,17 @@
       "paragraphsSplit": 0,
       "changed": false,
       "flags": []
+    },
+    {
+      "file": "blog/galaxy-watch-ultra-2-vs-apple-watch-ultra-4/index.html",
+      "title": "Galaxy Watch Ultra 2 vs Apple Watch Ultra 4: tela de 5.000 nits ou ecossistema Apple?",
+      "words": 1245,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
     },
     {
       "file": "blog/galaxy-z-flip-7-vs-motorola-razr-60-ultra/index.html",
@@ -15980,6 +16013,17 @@
       ]
     },
     {
+      "file": "blog/honor-magic-v5-vs-galaxy-z-fold-7/index.html",
+      "title": "Honor Magic V5 vs Galaxy Z Fold 7: bateria gigante ou software da Samsung?",
+      "words": 1194,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
+        "no-external-reference"
+      ]
+    },
+    {
       "file": "blog/icloud-cheio-como-liberar-espaco-iphone/index.html",
       "title": "iCloud cheio: como liberar espaço no iPhone sem apagar suas fotos",
       "words": 999,
@@ -16379,6 +16423,17 @@
       "changed": false,
       "flags": [
         "short-content",
+        "no-external-reference"
+      ]
+    },
+    {
+      "file": "blog/logitech-g-pro-x-superlight-2-vs-razer-viper-v3-pro/index.html",
+      "title": "Logitech G Pro X Superlight 2 vs Razer Viper V3 Pro: qual mouse de esports comprar?",
+      "words": 1133,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": [
         "no-external-reference"
       ]
     },
