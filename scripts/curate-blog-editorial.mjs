@@ -167,6 +167,11 @@ function makeBody(data,slug){const related={"avif-ou-webp":[["/ferramentas/conve
 function setTag(html,re,tag){return re.test(html)?html.replace(re,tag):html.replace(/<\/head>/i,tag+"</head>")}
 const isTemplateHold = (slug) => /-criterios-para-escolher-a-melhor-solucao$/.test(slug);
 const isNoindex = (html) => /<meta\s+name=["']robots["'][^>]*content=["'][^"']*noindex/i.test(html);
+// Artigos consolidados e reescritos (piloto AdSense de 25/12/2026 em diante)
+// levam o marcador ANTROLAB-CONSOLIDADO e texto longo: nao ficam em noindex
+// so pelo slug antigo, pois ja passaram pela reescrita original.
+const visibleWords = (html) => html.replace(/<script[\s\S]*?<\/script>/gi," ").replace(/<style[\s\S]*?<\/style>/gi," ").replace(/<[^>]+>/g," ").split(/\s+/).filter(Boolean).length;
+const isConsolidated = (html) => html.includes("ANTROLAB-CONSOLIDADO") && visibleWords(html) >= 800;
 const articleFiles=walk(path.join(ROOT,"blog")).filter(p=>/^blog\/[^/]+\/index\.html$/.test(path.relative(ROOT,p).split(path.sep).join("/")));
 const reviewedSlugs = new Set();
 let noindex=0,rewritten=0;
@@ -187,7 +192,7 @@ for(const file of articleFiles){
   if(sm){const schema=JSON.parse(sm[1]);schema.headline=d.title;schema.description=d.description;schema.dateModified=TODAY;html=html.replace(sm[0],'<script type="application/ld+json">'+JSON.stringify(schema)+'</script>')}
   rewritten++;
  }
- const shouldNoindex = !editorial[slug] && (isTemplateHold(slug) || isNoindex(html));
+ const shouldNoindex = !editorial[slug] && !isConsolidated(html) && (isTemplateHold(slug) || isNoindex(html));
  html=setTag(html,/<meta\s+name=["']robots["'][^>]*>/i,shouldNoindex?'<meta name="robots" content="noindex,follow">':'<meta name="robots" content="index,follow">');
  if(shouldNoindex) noindex++;
  fs.writeFileSync(file,html);
