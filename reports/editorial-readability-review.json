@@ -1,6 +1,6 @@
 {
-  "scanned": 2581,
-  "changed": 171,
+  "scanned": 2586,
+  "changed": 170,
   "articles": [
     {
       "file": "blog/007-first-light-guia-jogo-james-bond/index.html",
@@ -2854,15 +2854,12 @@
     },
     {
       "file": "blog/como-escolher-arquivos-pdf-acessiveis-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher arquivos PDF acessíveis: critérios para escolher a melhor solução",
-      "words": 153,
+      "title": "PDF acessível: tags, ordem de leitura e texto alternativo",
+      "words": 1443,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-arquivos-pdf-com-tabelas-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -4448,15 +4445,12 @@
     },
     {
       "file": "blog/como-escolher-qr-codes-em-apresentacoes-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher QR Codes em apresentações: critérios para escolher a melhor solução",
-      "words": 153,
+      "title": "QR Code em apresentação: tamanho, contraste e teste",
+      "words": 1445,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/como-escolher-qr-codes-em-campanhas-promocionais-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -5217,15 +5211,7 @@
     },
     {
       "file": "blog/como-melhorar-arquivos-pdf-acessiveis-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar arquivos PDF acessíveis: erros comuns e como evitá-los",
-      "words": 152,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-arquivos-pdf-com-tabelas-erros-comuns-e-como-evita-los/index.html",
@@ -6759,15 +6745,7 @@
     },
     {
       "file": "blog/como-melhorar-qr-codes-em-apresentacoes-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar QR Codes em apresentações: erros comuns e como evitá-los",
-      "words": 148,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-qr-codes-em-campanhas-promocionais-erros-comuns-e-como-evita-los/index.html",
@@ -7461,15 +7439,7 @@
     },
     {
       "file": "blog/como-organizar-arquivos-pdf-acessiveis-passo-a-passo/index.html",
-      "title": "Como organizar arquivos PDF acessíveis: passo a passo",
-      "words": 147,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-arquivos-pdf-com-tabelas-passo-a-passo/index.html",
@@ -9002,15 +8972,7 @@
     },
     {
       "file": "blog/como-organizar-qr-codes-em-apresentacoes-passo-a-passo/index.html",
-      "title": "Como organizar QR Codes em apresentações: passo a passo",
-      "words": 143,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-qr-codes-em-campanhas-promocionais-passo-a-passo/index.html",
@@ -9693,15 +9655,7 @@
     },
     {
       "file": "blog/como-preparar-arquivos-pdf-acessiveis-um-guia-pratico/index.html",
-      "title": "Como preparar arquivos PDF acessíveis: um guia prático",
-      "words": 141,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-arquivos-pdf-com-tabelas-um-guia-pratico/index.html",
@@ -11235,15 +11189,7 @@
     },
     {
       "file": "blog/como-preparar-qr-codes-em-apresentacoes-um-guia-pratico/index.html",
-      "title": "Como preparar QR Codes em apresentações: um guia prático",
-      "words": 133,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-qr-codes-em-campanhas-promocionais-um-guia-pratico/index.html",
@@ -11959,15 +11905,7 @@
     },
     {
       "file": "blog/como-revisar-arquivos-pdf-acessiveis-checklist-de-qualidade/index.html",
-      "title": "Como revisar arquivos PDF acessíveis: checklist de qualidade",
-      "words": 148,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-arquivos-pdf-com-tabelas-checklist-de-qualidade/index.html",
@@ -13500,15 +13438,7 @@
     },
     {
       "file": "blog/como-revisar-qr-codes-em-apresentacoes-checklist-de-qualidade/index.html",
-      "title": "Como revisar QR Codes em apresentações: checklist de qualidade",
-      "words": 145,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-qr-codes-em-campanhas-promocionais-checklist-de-qualidade/index.html",
@@ -14922,6 +14852,15 @@
       ]
     },
     {
+      "file": "blog/galaxy-s26-vs-iphone-17/index.html",
+      "title": "Galaxy S26 vs iPhone 17: qual compacto premium vale em 2027?",
+      "words": 1623,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
+    },
+    {
       "file": "blog/galaxy-tab-s10-plus-vs-ipad-air-m3/index.html",
       "title": "Galaxy Tab S10+ vs iPad Air M3: qual tablet premium vale a pena?",
       "words": 807,
@@ -15682,6 +15621,15 @@
       "flags": [
         "no-external-reference"
       ]
+    },
+    {
+      "file": "blog/iphone-17e-vs-galaxy-s25-fe/index.html",
+      "title": "iPhone 17e vs Galaxy S25 FE: qual premium acessível vale mais?",
+      "words": 1629,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/iphone-air-vs-galaxy-s25-edge/index.html",
@@ -16812,6 +16760,15 @@
       ]
     },
     {
+      "file": "blog/poco-x8-pro-vs-galaxy-a57/index.html",
+      "title": "POCO X8 Pro vs Galaxy A57: desempenho ou equilíbrio?",
+      "words": 1606,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
+    },
+    {
       "file": "blog/pokemon-go-clone-raid-day-hoje-mewtwo-armadura-horario/index.html",
       "title": "Pokémon GO hoje: Clone Raid Day traz clones de volta e Mewtwo de Armadura das 14h às 17h, sem shiny",
       "words": 756,
@@ -17226,6 +17183,15 @@
       "flags": []
     },
     {
+      "file": "blog/redmi-note-15-pro-5g-vs-moto-g86-5g/index.html",
+      "title": "Redmi Note 15 Pro 5G vs Moto G86 5G: qual vale mais?",
+      "words": 1621,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
+    },
+    {
       "file": "blog/reduzir-fotos-para-whatsapp/index.html",
       "title": "Como reduzir o tamanho de fotos para enviar pelo WhatsApp",
       "words": 306,
@@ -17438,6 +17404,15 @@
       "flags": [
         "no-external-reference"
       ]
+    },
+    {
+      "file": "blog/rtx-5060-vs-rx-9060/index.html",
+      "title": "RTX 5060 vs RX 9060: qual placa de entrada vale mais?",
+      "words": 1629,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/rtx-5070-vs-rx-9070-xt/index.html",
@@ -19185,15 +19160,7 @@
     },
     {
       "file": "en/blog/como-melhorar-arquivos-pdf-acessiveis-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve accessible PDF files: common mistakes and how to avoid them",
-      "words": 125,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-arquivos-pdf-com-tabelas-erros-comuns-e-como-evita-los/index.html",
@@ -22439,15 +22406,7 @@
     },
     {
       "file": "es/blog/como-melhorar-arquivos-pdf-acessiveis-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar archivos PDF accesibles: errores comunes y cómo evitarlos",
-      "words": 115,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-arquivos-pdf-com-tabelas-erros-comuns-e-como-evita-los/index.html",
@@ -25792,15 +25751,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-arquivos-pdf-acessiveis-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进无障碍 PDF 文件：常见错误及避免方法",
-      "words": 22,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-arquivos-pdf-com-tabelas-erros-comuns-e-como-evita-los/index.html",

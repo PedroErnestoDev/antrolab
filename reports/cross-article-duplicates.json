@@ -1,7 +1,7 @@
 {
-  "scanned": 2581,
-  "affected": 1482,
-  "indexableAffected": 1164,
+  "scanned": 2586,
+  "affected": 1470,
+  "indexableAffected": 1154,
   "identicalBodyGroups": [
     [
       "blog/diminuir-imagens-para-email/index.html",
@@ -454,15 +454,6 @@
     },
     {
       "file": "en/blog/como-melhorar-arquivos-para-transferencia-entre-dispositivos-erros-comuns-e-como-evita-los/index.html",
-      "lang": "en",
-      "indexable": true,
-      "paragraphs": 1,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 1
-    },
-    {
-      "file": "en/blog/como-melhorar-arquivos-pdf-acessiveis-erros-comuns-e-como-evita-los/index.html",
       "lang": "en",
       "indexable": true,
       "paragraphs": 1,
@@ -1183,15 +1174,6 @@
     },
     {
       "file": "es/blog/como-melhorar-arquivos-para-transferencia-entre-dispositivos-erros-comuns-e-como-evita-los/index.html",
-      "lang": "es",
-      "indexable": true,
-      "paragraphs": 1,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 1
-    },
-    {
-      "file": "es/blog/como-melhorar-arquivos-pdf-acessiveis-erros-comuns-e-como-evita-los/index.html",
       "lang": "es",
       "indexable": true,
       "paragraphs": 1,
@@ -2444,15 +2426,6 @@
       "sharedRatio": 0.5
     },
     {
-      "file": "blog/como-melhorar-arquivos-pdf-acessiveis-erros-comuns-e-como-evita-los/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
       "file": "blog/como-melhorar-arquivos-pdf-com-tabelas-erros-comuns-e-como-evita-los/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -3569,15 +3542,6 @@
       "sharedRatio": 0.5
     },
     {
-      "file": "blog/como-melhorar-qr-codes-em-apresentacoes-erros-comuns-e-como-evita-los/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
       "file": "blog/como-melhorar-qr-codes-em-campanhas-promocionais-erros-comuns-e-como-evita-los/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -4047,15 +4011,6 @@
     },
     {
       "file": "blog/como-organizar-arquivos-para-transferencia-entre-dispositivos-passo-a-passo/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-organizar-arquivos-pdf-acessiveis-passo-a-passo/index.html",
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 2,
@@ -5189,15 +5144,6 @@
       "sharedRatio": 0.5
     },
     {
-      "file": "blog/como-organizar-qr-codes-em-apresentacoes-passo-a-passo/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
       "file": "blog/como-organizar-qr-codes-em-campanhas-promocionais-passo-a-passo/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -5667,15 +5613,6 @@
     },
     {
       "file": "blog/como-preparar-arquivos-para-transferencia-entre-dispositivos-um-guia-pratico/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-preparar-arquivos-pdf-acessiveis-um-guia-pratico/index.html",
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 2,
@@ -6800,15 +6737,6 @@
       "sharedRatio": 0.5
     },
     {
-      "file": "blog/como-preparar-qr-codes-em-apresentacoes-um-guia-pratico/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
       "file": "blog/como-preparar-qr-codes-em-campanhas-promocionais-um-guia-pratico/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -7278,15 +7206,6 @@
     },
     {
       "file": "blog/como-revisar-arquivos-para-transferencia-entre-dispositivos-checklist-de-qualidade/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-revisar-arquivos-pdf-acessiveis-checklist-de-qualidade/index.html",
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 2,
@@ -8394,15 +8313,6 @@
     },
     {
       "file": "blog/como-revisar-propostas-comerciais-checklist-de-qualidade/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-revisar-qr-codes-em-apresentacoes-checklist-de-qualidade/index.html",
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 2,
@@ -11501,6 +11411,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/como-escolher-arquivos-pdf-acessiveis-criterios-para-escolher-a-melhor-solucao/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 19,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/como-escolher-conteudo-com-espacos-duplicados-criterios-para-escolher-a-melhor-solucao/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -11579,6 +11498,15 @@
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 19,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-escolher-qr-codes-em-apresentacoes-criterios-para-escolher-a-melhor-solucao/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 21,
       "shared": 0,
       "emptyHeadings": [],
       "sharedRatio": 0
@@ -12264,6 +12192,17 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/galaxy-s26-vs-iphone-17/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 21,
+      "shared": 0,
+      "emptyHeadings": [
+        "neste artigo por que comparar agora, na virada para 2027 tabela comparativa: especificações confirmadas desempenho e tela: empate com sotaques diferentes câmera, bateria e software prós, contras e veredito por perfil checklist antes da compra e erros comuns limites, riscos e o que ainda não se sabe perguntas frequentes fontes por que comparar agora, na virada para 2027 o iphone 17 chegou em setembro de 2025 e o galaxy s26 foi anunciado em 25 de fevereiro de 2026, com vendas no brasil a partir do lançamento. no fim de dezembro de 2026, os dois já saíram da fase de estreia: há análises, acessórios e promoções recorrentes, e o comprador consegue julgar o conjunto sem pagar o ágio dos primeiros meses. o galaxy s27 ainda é rumor para janeiro ou fevereiro de 2027, sem data, preço ou especificação confirmados pela samsung. quem pode esperar algumas semanas pelo modelo novo pode esperar; quem precisa trocar agora decide entre dois aparelhos já maduros e em promoção. tabela comparativa: especificações confirmadas item galaxy s26 iphone 17 tela 6,3 pol. dynamic amoled 2x, 2340 x 1080, até 120 hz 6,3 pol. super retina xdr oled, 2622 x 1206, promotion até 120 hz processador exynos 2600 de 2 nm no brasil apple a19 ram e armazenamento 12 gb; 256 gb ou 512 gb 256 gb ou 512 gb; a apple não divulga a ram na ficha câmeras traseiras 50 mp principal com ois, 12 mp ultrawide, 10 mp telefoto com zoom óptico de 3x 48 mp fusion principal e 48 mp fusion ultrawide, sem telefoto dedicada câmera frontal 12 mp 18 mp center stage com foco automático bateria e recarga 4.300 mah; 25 w com fio e recarga sem fio até 30 horas de vídeo segundo a apple; 50% em 20 minutos com adaptador de 40 w ou mais, vendido à parte; magsafe e qi2 até 25 w sistema e suporte android com one ui; até sete anos de atualizações de sistema e segurança segundo a samsung ios com apple intelligence; a apple não publica um prazo fixo de anos proteção ip68 ip68 e ceramic shield 2 na frente leia a tabela como mapa, não como placar. resolução maior não garante foto melhor, e mah maior não garante autonomia maior, porque eficiência do chip e do sistema pesam tanto quanto a capacidade. desempenho e tela: empate com sotaques diferentes desempenho. o a19 do iphone 17 é um chip de topo, pensado para jogos pesados, edição de vídeo no aparelho e recursos de inteligência artificial no dispositivo. o exynos 2600 do s26 brasileiro também é hardware de flagship, com dez núcleos e 12 gb de ram, folga real para multitarefa, janelas flutuantes e anos de one ui. tela. os dois têm oled de 6,3 polegadas e 120 hz adaptativos, um salto importante para o iphone básico, que finalmente deixou os 60 hz. o iphone 17 tem resolução maior, 2622 x 1206, e pico de brilho externo declarado de 3.000 nits pela apple. câmera, bateria e software câmera. aqui está a divisão mais clara. o s26 tem três lentes reais: principal de 50 mp, ultrawide de 12 mp e telefoto de 10 mp com zoom óptico de 3x, ideal para palco, placa distante, retrato com compressão e foto de criança sem chegar perto. bateria. o s26 cresceu para 4.300 mah e recarrega a 25 w com fio, além de recarga sem fio e reversa. a apple não destaca mah na ficha do iphone 17, mas declara até 30 horas de reprodução de vídeo e recarga de 50% em 20 minutos com adaptador de 40 w ou superior, comprado à parte, além de magsafe até 25 w com ímãs embutidos. software. a samsung promete até sete anos de atualizações de sistema e segurança para a linha s26, compromisso escrito que ajuda quem fica cinco anos ou mais com o mesmo aparelho. a apple não publica prazo fixo, embora historicamente atualize iphones por muitos anos. prós, contras e veredito por perfil"
+      ],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/galaxy-tab-s10-plus-vs-ipad-air-m3/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -12778,6 +12717,17 @@
       "shared": 0,
       "emptyHeadings": [
         "resumo da comparação critério iphone 17 iphone 16 tela 6,3&quot; oled, até 120 hz, always-on 6,1&quot; oled, 60 hz chip apple a19 apple a18 câmeras traseiras 48 mp + ultra-angular 48 mp 48 mp + ultra-angular 12 mp câmera frontal 18 mp center stage 12 mp bateria (vídeo) até 30 horas até 22 horas armazenamento inicial 256 gb 128 gb carregamento rápido 50% em cerca de 20 min (adaptador de 40 w ou mais) 50% em cerca de 30 min (20 w ou mais) tela: o salto mais perceptível no dia a dia é na tela que a diferença aparece primeiro. o iphone 17 traz painel oled de 6,3 polegadas com promotion adaptativo de até 120 hz e tela sempre ativa, recursos que antes ficavam restritos aos modelos pro. rolagem, animações e jogos compatíveis ficam visivelmente mais fluidos, e o brilho máximo maior ajuda sob sol forte. o iphone 16, com oled de 6,1 polegadas a 60 hz, continua nítido e com cores excelentes, mas quem já usou 120 hz percebe a limitação em poucos minutos. se você passa o dia no celular, esse é o upgrade que mais se sente. desempenho: a19 contra a18, sem drama o chip a19 do iphone 17 é mais rápido e eficiente que o a18 do 16, com ganhos em jogos pesados, edição de vídeo e tarefas de inteligência artificial. na prática, porém, os dois abrem aplicativos instantaneamente, rodam os mesmos jogos e recebem os recursos atuais do sistema, incluindo a apple intelligence. para redes sociais, mensagens, fotos e até jogos exigentes, o iphone 16 não passa vergonha. o a19 importa mais como margem para o futuro: um ano a mais de folga de desempenho e de atualizações ao longo da vida do aparelho. câmeras: principal igual, o resto evoluiu a câmera principal de 48 mp é praticamente a mesma nos dois, com zoom óptico de qualidade de 2x por recorte do sensor. o avanço está ao redor dela: a ultra-angular salta de 12 mp no iphone 16 para 48 mp no 17, com fotos de paisagem e macro bem mais detalhadas, e a frontal sobe de 12 mp para 18 mp com center stage, que ajusta o enquadramento em selfies em grupo e chamadas de vídeo. quem fotografa muito com a ultra-angular ou grava conteúdo com a frontal sente a diferença; quem vive na câmera principal, nem tanto. bateria e armazenamento: vantagem clara do 17 segundo os números oficiais de reprodução de vídeo, o iphone 17 chega a até 30 horas, contra até 22 horas do iphone 16 — uma margem confortável para quem passa o dia longe da tomada. o carregamento rápido também melhorou, e o magsafe ficou um pouco mais veloz. some a isso o armazenamento inicial de 256 gb, o dobro dos 128 gb do modelo básico do 16: para quem grava vídeos, guarda muitas fotos ou pretende ficar anos com o aparelho, isso evita pagar nuvem maior ou apagar arquivos toda hora. compare sempre versões de mesma capacidade ao olhar o preço. preço e para quem cada um vale a pena o iphone 16 só faz sentido com desconto relevante em relação ao 17, porque o modelo novo entrega tela, bateria, câmeras secundárias e o dobro de espaço inicial. se a diferença entre os dois estiver pequena na loja, vá de iphone 17 sem pensar duas vezes. se o 16 estiver muito mais barato e o seu uso for leve — mensagens, redes sociais, fotos do dia a dia —, ele continua uma compra equilibrada e rápida. já quem tem um iphone 16 e pensa em trocar pelo 17 deve pesar: o salto existe, mas é de refinamento, não de categoria; a troca compensa mais para quem valoriza os 120 hz e a bateria. perguntas frequentes"
+      ],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/iphone-17e-vs-galaxy-s25-fe/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 19,
+      "shared": 0,
+      "emptyHeadings": [
+        "neste artigo por que esta comparação importa agora tabela comparativa: especificações confirmadas tela e tamanho: fluidez contra compactação desempenho e software: a19 contra exynos 2400 câmeras: versatilidade contra consistência de vídeo bateria, carregamento e extras prós, contras e veredito por perfil checklist antes da compra erros comuns e limites desta comparação perguntas frequentes fontes por que esta comparação importa agora os dois ocupam a mesma faixa de premium acessível, mas envelhecem de formas diferentes. o iphone 17e é mais novo, usa o chip a19 e já parte de 256 gb, o dobro do armazenamento inicial da geração anterior pelo mesmo preço de início, segundo a apple. o galaxy s25 fe é um pouco mais antigo, mas compensa com tela de 120 hz, câmera ultrawide e teleobjetiva de 3x, itens que a apple reserva para modelos mais caros. em preço de lançamento no brasil, o iphone 17e chegou a r$ 5.799 na versão de 256 gb, conforme o comunicado da apple de março de 2026. o galaxy s25 fe foi lançado no brasil a r$ 5.499, segundo o registro de lançamento de setembro de 2025. tabela comparativa: especificações confirmadas item iphone 17e galaxy s25 fe tela oled super retina xdr de 6,1 polegadas, 2532 x 1170, 60 hz, pico hdr de 1.200 nits dynamic amoled 2x de 6,7 polegadas, 2340 x 1080, até 120 hz, pico de 1.900 nits chip apple a19, cpu de 6 núcleos e gpu de 4 núcleos samsung exynos 2400, com 8 gb de ram armazenamento 256 gb ou 512 gb 128 gb, 256 gb ou 512 gb, conforme o mercado câmeras traseiras uma câmera fusion de 48 mp, com zoom de 2x de qualidade óptica principal de 50 mp, ultrawide de 12 mp e teleobjetiva de 8 mp com zoom óptico de 3x câmera frontal truedepth de 12 mp 12 mp bateria e recarga até 26 horas de reprodução de vídeo; recarga rápida com fio de até 50% em cerca de 30 minutos; magsafe e qi2 4.900 mah; até 28 horas de vídeo segundo a samsung; 45 w com fio, até 65% em 30 minutos resistência ip68, até 6 metros por 30 minutos ip68, até 1,5 metro por 30 minutos peso 170 gramas 190 gramas sistema ios 26 android 16 com one ui 8, com até 7 grandes atualizações de sistema tela e tamanho: fluidez contra compactação aqui o galaxy s25 fe vence com folga para quem consome mídia. são 6,7 polegadas com até 120 hz: rolar redes sociais, alternar entre apps e jogar fica visivelmente mais fluido do que nos 60 hz do iphone 17e, e o pico de brilho maior ajuda sob sol forte. o iphone 17e responde com ergonomia. com 6,1 polegadas e 170 gramas, é mais fácil de usar com uma mão, guardar no bolso e segurar por longos períodos. desempenho e software: a19 contra exynos 2400 no desempenho bruto, o iphone 17e leva vantagem. o a19 é um chip de última geração, com cpu de 6 núcleos e gpu de 4 núcleos com neural accelerators, e a apple o posiciona para tarefas de apple intelligence e jogos pesados. o exynos 2400 do galaxy s25 fe continua rápido para o uso diário, multitarefa e jogos, mas é um chip de geração anterior e tende a esquentar e consumir mais em sessões longas de jogo, um comportamento conhecido dessa família. câmeras: versatilidade contra consistência de vídeo para fotografar de tudo um pouco, o galaxy s25 fe é mais completo: a ultrawide de 12 mp resolve paisagens e ambientes apertados, e a teleobjetiva de 8 mp com zoom óptico de 3x aproxima shows, placas e retratos sem depender só de recorte digital. o iphone 17e tem uma única câmera traseira fusion de 48 mp, com zoom de 2x de qualidade óptica a partir do sensor. em vídeo, o iphone costuma ser mais consistente em cor, estabilização e foco, e grava em 4k dolby vision. bateria, carregamento e extras a samsung declara até 28 horas de reprodução de vídeo para os 4.900 mah do galaxy s25 fe, com recarga com fio de 45 w capaz de chegar a 65% em 30 minutos, usando carregador compatível. a apple declara até 26 horas de reprodução de vídeo no iphone 17e e recarga rápida de até 50% em cerca de 30 minutos com adaptador de 20 w ou superior, vendido separadamente. os números de laboratório não são diretamente comparáveis, porque cada fabricante testa de um jeito, mas o desenho é claro: o galaxy carrega mais rápido com fio e tem bateria maior; o iphone compensa com eficiência do chip e com magsafe e qi2 magnético, que facilita usar carregadores e acessórios que grudam no aparelho. prós, contras e veredito por perfil"
       ],
       "sharedRatio": 0
     },
@@ -13499,6 +13449,17 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/poco-x8-pro-vs-galaxy-a57/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 19,
+      "shared": 0,
+      "emptyHeadings": [
+        "neste artigo por que essa comparação importa agora tabela comparativa: especificações confirmadas desempenho e tela: onde o poco abre distância câmera, bateria e software prós, contras e veredito por perfil checklist antes da compra e erros comuns limites, riscos e o que ainda não se sabe perguntas frequentes fontes por que essa comparação importa agora o poco x8 pro foi lançado em março de 2026 e o galaxy a57 também estreou em março de 2026 como topo da linha a. no fim do ano, os dois já têm análises, queda de preço de lançamento e acessórios no mercado brasileiro, o que torna a comparação mais honesta do que no mês de estreia. tabela comparativa: especificações confirmadas item poco x8 pro galaxy a57 tela 6,59 pol. amoled 1,5k, 2756 x 1268, até 120 hz, pico de 3.500 nits 6,7 pol. super amoled+, 2340 x 1080, até 120 hz, pico de 1.900 nits processador mediatek dimensity 8500-ultra de 4 nm, até 3,4 ghz samsung exynos 1680 de 4 nm, até 2,9 ghz ram e armazenamento 8 gb ou 12 gb; 256 gb ou 512 gb ufs 4.1 8 gb ou 12 gb conforme versão; 128 gb a 512 gb conforme mercado câmeras traseiras 50 mp sony imx882 com ois e f/1.5, ultrawide de 8 mp 50 mp com ois, ultrawide de 12 mp e macro de 5 mp câmera frontal 20 mp, vídeo em full hd 12 mp, vídeo em 4k a 30 fps bateria e recarga 6.500 mah, hypercharge de 100 w e reversa de até 27 w 5.000 mah, recarga rápida de 45 w corpo e proteção cerca de 201 g, ip68 179 g, 6,9 mm, ip68 sistema e suporte android 16 com hyperos 3; quatro atualizações de android e seis anos de segurança segundo análises da política xiaomi android 16 com one ui 8.5; até seis gerações de sistema e seis anos de segurança a tabela já entrega o roteiro: o poco ganha em resolução, brilho de pico, armazenamento rápido, bateria e recarga; o galaxy ganha em ultrawide, selfie em vídeo, leveza e prazo de sistema. o restante do artigo explica quanto cada vantagem pesa no uso real. desempenho e tela: onde o poco abre distância desempenho. é a categoria mais desigual. o dimensity 8500-ultra do poco é chip de intermediário premium com ambição de flagship acessível: análises brasileiras registram cerca de 2 milhões de pontos no antutu 11, contra cerca de 1,3 milhão do exynos 1680 do a57, sempre lembrando que benchmark varia com temperatura e versão do teste. tela. o poco tem painel menor, de 6,59 polegadas, porém mais nítido, com resolução 1,5k de 2756 x 1268, pico de 3.500 nits e dolby vision. o galaxy tem tela maior, de 6,7 polegadas super amoled+ full hd+, com o ajuste de cor e brilho que a samsung domina há anos. câmera, bateria e software câmera. os dois têm principal de 50 mp com estabilização óptica, e em luz boa ambos entregam foto que agrada em rede social. o poco usa sensor sony imx882 com abertura f/1.5, boa para noite, e grava 4k a 60 fps na traseira. bateria. aqui o poco vence sem discussão: 6.500 mah contra 5.000 mah, recarga de 100 w contra 45 w e ainda recarga reversa com fio de até 27 w para socorrer outro aparelho. é o celular para motoboy, motorista de aplicativo, jogador e quem passa o dia fora sem tomada confiável. software e suporte. o a57 sai com android 16 e one ui 8.5 e a samsung promete até seis gerações de sistema e seis anos de segurança, prazo excelente para intermediário. o poco sai com android 16 e hyperos 3, com quatro atualizações de android e seis anos de segurança segundo as análises da política atual da xiaomi; confira a promessa na página do vendedor, porque já houve divergência entre fontes. prós, contras e veredito por perfil"
+      ],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/pokemon-go-clone-raid-day-hoje-mewtwo-armadura-horario/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -13737,6 +13698,17 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/redmi-note-15-pro-5g-vs-moto-g86-5g/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 20,
+      "shared": 0,
+      "emptyHeadings": [
+        "neste artigo por que comparar esses dois agora tabela comparativa: especificações confirmadas desempenho e tela: perto no chip, longe no tamanho câmera, bateria e software prós, contras e veredito por perfil checklist antes da compra e erros comuns limites, riscos e o que ainda não se sabe perguntas frequentes fontes por que comparar esses dois agora o moto g86 5g chegou ao brasil em 2025 e virou um dos intermediários mais populares da motorola, com tela 1,5k e ip68/ip69. o redmi note 15 pro 5g é a geração seguinte da linha note vendida oficialmente pela xiaomi no brasil, com bateria de silício-carbono de 6.580 mah e câmera de 200 mp. há também um fator de longevidade. o moto já consumiu parte do seu ciclo de atualizações, enquanto o redmi é mais recente. tabela comparativa: especificações confirmadas item redmi note 15 pro 5g moto g86 5g tela 6,83 pol. amoled 1,5k, 2772 x 1280, até 120 hz, pico de 3.200 nits 6,7 pol. poled 1,5k, 2712 x 1220, até 120 hz, pico de 4.500 nits processador mediatek dimensity 7400-ultra de 4 nm, até 2,6 ghz mediatek dimensity 7300 de 4 nm, até 2,5 ghz ram e armazenamento 8 gb e 512 gb na versão oficial brasileira listada; outras combinações no mercado global 8 gb e 256 gb na versão brasileira mais comum câmeras traseiras 200 mp com ois e f/1.7, ultrawide de 8 mp 50 mp sony lytia 600 com ois, ultrawide e macro de 8 mp câmera frontal 20 mp, vídeo em full hd 32 mp, vídeo em 4k bateria e recarga 6.580 mah, recarga turbo de 45 w com carregador incluso segundo a xiaomi brasil 5.200 mah, turbopower de 33 w corpo e proteção 210 g, ip66/ip68, gorilla glass victus 2 cerca de 185 g, ip68/ip69, gorilla glass 7i sistema hyperos 2 sobre android 15 no lançamento android 15 no lançamento, com atualizações posteriores repare no padrão: quase tudo no redmi é maior, tela, bateria, câmera principal e armazenamento, e quase tudo no moto é mais leve e direto. nenhum dos dois tem teleobjetiva dedicada, então zoom longo continua sendo corte digital nos dois casos. desempenho e tela: perto no chip, longe no tamanho desempenho. dimensity 7400-ultra contra dimensity 7300 é uma evolução de geração, não um salto de categoria. os dois têm oito núcleos, gpu mali-g615 e fôlego para rede social, banco, mapa, vídeo e jogo popular em qualidade média ou alta conforme o título. tela. os dois têm oled 1,5k de 120 hz, algo que até pouco tempo era luxo de aparelho caro. o redmi é maior, com 6,83 polegadas, ótimo para vídeo, leitura e jogo, mas cobra em peso e alcance do polegar. câmera, bateria e software câmera. o redmi traz principal de 200 mp com sensor grande de 1/1,4 polegada, abertura f/1.7 e estabilização óptica, combinação forte para foto detalhada, recorte com zoom digital de qualidade e noite. a ultrawide é de 8 mp e a frontal de 20 mp grava em full hd. bateria. é a maior diferença prática. são 6.580 mah com recarga de 45 w no redmi contra 5.200 mah e 33 w no moto. software e atualizações. o redmi sai com hyperos 2 sobre android 15, sistema completo, com muitos recursos e também muitos pré-instalados para limpar. o moto sai com android 15 em versão mais próxima do puro, com gestos e recursos moto ai, e já recebeu atualizações posteriores. prós, contras e veredito por perfil"
+      ],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/reduzir-latencia-fone-bluetooth-pc/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -13835,6 +13807,17 @@
       "paragraphs": 13,
       "shared": 0,
       "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/rtx-5060-vs-rx-9060/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 18,
+      "shared": 0,
+      "emptyHeadings": [
+        "neste artigo por que esta comparação importa agora tabela comparativa: especificações confirmadas desempenho em 1080p e 1440p: empate técnico dlss 4 contra fsr: o software decide muita coisa vram, consumo e plataforma prós, contras e veredito por perfil checklist antes da compra erros comuns e limites desta comparação perguntas frequentes fontes por que esta comparação importa agora a faixa de entrada ficou confusa: nomes parecidos escondem produtos bem diferentes. a rtx 5060 chegou ao mercado em maio de 2025 com preço de lançamento de us$ 299 nos estados unidos, segundo a nvidia. a rx 9060 apareceu em agosto de 2025 de forma discreta, listada na página oficial da amd e voltada a pcs de integradores, sem anúncio de preço avulso para o consumidor montar o próprio pc. isso muda a pergunta. não basta saber qual rende mais fps: é preciso saber se você consegue comprar a placa, com garantia, no brasil, e por quanto. tabela comparativa: especificações confirmadas item geforce rtx 5060 radeon rx 9060 (sem xt) arquitetura nvidia blackwell amd rdna 4 núcleos 3.840 núcleos cuda 1.792 stream processors, 28 unidades de computação memória 8 gb gddr7, barramento de 128 bits, 448 gb/s 8 gb gddr6, barramento de 128 bits, até 288 gb/s, infinity cache de 32 mb consumo da placa 145 w de potência gráfica total 132 w de potência típica da placa fonte recomendada 550 w de potência do sistema, segundo a nvidia 450 w mínimos, segundo a amd upscaling e geração de quadros dlss 4, com multi frame generation fsr, com suporte da geração rdna 4 interface pcie 5.0 x8 pcie 5.0 x16 disponibilidade varejo avulso, modelos de vários fabricantes integradores e pcs pré-montados; sem preço avulso oficial preço de lançamento us$ 299 nos estados unidos não anunciado para venda avulsa desempenho em 1080p e 1440p: empate técnico nos testes independentes disponíveis, as duas ficam muito próximas. o tom's hardware relatou testes do canal coreano technosaurus com uma rx 9060 retirada de um pc pré-montado: em nove jogos modernos em 1080p com configurações no máximo, a rx 9060 ficou a cerca de 2% da rtx 5060 e cerca de 6% atrás da rx 9060 xt de 8 gb. traduzindo para o uso: em 1080p, as duas rodam jogos atuais com qualidade alta e boa taxa de quadros, e jogos competitivos com muita folga. em 1440p, as duas pedem bom senso: qualidade alta ou média nos títulos pesados, upscaling ligado e ray tracing com cautela. nenhuma das duas é placa para 4k no ultra, e nenhuma resolve o limite de 8 gb de vram, que aparece primeiro em texturas no máximo, mods pesados e alguns jogos mal otimizados. dlss 4 contra fsr: o software decide muita coisa a rtx 5060 tem dlss 4 com multi frame generation, que gera quadros adicionais por ia em jogos compatíveis. a rx 9060, por ser rdna 4, entra na geração atual de recursos da amd, com fsr para upscaling e geração de quadros nos jogos compatíveis. na prática, confira a lista dos jogos que você realmente joga: se os seus títulos principais têm dlss 4 com multi frame generation e você usa monitor de 144 hz ou mais, a nvidia ganha pontos. se você joga principalmente sem ray tracing, com upscaling comum, a diferença de software pesa menos e o preço do conjunto pesa mais. vram, consumo e plataforma as duas têm só 8 gb, e esse é o ponto fraco compartilhado. a rtx 5060 usa gddr7 mais rápida, com 448 gb/s, enquanto a rx 9060 usa gddr6 com até 288 gb/s e infinity cache de 32 mb para compensar. no consumo, a rx 9060 declara 132 w típicos e fonte mínima de 450 w; a rtx 5060 declara 145 w e sistema de 550 w recomendado pela nvidia. outro detalhe: a rtx 5060 usa pcie 5.0 x8, então em placas-mãe antigas com pcie 3.0 a banda do barramento cai mais do que numa placa x16 como a rx 9060. prós, contras e veredito por perfil"
+      ],
       "sharedRatio": 0
     },
     {
@@ -17810,15 +17793,6 @@
       "sharedRatio": 0
     },
     {
-      "file": "zh/blog/como-melhorar-arquivos-pdf-acessiveis-erros-comuns-e-como-evita-los/index.html",
-      "lang": "zh-Hans",
-      "indexable": true,
-      "paragraphs": 0,
-      "shared": 0,
-      "emptyHeadings": [],
-      "sharedRatio": 0
-    },
-    {
       "file": "zh/blog/como-melhorar-arquivos-pdf-com-tabelas-erros-comuns-e-como-evita-los/index.html",
       "lang": "zh-Hans",
       "indexable": true,
@@ -20556,15 +20530,6 @@
       "sharedRatio": 0.5
     },
     {
-      "file": "blog/como-escolher-arquivos-pdf-acessiveis-criterios-para-escolher-a-melhor-solucao/index.html",
-      "lang": "pt-BR",
-      "indexable": false,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
       "file": "blog/como-escolher-arquivos-pdf-com-tabelas-criterios-para-escolher-a-melhor-solucao/index.html",
       "lang": "pt-BR",
       "indexable": false,
@@ -21690,15 +21655,6 @@
       "sharedRatio": 0.5
     },
     {
-      "file": "blog/como-escolher-qr-codes-em-apresentacoes-criterios-para-escolher-a-melhor-solucao/index.html",
-      "lang": "pt-BR",
-      "indexable": false,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
       "file": "blog/como-escolher-qr-codes-em-campanhas-promocionais-criterios-para-escolher-a-melhor-solucao/index.html",
       "lang": "pt-BR",
       "indexable": false,
@@ -22554,6 +22510,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/como-melhorar-arquivos-pdf-acessiveis-erros-comuns-e-como-evita-los/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/como-melhorar-conteudo-com-espacos-duplicados-erros-comuns-e-como-evita-los/index.html",
       "lang": "pt-BR",
       "indexable": false,
@@ -22627,6 +22592,15 @@
     },
     {
       "file": "blog/como-melhorar-qr-codes-em-ambientes-de-trabalho-erros-comuns-e-como-evita-los/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-melhorar-qr-codes-em-apresentacoes-erros-comuns-e-como-evita-los/index.html",
       "lang": "pt-BR",
       "indexable": false,
       "paragraphs": 0,
@@ -22734,6 +22708,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/como-organizar-arquivos-pdf-acessiveis-passo-a-passo/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/como-organizar-conteudo-com-espacos-duplicados-passo-a-passo/index.html",
       "lang": "pt-BR",
       "indexable": false,
@@ -22807,6 +22790,15 @@
     },
     {
       "file": "blog/como-organizar-qr-codes-em-ambientes-de-trabalho-passo-a-passo/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-organizar-qr-codes-em-apresentacoes-passo-a-passo/index.html",
       "lang": "pt-BR",
       "indexable": false,
       "paragraphs": 0,
@@ -22914,6 +22906,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/como-preparar-arquivos-pdf-acessiveis-um-guia-pratico/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/como-preparar-conteudo-com-espacos-duplicados-um-guia-pratico/index.html",
       "lang": "pt-BR",
       "indexable": false,
@@ -22987,6 +22988,15 @@
     },
     {
       "file": "blog/como-preparar-qr-codes-em-ambientes-de-trabalho-um-guia-pratico/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-preparar-qr-codes-em-apresentacoes-um-guia-pratico/index.html",
       "lang": "pt-BR",
       "indexable": false,
       "paragraphs": 0,
@@ -23094,6 +23104,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/como-revisar-arquivos-pdf-acessiveis-checklist-de-qualidade/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/como-revisar-conteudo-com-espacos-duplicados-checklist-de-qualidade/index.html",
       "lang": "pt-BR",
       "indexable": false,
@@ -23167,6 +23186,15 @@
     },
     {
       "file": "blog/como-revisar-qr-codes-em-ambientes-de-trabalho-checklist-de-qualidade/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-revisar-qr-codes-em-apresentacoes-checklist-de-qualidade/index.html",
       "lang": "pt-BR",
       "indexable": false,
       "paragraphs": 0,
@@ -23257,6 +23285,15 @@
     },
     {
       "file": "en/blog/como-melhorar-arquivos-estaticos-de-um-site-erros-comuns-e-como-evita-los/index.html",
+      "lang": "en",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "en/blog/como-melhorar-arquivos-pdf-acessiveis-erros-comuns-e-como-evita-los/index.html",
       "lang": "en",
       "indexable": false,
       "paragraphs": 0,
@@ -23410,6 +23447,15 @@
     },
     {
       "file": "es/blog/como-melhorar-arquivos-estaticos-de-um-site-erros-comuns-e-como-evita-los/index.html",
+      "lang": "es",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "es/blog/como-melhorar-arquivos-pdf-acessiveis-erros-comuns-e-como-evita-los/index.html",
       "lang": "es",
       "indexable": false,
       "paragraphs": 0,
@@ -23581,6 +23627,15 @@
     },
     {
       "file": "zh/blog/como-melhorar-arquivos-estaticos-de-um-site-erros-comuns-e-como-evita-los/index.html",
+      "lang": "zh-Hans",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "zh/blog/como-melhorar-arquivos-pdf-acessiveis-erros-comuns-e-como-evita-los/index.html",
       "lang": "zh-Hans",
       "indexable": false,
       "paragraphs": 0,
@@ -24307,7 +24362,6 @@
       "files": [
         "blog/como-escolher-geradores-de-qr-code-criterios-para-escolher-a-melhor-solucao/index.html",
         "blog/como-escolher-links-encurtados-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-qr-codes-em-apresentacoes-criterios-para-escolher-a-melhor-solucao/index.html",
         "blog/como-escolher-qr-codes-em-campanhas-promocionais-criterios-para-escolher-a-melhor-solucao/index.html",
         "blog/como-escolher-qr-codes-em-cartoes-de-visita-criterios-para-escolher-a-melhor-solucao/index.html",
         "blog/como-escolher-qr-codes-em-convites-digitais-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -24333,7 +24387,6 @@
       "files": [
         "blog/como-melhorar-geradores-de-qr-code-erros-comuns-e-como-evita-los/index.html",
         "blog/como-melhorar-links-encurtados-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-qr-codes-em-apresentacoes-erros-comuns-e-como-evita-los/index.html",
         "blog/como-melhorar-qr-codes-em-campanhas-promocionais-erros-comuns-e-como-evita-los/index.html",
         "blog/como-melhorar-qr-codes-em-cartoes-de-visita-erros-comuns-e-como-evita-los/index.html",
         "blog/como-melhorar-qr-codes-em-convites-digitais-erros-comuns-e-como-evita-los/index.html",
@@ -24359,7 +24412,6 @@
       "files": [
         "blog/como-organizar-geradores-de-qr-code-passo-a-passo/index.html",
         "blog/como-organizar-links-encurtados-passo-a-passo/index.html",
-        "blog/como-organizar-qr-codes-em-apresentacoes-passo-a-passo/index.html",
         "blog/como-organizar-qr-codes-em-campanhas-promocionais-passo-a-passo/index.html",
         "blog/como-organizar-qr-codes-em-cartoes-de-visita-passo-a-passo/index.html",
         "blog/como-organizar-qr-codes-em-convites-digitais-passo-a-passo/index.html",
@@ -24385,7 +24437,6 @@
       "files": [
         "blog/como-preparar-geradores-de-qr-code-um-guia-pratico/index.html",
         "blog/como-preparar-links-encurtados-um-guia-pratico/index.html",
-        "blog/como-preparar-qr-codes-em-apresentacoes-um-guia-pratico/index.html",
         "blog/como-preparar-qr-codes-em-campanhas-promocionais-um-guia-pratico/index.html",
         "blog/como-preparar-qr-codes-em-cartoes-de-visita-um-guia-pratico/index.html",
         "blog/como-preparar-qr-codes-em-convites-digitais-um-guia-pratico/index.html",
@@ -24411,7 +24462,6 @@
       "files": [
         "blog/como-revisar-geradores-de-qr-code-checklist-de-qualidade/index.html",
         "blog/como-revisar-links-encurtados-checklist-de-qualidade/index.html",
-        "blog/como-revisar-qr-codes-em-apresentacoes-checklist-de-qualidade/index.html",
         "blog/como-revisar-qr-codes-em-campanhas-promocionais-checklist-de-qualidade/index.html",
         "blog/como-revisar-qr-codes-em-cartoes-de-visita-checklist-de-qualidade/index.html",
         "blog/como-revisar-qr-codes-em-convites-digitais-checklist-de-qualidade/index.html",
@@ -25240,22 +25290,6 @@
       ]
     },
     {
-      "text": "compare dois formatos no aparelho ou suporte de destino. uma versão pode favorecer a leitura contínua e outra preservar melhor a posição exata de cada elemento.",
-      "files": [
-        "blog/como-escolher-arquivos-pdf-acessiveis-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-arquivos-pdf-com-tabelas-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-curriculos-em-pdf-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-documentos-com-ordem-de-leitura-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-documentos-para-impressao-domestica-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-documentos-pdf-acessiveis-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-manuais-tecnicos-em-pdf-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-portfolios-profissionais-em-pdf-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-relatorios-com-muitas-paginas-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-tabelas-em-documentos-digitais-criterios-para-escolher-a-melhor-solucao/index.html"
-      ]
-    },
-    {
       "text": "ao encontrar uma cópia inesperada, confirme quem ainda a usa antes de retirar o acesso. corrija o link no ponto em que a equipe começa a tarefa.",
       "files": [
         "blog/como-melhorar-arquivos-compartilhados-na-nuvem-erros-comuns-e-como-evita-los/index.html",
@@ -25269,22 +25303,6 @@
         "blog/como-melhorar-permissoes-de-arquivos-na-nuvem-erros-comuns-e-como-evita-los/index.html",
         "blog/como-melhorar-revisoes-de-documentos-em-equipe-erros-comuns-e-como-evita-los/index.html",
         "blog/como-melhorar-trabalho-com-documentos-compartilhados-erros-comuns-e-como-evita-los/index.html"
-      ]
-    },
-    {
-      "text": "localize primeiro a diferença entre o documento editável e o que foi entregue. se o defeito surgir na exportação, ajuste as opções e gere uma nova cópia a partir da origem.",
-      "files": [
-        "blog/como-melhorar-arquivos-pdf-acessiveis-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-arquivos-pdf-com-tabelas-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-curriculos-em-pdf-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-documentos-com-ordem-de-leitura-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-documentos-para-impressao-domestica-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-documentos-pdf-acessiveis-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-formularios-preenchiveis-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-manuais-tecnicos-em-pdf-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-portfolios-profissionais-em-pdf-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-relatorios-com-muitas-paginas-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-tabelas-em-documentos-digitais-erros-comuns-e-como-evita-los/index.html"
       ]
     },
     {
@@ -25304,22 +25322,6 @@
       ]
     },
     {
-      "text": "use estilos consistentes para títulos e guarde uma cópia editável. se a paginação mudar, você poderá corrigir a origem e exportar de novo sem remendar páginas soltas.",
-      "files": [
-        "blog/como-organizar-arquivos-pdf-acessiveis-passo-a-passo/index.html",
-        "blog/como-organizar-arquivos-pdf-com-tabelas-passo-a-passo/index.html",
-        "blog/como-organizar-curriculos-em-pdf-passo-a-passo/index.html",
-        "blog/como-organizar-documentos-com-ordem-de-leitura-passo-a-passo/index.html",
-        "blog/como-organizar-documentos-para-impressao-domestica-passo-a-passo/index.html",
-        "blog/como-organizar-documentos-pdf-acessiveis-passo-a-passo/index.html",
-        "blog/como-organizar-formularios-preenchiveis-passo-a-passo/index.html",
-        "blog/como-organizar-manuais-tecnicos-em-pdf-passo-a-passo/index.html",
-        "blog/como-organizar-portfolios-profissionais-em-pdf-passo-a-passo/index.html",
-        "blog/como-organizar-relatorios-com-muitas-paginas-passo-a-passo/index.html",
-        "blog/como-organizar-tabelas-em-documentos-digitais-passo-a-passo/index.html"
-      ]
-    },
-    {
       "text": "defina quem precisa trabalhar no material e quem apenas o consulta. prepare uma cópia de distribuição quando houver notas internas ou dados restritos.",
       "files": [
         "blog/como-preparar-arquivos-compartilhados-na-nuvem-um-guia-pratico/index.html",
@@ -25333,22 +25335,6 @@
         "blog/como-preparar-permissoes-de-arquivos-na-nuvem-um-guia-pratico/index.html",
         "blog/como-preparar-revisoes-de-documentos-em-equipe-um-guia-pratico/index.html",
         "blog/como-preparar-trabalho-com-documentos-compartilhados-um-guia-pratico/index.html"
-      ]
-    },
-    {
-      "text": "monte uma página de prova que reúna os elementos mais exigentes, como títulos longos, itens pequenos e uma quebra de página. faça a primeira exportação a partir dessa amostra.",
-      "files": [
-        "blog/como-preparar-arquivos-pdf-acessiveis-um-guia-pratico/index.html",
-        "blog/como-preparar-arquivos-pdf-com-tabelas-um-guia-pratico/index.html",
-        "blog/como-preparar-curriculos-em-pdf-um-guia-pratico/index.html",
-        "blog/como-preparar-documentos-com-ordem-de-leitura-um-guia-pratico/index.html",
-        "blog/como-preparar-documentos-para-impressao-domestica-um-guia-pratico/index.html",
-        "blog/como-preparar-documentos-pdf-acessiveis-um-guia-pratico/index.html",
-        "blog/como-preparar-formularios-preenchiveis-um-guia-pratico/index.html",
-        "blog/como-preparar-manuais-tecnicos-em-pdf-um-guia-pratico/index.html",
-        "blog/como-preparar-portfolios-profissionais-em-pdf-um-guia-pratico/index.html",
-        "blog/como-preparar-relatorios-com-muitas-paginas-um-guia-pratico/index.html",
-        "blog/como-preparar-tabelas-em-documentos-digitais-um-guia-pratico/index.html"
       ]
     },
     {
@@ -25368,18 +25354,63 @@
       ]
     },
     {
-      "text": "examine uma página inicial, uma intermediária e a última. em documentos longos, confira também a transição entre páginas para localizar conteúdo cortado ou fora de ordem.",
+      "text": "compare dois formatos no aparelho ou suporte de destino. uma versão pode favorecer a leitura contínua e outra preservar melhor a posição exata de cada elemento.",
       "files": [
-        "blog/como-revisar-arquivos-pdf-acessiveis-checklist-de-qualidade/index.html",
-        "blog/como-revisar-arquivos-pdf-com-tabelas-checklist-de-qualidade/index.html",
-        "blog/como-revisar-curriculos-em-pdf-checklist-de-qualidade/index.html",
-        "blog/como-revisar-documentos-com-ordem-de-leitura-checklist-de-qualidade/index.html",
-        "blog/como-revisar-documentos-para-impressao-domestica-checklist-de-qualidade/index.html",
-        "blog/como-revisar-documentos-pdf-acessiveis-checklist-de-qualidade/index.html",
-        "blog/como-revisar-formularios-preenchiveis-checklist-de-qualidade/index.html",
-        "blog/como-revisar-manuais-tecnicos-em-pdf-checklist-de-qualidade/index.html",
-        "blog/como-revisar-portfolios-profissionais-em-pdf-checklist-de-qualidade/index.html",
-        "blog/como-revisar-tabelas-em-documentos-digitais-checklist-de-qualidade/index.html"
+        "blog/como-escolher-arquivos-pdf-com-tabelas-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-curriculos-em-pdf-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-documentos-com-ordem-de-leitura-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-documentos-para-impressao-domestica-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-documentos-pdf-acessiveis-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-manuais-tecnicos-em-pdf-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-portfolios-profissionais-em-pdf-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-relatorios-com-muitas-paginas-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-tabelas-em-documentos-digitais-criterios-para-escolher-a-melhor-solucao/index.html"
+      ]
+    },
+    {
+      "text": "localize primeiro a diferença entre o documento editável e o que foi entregue. se o defeito surgir na exportação, ajuste as opções e gere uma nova cópia a partir da origem.",
+      "files": [
+        "blog/como-melhorar-arquivos-pdf-com-tabelas-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-curriculos-em-pdf-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-documentos-com-ordem-de-leitura-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-documentos-para-impressao-domestica-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-documentos-pdf-acessiveis-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-formularios-preenchiveis-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-manuais-tecnicos-em-pdf-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-portfolios-profissionais-em-pdf-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-relatorios-com-muitas-paginas-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-tabelas-em-documentos-digitais-erros-comuns-e-como-evita-los/index.html"
+      ]
+    },
+    {
+      "text": "use estilos consistentes para títulos e guarde uma cópia editável. se a paginação mudar, você poderá corrigir a origem e exportar de novo sem remendar páginas soltas.",
+      "files": [
+        "blog/como-organizar-arquivos-pdf-com-tabelas-passo-a-passo/index.html",
+        "blog/como-organizar-curriculos-em-pdf-passo-a-passo/index.html",
+        "blog/como-organizar-documentos-com-ordem-de-leitura-passo-a-passo/index.html",
+        "blog/como-organizar-documentos-para-impressao-domestica-passo-a-passo/index.html",
+        "blog/como-organizar-documentos-pdf-acessiveis-passo-a-passo/index.html",
+        "blog/como-organizar-formularios-preenchiveis-passo-a-passo/index.html",
+        "blog/como-organizar-manuais-tecnicos-em-pdf-passo-a-passo/index.html",
+        "blog/como-organizar-portfolios-profissionais-em-pdf-passo-a-passo/index.html",
+        "blog/como-organizar-relatorios-com-muitas-paginas-passo-a-passo/index.html",
+        "blog/como-organizar-tabelas-em-documentos-digitais-passo-a-passo/index.html"
+      ]
+    },
+    {
+      "text": "monte uma página de prova que reúna os elementos mais exigentes, como títulos longos, itens pequenos e uma quebra de página. faça a primeira exportação a partir dessa amostra.",
+      "files": [
+        "blog/como-preparar-arquivos-pdf-com-tabelas-um-guia-pratico/index.html",
+        "blog/como-preparar-curriculos-em-pdf-um-guia-pratico/index.html",
+        "blog/como-preparar-documentos-com-ordem-de-leitura-um-guia-pratico/index.html",
+        "blog/como-preparar-documentos-para-impressao-domestica-um-guia-pratico/index.html",
+        "blog/como-preparar-documentos-pdf-acessiveis-um-guia-pratico/index.html",
+        "blog/como-preparar-formularios-preenchiveis-um-guia-pratico/index.html",
+        "blog/como-preparar-manuais-tecnicos-em-pdf-um-guia-pratico/index.html",
+        "blog/como-preparar-portfolios-profissionais-em-pdf-um-guia-pratico/index.html",
+        "blog/como-preparar-relatorios-com-muitas-paginas-um-guia-pratico/index.html",
+        "blog/como-preparar-tabelas-em-documentos-digitais-um-guia-pratico/index.html"
       ]
     },
     {
@@ -25454,6 +25485,20 @@
         "blog/ark-quetzal-domar-transporte/index.html",
         "blog/ark-spinosaurus-domar-utilizar/index.html",
         "blog/ark-therizinosaurus-domar-guia/index.html"
+      ]
+    },
+    {
+      "text": "examine uma página inicial, uma intermediária e a última. em documentos longos, confira também a transição entre páginas para localizar conteúdo cortado ou fora de ordem.",
+      "files": [
+        "blog/como-revisar-arquivos-pdf-com-tabelas-checklist-de-qualidade/index.html",
+        "blog/como-revisar-curriculos-em-pdf-checklist-de-qualidade/index.html",
+        "blog/como-revisar-documentos-com-ordem-de-leitura-checklist-de-qualidade/index.html",
+        "blog/como-revisar-documentos-para-impressao-domestica-checklist-de-qualidade/index.html",
+        "blog/como-revisar-documentos-pdf-acessiveis-checklist-de-qualidade/index.html",
+        "blog/como-revisar-formularios-preenchiveis-checklist-de-qualidade/index.html",
+        "blog/como-revisar-manuais-tecnicos-em-pdf-checklist-de-qualidade/index.html",
+        "blog/como-revisar-portfolios-profissionais-em-pdf-checklist-de-qualidade/index.html",
+        "blog/como-revisar-tabelas-em-documentos-digitais-checklist-de-qualidade/index.html"
       ]
     },
     {
@@ -26289,17 +26334,6 @@
       ]
     },
     {
-      "text": "choose a page with the smallest text and one that crosses a page boundary. inspect both in the reader or on the paper your audience will use.",
-      "files": [
-        "en/blog/como-melhorar-arquivos-pdf-acessiveis-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-arquivos-pdf-com-tabelas-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-curriculos-em-pdf-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-documentos-para-impressao-domestica-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-documentos-pdf-acessiveis-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-manuais-tecnicos-em-pdf-erros-comuns-e-como-evita-los/index.html"
-      ]
-    },
-    {
       "text": "imagen ilustrativa: fuente de la imagen . el crédito no sustituye la autorización de uso; verifica la licencia antes de la reutilización comercial.",
       "files": [
         "es/blog/ark-domar-achatina-pasta-cimentante/index.html",
@@ -26319,17 +26353,6 @@
         "es/blog/como-melhorar-ferramentas-para-criadores-de-conteudo-erros-comuns-e-como-evita-los/index.html",
         "es/blog/como-melhorar-ferramentas-para-pequenos-negocios-erros-comuns-e-como-evita-los/index.html",
         "es/blog/como-melhorar-ferramentas-para-trabalho-remoto-erros-comuns-e-como-evita-los/index.html"
-      ]
-    },
-    {
-      "text": "elige una página con letra pequeña y otra con contenido que continúe en la siguiente. revisa ambas en el lector o soporte que usará tu público.",
-      "files": [
-        "es/blog/como-melhorar-arquivos-pdf-acessiveis-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-arquivos-pdf-com-tabelas-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-curriculos-em-pdf-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-documentos-para-impressao-domestica-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-documentos-pdf-acessiveis-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-manuais-tecnicos-em-pdf-erros-comuns-e-como-evita-los/index.html"
       ]
     },
     {
@@ -26383,6 +26406,16 @@
       ]
     },
     {
+      "text": "choose a page with the smallest text and one that crosses a page boundary. inspect both in the reader or on the paper your audience will use.",
+      "files": [
+        "en/blog/como-melhorar-arquivos-pdf-com-tabelas-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-curriculos-em-pdf-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-documentos-para-impressao-domestica-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-documentos-pdf-acessiveis-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-manuais-tecnicos-em-pdf-erros-comuns-e-como-evita-los/index.html"
+      ]
+    },
+    {
       "text": "preview the published version in the channel your audience will use. follow the main link and check that the destination delivers what the text promises.",
       "files": [
         "en/blog/como-melhorar-conteudo-de-newsletters-erros-comuns-e-como-evita-los/index.html",
@@ -26400,6 +26433,16 @@
         "en/blog/gta-6-mapa-leonida-regioes-vice-city/index.html",
         "en/blog/gta-6-plataformas-edicoes-atualizacoes-guia-compra/index.html",
         "en/blog/gta-6-veiculos-carros-motos-barcos-guia/index.html"
+      ]
+    },
+    {
+      "text": "elige una página con letra pequeña y otra con contenido que continúe en la siguiente. revisa ambas en el lector o soporte que usará tu público.",
+      "files": [
+        "es/blog/como-melhorar-arquivos-pdf-com-tabelas-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-curriculos-em-pdf-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-documentos-para-impressao-domestica-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-documentos-pdf-acessiveis-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-manuais-tecnicos-em-pdf-erros-comuns-e-como-evita-los/index.html"
       ]
     },
     {
