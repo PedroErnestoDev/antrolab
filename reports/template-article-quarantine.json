@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-26T00:11:55.698Z",
+  "generatedAt": "2026-12-26T11:33:52.624Z",
   "rule": "Slug termina em -criterios-para-escolher-a-melhor-solucao, exceto artigos consolidados reescritos com marcador ANTROLAB-CONSOLIDADO e 800+ palavras visiveis",
-  "quarantinedCount": 189,
+  "quarantinedCount": 187,
   "pages": [
     {
       "slug": "como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao",
@@ -26,11 +26,6 @@
     {
       "slug": "como-escolher-arquivos-antigos-sem-identificacao-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-arquivos-antigos-sem-identificacao-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-arquivos-baixados-da-internet-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-arquivos-baixados-da-internet-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
@@ -406,11 +401,6 @@
     {
       "slug": "como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-fotografias-antigas-digitalizadas-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-fotografias-antigas-digitalizadas-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {

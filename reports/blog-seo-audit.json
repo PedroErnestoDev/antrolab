@@ -1,23 +1,23 @@
 {
   "summary": {
-    "articlePagesScanned": 1637,
+    "articlePagesScanned": 1642,
     "issueCounts": {
-      "thin-content-review": 1124,
-      "description-length": 173,
-      "article-content-missing": 48,
-      "no-images-review": 236,
-      "no-internal-blog-links": 48,
+      "thin-content-review": 1122,
+      "description-length": 172,
+      "article-content-missing": 56,
+      "no-images-review": 242,
+      "no-internal-blog-links": 56,
       "duplicate-title": 1,
-      "duplicate-description": 82,
+      "duplicate-description": 84,
       "duplicate-body": 1
     },
-    "noindexPages": 370,
+    "noindexPages": 376,
     "pagesMissingFromSitemap": 0,
-    "noindexPagesCorrectlyExcludedFromSitemap": 370,
-    "pagesWithImages": 1267,
-    "pagesBelow250Words": 1124,
+    "noindexPagesCorrectlyExcludedFromSitemap": 376,
+    "pagesWithImages": 1266,
+    "pagesBelow250Words": 1122,
     "duplicateTitleGroups": 1,
-    "duplicateDescriptionGroups": 82,
+    "duplicateDescriptionGroups": 84,
     "duplicateBodyGroups": 1
   },
   "issues": [
@@ -688,15 +688,6 @@
       "type": "thin-content-review",
       "url": "/blog/como-escolher-arquivos-antigos-sem-identificacao-criterios-para-escolher-a-melhor-solucao/",
       "words": 150
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-arquivos-baixados-da-internet-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-arquivos-baixados-da-internet-criterios-para-escolher-a-melhor-solucao/",
-      "words": 154
     },
     {
       "type": "no-images-review",
@@ -1442,15 +1433,6 @@
       "type": "thin-content-review",
       "url": "/blog/como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao/",
       "words": 149
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-fotografias-antigas-digitalizadas-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-fotografias-antigas-digitalizadas-criterios-para-escolher-a-melhor-solucao/",
-      "words": 150
     },
     {
       "type": "no-images-review",
@@ -2605,14 +2587,21 @@
       "words": 141
     },
     {
-      "type": "description-length",
-      "url": "/blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/",
-      "length": 66
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/",
-      "words": 143
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "article-content-missing",
@@ -3105,9 +3094,21 @@
       "words": 148
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/",
-      "words": 144
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "description-length",
@@ -3884,9 +3885,21 @@
       "words": 146
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-arquivos-baixados-da-internet-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-arquivos-baixados-da-internet-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-arquivos-baixados-da-internet-passo-a-passo/",
-      "words": 145
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-arquivos-baixados-da-internet-passo-a-passo/"
     },
     {
       "type": "article-content-missing",
@@ -4389,9 +4402,21 @@
       "words": 139
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-fotografias-antigas-digitalizadas-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-fotografias-antigas-digitalizadas-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-fotografias-antigas-digitalizadas-passo-a-passo/",
-      "words": 138
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-fotografias-antigas-digitalizadas-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -5143,9 +5168,21 @@
       "words": 138
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-arquivos-baixados-da-internet-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-arquivos-baixados-da-internet-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-arquivos-baixados-da-internet-um-guia-pratico/",
-      "words": 139
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-arquivos-baixados-da-internet-um-guia-pratico/"
     },
     {
       "type": "article-content-missing",
@@ -5638,9 +5675,21 @@
       "words": 133
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-fotografias-antigas-digitalizadas-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-fotografias-antigas-digitalizadas-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-fotografias-antigas-digitalizadas-um-guia-pratico/",
-      "words": 131
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-fotografias-antigas-digitalizadas-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -6397,9 +6446,21 @@
       "words": 144
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-arquivos-baixados-da-internet-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-arquivos-baixados-da-internet-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-arquivos-baixados-da-internet-checklist-de-qualidade/",
-      "words": 146
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-arquivos-baixados-da-internet-checklist-de-qualidade/"
     },
     {
       "type": "article-content-missing",
@@ -6912,9 +6973,21 @@
       "words": 143
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-fotografias-antigas-digitalizadas-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-fotografias-antigas-digitalizadas-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-fotografias-antigas-digitalizadas-checklist-de-qualidade/",
-      "words": 144
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-fotografias-antigas-digitalizadas-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -7840,11 +7913,13 @@
         "/blog/como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-melhorar-apostilas-para-leitura-em-celular-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-apresentacoes-exportadas-em-pdf-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-compactados-zip-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-contraste-de-cores-em-interfaces-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-conversores-de-formatos-digitais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-descricoes-de-produtos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-de-produtos-para-lojas-virtuais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-ambientes-de-trabalho-erros-comuns-e-como-evita-los/",
@@ -7852,11 +7927,13 @@
         "/blog/como-organizar-anexos-de-remetentes-desconhecidos-passo-a-passo/",
         "/blog/como-organizar-apostilas-para-leitura-em-celular-passo-a-passo/",
         "/blog/como-organizar-apresentacoes-exportadas-em-pdf-passo-a-passo/",
+        "/blog/como-organizar-arquivos-baixados-da-internet-passo-a-passo/",
         "/blog/como-organizar-arquivos-compactados-zip-passo-a-passo/",
         "/blog/como-organizar-contraste-de-cores-em-interfaces-passo-a-passo/",
         "/blog/como-organizar-conversores-de-formatos-digitais-passo-a-passo/",
         "/blog/como-organizar-descricoes-de-produtos-passo-a-passo/",
         "/blog/como-organizar-estrutura-semantica-de-artigos-passo-a-passo/",
+        "/blog/como-organizar-fotografias-antigas-digitalizadas-passo-a-passo/",
         "/blog/como-organizar-fotografias-de-produtos-para-lojas-virtuais-passo-a-passo/",
         "/blog/como-organizar-organizacao-de-projetos-pessoais-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-ambientes-de-trabalho-passo-a-passo/",
@@ -7864,11 +7941,13 @@
         "/blog/como-preparar-anexos-de-remetentes-desconhecidos-um-guia-pratico/",
         "/blog/como-preparar-apostilas-para-leitura-em-celular-um-guia-pratico/",
         "/blog/como-preparar-apresentacoes-exportadas-em-pdf-um-guia-pratico/",
+        "/blog/como-preparar-arquivos-baixados-da-internet-um-guia-pratico/",
         "/blog/como-preparar-arquivos-compactados-zip-um-guia-pratico/",
         "/blog/como-preparar-contraste-de-cores-em-interfaces-um-guia-pratico/",
         "/blog/como-preparar-conversores-de-formatos-digitais-um-guia-pratico/",
         "/blog/como-preparar-descricoes-de-produtos-um-guia-pratico/",
         "/blog/como-preparar-estrutura-semantica-de-artigos-um-guia-pratico/",
+        "/blog/como-preparar-fotografias-antigas-digitalizadas-um-guia-pratico/",
         "/blog/como-preparar-fotografias-de-produtos-para-lojas-virtuais-um-guia-pratico/",
         "/blog/como-preparar-organizacao-de-projetos-pessoais-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-ambientes-de-trabalho-um-guia-pratico/",
@@ -7876,11 +7955,13 @@
         "/blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/",
         "/blog/como-revisar-apostilas-para-leitura-em-celular-checklist-de-qualidade/",
         "/blog/como-revisar-apresentacoes-exportadas-em-pdf-checklist-de-qualidade/",
+        "/blog/como-revisar-arquivos-baixados-da-internet-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-compactados-zip-checklist-de-qualidade/",
         "/blog/como-revisar-contraste-de-cores-em-interfaces-checklist-de-qualidade/",
         "/blog/como-revisar-conversores-de-formatos-digitais-checklist-de-qualidade/",
         "/blog/como-revisar-descricoes-de-produtos-checklist-de-qualidade/",
         "/blog/como-revisar-estrutura-semantica-de-artigos-checklist-de-qualidade/",
+        "/blog/como-revisar-fotografias-antigas-digitalizadas-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-de-produtos-para-lojas-virtuais-checklist-de-qualidade/",
         "/blog/como-revisar-organizacao-de-projetos-pessoais-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-ambientes-de-trabalho-checklist-de-qualidade/",
@@ -7947,15 +8028,6 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-escolher-arquivos-baixados-da-internet-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-arquivos-recebidos-de-terceiros-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-arquivos-recebidos-por-e-mail-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-links-recebidos-em-mensagens-criterios-para-escolher-a-melhor-solucao/"
-      ]
-    },
-    {
-      "type": "duplicate-description",
-      "urls": [
         "/blog/como-escolher-arquivos-compartilhados-na-nuvem-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-arquivos-duplicados-com-dados-sensiveis-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-compartilhamento-de-pastas-criterios-para-escolher-a-melhor-solucao/",
@@ -7968,7 +8040,6 @@
       "type": "duplicate-description",
       "urls": [
         "/blog/como-escolher-arquivos-digitais-para-impressao-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-fotografias-antigas-digitalizadas-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-fotografias-de-eventos-para-compartilhar-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-fotografias-de-imoveis-para-anuncios-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-fotos-de-perfil-profissional-criterios-para-escolher-a-melhor-solucao/",
@@ -8004,6 +8075,14 @@
         "/blog/como-escolher-arquivos-pdf-acessiveis-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-documentos-para-impressao-domestica-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-manuais-tecnicos-em-pdf-criterios-para-escolher-a-melhor-solucao/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
+        "/blog/como-escolher-arquivos-recebidos-de-terceiros-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-arquivos-recebidos-por-e-mail-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-links-recebidos-em-mensagens-criterios-para-escolher-a-melhor-solucao/"
       ]
     },
     {
@@ -8119,6 +8198,15 @@
     {
       "type": "duplicate-description",
       "urls": [
+        "/blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/",
+        "/blog/como-organizar-arquivos-baixados-da-internet-passo-a-passo/",
+        "/blog/como-preparar-arquivos-baixados-da-internet-um-guia-pratico/",
+        "/blog/como-revisar-arquivos-baixados-da-internet-checklist-de-qualidade/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
         "/blog/como-melhorar-arquivos-compactados-zip-erros-comuns-e-como-evita-los/",
         "/blog/como-organizar-arquivos-compactados-zip-passo-a-passo/",
         "/blog/como-preparar-arquivos-compactados-zip-um-guia-pratico/",
@@ -8185,6 +8273,15 @@
       "urls": [
         "/blog/como-melhorar-ferramentas-para-trabalho-remoto-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-ferramentas-para-uso-em-celular-erros-comuns-e-como-evita-los/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
+        "/blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/",
+        "/blog/como-organizar-fotografias-antigas-digitalizadas-passo-a-passo/",
+        "/blog/como-preparar-fotografias-antigas-digitalizadas-um-guia-pratico/",
+        "/blog/como-revisar-fotografias-antigas-digitalizadas-checklist-de-qualidade/"
       ]
     },
     {
@@ -8291,16 +8388,6 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-organizar-arquivos-baixados-da-internet-passo-a-passo/",
-        "/blog/como-organizar-arquivos-recebidos-de-terceiros-passo-a-passo/",
-        "/blog/como-organizar-arquivos-recebidos-por-e-mail-passo-a-passo/",
-        "/blog/como-organizar-contas-usadas-em-computadores-publicos-passo-a-passo/",
-        "/blog/como-organizar-links-recebidos-em-mensagens-passo-a-passo/"
-      ]
-    },
-    {
-      "type": "duplicate-description",
-      "urls": [
         "/blog/como-organizar-arquivos-compartilhados-na-nuvem-passo-a-passo/",
         "/blog/como-organizar-compartilhamento-de-pastas-passo-a-passo/",
         "/blog/como-organizar-documentos-antes-de-compartilhar-passo-a-passo/",
@@ -8316,7 +8403,6 @@
       "type": "duplicate-description",
       "urls": [
         "/blog/como-organizar-arquivos-digitais-para-impressao-passo-a-passo/",
-        "/blog/como-organizar-fotografias-antigas-digitalizadas-passo-a-passo/",
         "/blog/como-organizar-fotografias-de-eventos-para-compartilhar-passo-a-passo/",
         "/blog/como-organizar-fotografias-de-imoveis-para-anuncios-passo-a-passo/",
         "/blog/como-organizar-fotografias-para-catalogos-impressos-passo-a-passo/",
@@ -8360,6 +8446,15 @@
         "/blog/como-organizar-documentos-com-ordem-de-leitura-passo-a-passo/",
         "/blog/como-organizar-documentos-pdf-acessiveis-passo-a-passo/",
         "/blog/como-organizar-portfolios-profissionais-em-pdf-passo-a-passo/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
+        "/blog/como-organizar-arquivos-recebidos-de-terceiros-passo-a-passo/",
+        "/blog/como-organizar-arquivos-recebidos-por-e-mail-passo-a-passo/",
+        "/blog/como-organizar-contas-usadas-em-computadores-publicos-passo-a-passo/",
+        "/blog/como-organizar-links-recebidos-em-mensagens-passo-a-passo/"
       ]
     },
     {
@@ -8524,16 +8619,6 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-preparar-arquivos-baixados-da-internet-um-guia-pratico/",
-        "/blog/como-preparar-arquivos-recebidos-de-terceiros-um-guia-pratico/",
-        "/blog/como-preparar-arquivos-recebidos-por-e-mail-um-guia-pratico/",
-        "/blog/como-preparar-contas-usadas-em-computadores-publicos-um-guia-pratico/",
-        "/blog/como-preparar-links-recebidos-em-mensagens-um-guia-pratico/"
-      ]
-    },
-    {
-      "type": "duplicate-description",
-      "urls": [
         "/blog/como-preparar-arquivos-compartilhados-na-nuvem-um-guia-pratico/",
         "/blog/como-preparar-arquivos-duplicados-com-dados-sensiveis-um-guia-pratico/",
         "/blog/como-preparar-compartilhamento-de-pastas-um-guia-pratico/",
@@ -8573,6 +8658,15 @@
         "/blog/como-preparar-portfolios-profissionais-em-pdf-um-guia-pratico/",
         "/blog/como-preparar-relatorios-com-muitas-paginas-um-guia-pratico/",
         "/blog/como-preparar-tabelas-em-documentos-digitais-um-guia-pratico/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
+        "/blog/como-preparar-arquivos-recebidos-de-terceiros-um-guia-pratico/",
+        "/blog/como-preparar-arquivos-recebidos-por-e-mail-um-guia-pratico/",
+        "/blog/como-preparar-contas-usadas-em-computadores-publicos-um-guia-pratico/",
+        "/blog/como-preparar-links-recebidos-em-mensagens-um-guia-pratico/"
       ]
     },
     {
@@ -8659,7 +8753,6 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-preparar-fotografias-antigas-digitalizadas-um-guia-pratico/",
         "/blog/como-preparar-fotografias-de-eventos-para-compartilhar-um-guia-pratico/",
         "/blog/como-preparar-fotografias-de-imoveis-para-anuncios-um-guia-pratico/",
         "/blog/como-preparar-fotografias-para-catalogos-impressos-um-guia-pratico/",
@@ -8737,17 +8830,7 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-revisar-arquivos-baixados-da-internet-checklist-de-qualidade/",
-        "/blog/como-revisar-arquivos-recebidos-de-terceiros-checklist-de-qualidade/",
-        "/blog/como-revisar-arquivos-recebidos-por-e-mail-checklist-de-qualidade/",
-        "/blog/como-revisar-links-recebidos-em-mensagens-checklist-de-qualidade/"
-      ]
-    },
-    {
-      "type": "duplicate-description",
-      "urls": [
         "/blog/como-revisar-arquivos-digitais-para-impressao-checklist-de-qualidade/",
-        "/blog/como-revisar-fotografias-antigas-digitalizadas-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-de-eventos-para-compartilhar-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-de-imoveis-para-anuncios-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-para-catalogos-impressos-checklist-de-qualidade/",
@@ -8806,6 +8889,14 @@
         "/blog/como-revisar-manuais-tecnicos-em-pdf-checklist-de-qualidade/",
         "/blog/como-revisar-portfolios-profissionais-em-pdf-checklist-de-qualidade/",
         "/blog/como-revisar-tabelas-em-documentos-digitais-checklist-de-qualidade/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
+        "/blog/como-revisar-arquivos-recebidos-de-terceiros-checklist-de-qualidade/",
+        "/blog/como-revisar-arquivos-recebidos-por-e-mail-checklist-de-qualidade/",
+        "/blog/como-revisar-links-recebidos-em-mensagens-checklist-de-qualidade/"
       ]
     },
     {
@@ -8918,11 +9009,13 @@
         "/blog/como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-melhorar-apostilas-para-leitura-em-celular-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-apresentacoes-exportadas-em-pdf-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-compactados-zip-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-contraste-de-cores-em-interfaces-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-conversores-de-formatos-digitais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-descricoes-de-produtos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-de-produtos-para-lojas-virtuais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-ambientes-de-trabalho-erros-comuns-e-como-evita-los/",
@@ -8930,11 +9023,13 @@
         "/blog/como-organizar-anexos-de-remetentes-desconhecidos-passo-a-passo/",
         "/blog/como-organizar-apostilas-para-leitura-em-celular-passo-a-passo/",
         "/blog/como-organizar-apresentacoes-exportadas-em-pdf-passo-a-passo/",
+        "/blog/como-organizar-arquivos-baixados-da-internet-passo-a-passo/",
         "/blog/como-organizar-arquivos-compactados-zip-passo-a-passo/",
         "/blog/como-organizar-contraste-de-cores-em-interfaces-passo-a-passo/",
         "/blog/como-organizar-conversores-de-formatos-digitais-passo-a-passo/",
         "/blog/como-organizar-descricoes-de-produtos-passo-a-passo/",
         "/blog/como-organizar-estrutura-semantica-de-artigos-passo-a-passo/",
+        "/blog/como-organizar-fotografias-antigas-digitalizadas-passo-a-passo/",
         "/blog/como-organizar-fotografias-de-produtos-para-lojas-virtuais-passo-a-passo/",
         "/blog/como-organizar-organizacao-de-projetos-pessoais-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-ambientes-de-trabalho-passo-a-passo/",
@@ -8942,11 +9037,13 @@
         "/blog/como-preparar-anexos-de-remetentes-desconhecidos-um-guia-pratico/",
         "/blog/como-preparar-apostilas-para-leitura-em-celular-um-guia-pratico/",
         "/blog/como-preparar-apresentacoes-exportadas-em-pdf-um-guia-pratico/",
+        "/blog/como-preparar-arquivos-baixados-da-internet-um-guia-pratico/",
         "/blog/como-preparar-arquivos-compactados-zip-um-guia-pratico/",
         "/blog/como-preparar-contraste-de-cores-em-interfaces-um-guia-pratico/",
         "/blog/como-preparar-conversores-de-formatos-digitais-um-guia-pratico/",
         "/blog/como-preparar-descricoes-de-produtos-um-guia-pratico/",
         "/blog/como-preparar-estrutura-semantica-de-artigos-um-guia-pratico/",
+        "/blog/como-preparar-fotografias-antigas-digitalizadas-um-guia-pratico/",
         "/blog/como-preparar-fotografias-de-produtos-para-lojas-virtuais-um-guia-pratico/",
         "/blog/como-preparar-organizacao-de-projetos-pessoais-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-ambientes-de-trabalho-um-guia-pratico/",
@@ -8954,11 +9051,13 @@
         "/blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/",
         "/blog/como-revisar-apostilas-para-leitura-em-celular-checklist-de-qualidade/",
         "/blog/como-revisar-apresentacoes-exportadas-em-pdf-checklist-de-qualidade/",
+        "/blog/como-revisar-arquivos-baixados-da-internet-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-compactados-zip-checklist-de-qualidade/",
         "/blog/como-revisar-contraste-de-cores-em-interfaces-checklist-de-qualidade/",
         "/blog/como-revisar-conversores-de-formatos-digitais-checklist-de-qualidade/",
         "/blog/como-revisar-descricoes-de-produtos-checklist-de-qualidade/",
         "/blog/como-revisar-estrutura-semantica-de-artigos-checklist-de-qualidade/",
+        "/blog/como-revisar-fotografias-antigas-digitalizadas-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-de-produtos-para-lojas-virtuais-checklist-de-qualidade/",
         "/blog/como-revisar-organizacao-de-projetos-pessoais-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-ambientes-de-trabalho-checklist-de-qualidade/",
@@ -9101,6 +9200,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "907817b"
+    },
+    {
+      "url": "/blog/ananta-lancamento-15-janeiro-2027-gratis-pre-registro/",
+      "title": "ANANTA chega grátis em 15 de janeiro de 2027: pré-registro e plataformas | AntroLab",
+      "h1": "ANANTA chega grátis em 15 de janeiro de 2027: pré-registro e plataformas",
+      "description": "ANANTA, RPG urbano gratuito da NetEase, chega em 15 de janeiro de 2027 ao PS5, PC e celular. Veja horário no Brasil, pré-registro, recompensas e pacote do PS5.",
+      "canonical": "https://antrolab.com.br/blog/ananta-lancamento-15-janeiro-2027-gratis-pre-registro/",
+      "robots": "index,follow",
+      "words": 1566,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 6,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "38f5ec26"
     },
     {
       "url": "/blog/android-depuracao-usb-desativar-seguranca/",
@@ -12839,18 +12953,18 @@
     },
     {
       "url": "/blog/como-escolher-arquivos-baixados-da-internet-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher arquivos baixados da internet: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher arquivos baixados da internet: critérios para escolher a melhor solução",
-      "description": "Se duas formas de obter o material estiverem disponíveis, avalie em qual delas você consegue identificar quem o publicou e verificar o acesso sem usar...",
+      "title": "Arquivos baixados da internet: como abrir sem cair em golpe | AntroLab",
+      "h1": "Arquivos baixados da internet: como abrir sem cair em golpe",
+      "description": "Antes de abrir um download, confira origem, extensão, assinatura e antivírus. Veja o passo a passo para baixar programas e documentos sem instalar malware.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-baixados-da-internet-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 154,
-      "images": 0,
+      "robots": "index,follow",
+      "words": 1519,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "3479a8f9"
+      "inSitemap": true,
+      "bodyFingerprint": "6cdce4c5"
     },
     {
       "url": "/blog/como-escolher-arquivos-compactados-zip-criterios-para-escolher-a-melhor-solucao/",
@@ -14054,18 +14168,18 @@
     },
     {
       "url": "/blog/como-escolher-fotografias-antigas-digitalizadas-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher fotografias antigas digitalizadas: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher fotografias antigas digitalizadas: critérios para escolher a melhor solução",
-      "description": "Compare os candidatos lado a lado no tamanho de publicação. Verifique se o detalhe que motivou a escolha da foto sobrevive ao corte e à redução. Considere...",
+      "title": "Fotos antigas digitalizadas: como guardar sem perder qualidade | AntroLab",
+      "h1": "Fotos antigas digitalizadas: como guardar sem perder qualidade",
+      "description": "Digitalize fotos antigas com resolução certa, arquivo mestre sem perda, nomes claros e backup 3-2-1. Guia para não perder a memória da família.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-fotografias-antigas-digitalizadas-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 150,
-      "images": 0,
+      "robots": "index,follow",
+      "words": 1564,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 5,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "b2e2bec3"
+      "inSitemap": true,
+      "bodyFingerprint": "e51772d5"
     },
     {
       "url": "/blog/como-escolher-fotografias-de-eventos-para-compartilhar-criterios-para-escolher-a-melhor-solucao/",
@@ -15929,18 +16043,18 @@
     },
     {
       "url": "/blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar arquivos baixados da internet: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar arquivos baixados da internet: erros comuns e como evitá-los",
-      "description": "Uma extensão oculta pode fazer um executável parecer um documento.",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Arquivos baixados da internet: como abrir sem cair em golpe .",
       "canonical": "https://antrolab.com.br/blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow",
-      "words": 143,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "fd55e9ba"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-arquivos-compactados-zip-erros-comuns-e-como-evita-los/",
@@ -17144,18 +17258,18 @@
     },
     {
       "url": "/blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar fotografias antigas digitalizadas: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar fotografias antigas digitalizadas: erros comuns e como evitá-los",
-      "description": "Uma correção automática intensa pode apagar textura ou detalhes do papel.",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Fotos antigas digitalizadas: como guardar sem perder qualidade .",
       "canonical": "https://antrolab.com.br/blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow",
-      "words": 144,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "c3ccf2b8"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-fotografias-de-eventos-para-compartilhar-erros-comuns-e-como-evita-los/",
@@ -18944,18 +19058,18 @@
     },
     {
       "url": "/blog/como-organizar-arquivos-baixados-da-internet-passo-a-passo/",
-      "title": "Como organizar arquivos baixados da internet: passo a passo | AntroLab",
-      "h1": "Como organizar arquivos baixados da internet: passo a passo",
-      "description": "Registre a origem junto ao material que decidir guardar. Isso permite voltar à mensagem original quando outra pessoa recebe uma cópia sem o contexto da...",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Arquivos baixados da internet: como abrir sem cair em golpe .",
       "canonical": "https://antrolab.com.br/blog/como-organizar-arquivos-baixados-da-internet-passo-a-passo/",
-      "robots": "index,follow",
-      "words": 145,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "7cdf5b12"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-arquivos-compactados-zip-passo-a-passo/",
@@ -20159,18 +20273,18 @@
     },
     {
       "url": "/blog/como-organizar-fotografias-antigas-digitalizadas-passo-a-passo/",
-      "title": "Como organizar fotografias antigas digitalizadas: passo a passo | AntroLab",
-      "h1": "Como organizar fotografias antigas digitalizadas: passo a passo",
-      "description": "Identifique o original e derive dele as versões de uso. Inclua a finalidade no nome das exportações para distinguir uma imagem de impressão de uma...",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Fotos antigas digitalizadas: como guardar sem perder qualidade .",
       "canonical": "https://antrolab.com.br/blog/como-organizar-fotografias-antigas-digitalizadas-passo-a-passo/",
-      "robots": "index,follow",
-      "words": 138,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "9731b4bd"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-fotografias-de-eventos-para-compartilhar-passo-a-passo/",
@@ -21944,18 +22058,18 @@
     },
     {
       "url": "/blog/como-preparar-arquivos-baixados-da-internet-um-guia-pratico/",
-      "title": "Como preparar arquivos baixados da internet: um guia prático | AntroLab",
-      "h1": "Como preparar arquivos baixados da internet: um guia prático",
-      "description": "Se a mensagem pede urgência, procure a conversa anterior por conta própria. Confirme o nome do arquivo esperado antes de abrir o anexo ou seguir o...",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Arquivos baixados da internet: como abrir sem cair em golpe .",
       "canonical": "https://antrolab.com.br/blog/como-preparar-arquivos-baixados-da-internet-um-guia-pratico/",
-      "robots": "index,follow",
-      "words": 139,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "ee216a48"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-arquivos-compactados-zip-um-guia-pratico/",
@@ -23159,18 +23273,18 @@
     },
     {
       "url": "/blog/como-preparar-fotografias-antigas-digitalizadas-um-guia-pratico/",
-      "title": "Como preparar fotografias antigas digitalizadas: um guia prático | AntroLab",
-      "h1": "Como preparar fotografias antigas digitalizadas: um guia prático",
-      "description": "Prepare uma prova com o enquadramento e o tamanho de destino. Escolha um detalhe que precise continuar reconhecível, como uma inscrição pequena ou a borda...",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Fotos antigas digitalizadas: como guardar sem perder qualidade .",
       "canonical": "https://antrolab.com.br/blog/como-preparar-fotografias-antigas-digitalizadas-um-guia-pratico/",
-      "robots": "index,follow",
-      "words": 131,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "1fd9e3ae"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-fotografias-de-eventos-para-compartilhar-um-guia-pratico/",
@@ -24989,18 +25103,18 @@
     },
     {
       "url": "/blog/como-revisar-arquivos-baixados-da-internet-checklist-de-qualidade/",
-      "title": "Como revisar arquivos baixados da internet: checklist de qualidade | AntroLab",
-      "h1": "Como revisar arquivos baixados da internet: checklist de qualidade",
-      "description": "Faça a conferência pelo canal que você já usava antes de receber a mensagem. Responder dentro da própria conversa pode levar a dúvida de volta à mesma...",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Arquivos baixados da internet: como abrir sem cair em golpe .",
       "canonical": "https://antrolab.com.br/blog/como-revisar-arquivos-baixados-da-internet-checklist-de-qualidade/",
-      "robots": "index,follow",
-      "words": 146,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "6533cfdd"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-arquivos-compactados-zip-checklist-de-qualidade/",
@@ -26204,18 +26318,18 @@
     },
     {
       "url": "/blog/como-revisar-fotografias-antigas-digitalizadas-checklist-de-qualidade/",
-      "title": "Como revisar fotografias antigas digitalizadas: checklist de qualidade | AntroLab",
-      "h1": "Como revisar fotografias antigas digitalizadas: checklist de qualidade",
-      "description": "Examine primeiro a imagem inteira e depois amplie as regiões importantes. Procure cortes que mudem o sentido da cena e confirme a correspondência entre...",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Fotos antigas digitalizadas: como guardar sem perder qualidade .",
       "canonical": "https://antrolab.com.br/blog/como-revisar-fotografias-antigas-digitalizadas-checklist-de-qualidade/",
-      "robots": "index,follow",
-      "words": 144,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "a8eb104a"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-fotografias-de-eventos-para-compartilhar-checklist-de-qualidade/",
@@ -28948,6 +29062,21 @@
       "bodyFingerprint": "fc512845"
     },
     {
+      "url": "/blog/free-fire-fim-de-ano-frifas-nova-alvorada-guia-recompensas/",
+      "title": "Free Fire Fim de Ano Frifas: recompensas até 5 de janeiro | AntroLab",
+      "h1": "Free Fire Fim de Ano Frifas: recompensas até 5 de janeiro",
+      "description": "Free Fire Fim de Ano Frifas vai até 5 de janeiro com Castelo de Gelo, Frey e skin da Carapina. Veja como pegar as recompensas e o que muda em Bermuda.",
+      "canonical": "https://antrolab.com.br/blog/free-fire-fim-de-ano-frifas-nova-alvorada-guia-recompensas/",
+      "robots": "index,follow",
+      "words": 1647,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 6,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "fbf913eb"
+    },
+    {
       "url": "/blog/frostpunk-2-the-surge-expansao-final-ja-disponivel/",
       "title": "Frostpunk 2: The Surge já está disponível — a expansão final transforma nevascas em energia | AntroLab",
       "h1": "Frostpunk 2: The Surge já está disponível — a expansão final transforma nevascas em energia",
@@ -29171,6 +29300,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "392591d0"
+    },
+    {
+      "url": "/blog/genshin-impact-como-comecar-guia-iniciante-requisitos/",
+      "title": "Genshin Impact: como começar do zero, requisitos e primeiros passos | AntroLab",
+      "h1": "Genshin Impact: como começar do zero, requisitos e primeiros passos",
+      "description": "Genshin Impact é grátis no PC, celular, PS5 e Xbox. Guia para começar do zero: requisitos, conta, Rank de Aventura, Resina, Orações e erros a evitar.",
+      "canonical": "https://antrolab.com.br/blog/genshin-impact-como-comecar-guia-iniciante-requisitos/",
+      "robots": "index,follow",
+      "words": 1627,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 6,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "2d162c4a"
     },
     {
       "url": "/blog/gerenciador-de-senhas-como-usar/",
@@ -30326,6 +30470,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "8633a845"
+    },
+    {
+      "url": "/blog/league-of-legends-temporada-2027-ranqueada-relampago-guia/",
+      "title": "League of Legends 2027: Ranqueada Relâmpago em 6 de janeiro | AntroLab",
+      "h1": "League of Legends 2027: Ranqueada Relâmpago em 6 de janeiro",
+      "description": "League of Legends começa 2027 com a Ranqueada Relâmpago: todo mundo no Ferro IV e PdL alto. Veja datas, skins Atemporais e como se preparar.",
+      "canonical": "https://antrolab.com.br/blog/league-of-legends-temporada-2027-ranqueada-relampago-guia/",
+      "robots": "index,follow",
+      "words": 1612,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 6,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "1a93b289"
     },
     {
       "url": "/blog/lg-oled-c5-vs-samsung-s90f/",
@@ -32381,6 +32540,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "74a1829c"
+    },
+    {
+      "url": "/blog/roblox-giftsplosion-2026-hoje-22h-como-pegar-presentes-gratis/",
+      "title": "Roblox Giftsplosion 2026: presentes grátis hoje às 22h | AntroLab",
+      "h1": "Roblox Giftsplosion 2026: presentes grátis hoje às 22h",
+      "description": "Roblox Giftsplosion abre a segunda leva de presentes hoje, 26 de dezembro, às 22h de Brasília. Veja como pegar itens grátis até 31 de dezembro.",
+      "canonical": "https://antrolab.com.br/blog/roblox-giftsplosion-2026-hoje-22h-como-pegar-presentes-gratis/",
+      "robots": "index,follow",
+      "words": 1588,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 6,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "9848f8ac"
     },
     {
       "url": "/blog/rog-xbox-ally-x-vs-legion-go-2/",

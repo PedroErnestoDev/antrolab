@@ -1,7 +1,7 @@
 {
-  "scanned": 2561,
-  "affected": 1536,
-  "indexableAffected": 1210,
+  "scanned": 2566,
+  "affected": 1524,
+  "indexableAffected": 1200,
   "identicalBodyGroups": [
     [
       "blog/diminuir-imagens-para-email/index.html",
@@ -930,15 +930,6 @@
       "sharedRatio": 1
     },
     {
-      "file": "en/blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/index.html",
-      "lang": "en",
-      "indexable": true,
-      "paragraphs": 1,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 1
-    },
-    {
       "file": "en/blog/como-melhorar-fotografias-de-eventos-para-compartilhar-erros-comuns-e-como-evita-los/index.html",
       "lang": "en",
       "indexable": true,
@@ -1723,15 +1714,6 @@
     },
     {
       "file": "es/blog/como-melhorar-formularios-para-leitores-de-tela-erros-comuns-e-como-evita-los/index.html",
-      "lang": "es",
-      "indexable": true,
-      "paragraphs": 1,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 1
-    },
-    {
-      "file": "es/blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/index.html",
       "lang": "es",
       "indexable": true,
       "paragraphs": 1,
@@ -2543,15 +2525,6 @@
       "sharedRatio": 0.5
     },
     {
-      "file": "blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
       "file": "blog/como-melhorar-arquivos-compartilhados-na-nuvem-erros-comuns-e-como-evita-los/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -3210,15 +3183,6 @@
     },
     {
       "file": "blog/como-melhorar-formularios-preenchiveis-erros-comuns-e-como-evita-los/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/index.html",
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 2,
@@ -4226,15 +4190,6 @@
       "sharedRatio": 0.5
     },
     {
-      "file": "blog/como-organizar-arquivos-baixados-da-internet-passo-a-passo/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
       "file": "blog/como-organizar-arquivos-compartilhados-na-nuvem-passo-a-passo/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -4902,15 +4857,6 @@
     },
     {
       "file": "blog/como-organizar-formularios-preenchiveis-passo-a-passo/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-organizar-fotografias-antigas-digitalizadas-passo-a-passo/index.html",
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 2,
@@ -5918,15 +5864,6 @@
       "sharedRatio": 0.5
     },
     {
-      "file": "blog/como-preparar-arquivos-baixados-da-internet-um-guia-pratico/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
       "file": "blog/como-preparar-arquivos-compartilhados-na-nuvem-um-guia-pratico/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -6585,15 +6522,6 @@
     },
     {
       "file": "blog/como-preparar-formularios-preenchiveis-um-guia-pratico/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-preparar-fotografias-antigas-digitalizadas-um-guia-pratico/index.html",
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 2,
@@ -7601,15 +7529,6 @@
       "sharedRatio": 0.5
     },
     {
-      "file": "blog/como-revisar-arquivos-baixados-da-internet-checklist-de-qualidade/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
       "file": "blog/como-revisar-arquivos-compartilhados-na-nuvem-checklist-de-qualidade/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -8259,15 +8178,6 @@
     },
     {
       "file": "blog/como-revisar-formularios-preenchiveis-checklist-de-qualidade/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-revisar-fotografias-antigas-digitalizadas-checklist-de-qualidade/index.html",
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 2,
@@ -11223,6 +11133,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/ananta-lancamento-15-janeiro-2027-gratis-pre-registro/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 19,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/android-depuracao-usb-desativar-seguranca/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -11784,6 +11703,17 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/como-escolher-arquivos-baixados-da-internet-criterios-para-escolher-a-melhor-solucao/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 17,
+      "shared": 0,
+      "emptyHeadings": [
+        "neste artigo a origem decide quase tudo: baixe da fonte oficial extensões e tipos de arquivo: o que cada um pode fazer passo a passo antes de abrir qualquer download avisos do chrome, do edge e do windows: o que significam erros comuns e limites da proteção abri um arquivo suspeito: e agora? e o checklist final perguntas frequentes fontes a origem decide quase tudo: baixe da fonte oficial o critério mais importante não é o arquivo, é a procedência. programa se baixa do site do desenvolvedor ou da loja oficial; documento de banco ou governo se baixa entrando você mesmo no site ou app oficial, nunca pelo link da mensagem. o cert.br recomenda usar apenas programas originais e baixar aplicativos somente de lojas oficiais, porque versões piratas e instaladores de terceiros são vetor clássico de malware. digite o endereço você mesmo ou use favorito salvo, em vez de clicar no primeiro anúncio da busca, que pode imitar a página oficial. confira o domínio letra por letra: golpe comum troca uma letra ou acrescenta palavra. desconfie de urgência: \"boleto vence hoje\", \"conta será bloqueada\" — pressa serve para pular sua conferência. anexo inesperado é suspeito mesmo de conhecido: conta invadida e remetente falsificado parecem legítimos; confirme por outro canal. exemplo típico: a pessoa procura um programa gratuito, clica no botão grande de \"download\" de um site de terceiros e instala junto uma barra de navegador e um \"otimizador\". o programa oficial, da página do desenvolvedor, não traria nada disso. extensões e tipos de arquivo: o que cada um pode fazer saber o que o arquivo pode fazer muda o nível de cuidado. documento comum não deveria pedir para executar nada; instalador, por definição, altera o sistema. ative a exibição de extensões e desconfie de extensão dupla, como boleto.pdf.exe. tipo exemplos cuidado executáveis e instaladores .exe, .msi, .apk, .dmg, .bat, .scr máximo: só fonte oficial, assinatura conferida, antivírus ativo compactados .zip, .rar, .7z alto: podem esconder executável; senha enviada junto é alerta documentos com macro .docm, .xlsm e os que pedem habilitar macros alto: macro é código; documento legítimo raramente exige documentos comuns .pdf, .docx, .jpg, .mp4 moderado: risco menor, mas exploram programas desatualizados o google alerta que compactado com senha é usado para escapar da detecção automática, porque o navegador não inspeciona o conteúdo. se um desconhecido manda zip com a senha na mensagem, trate como golpe até prova em contrário. passo a passo antes de abrir qualquer download pause e identifique. você pediu esse arquivo e sabe quem enviou? se não, pare aqui. confira nome e extensão com extensões visíveis. extensão dupla ou inesperada: apague. respeite os avisos do navegador. chrome e edge sinalizam downloads perigosos ou incomuns; aviso é a proteção funcionando. verifique com o antivírus antes de abrir, com antivírus e sistema atualizados. em instalador, confira o editor na tela de permissão do windows: \"editor desconhecido\" em programa famoso indica cópia falsa. instale com atenção: prefira instalação personalizada e recuse extras que você não pediu. organize o que fica com nome claro e apague instaladores antigos; arquivo esquecido é aberto meses depois sem ninguém lembrar a origem. esse ritual leva menos de um minuto e segue a recomendação da microsoft para o edge: fontes confiáveis, smartscreen ativo e verificação do arquivo com antivírus antes de abrir. avisos do chrome, do edge e do windows: o que significam entender cada aviso evita tanto o pânico quanto o clique automático em \"manter mesmo assim\". bloqueado como perigoso: malware ou software enganoso identificado. não force; apague e busque a fonte oficial. suspeito ou incomum: arquivo raro, novo ou que esconde conteúdo. pode ser legítimo, mas confirme a origem por outro caminho antes de manter. \"o windows protegeu seu computador\" (smartscreen): programa pouco conhecido. desenvolvedor pequeno pode gerar esse aviso; programa famoso gerando, provavelmente é cópia falsa. confira editor e origem antes de \"executar assim mesmo\". conexão não segura: download sem https; baixe de novo pela página oficial segura. nunca resolva aviso desativando a proteção. o google observa que invasores pedem para a vítima ignorar alertas justamente para evitar detecção: se um site manda desligar antivírus ou smartscreen para \"conseguir baixar\", você já sabe a intenção dele. erros comuns e limites da proteção"
+      ],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/como-escolher-arquivos-compactados-zip-criterios-para-escolher-a-melhor-solucao/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -11826,6 +11756,17 @@
       "paragraphs": 19,
       "shared": 0,
       "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-escolher-fotografias-antigas-digitalizadas-criterios-para-escolher-a-melhor-solucao/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 18,
+      "shared": 0,
+      "emptyHeadings": [
+        "neste artigo scanner, celular ou serviço profissional: qual escolher resolução e formato: capture uma vez, use para sempre passo a passo para digitalizar sem danificar os originais nomes, pastas e descrições que sobrevivem ao tempo backup: a regra 3-2-1 aplicada às fotos da família erros comuns, limites e checklist final perguntas frequentes fontes scanner, celular ou serviço profissional: qual escolher o caminho certo é o proporcional ao valor e ao estado das fotos: álbum comum pede scanner de mesa ou celular bem usado; fotos únicas, frágeis, muito pequenas, negativos e slides pedem scanner dedicado ou serviço especializado. método quando vale a pena limite principal scanner de mesa dezenas ou centenas de fotos em bom estado; você controla resolução e formato é lento: de 30 segundos a alguns minutos por foto celular com app de digitalização poucas fotos, pressa, ou fotos coladas em álbum reflexo, perspectiva e resolução menor para ampliar serviço profissional negativos, slides, fotos danificadas ou acervo grande sem tempo custo por imagem e confiar os originais a terceiros exemplo: 300 fotos 10x15 dos anos 1990 pedem scanner de mesa em lotes; já a foto de casamento colada no álbum deve ser fotografada no lugar, sem forçar a retirada. scanner com alimentador automático não serve para papel frágil ou valioso: pode enroscar e rasgar o original, alerta o arquivo nacional americano. resolução e formato: capture uma vez, use para sempre resolução não se corrige depois sem refazer tudo. a biblioteca do congresso dos eua orienta 300 dpi para fotos comuns (10x15 e 13x18 cm) e 400 a 600 dpi quando há chance de ampliar. fotos pequenas pedem mais; negativos e slides exigem equipamento próprio. foto comum, para ver e compartilhar: 300 dpi já é nítido em tela e impressão no mesmo tamanho. foto importante ou que pode virar quadro: 600 dpi dá margem para ampliar e recortar rostos. foto pequena (3x4 antiga, de carteira): 600 dpi ou mais, senão a ampliação vira borrão. verso com anotações: digitalize também, a 300 dpi; nome e data no verso são parte da história. no formato, separe mestre de cópia. o tiff guarda tudo o que o scanner capturou e é o preferido para preservação, ao preço de arquivo grande. o jpeg descarta dados a cada salvamento: ótimo para o whatsapp, ruim como único registro. mestre em tiff (ou jpeg máximo, se o espaço apertar) em pasta que ninguém edita; cópias jpeg menores para compartilhar. restaurar, sempre sobre a cópia. passo a passo para digitalizar sem danificar os originais separe e priorize. agrupe por época ou evento e comece pelas fotos únicas e frágeis, não pelas mais fáceis. prepare o ambiente. mãos limpas e secas, mesa limpa, sem bebida por perto. segure as fotos pelas bordas. limpe o vidro do scanner com pano macio levemente umedecido, sem borrifar produto no vidro; poeira vira mancha em todas as imagens. configure e teste. resolução conforme o tamanho, modo cor mesmo para preto e branco (preserva o tom do papel) e correções automáticas agressivas desligadas. confira uma foto ampliada na tela antes de seguir. digitalize frente e verso quando houver escrita ou carimbo, com o mesmo nome terminando em -frente e -verso. nomeie na hora , enquanto você sabe quem está na foto. confira o lote em tamanho grande antes de guardar as fotos. faça o backup do lote no mesmo dia. com o celular, o google fotos indica o photoscan, que combina capturas para remover reflexo: foto em superfície plana com fundo contrastante, celular paralelo a ela. trate o resultado como cópia de acesso, não como mestre. nomes, pastas e descrições que sobrevivem ao tempo arquivo chamado img_0042.jpg não diz nada daqui a dez anos. a biblioteca do congresso recomenda nomes descritivos e consistentes; o arquivo nacional sugere registrar quem, o quê, onde e quando. um padrão simples para família: pastas por década e evento: fotos-de-familia/1980/1987-aniversario-vovo/. nome com data e assunto: 1987-06_aniversario-vovo_mesa-do-bolo_001.tif — sem acentos nem espaços, para abrir em qualquer sistema. data incerta marcada como incerta: 1987-aprox_ é mais honesto que inventar um dia exato. um arquivo de texto na pasta com quem são as pessoas: é ele que salva a coleção quando quem sabia as histórias não está mais aqui. exemplo: sente meia hora com quem conhece as histórias e anote nomes e lugares. vale mais que resolução extra: foto sem identificação vira, em uma geração, foto de desconhecidos. backup: a regra 3-2-1 aplicada às fotos da família deixar tudo num único notebook troca um risco (a caixa pegar umidade) por outro (o disco queimar). a regra do arquivo nacional é a 3-2-1: três cópias, em dois tipos de mídia, com uma fora do local . na vida real: cópia 1: a pasta principal no computador. cópia 2: hd externo ou ssd em casa, atualizado a cada lote. cópia 3: nuvem ou um hd na casa de um parente. confira uma vez por ano se os arquivos abrem e migre de mídia a cada poucos anos: pen drive e hd também envelhecem. nuvem de fotos costuma comprimir nos planos econômicos, então o mestre em tiff deve existir também fora dela, em mídia sua. erros comuns, limites e checklist final"
+      ],
       "sharedRatio": 0
     },
     {
@@ -12471,6 +12412,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/free-fire-fim-de-ano-frifas-nova-alvorada-guia-recompensas/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 19,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/frostpunk-2-the-surge-expansao-final-ja-disponivel/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -12596,6 +12546,15 @@
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 17,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/genshin-impact-como-comecar-guia-iniciante-requisitos/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 18,
       "shared": 0,
       "emptyHeadings": [],
       "sharedRatio": 0
@@ -13154,6 +13113,15 @@
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 11,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/league-of-legends-temporada-2027-ranqueada-relampago-guia/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 17,
       "shared": 0,
       "emptyHeadings": [],
       "sharedRatio": 0
@@ -13993,6 +13961,15 @@
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 3,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/roblox-giftsplosion-2026-hoje-22h-como-pegar-presentes-gratis/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 20,
       "shared": 0,
       "emptyHeadings": [],
       "sharedRatio": 0
@@ -14922,15 +14899,6 @@
       "emptyHeadings": [
         "what is an app's cache?"
       ],
-      "sharedRatio": 0
-    },
-    {
-      "file": "en/blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/index.html",
-      "lang": "en",
-      "indexable": true,
-      "paragraphs": 0,
-      "shared": 0,
-      "emptyHeadings": [],
       "sharedRatio": 0
     },
     {
@@ -16293,15 +16261,6 @@
       "emptyHeadings": [
         "¿qué es la caché de una aplicación?"
       ],
-      "sharedRatio": 0
-    },
-    {
-      "file": "es/blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/index.html",
-      "lang": "es",
-      "indexable": true,
-      "paragraphs": 0,
-      "shared": 0,
-      "emptyHeadings": [],
       "sharedRatio": 0
     },
     {
@@ -17952,15 +17911,6 @@
       "sharedRatio": 0
     },
     {
-      "file": "zh/blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/index.html",
-      "lang": "zh-Hans",
-      "indexable": true,
-      "paragraphs": 0,
-      "shared": 0,
-      "emptyHeadings": [],
-      "sharedRatio": 0
-    },
-    {
       "file": "zh/blog/como-melhorar-arquivos-compartilhados-na-nuvem-erros-comuns-e-como-evita-los/index.html",
       "lang": "zh-Hans",
       "indexable": true,
@@ -18628,15 +18578,6 @@
     },
     {
       "file": "zh/blog/como-melhorar-formularios-preenchiveis-erros-comuns-e-como-evita-los/index.html",
-      "lang": "zh-Hans",
-      "indexable": true,
-      "paragraphs": 0,
-      "shared": 0,
-      "emptyHeadings": [],
-      "sharedRatio": 0
-    },
-    {
-      "file": "zh/blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/index.html",
       "lang": "zh-Hans",
       "indexable": true,
       "paragraphs": 0,
@@ -20770,15 +20711,6 @@
       "sharedRatio": 0.5
     },
     {
-      "file": "blog/como-escolher-arquivos-baixados-da-internet-criterios-para-escolher-a-melhor-solucao/index.html",
-      "lang": "pt-BR",
-      "indexable": false,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
       "file": "blog/como-escolher-arquivos-compartilhados-na-nuvem-criterios-para-escolher-a-melhor-solucao/index.html",
       "lang": "pt-BR",
       "indexable": false,
@@ -21446,15 +21378,6 @@
     },
     {
       "file": "blog/como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao/index.html",
-      "lang": "pt-BR",
-      "indexable": false,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-escolher-fotografias-antigas-digitalizadas-criterios-para-escolher-a-melhor-solucao/index.html",
       "lang": "pt-BR",
       "indexable": false,
       "paragraphs": 2,
@@ -22804,6 +22727,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/como-melhorar-arquivos-compactados-zip-erros-comuns-e-como-evita-los/index.html",
       "lang": "pt-BR",
       "indexable": false,
@@ -22841,6 +22773,15 @@
     },
     {
       "file": "blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/index.html",
       "lang": "pt-BR",
       "indexable": false,
       "paragraphs": 0,
@@ -22912,6 +22853,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/como-organizar-arquivos-baixados-da-internet-passo-a-passo/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/como-organizar-arquivos-compactados-zip-passo-a-passo/index.html",
       "lang": "pt-BR",
       "indexable": false,
@@ -22949,6 +22899,15 @@
     },
     {
       "file": "blog/como-organizar-estrutura-semantica-de-artigos-passo-a-passo/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-organizar-fotografias-antigas-digitalizadas-passo-a-passo/index.html",
       "lang": "pt-BR",
       "indexable": false,
       "paragraphs": 0,
@@ -23020,6 +22979,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/como-preparar-arquivos-baixados-da-internet-um-guia-pratico/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/como-preparar-arquivos-compactados-zip-um-guia-pratico/index.html",
       "lang": "pt-BR",
       "indexable": false,
@@ -23057,6 +23025,15 @@
     },
     {
       "file": "blog/como-preparar-estrutura-semantica-de-artigos-um-guia-pratico/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-preparar-fotografias-antigas-digitalizadas-um-guia-pratico/index.html",
       "lang": "pt-BR",
       "indexable": false,
       "paragraphs": 0,
@@ -23128,6 +23105,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/como-revisar-arquivos-baixados-da-internet-checklist-de-qualidade/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/como-revisar-arquivos-compactados-zip-checklist-de-qualidade/index.html",
       "lang": "pt-BR",
       "indexable": false,
@@ -23165,6 +23151,15 @@
     },
     {
       "file": "blog/como-revisar-estrutura-semantica-de-artigos-checklist-de-qualidade/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-revisar-fotografias-antigas-digitalizadas-checklist-de-qualidade/index.html",
       "lang": "pt-BR",
       "indexable": false,
       "paragraphs": 0,
@@ -23227,6 +23222,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "en/blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/index.html",
+      "lang": "en",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "en/blog/como-melhorar-arquivos-compactados-zip-erros-comuns-e-como-evita-los/index.html",
       "lang": "en",
       "indexable": false,
@@ -23272,6 +23276,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "en/blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/index.html",
+      "lang": "en",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "en/blog/como-melhorar-fotografias-de-produtos-para-lojas-virtuais-erros-comuns-e-como-evita-los/index.html",
       "lang": "en",
       "indexable": false,
@@ -23300,6 +23313,15 @@
     },
     {
       "file": "es/blog/como-melhorar-apresentacoes-exportadas-em-pdf-erros-comuns-e-como-evita-los/index.html",
+      "lang": "es",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "es/blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/index.html",
       "lang": "es",
       "indexable": false,
       "paragraphs": 0,
@@ -23345,6 +23367,15 @@
     },
     {
       "file": "es/blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/index.html",
+      "lang": "es",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "es/blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/index.html",
       "lang": "es",
       "indexable": false,
       "paragraphs": 0,
@@ -23407,6 +23438,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "zh/blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/index.html",
+      "lang": "zh-Hans",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "zh/blog/como-melhorar-arquivos-compactados-zip-erros-comuns-e-como-evita-los/index.html",
       "lang": "zh-Hans",
       "indexable": false,
@@ -23444,6 +23484,15 @@
     },
     {
       "file": "zh/blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/index.html",
+      "lang": "zh-Hans",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "zh/blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/index.html",
       "lang": "zh-Hans",
       "indexable": false,
       "paragraphs": 0,
@@ -24245,7 +24294,6 @@
       "text": "compare os candidatos lado a lado no tamanho de publicação. verifique se o detalhe que motivou a escolha da foto sobrevive ao corte e à redução.",
       "files": [
         "blog/como-escolher-arquivos-digitais-para-impressao-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-fotografias-antigas-digitalizadas-criterios-para-escolher-a-melhor-solucao/index.html",
         "blog/como-escolher-fotografias-de-eventos-para-compartilhar-criterios-para-escolher-a-melhor-solucao/index.html",
         "blog/como-escolher-fotografias-de-imoveis-para-anuncios-criterios-para-escolher-a-melhor-solucao/index.html",
         "blog/como-escolher-fotografias-para-catalogos-impressos-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -24270,7 +24318,6 @@
       "text": "volte ao original quando as bordas ou os detalhes parecerem degradados. compare a imagem imediatamente após o corte e depois da exportação para localizar a mudança.",
       "files": [
         "blog/como-melhorar-arquivos-digitais-para-impressao-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/index.html",
         "blog/como-melhorar-fotografias-de-eventos-para-compartilhar-erros-comuns-e-como-evita-los/index.html",
         "blog/como-melhorar-fotografias-de-imoveis-para-anuncios-erros-comuns-e-como-evita-los/index.html",
         "blog/como-melhorar-fotografias-para-catalogos-impressos-erros-comuns-e-como-evita-los/index.html",
@@ -24295,7 +24342,6 @@
       "text": "identifique o original e derive dele as versões de uso. inclua a finalidade no nome das exportações para distinguir uma imagem de impressão de uma miniatura.",
       "files": [
         "blog/como-organizar-arquivos-digitais-para-impressao-passo-a-passo/index.html",
-        "blog/como-organizar-fotografias-antigas-digitalizadas-passo-a-passo/index.html",
         "blog/como-organizar-fotografias-de-eventos-para-compartilhar-passo-a-passo/index.html",
         "blog/como-organizar-fotografias-de-imoveis-para-anuncios-passo-a-passo/index.html",
         "blog/como-organizar-fotografias-para-catalogos-impressos-passo-a-passo/index.html",
@@ -24320,7 +24366,6 @@
       "text": "prepare uma prova com o enquadramento e o tamanho de destino. escolha um detalhe que precise continuar reconhecível, como uma inscrição pequena ou a borda do objeto.",
       "files": [
         "blog/como-preparar-arquivos-digitais-para-impressao-um-guia-pratico/index.html",
-        "blog/como-preparar-fotografias-antigas-digitalizadas-um-guia-pratico/index.html",
         "blog/como-preparar-fotografias-de-eventos-para-compartilhar-um-guia-pratico/index.html",
         "blog/como-preparar-fotografias-de-imoveis-para-anuncios-um-guia-pratico/index.html",
         "blog/como-preparar-fotografias-para-catalogos-impressos-um-guia-pratico/index.html",
@@ -24345,7 +24390,6 @@
       "text": "examine primeiro a imagem inteira e depois amplie as regiões importantes. procure cortes que mudem o sentido da cena e confirme a correspondência entre imagem e legenda.",
       "files": [
         "blog/como-revisar-arquivos-digitais-para-impressao-checklist-de-qualidade/index.html",
-        "blog/como-revisar-fotografias-antigas-digitalizadas-checklist-de-qualidade/index.html",
         "blog/como-revisar-fotografias-de-eventos-para-compartilhar-checklist-de-qualidade/index.html",
         "blog/como-revisar-fotografias-de-imoveis-para-anuncios-checklist-de-qualidade/index.html",
         "blog/como-revisar-fotografias-para-catalogos-impressos-checklist-de-qualidade/index.html",
@@ -24370,7 +24414,6 @@
       "text": "keep the original and export a separate copy at the delivery size. compare a fine edge, a small label or another important detail in both versions.",
       "files": [
         "en/blog/como-melhorar-arquivos-digitais-para-impressao-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/index.html",
         "en/blog/como-melhorar-fotografias-de-eventos-para-compartilhar-erros-comuns-e-como-evita-los/index.html",
         "en/blog/como-melhorar-fotografias-de-imoveis-para-anuncios-erros-comuns-e-como-evita-los/index.html",
         "en/blog/como-melhorar-fotos-de-perfil-profissional-erros-comuns-e-como-evita-los/index.html",
@@ -24391,7 +24434,6 @@
       "text": "guarda el original y exporta una copia al tamaño de entrega. compara un borde fino, un rótulo pequeño u otro detalle importante en ambas versiones.",
       "files": [
         "es/blog/como-melhorar-arquivos-digitais-para-impressao-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/index.html",
         "es/blog/como-melhorar-fotografias-de-eventos-para-compartilhar-erros-comuns-e-como-evita-los/index.html",
         "es/blog/como-melhorar-fotografias-de-imoveis-para-anuncios-erros-comuns-e-como-evita-los/index.html",
         "es/blog/como-melhorar-fotos-de-perfil-profissional-erros-comuns-e-como-evita-los/index.html",
@@ -26190,16 +26232,6 @@
       ]
     },
     {
-      "text": "se duas formas de obter o material estiverem disponíveis, avalie em qual delas você consegue identificar quem o publicou e verificar o acesso sem usar credenciais de terceiros.",
-      "files": [
-        "blog/como-escolher-arquivos-baixados-da-internet-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-arquivos-recebidos-de-terceiros-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-arquivos-recebidos-por-e-mail-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-contas-usadas-em-computadores-publicos-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-links-recebidos-em-mensagens-criterios-para-escolher-a-melhor-solucao/index.html"
-      ]
-    },
-    {
       "text": "compare a saída no aplicativo em que o texto será usado. observe sinais, quebras e palavras próximas ao limite, pois esses detalhes podem mudar a interpretação.",
       "files": [
         "blog/como-escolher-contadores-de-palavras-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -26207,16 +26239,6 @@
         "blog/como-escolher-formatadores-de-texto-criterios-para-escolher-a-melhor-solucao/index.html",
         "blog/como-escolher-textos-com-caracteres-especiais-criterios-para-escolher-a-melhor-solucao/index.html",
         "blog/como-escolher-textos-copiados-de-pdfs-criterios-para-escolher-a-melhor-solucao/index.html"
-      ]
-    },
-    {
-      "text": "se já informou uma credencial em uma página inesperada, entre no serviço pelo endereço conhecido e consulte as opções de proteção da conta.",
-      "files": [
-        "blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-arquivos-recebidos-de-terceiros-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-arquivos-recebidos-por-e-mail-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-contas-usadas-em-computadores-publicos-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-links-recebidos-em-mensagens-erros-comuns-e-como-evita-los/index.html"
       ]
     },
     {
@@ -26230,16 +26252,6 @@
       ]
     },
     {
-      "text": "registre a origem junto ao material que decidir guardar. isso permite voltar à mensagem original quando outra pessoa recebe uma cópia sem o contexto da conversa.",
-      "files": [
-        "blog/como-organizar-arquivos-baixados-da-internet-passo-a-passo/index.html",
-        "blog/como-organizar-arquivos-recebidos-de-terceiros-passo-a-passo/index.html",
-        "blog/como-organizar-arquivos-recebidos-por-e-mail-passo-a-passo/index.html",
-        "blog/como-organizar-contas-usadas-em-computadores-publicos-passo-a-passo/index.html",
-        "blog/como-organizar-links-recebidos-em-mensagens-passo-a-passo/index.html"
-      ]
-    },
-    {
       "text": "separe as partes que obedecem a regras diferentes, como texto corrido, citações e blocos com espaçamento intencional. faça a limpeza em uma cópia.",
       "files": [
         "blog/como-organizar-contadores-de-palavras-passo-a-passo/index.html",
@@ -26250,16 +26262,6 @@
       ]
     },
     {
-      "text": "se a mensagem pede urgência, procure a conversa anterior por conta própria. confirme o nome do arquivo esperado antes de abrir o anexo ou seguir o endereço recebido.",
-      "files": [
-        "blog/como-preparar-arquivos-baixados-da-internet-um-guia-pratico/index.html",
-        "blog/como-preparar-arquivos-recebidos-de-terceiros-um-guia-pratico/index.html",
-        "blog/como-preparar-arquivos-recebidos-por-e-mail-um-guia-pratico/index.html",
-        "blog/como-preparar-contas-usadas-em-computadores-publicos-um-guia-pratico/index.html",
-        "blog/como-preparar-links-recebidos-em-mensagens-um-guia-pratico/index.html"
-      ]
-    },
-    {
       "text": "monte uma amostra que inclua um nome acentuado, uma lista e uma quebra de parágrafo. preserve o original para comparar o que mudou.",
       "files": [
         "blog/como-preparar-contadores-de-palavras-um-guia-pratico/index.html",
@@ -26267,16 +26269,6 @@
         "blog/como-preparar-formatadores-de-texto-um-guia-pratico/index.html",
         "blog/como-preparar-textos-com-caracteres-especiais-um-guia-pratico/index.html",
         "blog/como-preparar-textos-copiados-de-pdfs-um-guia-pratico/index.html"
-      ]
-    },
-    {
-      "text": "faça a conferência pelo canal que você já usava antes de receber a mensagem. responder dentro da própria conversa pode levar a dúvida de volta à mesma pessoa que fez o pedido.",
-      "files": [
-        "blog/como-revisar-arquivos-baixados-da-internet-checklist-de-qualidade/index.html",
-        "blog/como-revisar-arquivos-recebidos-de-terceiros-checklist-de-qualidade/index.html",
-        "blog/como-revisar-arquivos-recebidos-por-e-mail-checklist-de-qualidade/index.html",
-        "blog/como-revisar-contas-usadas-em-computadores-publicos-checklist-de-qualidade/index.html",
-        "blog/como-revisar-links-recebidos-em-mensagens-checklist-de-qualidade/index.html"
       ]
     },
     {
@@ -26417,6 +26409,51 @@
         "es/blog/gta-6-mapa-leonida-regioes-vice-city/index.html",
         "es/blog/gta-6-plataformas-edicoes-atualizacoes-guia-compra/index.html",
         "es/blog/gta-6-veiculos-carros-motos-barcos-guia/index.html"
+      ]
+    },
+    {
+      "text": "se duas formas de obter o material estiverem disponíveis, avalie em qual delas você consegue identificar quem o publicou e verificar o acesso sem usar credenciais de terceiros.",
+      "files": [
+        "blog/como-escolher-arquivos-recebidos-de-terceiros-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-arquivos-recebidos-por-e-mail-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-contas-usadas-em-computadores-publicos-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-links-recebidos-em-mensagens-criterios-para-escolher-a-melhor-solucao/index.html"
+      ]
+    },
+    {
+      "text": "se já informou uma credencial em uma página inesperada, entre no serviço pelo endereço conhecido e consulte as opções de proteção da conta.",
+      "files": [
+        "blog/como-melhorar-arquivos-recebidos-de-terceiros-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-arquivos-recebidos-por-e-mail-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-contas-usadas-em-computadores-publicos-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-links-recebidos-em-mensagens-erros-comuns-e-como-evita-los/index.html"
+      ]
+    },
+    {
+      "text": "registre a origem junto ao material que decidir guardar. isso permite voltar à mensagem original quando outra pessoa recebe uma cópia sem o contexto da conversa.",
+      "files": [
+        "blog/como-organizar-arquivos-recebidos-de-terceiros-passo-a-passo/index.html",
+        "blog/como-organizar-arquivos-recebidos-por-e-mail-passo-a-passo/index.html",
+        "blog/como-organizar-contas-usadas-em-computadores-publicos-passo-a-passo/index.html",
+        "blog/como-organizar-links-recebidos-em-mensagens-passo-a-passo/index.html"
+      ]
+    },
+    {
+      "text": "se a mensagem pede urgência, procure a conversa anterior por conta própria. confirme o nome do arquivo esperado antes de abrir o anexo ou seguir o endereço recebido.",
+      "files": [
+        "blog/como-preparar-arquivos-recebidos-de-terceiros-um-guia-pratico/index.html",
+        "blog/como-preparar-arquivos-recebidos-por-e-mail-um-guia-pratico/index.html",
+        "blog/como-preparar-contas-usadas-em-computadores-publicos-um-guia-pratico/index.html",
+        "blog/como-preparar-links-recebidos-em-mensagens-um-guia-pratico/index.html"
+      ]
+    },
+    {
+      "text": "faça a conferência pelo canal que você já usava antes de receber a mensagem. responder dentro da própria conversa pode levar a dúvida de volta à mesma pessoa que fez o pedido.",
+      "files": [
+        "blog/como-revisar-arquivos-recebidos-de-terceiros-checklist-de-qualidade/index.html",
+        "blog/como-revisar-arquivos-recebidos-por-e-mail-checklist-de-qualidade/index.html",
+        "blog/como-revisar-contas-usadas-em-computadores-publicos-checklist-de-qualidade/index.html",
+        "blog/como-revisar-links-recebidos-em-mensagens-checklist-de-qualidade/index.html"
       ]
     },
     {

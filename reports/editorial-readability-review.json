@@ -1,6 +1,6 @@
 {
-  "scanned": 2561,
-  "changed": 174,
+  "scanned": 2566,
+  "changed": 173,
   "articles": [
     {
       "file": "blog/007-first-light-guia-jogo-james-bond/index.html",
@@ -98,6 +98,15 @@
       "flags": [
         "no-external-reference"
       ]
+    },
+    {
+      "file": "blog/ananta-lancamento-15-janeiro-2027-gratis-pre-registro/index.html",
+      "title": "ANANTA chega grátis em 15 de janeiro de 2027: pré-registro e plataformas",
+      "words": 1566,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/android-depuracao-usb-desativar-seguranca/index.html",
@@ -2691,15 +2700,12 @@
     },
     {
       "file": "blog/como-escolher-arquivos-baixados-da-internet-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher arquivos baixados da internet: critérios para escolher a melhor solução",
-      "words": 154,
+      "title": "Arquivos baixados da internet: como abrir sem cair em golpe",
+      "words": 1519,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-arquivos-compactados-zip-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3648,15 +3654,12 @@
     },
     {
       "file": "blog/como-escolher-fotografias-antigas-digitalizadas-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher fotografias antigas digitalizadas: critérios para escolher a melhor solução",
-      "words": 150,
+      "title": "Fotos antigas digitalizadas: como guardar sem perder qualidade",
+      "words": 1564,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-fotografias-de-eventos-para-compartilhar-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -5115,15 +5118,7 @@
     },
     {
       "file": "blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar arquivos baixados da internet: erros comuns e como evitá-los",
-      "words": 143,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-arquivos-compactados-zip-erros-comuns-e-como-evita-los/index.html",
@@ -6042,15 +6037,7 @@
     },
     {
       "file": "blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar fotografias antigas digitalizadas: erros comuns e como evitá-los",
-      "words": 144,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-fotografias-de-eventos-para-compartilhar-erros-comuns-e-como-evita-los/index.html",
@@ -7423,15 +7410,7 @@
     },
     {
       "file": "blog/como-organizar-arquivos-baixados-da-internet-passo-a-passo/index.html",
-      "title": "Como organizar arquivos baixados da internet: passo a passo",
-      "words": 145,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-arquivos-compactados-zip-passo-a-passo/index.html",
@@ -8349,15 +8328,7 @@
     },
     {
       "file": "blog/como-organizar-fotografias-antigas-digitalizadas-passo-a-passo/index.html",
-      "title": "Como organizar fotografias antigas digitalizadas: passo a passo",
-      "words": 138,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-fotografias-de-eventos-para-compartilhar-passo-a-passo/index.html",
@@ -9719,15 +9690,7 @@
     },
     {
       "file": "blog/como-preparar-arquivos-baixados-da-internet-um-guia-pratico/index.html",
-      "title": "Como preparar arquivos baixados da internet: um guia prático",
-      "words": 139,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-arquivos-compactados-zip-um-guia-pratico/index.html",
@@ -10646,15 +10609,7 @@
     },
     {
       "file": "blog/como-preparar-fotografias-antigas-digitalizadas-um-guia-pratico/index.html",
-      "title": "Como preparar fotografias antigas digitalizadas: um guia prático",
-      "words": 131,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-fotografias-de-eventos-para-compartilhar-um-guia-pratico/index.html",
@@ -12049,15 +12004,7 @@
     },
     {
       "file": "blog/como-revisar-arquivos-baixados-da-internet-checklist-de-qualidade/index.html",
-      "title": "Como revisar arquivos baixados da internet: checklist de qualidade",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-arquivos-compactados-zip-checklist-de-qualidade/index.html",
@@ -12975,15 +12922,7 @@
     },
     {
       "file": "blog/como-revisar-fotografias-antigas-digitalizadas-checklist-de-qualidade/index.html",
-      "title": "Como revisar fotografias antigas digitalizadas: checklist de qualidade",
-      "words": 144,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-fotografias-de-eventos-para-compartilhar-checklist-de-qualidade/index.html",
@@ -15070,6 +15009,15 @@
       ]
     },
     {
+      "file": "blog/free-fire-fim-de-ano-frifas-nova-alvorada-guia-recompensas/index.html",
+      "title": "Free Fire Fim de Ano Frifas: recompensas até 5 de janeiro",
+      "words": 1647,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
+    },
+    {
       "file": "blog/frostpunk-2-the-surge-expansao-final-ja-disponivel/index.html",
       "title": "Frostpunk 2: The Surge já está disponível — a expansão final transforma nevascas em energia",
       "words": 887,
@@ -15221,6 +15169,15 @@
       "flags": [
         "no-external-reference"
       ]
+    },
+    {
+      "file": "blog/genshin-impact-como-comecar-guia-iniciante-requisitos/index.html",
+      "title": "Genshin Impact: como começar do zero, requisitos e primeiros passos",
+      "words": 1627,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/gerenciador-de-senhas-como-usar/index.html",
@@ -16025,6 +15982,15 @@
       "flags": [
         "no-external-reference"
       ]
+    },
+    {
+      "file": "blog/league-of-legends-temporada-2027-ranqueada-relampago-guia/index.html",
+      "title": "League of Legends 2027: Ranqueada Relâmpago em 6 de janeiro",
+      "words": 1612,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/lg-oled-c5-vs-samsung-s90f/index.html",
@@ -17529,6 +17495,15 @@
         "short-content",
         "no-external-reference"
       ]
+    },
+    {
+      "file": "blog/roblox-giftsplosion-2026-hoje-22h-como-pegar-presentes-gratis/index.html",
+      "title": "Roblox Giftsplosion 2026: presentes grátis hoje às 22h",
+      "words": 1588,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/rog-xbox-ally-x-vs-legion-go-2/index.html",
@@ -19222,15 +19197,7 @@
     },
     {
       "file": "en/blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve files downloaded from the internet: common mistakes and how to avoid them",
-      "words": 97,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-arquivos-compactados-zip-erros-comuns-e-como-evita-los/index.html",
@@ -20148,15 +20115,7 @@
     },
     {
       "file": "en/blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve scanned old photographs: common mistakes and how to avoid them",
-      "words": 123,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-fotografias-de-eventos-para-compartilhar-erros-comuns-e-como-evita-los/index.html",
@@ -22540,15 +22499,7 @@
     },
     {
       "file": "es/blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar archivos descargados de internet: errores comunes y cómo evitarlos",
-      "words": 89,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-arquivos-compactados-zip-erros-comuns-e-como-evita-los/index.html",
@@ -23466,15 +23417,7 @@
     },
     {
       "file": "es/blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar fotografías antiguas digitalizadas: errores comunes y cómo evitarlos",
-      "words": 121,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-fotografias-de-eventos-para-compartilhar-erros-comuns-e-como-evita-los/index.html",
@@ -25957,15 +25900,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进从互联网下载的文件：常见错误及如何避免",
-      "words": 17,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-arquivos-compactados-zip-erros-comuns-e-como-evita-los/index.html",
@@ -26883,15 +26818,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进扫描的老照片：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-fotografias-de-eventos-para-compartilhar-erros-comuns-e-como-evita-los/index.html",
