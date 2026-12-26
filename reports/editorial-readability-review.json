@@ -1,5 +1,5 @@
 {
-  "scanned": 2556,
+  "scanned": 2561,
   "changed": 174,
   "articles": [
     {
@@ -2647,15 +2647,12 @@
     },
     {
       "file": "blog/como-escolher-apostilas-para-leitura-em-celular-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher apostilas para leitura em celular: critérios para escolher a melhor solução",
-      "words": 145,
+      "title": "Apostila no celular: PDF ou EPUB sem cansar a vista",
+      "words": 1489,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-apresentacoes-exportadas-em-pdf-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -4403,15 +4400,12 @@
     },
     {
       "file": "blog/como-escolher-qr-codes-em-ambientes-de-trabalho-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher QR Codes em ambientes de trabalho: critérios para escolher a melhor solução",
-      "words": 155,
+      "title": "QR Code no trabalho: usos, segurança e como fazer ler bem",
+      "words": 1509,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-qr-codes-em-apresentacoes-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -5000,6 +4994,15 @@
       ]
     },
     {
+      "file": "blog/como-fotografar-fogos-artificio-celular-reveillon/index.html",
+      "title": "Como fotografar fogos de artifício com o celular no Réveillon sem sair tudo borrado",
+      "words": 1838,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
+    },
+    {
       "file": "blog/como-gravar-tela-celular-android-iphone/index.html",
       "title": "Como gravar a tela do celular no Android e no iPhone",
       "words": 563,
@@ -5080,15 +5083,7 @@
     },
     {
       "file": "blog/como-melhorar-apostilas-para-leitura-em-celular-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar apostilas para leitura em celular: erros comuns e como evitá-los",
-      "words": 144,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-apresentacoes-exportadas-em-pdf-erros-comuns-e-como-evita-los/index.html",
@@ -6785,15 +6780,7 @@
     },
     {
       "file": "blog/como-melhorar-qr-codes-em-ambientes-de-trabalho-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar QR Codes em ambientes de trabalho: erros comuns e como evitá-los",
-      "words": 150,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-qr-codes-em-apresentacoes-erros-comuns-e-como-evita-los/index.html",
@@ -7404,15 +7391,7 @@
     },
     {
       "file": "blog/como-organizar-apostilas-para-leitura-em-celular-passo-a-passo/index.html",
-      "title": "Como organizar apostilas para leitura em celular: passo a passo",
-      "words": 145,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-apresentacoes-exportadas-em-pdf-passo-a-passo/index.html",
@@ -9108,15 +9087,7 @@
     },
     {
       "file": "blog/como-organizar-qr-codes-em-ambientes-de-trabalho-passo-a-passo/index.html",
-      "title": "Como organizar QR Codes em ambientes de trabalho: passo a passo",
-      "words": 151,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-qr-codes-em-apresentacoes-passo-a-passo/index.html",
@@ -9716,15 +9687,7 @@
     },
     {
       "file": "blog/como-preparar-apostilas-para-leitura-em-celular-um-guia-pratico/index.html",
-      "title": "Como preparar apostilas para leitura em celular: um guia prático",
-      "words": 139,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-apresentacoes-exportadas-em-pdf-um-guia-pratico/index.html",
@@ -11421,15 +11384,7 @@
     },
     {
       "file": "blog/como-preparar-qr-codes-em-ambientes-de-trabalho-um-guia-pratico/index.html",
-      "title": "Como preparar QR Codes em ambientes de trabalho: um guia prático",
-      "words": 145,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-qr-codes-em-apresentacoes-um-guia-pratico/index.html",
@@ -12062,15 +12017,7 @@
     },
     {
       "file": "blog/como-revisar-apostilas-para-leitura-em-celular-checklist-de-qualidade/index.html",
-      "title": "Como revisar apostilas para leitura em celular: checklist de qualidade",
-      "words": 152,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-apresentacoes-exportadas-em-pdf-checklist-de-qualidade/index.html",
@@ -13766,15 +13713,7 @@
     },
     {
       "file": "blog/como-revisar-qr-codes-em-ambientes-de-trabalho-checklist-de-qualidade/index.html",
-      "title": "Como revisar QR Codes em ambientes de trabalho: checklist de qualidade",
-      "words": 144,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-qr-codes-em-apresentacoes-checklist-de-qualidade/index.html",
@@ -14583,6 +14522,15 @@
         "short-content",
         "no-external-reference"
       ]
+    },
+    {
+      "file": "blog/deathloop-gratis-epic-games-store-ate-26-dezembro-13h/index.html",
+      "title": "Deathloop grátis na Epic Games Store até 26 de dezembro às 13h: como resgatar",
+      "words": 1313,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/deepfake-como-identificar-video-falso-ia/index.html",
@@ -15946,6 +15894,15 @@
       ]
     },
     {
+      "file": "blog/ipva-2027-sp-calendario-pagamento-desconto/index.html",
+      "title": "IPVA 2027 SP: calendário, desconto de 3% em janeiro e como pagar sem cair em golpe",
+      "words": 2035,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
+    },
+    {
       "file": "blog/jbl-charge-6-vs-anker-soundcore-boom-2/index.html",
       "title": "JBL Charge 6 vs Anker Soundcore Boom 2: qual caixa de som vale a pena?",
       "words": 1075,
@@ -16044,6 +16001,15 @@
       "file": "blog/kindle-paperwhite-vs-kobo-libra-colour/index.html",
       "title": "Kindle Paperwhite vs Kobo Libra Colour: qual e-reader comprar em 2026?",
       "words": 1186,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
+    },
+    {
+      "file": "blog/lancamentos-de-jogos-janeiro-2027-calendario/index.html",
+      "title": "Lançamentos de jogos em janeiro de 2027: calendário completo por data",
+      "words": 1299,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -16560,6 +16526,15 @@
       "flags": [
         "no-external-reference"
       ]
+    },
+    {
+      "file": "blog/notebook-ou-tablet-para-estudar-volta-as-aulas/index.html",
+      "title": "Notebook ou tablet para estudar na volta às aulas 2027: qual escolher pelo seu perfil",
+      "words": 1818,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/notebook-superaquecendo-diagnosticar-temperatura/index.html",
@@ -19215,15 +19190,7 @@
     },
     {
       "file": "en/blog/como-melhorar-apostilas-para-leitura-em-celular-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve handouts for reading on a phone: common mistakes and how to avoid them",
-      "words": 128,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-apresentacoes-exportadas-em-pdf-erros-comuns-e-como-evita-los/index.html",
@@ -22541,15 +22508,7 @@
     },
     {
       "file": "es/blog/como-melhorar-apostilas-para-leitura-em-celular-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar apuntes para leer en el móvil: errores comunes y cómo evitarlos",
-      "words": 120,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-apresentacoes-exportadas-em-pdf-erros-comuns-e-como-evita-los/index.html",
@@ -25966,15 +25925,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-apostilas-para-leitura-em-celular-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进在手机上阅读的讲义：常见错误及如何避免",
-      "words": 24,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-apresentacoes-exportadas-em-pdf-erros-comuns-e-como-evita-los/index.html",

@@ -1,23 +1,23 @@
 {
   "summary": {
-    "articlePagesScanned": 1632,
+    "articlePagesScanned": 1637,
     "issueCounts": {
-      "thin-content-review": 1126,
+      "thin-content-review": 1124,
       "description-length": 173,
-      "article-content-missing": 40,
-      "no-images-review": 230,
-      "no-internal-blog-links": 40,
+      "article-content-missing": 48,
+      "no-images-review": 236,
+      "no-internal-blog-links": 48,
       "duplicate-title": 1,
-      "duplicate-description": 81,
+      "duplicate-description": 82,
       "duplicate-body": 1
     },
-    "noindexPages": 364,
+    "noindexPages": 370,
     "pagesMissingFromSitemap": 0,
-    "noindexPagesCorrectlyExcludedFromSitemap": 364,
-    "pagesWithImages": 1268,
-    "pagesBelow250Words": 1126,
+    "noindexPagesCorrectlyExcludedFromSitemap": 370,
+    "pagesWithImages": 1267,
+    "pagesBelow250Words": 1124,
     "duplicateTitleGroups": 1,
-    "duplicateDescriptionGroups": 81,
+    "duplicateDescriptionGroups": 82,
     "duplicateBodyGroups": 1
   },
   "issues": [
@@ -664,15 +664,6 @@
     {
       "type": "thin-content-review",
       "url": "/blog/como-escolher-aplicativos-web-gratuitos-criterios-para-escolher-a-melhor-solucao/",
-      "words": 145
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-apostilas-para-leitura-em-celular-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-apostilas-para-leitura-em-celular-criterios-para-escolher-a-melhor-solucao/",
       "words": 145
     },
     {
@@ -2072,15 +2063,6 @@
       "words": 150
     },
     {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-qr-codes-em-ambientes-de-trabalho-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-qr-codes-em-ambientes-de-trabalho-criterios-para-escolher-a-melhor-solucao/",
-      "words": 155
-    },
-    {
       "type": "description-length",
       "url": "/blog/como-escolher-qr-codes-em-apresentacoes-criterios-para-escolher-a-melhor-solucao/",
       "length": 68
@@ -2579,9 +2561,21 @@
       "words": 138
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-apostilas-para-leitura-em-celular-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-apostilas-para-leitura-em-celular-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-apostilas-para-leitura-em-celular-erros-comuns-e-como-evita-los/",
-      "words": 144
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-apostilas-para-leitura-em-celular-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "article-content-missing",
@@ -3510,9 +3504,21 @@
       "words": 140
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-qr-codes-em-ambientes-de-trabalho-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-qr-codes-em-ambientes-de-trabalho-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-qr-codes-em-ambientes-de-trabalho-erros-comuns-e-como-evita-los/",
-      "words": 150
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-qr-codes-em-ambientes-de-trabalho-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -3834,9 +3840,21 @@
       "words": 139
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-apostilas-para-leitura-em-celular-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-apostilas-para-leitura-em-celular-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-apostilas-para-leitura-em-celular-passo-a-passo/",
-      "words": 145
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-apostilas-para-leitura-em-celular-passo-a-passo/"
     },
     {
       "type": "article-content-missing",
@@ -4745,9 +4763,21 @@
       "words": 137
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-qr-codes-em-ambientes-de-trabalho-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-qr-codes-em-ambientes-de-trabalho-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-qr-codes-em-ambientes-de-trabalho-passo-a-passo/",
-      "words": 151
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-qr-codes-em-ambientes-de-trabalho-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -5069,9 +5099,21 @@
       "words": 129
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-apostilas-para-leitura-em-celular-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-apostilas-para-leitura-em-celular-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-apostilas-para-leitura-em-celular-um-guia-pratico/",
-      "words": 139
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-apostilas-para-leitura-em-celular-um-guia-pratico/"
     },
     {
       "type": "article-content-missing",
@@ -5975,9 +6017,21 @@
       "words": 127
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-qr-codes-em-ambientes-de-trabalho-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-qr-codes-em-ambientes-de-trabalho-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-qr-codes-em-ambientes-de-trabalho-um-guia-pratico/",
-      "words": 145
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-qr-codes-em-ambientes-de-trabalho-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -6299,9 +6353,21 @@
       "words": 146
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-apostilas-para-leitura-em-celular-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-apostilas-para-leitura-em-celular-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-apostilas-para-leitura-em-celular-checklist-de-qualidade/",
-      "words": 152
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-apostilas-para-leitura-em-celular-checklist-de-qualidade/"
     },
     {
       "type": "article-content-missing",
@@ -7245,9 +7311,21 @@
       "words": 135
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-qr-codes-em-ambientes-de-trabalho-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-qr-codes-em-ambientes-de-trabalho-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-qr-codes-em-ambientes-de-trabalho-checklist-de-qualidade/",
-      "words": 144
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-qr-codes-em-ambientes-de-trabalho-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -7760,6 +7838,7 @@
       "type": "duplicate-title",
       "urls": [
         "/blog/como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-melhorar-apostilas-para-leitura-em-celular-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-apresentacoes-exportadas-em-pdf-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-compactados-zip-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-contraste-de-cores-em-interfaces-erros-comuns-e-como-evita-los/",
@@ -7768,8 +7847,10 @@
         "/blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-de-produtos-para-lojas-virtuais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-qr-codes-em-ambientes-de-trabalho-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-cardapios-erros-comuns-e-como-evita-los/",
         "/blog/como-organizar-anexos-de-remetentes-desconhecidos-passo-a-passo/",
+        "/blog/como-organizar-apostilas-para-leitura-em-celular-passo-a-passo/",
         "/blog/como-organizar-apresentacoes-exportadas-em-pdf-passo-a-passo/",
         "/blog/como-organizar-arquivos-compactados-zip-passo-a-passo/",
         "/blog/como-organizar-contraste-de-cores-em-interfaces-passo-a-passo/",
@@ -7778,8 +7859,10 @@
         "/blog/como-organizar-estrutura-semantica-de-artigos-passo-a-passo/",
         "/blog/como-organizar-fotografias-de-produtos-para-lojas-virtuais-passo-a-passo/",
         "/blog/como-organizar-organizacao-de-projetos-pessoais-passo-a-passo/",
+        "/blog/como-organizar-qr-codes-em-ambientes-de-trabalho-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-cardapios-passo-a-passo/",
         "/blog/como-preparar-anexos-de-remetentes-desconhecidos-um-guia-pratico/",
+        "/blog/como-preparar-apostilas-para-leitura-em-celular-um-guia-pratico/",
         "/blog/como-preparar-apresentacoes-exportadas-em-pdf-um-guia-pratico/",
         "/blog/como-preparar-arquivos-compactados-zip-um-guia-pratico/",
         "/blog/como-preparar-contraste-de-cores-em-interfaces-um-guia-pratico/",
@@ -7788,8 +7871,10 @@
         "/blog/como-preparar-estrutura-semantica-de-artigos-um-guia-pratico/",
         "/blog/como-preparar-fotografias-de-produtos-para-lojas-virtuais-um-guia-pratico/",
         "/blog/como-preparar-organizacao-de-projetos-pessoais-um-guia-pratico/",
+        "/blog/como-preparar-qr-codes-em-ambientes-de-trabalho-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-cardapios-um-guia-pratico/",
         "/blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/",
+        "/blog/como-revisar-apostilas-para-leitura-em-celular-checklist-de-qualidade/",
         "/blog/como-revisar-apresentacoes-exportadas-em-pdf-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-compactados-zip-checklist-de-qualidade/",
         "/blog/como-revisar-contraste-de-cores-em-interfaces-checklist-de-qualidade/",
@@ -7798,6 +7883,7 @@
         "/blog/como-revisar-estrutura-semantica-de-artigos-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-de-produtos-para-lojas-virtuais-checklist-de-qualidade/",
         "/blog/como-revisar-organizacao-de-projetos-pessoais-checklist-de-qualidade/",
+        "/blog/como-revisar-qr-codes-em-ambientes-de-trabalho-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-cardapios-checklist-de-qualidade/"
       ]
     },
@@ -7842,15 +7928,6 @@
         "/blog/como-escolher-privacidade-em-ferramentas-digitais-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-servicos-digitais-sem-cadastro-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-utilitarios-para-estudantes-criterios-para-escolher-a-melhor-solucao/"
-      ]
-    },
-    {
-      "type": "duplicate-description",
-      "urls": [
-        "/blog/como-escolher-apostilas-para-leitura-em-celular-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-arquivos-pdf-acessiveis-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-documentos-para-impressao-domestica-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-manuais-tecnicos-em-pdf-criterios-para-escolher-a-melhor-solucao/"
       ]
     },
     {
@@ -7919,6 +7996,14 @@
         "/blog/como-escolher-arquivos-para-transferencia-entre-dispositivos-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-conversores-de-midia-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-servicos-de-compartilhamento-de-arquivos-criterios-para-escolher-a-melhor-solucao/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
+        "/blog/como-escolher-arquivos-pdf-acessiveis-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-documentos-para-impressao-domestica-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-manuais-tecnicos-em-pdf-criterios-para-escolher-a-melhor-solucao/"
       ]
     },
     {
@@ -8011,6 +8096,15 @@
         "/blog/como-escolher-listas-de-tarefas-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-reunioes-remotas-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-tarefas-repetitivas-no-escritorio-criterios-para-escolher-a-melhor-solucao/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
+        "/blog/como-melhorar-apostilas-para-leitura-em-celular-erros-comuns-e-como-evita-los/",
+        "/blog/como-organizar-apostilas-para-leitura-em-celular-passo-a-passo/",
+        "/blog/como-preparar-apostilas-para-leitura-em-celular-um-guia-pratico/",
+        "/blog/como-revisar-apostilas-para-leitura-em-celular-checklist-de-qualidade/"
       ]
     },
     {
@@ -8130,9 +8224,9 @@
       "type": "duplicate-description",
       "urls": [
         "/blog/como-melhorar-qr-codes-em-ambientes-de-trabalho-erros-comuns-e-como-evita-los/",
-        "/blog/como-melhorar-qr-codes-em-embalagens-de-produtos-erros-comuns-e-como-evita-los/",
-        "/blog/como-melhorar-qr-codes-em-materiais-impressos-erros-comuns-e-como-evita-los/",
-        "/blog/como-melhorar-qr-codes-para-redes-wi-fi-erros-comuns-e-como-evita-los/"
+        "/blog/como-organizar-qr-codes-em-ambientes-de-trabalho-passo-a-passo/",
+        "/blog/como-preparar-qr-codes-em-ambientes-de-trabalho-um-guia-pratico/",
+        "/blog/como-revisar-qr-codes-em-ambientes-de-trabalho-checklist-de-qualidade/"
       ]
     },
     {
@@ -8142,6 +8236,14 @@
         "/blog/como-organizar-qr-codes-em-cardapios-passo-a-passo/",
         "/blog/como-preparar-qr-codes-em-cardapios-um-guia-pratico/",
         "/blog/como-revisar-qr-codes-em-cardapios-checklist-de-qualidade/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
+        "/blog/como-melhorar-qr-codes-em-embalagens-de-produtos-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-qr-codes-em-materiais-impressos-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-qr-codes-para-redes-wi-fi-erros-comuns-e-como-evita-los/"
       ]
     },
     {
@@ -8170,17 +8272,6 @@
         "/blog/como-organizar-privacidade-em-ferramentas-digitais-passo-a-passo/",
         "/blog/como-organizar-servicos-digitais-sem-cadastro-passo-a-passo/",
         "/blog/como-organizar-utilitarios-para-desenvolvedores-passo-a-passo/"
-      ]
-    },
-    {
-      "type": "duplicate-description",
-      "urls": [
-        "/blog/como-organizar-apostilas-para-leitura-em-celular-passo-a-passo/",
-        "/blog/como-organizar-arquivos-pdf-acessiveis-passo-a-passo/",
-        "/blog/como-organizar-arquivos-pdf-com-tabelas-passo-a-passo/",
-        "/blog/como-organizar-documentos-com-ordem-de-leitura-passo-a-passo/",
-        "/blog/como-organizar-documentos-pdf-acessiveis-passo-a-passo/",
-        "/blog/como-organizar-portfolios-profissionais-em-pdf-passo-a-passo/"
       ]
     },
     {
@@ -8259,6 +8350,16 @@
         "/blog/como-organizar-imagens-em-paginas-responsivas-passo-a-passo/",
         "/blog/como-organizar-interfaces-para-dispositivos-moveis-passo-a-passo/",
         "/blog/como-organizar-recursos-carregados-por-cdn-passo-a-passo/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
+        "/blog/como-organizar-arquivos-pdf-acessiveis-passo-a-passo/",
+        "/blog/como-organizar-arquivos-pdf-com-tabelas-passo-a-passo/",
+        "/blog/como-organizar-documentos-com-ordem-de-leitura-passo-a-passo/",
+        "/blog/como-organizar-documentos-pdf-acessiveis-passo-a-passo/",
+        "/blog/como-organizar-portfolios-profissionais-em-pdf-passo-a-passo/"
       ]
     },
     {
@@ -8351,7 +8452,6 @@
       "urls": [
         "/blog/como-organizar-geradores-de-qr-code-passo-a-passo/",
         "/blog/como-organizar-links-encurtados-passo-a-passo/",
-        "/blog/como-organizar-qr-codes-em-ambientes-de-trabalho-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-apresentacoes-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-campanhas-promocionais-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-cartoes-de-visita-passo-a-passo/",
@@ -8409,21 +8509,6 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-preparar-apostilas-para-leitura-em-celular-um-guia-pratico/",
-        "/blog/como-preparar-arquivos-pdf-acessiveis-um-guia-pratico/",
-        "/blog/como-preparar-arquivos-pdf-com-tabelas-um-guia-pratico/",
-        "/blog/como-preparar-curriculos-em-pdf-um-guia-pratico/",
-        "/blog/como-preparar-documentos-com-ordem-de-leitura-um-guia-pratico/",
-        "/blog/como-preparar-documentos-para-impressao-domestica-um-guia-pratico/",
-        "/blog/como-preparar-formularios-preenchiveis-um-guia-pratico/",
-        "/blog/como-preparar-portfolios-profissionais-em-pdf-um-guia-pratico/",
-        "/blog/como-preparar-relatorios-com-muitas-paginas-um-guia-pratico/",
-        "/blog/como-preparar-tabelas-em-documentos-digitais-um-guia-pratico/"
-      ]
-    },
-    {
-      "type": "duplicate-description",
-      "urls": [
         "/blog/como-preparar-arquivamento-de-materiais-um-guia-pratico/",
         "/blog/como-preparar-arquivos-antigos-sem-identificacao-um-guia-pratico/",
         "/blog/como-preparar-arquivos-temporarios-um-guia-pratico/",
@@ -8474,6 +8559,20 @@
         "/blog/como-preparar-fontes-web-em-projetos-um-guia-pratico/",
         "/blog/como-preparar-interfaces-para-dispositivos-moveis-um-guia-pratico/",
         "/blog/como-preparar-recursos-carregados-por-cdn-um-guia-pratico/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
+        "/blog/como-preparar-arquivos-pdf-acessiveis-um-guia-pratico/",
+        "/blog/como-preparar-arquivos-pdf-com-tabelas-um-guia-pratico/",
+        "/blog/como-preparar-curriculos-em-pdf-um-guia-pratico/",
+        "/blog/como-preparar-documentos-com-ordem-de-leitura-um-guia-pratico/",
+        "/blog/como-preparar-documentos-para-impressao-domestica-um-guia-pratico/",
+        "/blog/como-preparar-formularios-preenchiveis-um-guia-pratico/",
+        "/blog/como-preparar-portfolios-profissionais-em-pdf-um-guia-pratico/",
+        "/blog/como-preparar-relatorios-com-muitas-paginas-um-guia-pratico/",
+        "/blog/como-preparar-tabelas-em-documentos-digitais-um-guia-pratico/"
       ]
     },
     {
@@ -8599,13 +8698,6 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-preparar-qr-codes-em-ambientes-de-trabalho-um-guia-pratico/",
-        "/blog/como-preparar-qr-codes-em-locais-publicos-um-guia-pratico/"
-      ]
-    },
-    {
-      "type": "duplicate-description",
-      "urls": [
         "/blog/como-preparar-qr-codes-em-salas-de-aula-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-para-paginas-de-suporte-um-guia-pratico/"
       ]
@@ -8624,22 +8716,6 @@
         "/blog/como-revisar-privacidade-em-ferramentas-digitais-checklist-de-qualidade/",
         "/blog/como-revisar-utilitarios-para-desenvolvedores-checklist-de-qualidade/",
         "/blog/como-revisar-utilitarios-para-estudantes-checklist-de-qualidade/"
-      ]
-    },
-    {
-      "type": "duplicate-description",
-      "urls": [
-        "/blog/como-revisar-apostilas-para-leitura-em-celular-checklist-de-qualidade/",
-        "/blog/como-revisar-arquivos-pdf-acessiveis-checklist-de-qualidade/",
-        "/blog/como-revisar-arquivos-pdf-com-tabelas-checklist-de-qualidade/",
-        "/blog/como-revisar-curriculos-em-pdf-checklist-de-qualidade/",
-        "/blog/como-revisar-documentos-com-ordem-de-leitura-checklist-de-qualidade/",
-        "/blog/como-revisar-documentos-para-impressao-domestica-checklist-de-qualidade/",
-        "/blog/como-revisar-documentos-pdf-acessiveis-checklist-de-qualidade/",
-        "/blog/como-revisar-formularios-preenchiveis-checklist-de-qualidade/",
-        "/blog/como-revisar-manuais-tecnicos-em-pdf-checklist-de-qualidade/",
-        "/blog/como-revisar-portfolios-profissionais-em-pdf-checklist-de-qualidade/",
-        "/blog/como-revisar-tabelas-em-documentos-digitais-checklist-de-qualidade/"
       ]
     },
     {
@@ -8720,6 +8796,21 @@
     {
       "type": "duplicate-description",
       "urls": [
+        "/blog/como-revisar-arquivos-pdf-acessiveis-checklist-de-qualidade/",
+        "/blog/como-revisar-arquivos-pdf-com-tabelas-checklist-de-qualidade/",
+        "/blog/como-revisar-curriculos-em-pdf-checklist-de-qualidade/",
+        "/blog/como-revisar-documentos-com-ordem-de-leitura-checklist-de-qualidade/",
+        "/blog/como-revisar-documentos-para-impressao-domestica-checklist-de-qualidade/",
+        "/blog/como-revisar-documentos-pdf-acessiveis-checklist-de-qualidade/",
+        "/blog/como-revisar-formularios-preenchiveis-checklist-de-qualidade/",
+        "/blog/como-revisar-manuais-tecnicos-em-pdf-checklist-de-qualidade/",
+        "/blog/como-revisar-portfolios-profissionais-em-pdf-checklist-de-qualidade/",
+        "/blog/como-revisar-tabelas-em-documentos-digitais-checklist-de-qualidade/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
         "/blog/como-revisar-checklists-de-publicacao-checklist-de-qualidade/",
         "/blog/como-revisar-curriculos-e-cartas-de-apresentacao-checklist-de-qualidade/",
         "/blog/como-revisar-instrucoes-em-ferramentas-online-checklist-de-qualidade/",
@@ -8795,7 +8886,6 @@
       "type": "duplicate-description",
       "urls": [
         "/blog/como-revisar-geradores-de-qr-code-checklist-de-qualidade/",
-        "/blog/como-revisar-qr-codes-em-ambientes-de-trabalho-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-apresentacoes-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-campanhas-promocionais-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-cartoes-de-visita-checklist-de-qualidade/",
@@ -8826,6 +8916,7 @@
       "type": "duplicate-body",
       "urls": [
         "/blog/como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-melhorar-apostilas-para-leitura-em-celular-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-apresentacoes-exportadas-em-pdf-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-compactados-zip-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-contraste-de-cores-em-interfaces-erros-comuns-e-como-evita-los/",
@@ -8834,8 +8925,10 @@
         "/blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-de-produtos-para-lojas-virtuais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-qr-codes-em-ambientes-de-trabalho-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-cardapios-erros-comuns-e-como-evita-los/",
         "/blog/como-organizar-anexos-de-remetentes-desconhecidos-passo-a-passo/",
+        "/blog/como-organizar-apostilas-para-leitura-em-celular-passo-a-passo/",
         "/blog/como-organizar-apresentacoes-exportadas-em-pdf-passo-a-passo/",
         "/blog/como-organizar-arquivos-compactados-zip-passo-a-passo/",
         "/blog/como-organizar-contraste-de-cores-em-interfaces-passo-a-passo/",
@@ -8844,8 +8937,10 @@
         "/blog/como-organizar-estrutura-semantica-de-artigos-passo-a-passo/",
         "/blog/como-organizar-fotografias-de-produtos-para-lojas-virtuais-passo-a-passo/",
         "/blog/como-organizar-organizacao-de-projetos-pessoais-passo-a-passo/",
+        "/blog/como-organizar-qr-codes-em-ambientes-de-trabalho-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-cardapios-passo-a-passo/",
         "/blog/como-preparar-anexos-de-remetentes-desconhecidos-um-guia-pratico/",
+        "/blog/como-preparar-apostilas-para-leitura-em-celular-um-guia-pratico/",
         "/blog/como-preparar-apresentacoes-exportadas-em-pdf-um-guia-pratico/",
         "/blog/como-preparar-arquivos-compactados-zip-um-guia-pratico/",
         "/blog/como-preparar-contraste-de-cores-em-interfaces-um-guia-pratico/",
@@ -8854,8 +8949,10 @@
         "/blog/como-preparar-estrutura-semantica-de-artigos-um-guia-pratico/",
         "/blog/como-preparar-fotografias-de-produtos-para-lojas-virtuais-um-guia-pratico/",
         "/blog/como-preparar-organizacao-de-projetos-pessoais-um-guia-pratico/",
+        "/blog/como-preparar-qr-codes-em-ambientes-de-trabalho-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-cardapios-um-guia-pratico/",
         "/blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/",
+        "/blog/como-revisar-apostilas-para-leitura-em-celular-checklist-de-qualidade/",
         "/blog/como-revisar-apresentacoes-exportadas-em-pdf-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-compactados-zip-checklist-de-qualidade/",
         "/blog/como-revisar-contraste-de-cores-em-interfaces-checklist-de-qualidade/",
@@ -8864,6 +8961,7 @@
         "/blog/como-revisar-estrutura-semantica-de-artigos-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-de-produtos-para-lojas-virtuais-checklist-de-qualidade/",
         "/blog/como-revisar-organizacao-de-projetos-pessoais-checklist-de-qualidade/",
+        "/blog/como-revisar-qr-codes-em-ambientes-de-trabalho-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-cardapios-checklist-de-qualidade/"
       ]
     }
@@ -12681,18 +12779,18 @@
     },
     {
       "url": "/blog/como-escolher-apostilas-para-leitura-em-celular-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher apostilas para leitura em celular: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher apostilas para leitura em celular: critérios para escolher a melhor solução",
-      "description": "Compare dois formatos no aparelho ou suporte de destino. Uma versão pode favorecer a leitura contínua e outra preservar melhor a posição exata de cada...",
+      "title": "Apostila no celular: PDF ou EPUB sem cansar a vista | AntroLab",
+      "h1": "Apostila no celular: PDF ou EPUB sem cansar a vista",
+      "description": "Apostila no celular sem cansar a vista: escolha entre PDF e EPUB, ajuste fonte, brilho e modo escuro, anote, leia offline e organize os arquivos com segurança.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-apostilas-para-leitura-em-celular-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 145,
-      "images": 0,
+      "robots": "index,follow",
+      "words": 1489,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "bb848c03"
+      "inSitemap": true,
+      "bodyFingerprint": "a5fdd787"
     },
     {
       "url": "/blog/como-escolher-apresentacoes-exportadas-em-pdf-criterios-para-escolher-a-melhor-solucao/",
@@ -14901,18 +14999,18 @@
     },
     {
       "url": "/blog/como-escolher-qr-codes-em-ambientes-de-trabalho-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher QR Codes em ambientes de trabalho: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher QR Codes em ambientes de trabalho: critérios para escolher a melhor solução",
-      "description": "Prefira um endereço de manutenção estável quando o procedimento mudar.",
+      "title": "QR Code no trabalho: usos, segurança e como fazer ler bem | AntroLab",
+      "h1": "QR Code no trabalho: usos, segurança e como fazer ler bem",
+      "description": "QR Code no trabalho sem erro: Wi-Fi de visitante, salas, equipamentos e formulários, com tamanho, contraste, teste de leitura, segurança e acessibilidade.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-em-ambientes-de-trabalho-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 155,
-      "images": 0,
+      "robots": "index,follow",
+      "words": 1509,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "f43e1377"
+      "inSitemap": true,
+      "bodyFingerprint": "429ca652"
     },
     {
       "url": "/blog/como-escolher-qr-codes-em-apresentacoes-criterios-para-escolher-a-melhor-solucao/",
@@ -15650,6 +15748,21 @@
       "bodyFingerprint": "a9f72ed0"
     },
     {
+      "url": "/blog/como-fotografar-fogos-artificio-celular-reveillon/",
+      "title": "Como fotografar fogos de artifício com o celular no Réveillon sem sair tudo borrado | AntroLab",
+      "h1": "Como fotografar fogos de artifício com o celular no Réveillon sem sair tudo borrado",
+      "description": "Fotografar fogos no Réveillon com o celular exige flash desligado, apoio firme e exposição travada. Veja os ajustes para iPhone e Android e o plano B em vídeo.",
+      "canonical": "https://antrolab.com.br/blog/como-fotografar-fogos-artificio-celular-reveillon/",
+      "robots": "index,follow",
+      "words": 1838,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 6,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "c1003fdc"
+    },
+    {
       "url": "/blog/como-gravar-tela-celular-android-iphone/",
       "title": "Como gravar a tela do celular no Android e no iPhone | AntroLab",
       "h1": "Como gravar a tela do celular no Android e no iPhone",
@@ -15756,18 +15869,18 @@
     },
     {
       "url": "/blog/como-melhorar-apostilas-para-leitura-em-celular-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar apostilas para leitura em celular: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar apostilas para leitura em celular: erros comuns e como evitá-los",
-      "description": "Letras miúdas dentro de diagramas continuam difíceis de ler mesmo quando o texto ao redor está legível.",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Apostila no celular: PDF ou EPUB sem cansar a vista .",
       "canonical": "https://antrolab.com.br/blog/como-melhorar-apostilas-para-leitura-em-celular-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow",
-      "words": 144,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "dbf32cc9"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-apresentacoes-exportadas-em-pdf-erros-comuns-e-como-evita-los/",
@@ -17976,18 +18089,18 @@
     },
     {
       "url": "/blog/como-melhorar-qr-codes-em-ambientes-de-trabalho-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar QR Codes em ambientes de trabalho: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar QR Codes em ambientes de trabalho: erros comuns e como evitá-los",
-      "description": "Descubra em que etapa a pessoa para: leitura, abertura do destino ou conclusão da tarefa. Se a página abre mas pede permissão, mudar a imagem do código...",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: QR Code no trabalho: usos, segurança e como fazer ler bem .",
       "canonical": "https://antrolab.com.br/blog/como-melhorar-qr-codes-em-ambientes-de-trabalho-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow",
-      "words": 150,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "1ee975ed"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-qr-codes-em-apresentacoes-erros-comuns-e-como-evita-los/",
@@ -18771,18 +18884,18 @@
     },
     {
       "url": "/blog/como-organizar-apostilas-para-leitura-em-celular-passo-a-passo/",
-      "title": "Como organizar apostilas para leitura em celular: passo a passo | AntroLab",
-      "h1": "Como organizar apostilas para leitura em celular: passo a passo",
-      "description": "Use estilos consistentes para títulos e guarde uma cópia editável. Se a paginação mudar, você poderá corrigir a origem e exportar de novo sem remendar...",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Apostila no celular: PDF ou EPUB sem cansar a vista .",
       "canonical": "https://antrolab.com.br/blog/como-organizar-apostilas-para-leitura-em-celular-passo-a-passo/",
-      "robots": "index,follow",
-      "words": 145,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "3c479634"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-apresentacoes-exportadas-em-pdf-passo-a-passo/",
@@ -20991,18 +21104,18 @@
     },
     {
       "url": "/blog/como-organizar-qr-codes-em-ambientes-de-trabalho-passo-a-passo/",
-      "title": "Como organizar QR Codes em ambientes de trabalho: passo a passo | AntroLab",
-      "h1": "Como organizar QR Codes em ambientes de trabalho: passo a passo",
-      "description": "Registre o destino, o local de distribuição e quem pode atualizar a informação. Assim, quando um endereço mudar, será possível identificar as peças...",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: QR Code no trabalho: usos, segurança e como fazer ler bem .",
       "canonical": "https://antrolab.com.br/blog/como-organizar-qr-codes-em-ambientes-de-trabalho-passo-a-passo/",
-      "robots": "index,follow",
-      "words": 151,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "2ceeb974"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-qr-codes-em-apresentacoes-passo-a-passo/",
@@ -21771,18 +21884,18 @@
     },
     {
       "url": "/blog/como-preparar-apostilas-para-leitura-em-celular-um-guia-pratico/",
-      "title": "Como preparar apostilas para leitura em celular: um guia prático | AntroLab",
-      "h1": "Como preparar apostilas para leitura em celular: um guia prático",
-      "description": "Monte uma página de prova que reúna os elementos mais exigentes, como títulos longos, itens pequenos e uma quebra de página. Faça a primeira exportação a...",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Apostila no celular: PDF ou EPUB sem cansar a vista .",
       "canonical": "https://antrolab.com.br/blog/como-preparar-apostilas-para-leitura-em-celular-um-guia-pratico/",
-      "robots": "index,follow",
-      "words": 139,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "aad8ed5f"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-apresentacoes-exportadas-em-pdf-um-guia-pratico/",
@@ -23991,18 +24104,18 @@
     },
     {
       "url": "/blog/como-preparar-qr-codes-em-ambientes-de-trabalho-um-guia-pratico/",
-      "title": "Como preparar QR Codes em ambientes de trabalho: um guia prático | AntroLab",
-      "h1": "Como preparar QR Codes em ambientes de trabalho: um guia prático",
-      "description": "Prepare o destino antes de distribuir o código ou link. Percorra a ação até o fim com as mesmas permissões de quem vai receber o material. Separe a placa...",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: QR Code no trabalho: usos, segurança e como fazer ler bem .",
       "canonical": "https://antrolab.com.br/blog/como-preparar-qr-codes-em-ambientes-de-trabalho-um-guia-pratico/",
-      "robots": "index,follow",
-      "words": 145,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "409ff75a"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-qr-codes-em-apresentacoes-um-guia-pratico/",
@@ -24816,18 +24929,18 @@
     },
     {
       "url": "/blog/como-revisar-apostilas-para-leitura-em-celular-checklist-de-qualidade/",
-      "title": "Como revisar apostilas para leitura em celular: checklist de qualidade | AntroLab",
-      "h1": "Como revisar apostilas para leitura em celular: checklist de qualidade",
-      "description": "Examine uma página inicial, uma intermediária e a última. Em documentos longos, confira também a transição entre páginas para localizar conteúdo cortado...",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Apostila no celular: PDF ou EPUB sem cansar a vista .",
       "canonical": "https://antrolab.com.br/blog/como-revisar-apostilas-para-leitura-em-celular-checklist-de-qualidade/",
-      "robots": "index,follow",
-      "words": 152,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "a58abc1c"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-apresentacoes-exportadas-em-pdf-checklist-de-qualidade/",
@@ -27036,18 +27149,18 @@
     },
     {
       "url": "/blog/como-revisar-qr-codes-em-ambientes-de-trabalho-checklist-de-qualidade/",
-      "title": "Como revisar QR Codes em ambientes de trabalho: checklist de qualidade | AntroLab",
-      "h1": "Como revisar QR Codes em ambientes de trabalho: checklist de qualidade",
-      "description": "Teste a peça pronta em vez de testar só a imagem ou o endereço copiado. Faça o percurso como visitante e confirme o resultado depois da abertura. Compare...",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: QR Code no trabalho: usos, segurança e como fazer ler bem .",
       "canonical": "https://antrolab.com.br/blog/como-revisar-qr-codes-em-ambientes-de-trabalho-checklist-de-qualidade/",
-      "robots": "index,follow",
-      "words": 144,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "78b14480"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-qr-codes-em-apresentacoes-checklist-de-qualidade/",
@@ -28098,6 +28211,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "c9351ae4"
+    },
+    {
+      "url": "/blog/deathloop-gratis-epic-games-store-ate-26-dezembro-13h/",
+      "title": "Deathloop grátis na Epic Games Store até 26 de dezembro às 13h: como resgatar | AntroLab",
+      "h1": "Deathloop grátis na Epic Games Store até 26 de dezembro às 13h: como resgatar",
+      "description": "Deathloop está grátis na Epic até 26/12 às 13h de Brasília. Veja como resgatar pelo celular, requisitos no PC e por que vale garantir na biblioteca.",
+      "canonical": "https://antrolab.com.br/blog/deathloop-gratis-epic-games-store-ate-26-dezembro-13h/",
+      "robots": "index,follow",
+      "words": 1313,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 6,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "2bd2ab0b"
     },
     {
       "url": "/blog/deepfake-como-identificar-video-falso-ia/",
@@ -30005,6 +30133,21 @@
       "bodyFingerprint": "c92b03ad"
     },
     {
+      "url": "/blog/ipva-2027-sp-calendario-pagamento-desconto/",
+      "title": "IPVA 2027 SP: calendário, desconto de 3% em janeiro e como pagar sem cair em golpe | AntroLab",
+      "h1": "IPVA 2027 SP: calendário, desconto de 3% em janeiro e como pagar sem cair em golpe",
+      "description": "IPVA 2027 em SP tem 3% de desconto na cota única de janeiro e até 5 parcelas. Veja calendário por placa, alíquotas, como consultar e pagar com segurança.",
+      "canonical": "https://antrolab.com.br/blog/ipva-2027-sp-calendario-pagamento-desconto/",
+      "robots": "index,follow",
+      "words": 2035,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 6,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "83f30072"
+    },
+    {
       "url": "/blog/jbl-charge-6-vs-anker-soundcore-boom-2/",
       "title": "JBL Charge 6 vs Anker Soundcore Boom 2: qual caixa de som vale a pena? | AntroLab",
       "h1": "JBL Charge 6 vs Anker Soundcore Boom 2: qual caixa de som vale a pena?",
@@ -30153,6 +30296,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "ca7eece9"
+    },
+    {
+      "url": "/blog/lancamentos-de-jogos-janeiro-2027-calendario/",
+      "title": "Lançamentos de jogos em janeiro de 2027: calendário completo por data | AntroLab",
+      "h1": "Lançamentos de jogos em janeiro de 2027: calendário completo por data",
+      "description": "Calendário de janeiro de 2027: Armatus, Forza Horizon 6 no PS5, Metroid Ravenous, Nioh 3 e mais. Veja datas, Game Pass e como organizar a lista.",
+      "canonical": "https://antrolab.com.br/blog/lancamentos-de-jogos-janeiro-2027-calendario/",
+      "robots": "index,follow",
+      "words": 1299,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 6,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "6e2c6ab0"
     },
     {
       "url": "/blog/lazy-loading-imagens/",
@@ -30858,6 +31016,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "ad01f3e9"
+    },
+    {
+      "url": "/blog/notebook-ou-tablet-para-estudar-volta-as-aulas/",
+      "title": "Notebook ou tablet para estudar na volta às aulas 2027: qual escolher pelo seu perfil | AntroLab",
+      "h1": "Notebook ou tablet para estudar na volta às aulas 2027: qual escolher pelo seu perfil",
+      "description": "Notebook ou tablet para estudar? Compare digitação, programas do curso, caneta, custo total com acessórios e veja o veredito por perfil de estudante.",
+      "canonical": "https://antrolab.com.br/blog/notebook-ou-tablet-para-estudar-volta-as-aulas/",
+      "robots": "index,follow",
+      "words": 1818,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 6,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "6d09e5cb"
     },
     {
       "url": "/blog/notebook-superaquecendo-diagnosticar-temperatura/",

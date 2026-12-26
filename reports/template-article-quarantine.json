@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-25T23:36:56.503Z",
+  "generatedAt": "2026-12-26T00:11:55.698Z",
   "rule": "Slug termina em -criterios-para-escolher-a-melhor-solucao, exceto artigos consolidados reescritos com marcador ANTROLAB-CONSOLIDADO e 800+ palavras visiveis",
-  "quarantinedCount": 191,
+  "quarantinedCount": 189,
   "pages": [
     {
       "slug": "como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao",
@@ -16,11 +16,6 @@
     {
       "slug": "como-escolher-aplicativos-web-gratuitos-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-aplicativos-web-gratuitos-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-apostilas-para-leitura-em-celular-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-apostilas-para-leitura-em-celular-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
@@ -716,11 +711,6 @@
     {
       "slug": "como-escolher-propostas-comerciais-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-propostas-comerciais-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-qr-codes-em-ambientes-de-trabalho-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-qr-codes-em-ambientes-de-trabalho-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
