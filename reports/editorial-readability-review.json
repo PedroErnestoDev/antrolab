@@ -1,6 +1,6 @@
 {
-  "scanned": 2571,
-  "changed": 172,
+  "scanned": 2581,
+  "changed": 171,
   "articles": [
     {
       "file": "blog/007-first-light-guia-jogo-james-bond/index.html",
@@ -2024,6 +2024,15 @@
       ]
     },
     {
+      "file": "blog/armatus-lancamento-7-janeiro-2027-game-pass/index.html",
+      "title": "Armatus lança em 7 de janeiro de 2027 no Game Pass: o que saber",
+      "words": 1522,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
+    },
+    {
       "file": "blog/armazenamento-celular-cheio-o-que-apagar-primeiro/index.html",
       "title": "Armazenamento do celular cheio: o que apagar primeiro sem perder fotos",
       "words": 709,
@@ -2384,6 +2393,15 @@
       ]
     },
     {
+      "file": "blog/celular-na-praia-como-proteger-areia-sol-agua-salgada/index.html",
+      "title": "Celular na praia: como proteger de areia, sol e água",
+      "words": 1576,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
+    },
+    {
       "file": "blog/celular-roubado-ou-perdido-o-que-fazer-primeira-hora/index.html",
       "title": "Celular roubado ou perdido: o que fazer na primeira hora, na ordem certa",
       "words": 831,
@@ -2393,6 +2411,15 @@
       "flags": [
         "no-external-reference"
       ]
+    },
+    {
+      "file": "blog/celulares-janeiro-2027-brasil-xiaomi-18-pro-max-galaxy-s27/index.html",
+      "title": "Celulares de janeiro de 2027 no Brasil: o que é oficial",
+      "words": 1622,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/ces-2027-data-local-o-que-esperar/index.html",
@@ -2511,6 +2538,15 @@
       "file": "blog/cloud-gaming-rede-latencia-perda-pacotes/index.html",
       "title": "Cloud gaming: como reduzir a latência e os travamentos",
       "words": 486,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
+    },
+    {
+      "file": "blog/cnh-2027-renovacao-automatica-exame-prazo-8-janeiro/index.html",
+      "title": "CNH em 2027: renovação automática, exame e prazo de 8/1",
+      "words": 1608,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -2688,15 +2724,12 @@
     },
     {
       "file": "blog/como-escolher-arquivamento-de-materiais-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher arquivamento de materiais: critérios para escolher a melhor solução",
-      "words": 149,
+      "title": "Arquivamento de materiais: como organizar sem perder nada",
+      "words": 1617,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-arquivos-antigos-sem-identificacao-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -2755,15 +2788,12 @@
     },
     {
       "file": "blog/como-escolher-arquivos-digitais-para-impressao-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher arquivos digitais para impressão: critérios para escolher a melhor solução",
-      "words": 148,
+      "title": "Arquivo para impressão: PDF/X, CMYK, sangria e fontes",
+      "words": 1638,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-arquivos-duplicados-com-dados-sensiveis-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -2791,15 +2821,12 @@
     },
     {
       "file": "blog/como-escolher-arquivos-estaticos-de-um-site-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher arquivos estáticos de um site: critérios para escolher a melhor solução",
-      "words": 151,
+      "title": "Arquivos estáticos de um site: hospedagem, CDN e cache",
+      "words": 1643,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-arquivos-javascript-no-navegador-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3041,15 +3068,12 @@
     },
     {
       "file": "blog/como-escolher-conteudo-com-espacos-duplicados-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher conteúdo com espaços duplicados: critérios para escolher a melhor solução",
-      "words": 148,
+      "title": "Espaços duplicados no texto: como remover sem quebrar",
+      "words": 1613,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-conteudo-de-newsletters-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -5090,15 +5114,7 @@
     },
     {
       "file": "blog/como-melhorar-arquivamento-de-materiais-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar arquivamento de materiais: erros comuns e como evitá-los",
-      "words": 140,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-arquivos-antigos-sem-identificacao-erros-comuns-e-como-evita-los/index.html",
@@ -5145,15 +5161,7 @@
     },
     {
       "file": "blog/como-melhorar-arquivos-digitais-para-impressao-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar arquivos digitais para impressão: erros comuns e como evitá-los",
-      "words": 142,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-arquivos-duplicados-com-dados-sensiveis-erros-comuns-e-como-evita-los/index.html",
@@ -5181,15 +5189,7 @@
     },
     {
       "file": "blog/como-melhorar-arquivos-estaticos-de-um-site-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar arquivos estáticos de um site: erros comuns e como evitá-los",
-      "words": 145,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-arquivos-javascript-no-navegador-erros-comuns-e-como-evita-los/index.html",
@@ -5432,15 +5432,7 @@
     },
     {
       "file": "blog/como-melhorar-conteudo-com-espacos-duplicados-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar conteúdo com espaços duplicados: erros comuns e como evitá-los",
-      "words": 139,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-conteudo-de-newsletters-erros-comuns-e-como-evita-los/index.html",
@@ -7366,15 +7358,7 @@
     },
     {
       "file": "blog/como-organizar-arquivamento-de-materiais-passo-a-passo/index.html",
-      "title": "Como organizar arquivamento de materiais: passo a passo",
-      "words": 144,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-arquivos-antigos-sem-identificacao-passo-a-passo/index.html",
@@ -7421,15 +7405,7 @@
     },
     {
       "file": "blog/como-organizar-arquivos-digitais-para-impressao-passo-a-passo/index.html",
-      "title": "Como organizar arquivos digitais para impressão: passo a passo",
-      "words": 143,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-arquivos-duplicados-com-dados-sensiveis-passo-a-passo/index.html",
@@ -7457,15 +7433,7 @@
     },
     {
       "file": "blog/como-organizar-arquivos-estaticos-de-um-site-passo-a-passo/index.html",
-      "title": "Como organizar arquivos estáticos de um site: passo a passo",
-      "words": 149,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-arquivos-javascript-no-navegador-passo-a-passo/index.html",
@@ -7707,15 +7675,7 @@
     },
     {
       "file": "blog/como-organizar-conteudo-com-espacos-duplicados-passo-a-passo/index.html",
-      "title": "Como organizar conteúdo com espaços duplicados: passo a passo",
-      "words": 142,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-conteudo-de-newsletters-passo-a-passo/index.html",
@@ -9630,15 +9590,7 @@
     },
     {
       "file": "blog/como-preparar-arquivamento-de-materiais-um-guia-pratico/index.html",
-      "title": "Como preparar arquivamento de materiais: um guia prático",
-      "words": 136,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-arquivos-antigos-sem-identificacao-um-guia-pratico/index.html",
@@ -9685,15 +9637,7 @@
     },
     {
       "file": "blog/como-preparar-arquivos-digitais-para-impressao-um-guia-pratico/index.html",
-      "title": "Como preparar arquivos digitais para impressão: um guia prático",
-      "words": 136,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-arquivos-duplicados-com-dados-sensiveis-um-guia-pratico/index.html",
@@ -9721,15 +9665,7 @@
     },
     {
       "file": "blog/como-preparar-arquivos-estaticos-de-um-site-um-guia-pratico/index.html",
-      "title": "Como preparar arquivos estáticos de um site: um guia prático",
-      "words": 143,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-arquivos-javascript-no-navegador-um-guia-pratico/index.html",
@@ -9972,15 +9908,7 @@
     },
     {
       "file": "blog/como-preparar-conteudo-com-espacos-duplicados-um-guia-pratico/index.html",
-      "title": "Como preparar conteúdo com espaços duplicados: um guia prático",
-      "words": 134,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-conteudo-de-newsletters-um-guia-pratico/index.html",
@@ -11928,15 +11856,7 @@
     },
     {
       "file": "blog/como-revisar-arquivamento-de-materiais-checklist-de-qualidade/index.html",
-      "title": "Como revisar arquivamento de materiais: checklist de qualidade",
-      "words": 140,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-arquivos-antigos-sem-identificacao-checklist-de-qualidade/index.html",
@@ -11983,15 +11903,7 @@
     },
     {
       "file": "blog/como-revisar-arquivos-digitais-para-impressao-checklist-de-qualidade/index.html",
-      "title": "Como revisar arquivos digitais para impressão: checklist de qualidade",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-arquivos-duplicados-com-dados-sensiveis-checklist-de-qualidade/index.html",
@@ -12019,15 +11931,7 @@
     },
     {
       "file": "blog/como-revisar-arquivos-estaticos-de-um-site-checklist-de-qualidade/index.html",
-      "title": "Como revisar arquivos estáticos de um site: checklist de qualidade",
-      "words": 151,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-arquivos-javascript-no-navegador-checklist-de-qualidade/index.html",
@@ -12269,15 +12173,7 @@
     },
     {
       "file": "blog/como-revisar-conteudo-com-espacos-duplicados-checklist-de-qualidade/index.html",
-      "title": "Como revisar conteúdo com espaços duplicados: checklist de qualidade",
-      "words": 138,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-conteudo-de-newsletters-checklist-de-qualidade/index.html",
@@ -16225,6 +16121,15 @@
       ]
     },
     {
+      "file": "blog/minecraft-snowball-showdown-hoje-capas-gratis-deep-freeze/index.html",
+      "title": "Minecraft Snowball Showdown hoje: capas grátis até 2/1",
+      "words": 1634,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
+    },
+    {
       "file": "blog/modelos-documentos-retrabalho/index.html",
       "title": "Como reduzir retrabalho com modelos de documentos",
       "words": 271,
@@ -16791,6 +16696,15 @@
       ]
     },
     {
+      "file": "blog/pix-2027-mudancas-boleto-hibrido-credito/index.html",
+      "title": "Pix em 2027: boleto híbrido em fevereiro e crédito em julho",
+      "words": 1630,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
+    },
+    {
       "file": "blog/pix-automatico-como-funciona-ativar-cancelar/index.html",
       "title": "Pix Automático: como funciona, como ativar e como cancelar sem cair em juros",
       "words": 889,
@@ -17076,6 +16990,15 @@
       "flags": [
         "no-external-reference"
       ]
+    },
+    {
+      "file": "blog/ps-plus-game-pass-janeiro-2027-jogos-datas/index.html",
+      "title": "PS Plus e Game Pass em janeiro de 2027: jogos, datas e saídas",
+      "words": 1472,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/ps5-liberar-espaco-armazenamento/index.html",
@@ -17605,6 +17528,15 @@
       ]
     },
     {
+      "file": "blog/sisu-2027-inscricoes-19-23-janeiro-como-se-inscrever/index.html",
+      "title": "Sisu 2027: inscrições de 19 a 23 de janeiro, como fazer",
+      "words": 1597,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
+    },
+    {
       "file": "blog/skull-and-bones-deluxe-gratis-epic-games-store-ate-17-dezembro/index.html",
       "title": "Skull and Bones Deluxe está grátis na Epic Games Store até 17 de dezembro — como resgatar",
       "words": 1037,
@@ -18010,6 +17942,15 @@
       ]
     },
     {
+      "file": "blog/unbeatable-gratis-epic-games-store-ate-27-dezembro-13h/index.html",
+      "title": "UNBEATABLE grátis na Epic até 27/12 às 13h: como resgatar",
+      "words": 1589,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
+    },
+    {
       "file": "blog/until-dawn-2-data-lancamento-historia-o-que-esperar/index.html",
       "title": "Until Dawn 2 chega em 28 de janeiro de 2027 ao PS5 — história, escolhas e o que esperar",
       "words": 1025,
@@ -18053,6 +17994,15 @@
       "flags": [
         "no-external-reference"
       ]
+    },
+    {
+      "file": "blog/valorant-season-2027-v27-patch-14-00-neon-reset/index.html",
+      "title": "Valorant Season 2027 (V27): patch 14.00, nerf da Neon e reset",
+      "words": 1482,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/ver-senhas-salvas-celular-chrome-apagar/index.html",
@@ -19132,15 +19082,7 @@
     },
     {
       "file": "en/blog/como-melhorar-arquivamento-de-materiais-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve archiving materials: common mistakes and how to avoid them",
-      "words": 117,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-arquivos-antigos-sem-identificacao-erros-comuns-e-como-evita-los/index.html",
@@ -19187,15 +19129,7 @@
     },
     {
       "file": "en/blog/como-melhorar-arquivos-digitais-para-impressao-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve digital files for printing: common mistakes and how to avoid them",
-      "words": 124,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-arquivos-duplicados-com-dados-sensiveis-erros-comuns-e-como-evita-los/index.html",
@@ -19223,15 +19157,7 @@
     },
     {
       "file": "en/blog/como-melhorar-arquivos-estaticos-de-um-site-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve static files of a website: common mistakes and how to avoid them",
-      "words": 129,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-arquivos-javascript-no-navegador-erros-comuns-e-como-evita-los/index.html",
@@ -19473,15 +19399,7 @@
     },
     {
       "file": "en/blog/como-melhorar-conteudo-com-espacos-duplicados-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve content with duplicated spaces: common mistakes and how to avoid them",
-      "words": 112,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-conteudo-de-newsletters-erros-comuns-e-como-evita-los/index.html",
@@ -22418,15 +22336,7 @@
     },
     {
       "file": "es/blog/como-melhorar-arquivamento-de-materiais-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar el archivo de materiales: errores comunes y cómo evitarlos",
-      "words": 112,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-arquivos-antigos-sem-identificacao-erros-comuns-e-como-evita-los/index.html",
@@ -22473,15 +22383,7 @@
     },
     {
       "file": "es/blog/como-melhorar-arquivos-digitais-para-impressao-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar archivos digitales para imprimir: errores comunes y cómo evitarlos",
-      "words": 122,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-arquivos-duplicados-com-dados-sensiveis-erros-comuns-e-como-evita-los/index.html",
@@ -22509,15 +22411,7 @@
     },
     {
       "file": "es/blog/como-melhorar-arquivos-estaticos-de-um-site-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar archivos estáticos de un sitio web: errores comunes y cómo evitarlos",
-      "words": 119,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-arquivos-javascript-no-navegador-erros-comuns-e-como-evita-los/index.html",
@@ -22759,15 +22653,7 @@
     },
     {
       "file": "es/blog/como-melhorar-conteudo-com-espacos-duplicados-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar contenido con espacios duplicados: errores comunes y cómo evitarlos",
-      "words": 113,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-conteudo-de-newsletters-erros-comuns-e-como-evita-los/index.html",
@@ -25803,15 +25689,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-arquivamento-de-materiais-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进资料归档：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-arquivos-antigos-sem-identificacao-erros-comuns-e-como-evita-los/index.html",
@@ -25858,15 +25736,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-arquivos-digitais-para-impressao-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进用于打印的数字文件：常见错误及避免方法",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-arquivos-duplicados-com-dados-sensiveis-erros-comuns-e-como-evita-los/index.html",
@@ -25894,15 +25764,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-arquivos-estaticos-de-um-site-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进网站的静态文件：常见错误及避免方法",
-      "words": 20,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-arquivos-javascript-no-navegador-erros-comuns-e-como-evita-los/index.html",
@@ -26144,15 +26006,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-conteudo-com-espacos-duplicados-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进含有重复空格的内容：常见错误及避免方法",
-      "words": 19,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-conteudo-de-newsletters-erros-comuns-e-como-evita-los/index.html",

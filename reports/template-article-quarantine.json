@@ -1,16 +1,11 @@
 {
-  "generatedAt": "2026-12-26T15:48:18.282Z",
+  "generatedAt": "2026-12-26T21:31:44.546Z",
   "rule": "Slug termina em -criterios-para-escolher-a-melhor-solucao, exceto artigos consolidados reescritos com marcador ANTROLAB-CONSOLIDADO e 800+ palavras visiveis",
-  "quarantinedCount": 185,
+  "quarantinedCount": 181,
   "pages": [
     {
       "slug": "como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-arquivamento-de-materiais-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-arquivamento-de-materiais-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
@@ -29,11 +24,6 @@
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
-      "slug": "como-escolher-arquivos-digitais-para-impressao-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-arquivos-digitais-para-impressao-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
       "slug": "como-escolher-arquivos-duplicados-com-dados-sensiveis-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-arquivos-duplicados-com-dados-sensiveis-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
@@ -41,11 +31,6 @@
     {
       "slug": "como-escolher-arquivos-enviados-a-conversores-online-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-arquivos-enviados-a-conversores-online-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-arquivos-estaticos-de-um-site-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-arquivos-estaticos-de-um-site-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
@@ -146,11 +131,6 @@
     {
       "slug": "como-escolher-contas-usadas-em-computadores-publicos-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-contas-usadas-em-computadores-publicos-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-conteudo-com-espacos-duplicados-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-conteudo-com-espacos-duplicados-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {

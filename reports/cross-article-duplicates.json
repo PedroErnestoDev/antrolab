@@ -1,7 +1,7 @@
 {
-  "scanned": 2571,
-  "affected": 1510,
-  "indexableAffected": 1188,
+  "scanned": 2581,
+  "affected": 1482,
+  "indexableAffected": 1164,
   "identicalBodyGroups": [
     [
       "blog/diminuir-imagens-para-email/index.html",
@@ -399,15 +399,6 @@
       "sharedRatio": 1
     },
     {
-      "file": "en/blog/como-melhorar-arquivamento-de-materiais-erros-comuns-e-como-evita-los/index.html",
-      "lang": "en",
-      "indexable": true,
-      "paragraphs": 1,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 1
-    },
-    {
       "file": "en/blog/como-melhorar-arquivos-antigos-sem-identificacao-erros-comuns-e-como-evita-los/index.html",
       "lang": "en",
       "indexable": true,
@@ -435,15 +426,6 @@
       "sharedRatio": 1
     },
     {
-      "file": "en/blog/como-melhorar-arquivos-digitais-para-impressao-erros-comuns-e-como-evita-los/index.html",
-      "lang": "en",
-      "indexable": true,
-      "paragraphs": 1,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 1
-    },
-    {
       "file": "en/blog/como-melhorar-arquivos-duplicados-com-dados-sensiveis-erros-comuns-e-como-evita-los/index.html",
       "lang": "en",
       "indexable": true,
@@ -454,15 +436,6 @@
     },
     {
       "file": "en/blog/como-melhorar-arquivos-enviados-a-conversores-online-erros-comuns-e-como-evita-los/index.html",
-      "lang": "en",
-      "indexable": true,
-      "paragraphs": 1,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 1
-    },
-    {
-      "file": "en/blog/como-melhorar-arquivos-estaticos-de-um-site-erros-comuns-e-como-evita-los/index.html",
       "lang": "en",
       "indexable": true,
       "paragraphs": 1,
@@ -580,15 +553,6 @@
     },
     {
       "file": "en/blog/como-melhorar-contadores-de-palavras-erros-comuns-e-como-evita-los/index.html",
-      "lang": "en",
-      "indexable": true,
-      "paragraphs": 1,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 1
-    },
-    {
-      "file": "en/blog/como-melhorar-conteudo-com-espacos-duplicados-erros-comuns-e-como-evita-los/index.html",
       "lang": "en",
       "indexable": true,
       "paragraphs": 1,
@@ -1164,15 +1128,6 @@
       "sharedRatio": 1
     },
     {
-      "file": "es/blog/como-melhorar-arquivamento-de-materiais-erros-comuns-e-como-evita-los/index.html",
-      "lang": "es",
-      "indexable": true,
-      "paragraphs": 1,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 1
-    },
-    {
       "file": "es/blog/como-melhorar-arquivos-antigos-sem-identificacao-erros-comuns-e-como-evita-los/index.html",
       "lang": "es",
       "indexable": true,
@@ -1200,15 +1155,6 @@
       "sharedRatio": 1
     },
     {
-      "file": "es/blog/como-melhorar-arquivos-digitais-para-impressao-erros-comuns-e-como-evita-los/index.html",
-      "lang": "es",
-      "indexable": true,
-      "paragraphs": 1,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 1
-    },
-    {
       "file": "es/blog/como-melhorar-arquivos-duplicados-com-dados-sensiveis-erros-comuns-e-como-evita-los/index.html",
       "lang": "es",
       "indexable": true,
@@ -1219,15 +1165,6 @@
     },
     {
       "file": "es/blog/como-melhorar-arquivos-enviados-a-conversores-online-erros-comuns-e-como-evita-los/index.html",
-      "lang": "es",
-      "indexable": true,
-      "paragraphs": 1,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 1
-    },
-    {
-      "file": "es/blog/como-melhorar-arquivos-estaticos-de-um-site-erros-comuns-e-como-evita-los/index.html",
       "lang": "es",
       "indexable": true,
       "paragraphs": 1,
@@ -1345,15 +1282,6 @@
     },
     {
       "file": "es/blog/como-melhorar-contadores-de-palavras-erros-comuns-e-como-evita-los/index.html",
-      "lang": "es",
-      "indexable": true,
-      "paragraphs": 1,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 1
-    },
-    {
-      "file": "es/blog/como-melhorar-conteudo-com-espacos-duplicados-erros-comuns-e-como-evita-los/index.html",
       "lang": "es",
       "indexable": true,
       "paragraphs": 1,
@@ -2453,15 +2381,6 @@
       "sharedRatio": 0.5714285714285714
     },
     {
-      "file": "blog/como-melhorar-arquivamento-de-materiais-erros-comuns-e-como-evita-los/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
       "file": "blog/como-melhorar-arquivos-antigos-sem-identificacao-erros-comuns-e-como-evita-los/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -2489,15 +2408,6 @@
       "sharedRatio": 0.5
     },
     {
-      "file": "blog/como-melhorar-arquivos-digitais-para-impressao-erros-comuns-e-como-evita-los/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
       "file": "blog/como-melhorar-arquivos-duplicados-com-dados-sensiveis-erros-comuns-e-como-evita-los/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -2508,15 +2418,6 @@
     },
     {
       "file": "blog/como-melhorar-arquivos-enviados-a-conversores-online-erros-comuns-e-como-evita-los/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-melhorar-arquivos-estaticos-de-um-site-erros-comuns-e-como-evita-los/index.html",
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 2,
@@ -2688,15 +2589,6 @@
     },
     {
       "file": "blog/como-melhorar-contas-usadas-em-computadores-publicos-erros-comuns-e-como-evita-los/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-melhorar-conteudo-com-espacos-duplicados-erros-comuns-e-como-evita-los/index.html",
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 2,
@@ -4100,15 +3992,6 @@
       "sharedRatio": 0.5
     },
     {
-      "file": "blog/como-organizar-arquivamento-de-materiais-passo-a-passo/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
       "file": "blog/como-organizar-arquivos-antigos-sem-identificacao-passo-a-passo/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -4136,15 +4019,6 @@
       "sharedRatio": 0.5
     },
     {
-      "file": "blog/como-organizar-arquivos-digitais-para-impressao-passo-a-passo/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
       "file": "blog/como-organizar-arquivos-duplicados-com-dados-sensiveis-passo-a-passo/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -4155,15 +4029,6 @@
     },
     {
       "file": "blog/como-organizar-arquivos-enviados-a-conversores-online-passo-a-passo/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-organizar-arquivos-estaticos-de-um-site-passo-a-passo/index.html",
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 2,
@@ -4344,15 +4209,6 @@
     },
     {
       "file": "blog/como-organizar-contas-usadas-em-computadores-publicos-passo-a-passo/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-organizar-conteudo-com-espacos-duplicados-passo-a-passo/index.html",
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 2,
@@ -5756,15 +5612,6 @@
       "sharedRatio": 0.5
     },
     {
-      "file": "blog/como-preparar-arquivamento-de-materiais-um-guia-pratico/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
       "file": "blog/como-preparar-arquivos-antigos-sem-identificacao-um-guia-pratico/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -5792,15 +5639,6 @@
       "sharedRatio": 0.5
     },
     {
-      "file": "blog/como-preparar-arquivos-digitais-para-impressao-um-guia-pratico/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
       "file": "blog/como-preparar-arquivos-duplicados-com-dados-sensiveis-um-guia-pratico/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -5811,15 +5649,6 @@
     },
     {
       "file": "blog/como-preparar-arquivos-enviados-a-conversores-online-um-guia-pratico/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-preparar-arquivos-estaticos-de-um-site-um-guia-pratico/index.html",
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 2,
@@ -5991,15 +5820,6 @@
     },
     {
       "file": "blog/como-preparar-contas-usadas-em-computadores-publicos-um-guia-pratico/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-preparar-conteudo-com-espacos-duplicados-um-guia-pratico/index.html",
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 2,
@@ -7403,15 +7223,6 @@
       "sharedRatio": 0.5
     },
     {
-      "file": "blog/como-revisar-arquivamento-de-materiais-checklist-de-qualidade/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
       "file": "blog/como-revisar-arquivos-antigos-sem-identificacao-checklist-de-qualidade/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -7439,15 +7250,6 @@
       "sharedRatio": 0.5
     },
     {
-      "file": "blog/como-revisar-arquivos-digitais-para-impressao-checklist-de-qualidade/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
       "file": "blog/como-revisar-arquivos-duplicados-com-dados-sensiveis-checklist-de-qualidade/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -7458,15 +7260,6 @@
     },
     {
       "file": "blog/como-revisar-arquivos-enviados-a-conversores-online-checklist-de-qualidade/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-revisar-arquivos-estaticos-de-um-site-checklist-de-qualidade/index.html",
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 2,
@@ -7638,15 +7431,6 @@
     },
     {
       "file": "blog/como-revisar-contas-usadas-em-computadores-publicos-checklist-de-qualidade/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-revisar-conteudo-com-espacos-duplicados-checklist-de-qualidade/index.html",
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 2,
@@ -11114,6 +10898,18 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/armatus-lancamento-7-janeiro-2027-game-pass/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 17,
+      "shared": 0,
+      "emptyHeadings": [
+        "neste artigo o que é armatus e quem faz gameplay: tiro em terceira pessoa com estrutura roguelite plataformas, game pass e preço versão de pc: recursos anunciados para quem vale — e para quem não vale como se preparar para o dia 7 de janeiro erros comuns e limites do que se sabe perguntas frequentes fontes o que é armatus e quem faz armatus é da counterplay games , de godfall , com publicação da fictions . a data de 7 de janeiro de 2027, anunciada em agosto de 2026 e reafirmada no trailer de 16 de dezembro, vale para todas as plataformas no mesmo dia: ps5, xbox series x|s, switch 2 e pc (steam e epic games store). o cenário é uma paris pós-apocalíptica: após uma catástrofe sobrenatural, os sobreviventes se escondem atrás de barreiras sagradas e as ruas pertencem a demônios. você é o último guerreiro de uma ordem antiga, em busca do sunless gate , entrada perdida para o céu — fantasia sombria com armas modernas, foice e magia celestial, no ciclo de morrer e tentar de novo. gameplay: tiro em terceira pessoa com estrutura roguelite o coração de armatus é o ciclo lutar, morrer e repetir . cada tentativa atravessa setores hostis da cidade; ao limpar áreas, você escolhe melhorias que moldam a build daquela run — glifos que alteram armas e poderes, habilidades celestiais e bônus passivos. morrer não é o fim: o conhecimento e parte do progresso ficam, e a próxima tentativa começa mais forte. armas de fogo: de submetralhadoras e escopetas a rifles de precisão, com modos alternativos de tiro. foice corpo a corpo: para limpar enxames, executar inimigos e quebrar a postura de demônios maiores de perto. poderes celestiais: fogo sagrado, desacelerar o tempo e outras habilidades que combinam com as armas. builds por run: as escolhas de melhorias ao longo do caminho definem se você joga agressivo de perto ou controla a arena à distância. é um jogo pensado para um jogador: a página da steam lista armatus como experiência single-player, e nenhum modo cooperativo foi anunciado até aqui. quem procura roguelite para jogar com amigos deve tratar armatus, por enquanto, como jornada solo. plataformas, game pass e preço item o que está confirmado lançamento 7 de janeiro de 2027, todas as plataformas no mesmo dia plataformas ps5, xbox series x|s, nintendo switch 2 e pc (steam e epic games store) game pass dia um no xbox game pass; listagens indicam ultimate e pc game pass, com xbox play anywhere preço digital us$ 29,99 no lançamento edição física ps5, xbox series x|s e switch 2 em regiões selecionadas preço no brasil ainda não confirmado nas fontes consultadas dois pontos de honestidade: o comunicado das empresas fala em game pass no dia um sem detalhar os planos — a indicação de ultimate e pc game pass vem das listagens da loja xbox e da cobertura do serviço, seguindo o padrão atual de lançamentos do dia um. e o preço de us$ 29,99 é o valor internacional da edição digital; o preço em reais nas lojas brasileiras ainda precisa ser confirmado, então desconfie de conversão pronta circulando por aí. também não há edição especial ou de colecionador confirmada nas fontes consultadas: por enquanto, o que existe é edição digital e física comum em regiões selecionadas. versão de pc: recursos anunciados na atualização de dezembro na steam, fictions e counterplay listaram os recursos de pc: dlss 4.5 com geração de quadros , fsr 4 , dlaa e anti-aliasing nativo da amd, ultrawide 21:9 e 32:9, desligar o desfoque de movimento, controle de fov, remapeamento completo de teclas e ajustes de legendas. o jogo sai ainda como steam deck playable . é um pacote acima da média para o porte do lançamento. o que falta: requisitos finais e tamanho da instalação — sem esses números oficiais, “roda no meu pc?” é especulação. para quem vale — e para quem não vale",
+        "vale acompanhar se você gosta de roguelite de ação e do ciclo de morrer, aprender e voltar mais forte. curte tiro em terceira pessoa rápido, com dash, foice e poderes, mais perto de um jogo de ação do que de um shooter tático. tem game pass ultimate ou pc game pass: testar no dia um elimina o risco da compra. quer um lançamento de janeiro fechado e solo, sem passe de batalha nem compromisso de temporada. pense duas vezes se você procura cooperativo: nenhum modo para dois ou mais jogadores foi anunciado. não gosta de repetir trechos: a estrutura roguelite vive de tentativas repetidas. prefere mundo aberto: armatus é uma progressão por setores e arenas, não uma paris explorável livremente. está no game pass premium ou essential: pelas listagens atuais, o dia um pede ultimate ou pc game pass. como se preparar para o dia 7 de janeiro confira seu plano: pelo game pass, verifique se é ultimate ou pc game pass. favorite o jogo na steam, epic, playstation, xbox ou switch 2 — o preço brasileiro aparece primeiro nessas páginas. libere espaço: o tamanho final não foi divulgado; deixe margem no ssd. veja o trailer de lançamento: melhor amostra pública do combate e dos demônios maiores. se for comprar, espere análises: roguelite vive de sensação de combate e variedade de builds, que trailer não prova. erros comuns e limites do que se sabe"
+      ],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/armazenamento-celular-cheio-o-que-apagar-primeiro/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -11404,10 +11200,28 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/celular-na-praia-como-proteger-areia-sol-agua-salgada/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 18,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/celular-roubado-ou-perdido-o-que-fazer-primeira-hora/index.html",
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 14,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/celulares-janeiro-2027-brasil-xiaomi-18-pro-max-galaxy-s27/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 18,
       "shared": 0,
       "emptyHeadings": [],
       "sharedRatio": 0
@@ -11480,6 +11294,15 @@
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 10,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/cnh-2027-renovacao-automatica-exame-prazo-8-janeiro/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 18,
       "shared": 0,
       "emptyHeadings": [],
       "sharedRatio": 0
@@ -11631,6 +11454,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/como-escolher-arquivamento-de-materiais-criterios-para-escolher-a-melhor-solucao/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 23,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/como-escolher-arquivos-baixados-da-internet-criterios-para-escolher-a-melhor-solucao/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -11646,6 +11478,33 @@
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 18,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-escolher-arquivos-digitais-para-impressao-criterios-para-escolher-a-melhor-solucao/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 23,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-escolher-arquivos-estaticos-de-um-site-criterios-para-escolher-a-melhor-solucao/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 23,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-escolher-conteudo-com-espacos-duplicados-criterios-para-escolher-a-melhor-solucao/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 24,
       "shared": 0,
       "emptyHeadings": [],
       "sharedRatio": 0
@@ -13225,6 +13084,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/minecraft-snowball-showdown-hoje-capas-gratis-deep-freeze/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 23,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/modern-warfare-4-gratis-xbox-ate-21-dezembro-sem-game-pass/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -13546,6 +13414,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/pix-2027-mudancas-boleto-hibrido-credito/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 22,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/pix-automatico-como-funciona-ativar-cancelar/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -13700,6 +13577,17 @@
       "paragraphs": 18,
       "shared": 0,
       "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/ps-plus-game-pass-janeiro-2027-jogos-datas/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 21,
+      "shared": 0,
+      "emptyHeadings": [
+        "neste artigo calendário: prazos confirmados e estimativas resgate até 4 de janeiro: jogos de dezembro do ps plus saem do extra e premium em 19 de janeiro game pass em janeiro: seis jogos com data planos: o que é padrão e o que é listagem saem do game pass em 31 de dezembro para quem vale cada assinatura em janeiro checklist de prazos e erros comuns perguntas frequentes fontes calendário: prazos confirmados e estimativas a sony não anunciou os jogos mensais de janeiro do ps plus. pelo padrão — anúncio na última quarta-feira do mês, troca na primeira terça-feira — espera-se anúncio por volta de 30 de dezembro de 2026 e liberação em 5 de janeiro de 2027 . é estimativa: lista de janeiro circulando antes do anúncio oficial é chute ou rumor. as adições ao catálogo extra/premium também não foram anunciadas; pelo padrão, anúncio perto de 13 de janeiro e entrada perto do dia 19. data o que acontece status 31/12/2026 8 jogos saem do game pass confirmado ~30/12/2026 anúncio dos mensais de janeiro do ps plus estimativa 04/01/2027 último dia para resgatar os jogos de dezembro confirmado ~05/01/2027 mensais de janeiro liberados estimativa 07–28/01/2027 seis jogos datados no game pass datas divulgadas 19/01/2027 6 jogos saem do extra/premium confirmado resgate até 4 de janeiro: jogos de dezembro do ps plus os três mensais de dezembro ficam resgatáveis até 4 de janeiro de 2027 em qualquer plano — essential, extra ou premium/deluxe. resgatar é adicionar à biblioteca, sem precisar baixar; o jogo fica seu enquanto a assinatura estiver ativa. tony hawk's pro skater 3 + 4 (ps5/ps4) — remakes dos clássicos de skate. dragon ball xenoverse 2 (ps5/ps4) — rpg de ação com criação de personagem. amnesia: the bunker (ps4, roda no ps5) — terror numa trincheira da primeira guerra. na playstation store, entre na seção do ps plus e adicione os três, um por um. erro clássico: baixar um e esquecer os outros — depois do dia 4, só comprando. saem do extra e premium em 19 de janeiro seis jogos deixam o catálogo em 19 de janeiro de 2027 . jogo de catálogo que sai não pode mais ser iniciado pela assinatura, mesmo instalado — diferente do mensal resgatado. resident evil village — o mais viável de terminar no prazo. like a dragon: infinite wealth — rpg de dezenas de horas; só se já estiver avançado. no more heroes 3 , tin hearts (curto, cabe num fim de semana), tails noir e omega quintet . prioridade: village e tin hearts cabem começando agora; infinite wealth do zero exige maratona diária até o dia 19. game pass em janeiro: seis jogos com data seis jogos já têm data entre 7 e 28 de janeiro, todos no dia do lançamento ou em estreia no serviço. a microsoft não publicou a lista oficial completa do mês, então mais títulos podem entrar; os planos seguem listagens e cobertura do catálogo. data jogo onde planos indicados 07/01 armatus series x|s, pc, nuvem ultimate, pc 14/01 nubby's number factory console, pc ultimate, premium, pc 15/01 stranger than heaven series x|s, pc ultimate, pc 21/01 frostrail só pc ultimate, pc 28/01 tropico 7 series x|s, pc ultimate, pc 28/01 witchbrook console, pc ultimate, pc destaques: stranger than heaven , aventura de crime do ryu ga gotoku studio atravessando o japão de 1915 a 1965; witchbrook , vida numa escola de magia; tropico 7 , gestão de cidade-ilha; armatus , roguelite de tiro numa paris em ruínas. planos: o que é padrão e o que é listagem nos lançamentos do dia um, o padrão atual é ultimate e pc game pass — indicado para cinco dos seis jogos. a exceção é nubby's number factory , também indicado ao premium por ser estreia em console de jogo já lançado no pc em 2025. a grade oficial completa de janeiro não saiu; planos por jogo podem mudar no anúncio. frostrail é só pc e chega em game preview, inacabado — nada de versão de console nessa data. quem está no premium e quer os dia um de janeiro, pelo desenho atual, precisa subir ao ultimate; quem joga só no pc resolve com o pc game pass. saem do game pass em 31 de dezembro oito jogos deixam o serviço em 31 de dezembro de 2026 — o prazo real é o fim do ano, não o fim de janeiro: arkheron (game preview), brews &amp; bastards, final fantasy e house flipper legend of mana, trials of mana e visions of mana nickelodeon all-star brawl 2 três são da série mana: quem maratonava a franquia pelo catálogo precisa priorizar ou comprar. as remoções de janeiro do game pass ainda não foram anunciadas. para quem vale cada assinatura em janeiro"
+      ],
       "sharedRatio": 0
     },
     {
@@ -14013,6 +13901,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/sisu-2027-inscricoes-19-23-janeiro-como-se-inscrever/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 18,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/skull-and-bones-deluxe-gratis-epic-games-store-ate-17-dezembro/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -14313,6 +14210,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/unbeatable-gratis-epic-games-store-ate-27-dezembro-13h/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 20,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/until-dawn-2-data-lancamento-historia-o-que-esperar/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -14348,6 +14254,17 @@
       "paragraphs": 14,
       "shared": 0,
       "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/valorant-season-2027-v27-patch-14-00-neon-reset/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 23,
+      "shared": 0,
+      "emptyHeadings": [
+        "neste artigo o que a riot confirmou na carta de 16 de dezembro calendário da v27: confirmado x estimativa reset de rank: 5 partidas de colocação nerf da neon e buffs por função competitive flex, aros: replication e aquecimento anti-cheat: vannet, patch 14.01, tpm e secure boot operation nightfall: o curta da fade checklist, erros comuns e o que não se sabe perguntas frequentes fontes o que a riot confirmou na carta de 16 de dezembro a carta “gg wp: happy holidays from the valorant dev team!” , de 16 de dezembro de 2026 e assinada pelo diretor joe lee, é a fonte primária da v27. o diagnóstico da equipe de agentes: o jogo se afastou do team play coordenado em direção a escolhas individuais de carregamento. a resposta é aumentar a diversidade de escolhas em cada função, com buffs em agentes-chave de iniciador, sentinela e controlador — e nerfs, com a neon citada nominalmente. dois freios: as mudanças chegam de forma gradual ao longo do ato 1 , não todas no patch 14.00; e armas novas entram em pausa. agente, mapa ou rotação nova não foram anunciados. calendário da v27: confirmado x estimativa marco quando status fim do ato 6 5–6/1/2027, conforme a região cronômetro do jogo; não confirmado pela riot patch 14.00 e ato 1 da v27 janeiro/2027 confirmado, sem dia exato aros: replication e aquecimento patch 14.00 confirmado nerf da neon e buffs por função ao longo do ato 1 confirmado, gradual, sem números rank e matchmaking, foco em radiante janeiro/2027 confirmado, sem detalhes anti-cheat contra smurfs compradas patch 14.01 confirmado curta operation nightfall 22–24/1/2027 confirmado se algum site cravar o minuto do patch 14.00 antes do anúncio oficial, é chute. planeje terminar as metas do ato 6 antes da primeira semana de janeiro. reset de rank: 5 partidas de colocação na virada de temporada o rank é resetado e o elo inicial sai de 5 partidas de colocação , combinadas ao histórico de mmr. as primeiras partidas de janeiro valem mais que uma semana comum de fila. feche o ato 6 com margem: nada de deixar a meta para a véspera da virada. aqueça antes: o patch 14.00 traz o primeiro recurso de aquecimento pré-competitivo; use-o ou jogue um mata-mata. jogue suas funções fortes: colocação não é hora de testar agente, ainda mais com o meta em transição. evite fila cansado: cinco partidas ruins custam semanas de recuperação. a riot também prometeu melhorias de rank e matchmaking em janeiro, com atenção a quem joga no radiante, mas sem detalhes publicados. nerf da neon e buffs por função a carta é direta: vêm nerfs — “cough, looking at you, neon” . é confirmação, não vazamento. o que não existe é número: nada de corrida, deslize, energia ou suprema foi publicado, e o ajuste pode nem cair no primeiro patch do ato 1. do outro lado, agentes-chave de iniciador, sentinela e controlador recebem buffs para fortalecer a utilidade de cada função; os nomes ainda não foram divulgados. o objetivo é que composições coordenadas voltem a vencer o estilo solto de dois ou mais duelistas. main neon: treine uma segunda opção de entrada agora. quem joga de utilidade: bom momento para dominar um agente de cada função. casual: o impacto é menor; o meta de elo baixo muda devagar. competitive flex, aros: replication e aquecimento a recompensa nova da v27 é o competitive flex : item de exibição do competitivo que você melhora jogando e mostra nas partidas. a prioridade declarada da temporada é fazer vencer e progredir parecer melhor; como ele evolui exatamente ainda não foi detalhado. nos modos, o patch 14.00 estreia aros: replication , retomando a ideia do replication — o time inteiro com o mesmo agente — junto do primeiro recurso de aquecimento antes das competitivas, tema que será o foco dos modos em boa parte de 2027. anti-cheat: vannet, patch 14.01, tpm e secure boot a riot está construindo o vannet , sistema que usa cerca de cinco anos de dados de replay de alta taxa de ticks do vanguard contra trapaças assistidas por ia. no patch 14.01 , a promessa é uma onda mirando contas smurf compradas, abuso de fila e cheaters . em paralelo, a exigência de tpm e secure boot , válida desde 11 de dezembro de 2026 para ascendente ou acima no windows 10, será expandida para mais elos no início de 2027, conforme o patch 13.11. verifique os dois no pc antes da virada para não ser barrado na semana do reset — e não compre conta smurf: é o alvo declarado do 14.01. operation nightfall: o curta da fade em vez da cinemática de início de ano, a v27 vem com operation nightfall , curta de animação de 24 minutos protagonizado pela fade, produzido pela riot com a fortiche, estúdio de arcane . o trailer estreou no the game awards 2026. lançamento em três dias: exibições presenciais em cidades selecionadas em 22 de janeiro , watch parties e cotransmissões em 23 de janeiro e o curta completo no youtube em 24 de janeiro de 2027 . cidades e horários não foram anunciados; não conte com sessão no brasil até a riot confirmar. checklist, erros comuns e o que não se sabe"
+      ],
       "sharedRatio": 0
     },
     {
@@ -17830,15 +17747,6 @@
       "sharedRatio": 0
     },
     {
-      "file": "zh/blog/como-melhorar-arquivamento-de-materiais-erros-comuns-e-como-evita-los/index.html",
-      "lang": "zh-Hans",
-      "indexable": true,
-      "paragraphs": 0,
-      "shared": 0,
-      "emptyHeadings": [],
-      "sharedRatio": 0
-    },
-    {
       "file": "zh/blog/como-melhorar-arquivos-antigos-sem-identificacao-erros-comuns-e-como-evita-los/index.html",
       "lang": "zh-Hans",
       "indexable": true,
@@ -17866,15 +17774,6 @@
       "sharedRatio": 0
     },
     {
-      "file": "zh/blog/como-melhorar-arquivos-digitais-para-impressao-erros-comuns-e-como-evita-los/index.html",
-      "lang": "zh-Hans",
-      "indexable": true,
-      "paragraphs": 0,
-      "shared": 0,
-      "emptyHeadings": [],
-      "sharedRatio": 0
-    },
-    {
       "file": "zh/blog/como-melhorar-arquivos-duplicados-com-dados-sensiveis-erros-comuns-e-como-evita-los/index.html",
       "lang": "zh-Hans",
       "indexable": true,
@@ -17885,15 +17784,6 @@
     },
     {
       "file": "zh/blog/como-melhorar-arquivos-enviados-a-conversores-online-erros-comuns-e-como-evita-los/index.html",
-      "lang": "zh-Hans",
-      "indexable": true,
-      "paragraphs": 0,
-      "shared": 0,
-      "emptyHeadings": [],
-      "sharedRatio": 0
-    },
-    {
-      "file": "zh/blog/como-melhorar-arquivos-estaticos-de-um-site-erros-comuns-e-como-evita-los/index.html",
       "lang": "zh-Hans",
       "indexable": true,
       "paragraphs": 0,
@@ -18074,15 +17964,6 @@
     },
     {
       "file": "zh/blog/como-melhorar-contas-usadas-em-computadores-publicos-erros-comuns-e-como-evita-los/index.html",
-      "lang": "zh-Hans",
-      "indexable": true,
-      "paragraphs": 0,
-      "shared": 0,
-      "emptyHeadings": [],
-      "sharedRatio": 0
-    },
-    {
-      "file": "zh/blog/como-melhorar-conteudo-com-espacos-duplicados-erros-comuns-e-como-evita-los/index.html",
       "lang": "zh-Hans",
       "indexable": true,
       "paragraphs": 0,
@@ -20612,15 +20493,6 @@
       "sharedRatio": 0.6
     },
     {
-      "file": "blog/como-escolher-arquivamento-de-materiais-criterios-para-escolher-a-melhor-solucao/index.html",
-      "lang": "pt-BR",
-      "indexable": false,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
       "file": "blog/como-escolher-arquivos-antigos-sem-identificacao-criterios-para-escolher-a-melhor-solucao/index.html",
       "lang": "pt-BR",
       "indexable": false,
@@ -20648,15 +20520,6 @@
       "sharedRatio": 0.5
     },
     {
-      "file": "blog/como-escolher-arquivos-digitais-para-impressao-criterios-para-escolher-a-melhor-solucao/index.html",
-      "lang": "pt-BR",
-      "indexable": false,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
       "file": "blog/como-escolher-arquivos-duplicados-com-dados-sensiveis-criterios-para-escolher-a-melhor-solucao/index.html",
       "lang": "pt-BR",
       "indexable": false,
@@ -20667,15 +20530,6 @@
     },
     {
       "file": "blog/como-escolher-arquivos-enviados-a-conversores-online-criterios-para-escolher-a-melhor-solucao/index.html",
-      "lang": "pt-BR",
-      "indexable": false,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-escolher-arquivos-estaticos-de-um-site-criterios-para-escolher-a-melhor-solucao/index.html",
       "lang": "pt-BR",
       "indexable": false,
       "paragraphs": 2,
@@ -20856,15 +20710,6 @@
     },
     {
       "file": "blog/como-escolher-contas-usadas-em-computadores-publicos-criterios-para-escolher-a-melhor-solucao/index.html",
-      "lang": "pt-BR",
-      "indexable": false,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-escolher-conteudo-com-espacos-duplicados-criterios-para-escolher-a-melhor-solucao/index.html",
       "lang": "pt-BR",
       "indexable": false,
       "paragraphs": 2,
@@ -22664,6 +22509,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/como-melhorar-arquivamento-de-materiais-erros-comuns-e-como-evita-los/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/index.html",
       "lang": "pt-BR",
       "indexable": false,
@@ -22674,6 +22528,33 @@
     },
     {
       "file": "blog/como-melhorar-arquivos-compactados-zip-erros-comuns-e-como-evita-los/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-melhorar-arquivos-digitais-para-impressao-erros-comuns-e-como-evita-los/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-melhorar-arquivos-estaticos-de-um-site-erros-comuns-e-como-evita-los/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-melhorar-conteudo-com-espacos-duplicados-erros-comuns-e-como-evita-los/index.html",
       "lang": "pt-BR",
       "indexable": false,
       "paragraphs": 0,
@@ -22808,6 +22689,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/como-organizar-arquivamento-de-materiais-passo-a-passo/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/como-organizar-arquivos-baixados-da-internet-passo-a-passo/index.html",
       "lang": "pt-BR",
       "indexable": false,
@@ -22818,6 +22708,33 @@
     },
     {
       "file": "blog/como-organizar-arquivos-compactados-zip-passo-a-passo/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-organizar-arquivos-digitais-para-impressao-passo-a-passo/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-organizar-arquivos-estaticos-de-um-site-passo-a-passo/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-organizar-conteudo-com-espacos-duplicados-passo-a-passo/index.html",
       "lang": "pt-BR",
       "indexable": false,
       "paragraphs": 0,
@@ -22952,6 +22869,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/como-preparar-arquivamento-de-materiais-um-guia-pratico/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/como-preparar-arquivos-baixados-da-internet-um-guia-pratico/index.html",
       "lang": "pt-BR",
       "indexable": false,
@@ -22962,6 +22888,33 @@
     },
     {
       "file": "blog/como-preparar-arquivos-compactados-zip-um-guia-pratico/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-preparar-arquivos-digitais-para-impressao-um-guia-pratico/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-preparar-arquivos-estaticos-de-um-site-um-guia-pratico/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-preparar-conteudo-com-espacos-duplicados-um-guia-pratico/index.html",
       "lang": "pt-BR",
       "indexable": false,
       "paragraphs": 0,
@@ -23096,6 +23049,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/como-revisar-arquivamento-de-materiais-checklist-de-qualidade/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/como-revisar-arquivos-baixados-da-internet-checklist-de-qualidade/index.html",
       "lang": "pt-BR",
       "indexable": false,
@@ -23106,6 +23068,33 @@
     },
     {
       "file": "blog/como-revisar-arquivos-compactados-zip-checklist-de-qualidade/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-revisar-arquivos-digitais-para-impressao-checklist-de-qualidade/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-revisar-arquivos-estaticos-de-um-site-checklist-de-qualidade/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-revisar-conteudo-com-espacos-duplicados-checklist-de-qualidade/index.html",
       "lang": "pt-BR",
       "indexable": false,
       "paragraphs": 0,
@@ -23231,6 +23220,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "en/blog/como-melhorar-arquivamento-de-materiais-erros-comuns-e-como-evita-los/index.html",
+      "lang": "en",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "en/blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/index.html",
       "lang": "en",
       "indexable": false,
@@ -23241,6 +23239,33 @@
     },
     {
       "file": "en/blog/como-melhorar-arquivos-compactados-zip-erros-comuns-e-como-evita-los/index.html",
+      "lang": "en",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "en/blog/como-melhorar-arquivos-digitais-para-impressao-erros-comuns-e-como-evita-los/index.html",
+      "lang": "en",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "en/blog/como-melhorar-arquivos-estaticos-de-um-site-erros-comuns-e-como-evita-los/index.html",
+      "lang": "en",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "en/blog/como-melhorar-conteudo-com-espacos-duplicados-erros-comuns-e-como-evita-los/index.html",
       "lang": "en",
       "indexable": false,
       "paragraphs": 0,
@@ -23348,6 +23373,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "es/blog/como-melhorar-arquivamento-de-materiais-erros-comuns-e-como-evita-los/index.html",
+      "lang": "es",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "es/blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/index.html",
       "lang": "es",
       "indexable": false,
@@ -23358,6 +23392,33 @@
     },
     {
       "file": "es/blog/como-melhorar-arquivos-compactados-zip-erros-comuns-e-como-evita-los/index.html",
+      "lang": "es",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "es/blog/como-melhorar-arquivos-digitais-para-impressao-erros-comuns-e-como-evita-los/index.html",
+      "lang": "es",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "es/blog/como-melhorar-arquivos-estaticos-de-um-site-erros-comuns-e-como-evita-los/index.html",
+      "lang": "es",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "es/blog/como-melhorar-conteudo-com-espacos-duplicados-erros-comuns-e-como-evita-los/index.html",
       "lang": "es",
       "indexable": false,
       "paragraphs": 0,
@@ -23483,6 +23544,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "zh/blog/como-melhorar-arquivamento-de-materiais-erros-comuns-e-como-evita-los/index.html",
+      "lang": "zh-Hans",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "zh/blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/index.html",
       "lang": "zh-Hans",
       "indexable": false,
@@ -23493,6 +23563,33 @@
     },
     {
       "file": "zh/blog/como-melhorar-arquivos-compactados-zip-erros-comuns-e-como-evita-los/index.html",
+      "lang": "zh-Hans",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "zh/blog/como-melhorar-arquivos-digitais-para-impressao-erros-comuns-e-como-evita-los/index.html",
+      "lang": "zh-Hans",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "zh/blog/como-melhorar-arquivos-estaticos-de-um-site-erros-comuns-e-como-evita-los/index.html",
+      "lang": "zh-Hans",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "zh/blog/como-melhorar-conteudo-com-espacos-duplicados-erros-comuns-e-como-evita-los/index.html",
       "lang": "zh-Hans",
       "indexable": false,
       "paragraphs": 0,
@@ -24338,7 +24435,6 @@
     {
       "text": "compare os candidatos lado a lado no tamanho de publicação. verifique se o detalhe que motivou a escolha da foto sobrevive ao corte e à redução.",
       "files": [
-        "blog/como-escolher-arquivos-digitais-para-impressao-criterios-para-escolher-a-melhor-solucao/index.html",
         "blog/como-escolher-fotografias-de-eventos-para-compartilhar-criterios-para-escolher-a-melhor-solucao/index.html",
         "blog/como-escolher-fotografias-de-imoveis-para-anuncios-criterios-para-escolher-a-melhor-solucao/index.html",
         "blog/como-escolher-fotografias-para-catalogos-impressos-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -24362,7 +24458,6 @@
     {
       "text": "volte ao original quando as bordas ou os detalhes parecerem degradados. compare a imagem imediatamente após o corte e depois da exportação para localizar a mudança.",
       "files": [
-        "blog/como-melhorar-arquivos-digitais-para-impressao-erros-comuns-e-como-evita-los/index.html",
         "blog/como-melhorar-fotografias-de-eventos-para-compartilhar-erros-comuns-e-como-evita-los/index.html",
         "blog/como-melhorar-fotografias-de-imoveis-para-anuncios-erros-comuns-e-como-evita-los/index.html",
         "blog/como-melhorar-fotografias-para-catalogos-impressos-erros-comuns-e-como-evita-los/index.html",
@@ -24386,7 +24481,6 @@
     {
       "text": "identifique o original e derive dele as versões de uso. inclua a finalidade no nome das exportações para distinguir uma imagem de impressão de uma miniatura.",
       "files": [
-        "blog/como-organizar-arquivos-digitais-para-impressao-passo-a-passo/index.html",
         "blog/como-organizar-fotografias-de-eventos-para-compartilhar-passo-a-passo/index.html",
         "blog/como-organizar-fotografias-de-imoveis-para-anuncios-passo-a-passo/index.html",
         "blog/como-organizar-fotografias-para-catalogos-impressos-passo-a-passo/index.html",
@@ -24410,7 +24504,6 @@
     {
       "text": "prepare uma prova com o enquadramento e o tamanho de destino. escolha um detalhe que precise continuar reconhecível, como uma inscrição pequena ou a borda do objeto.",
       "files": [
-        "blog/como-preparar-arquivos-digitais-para-impressao-um-guia-pratico/index.html",
         "blog/como-preparar-fotografias-de-eventos-para-compartilhar-um-guia-pratico/index.html",
         "blog/como-preparar-fotografias-de-imoveis-para-anuncios-um-guia-pratico/index.html",
         "blog/como-preparar-fotografias-para-catalogos-impressos-um-guia-pratico/index.html",
@@ -24434,7 +24527,6 @@
     {
       "text": "examine primeiro a imagem inteira e depois amplie as regiões importantes. procure cortes que mudem o sentido da cena e confirme a correspondência entre imagem e legenda.",
       "files": [
-        "blog/como-revisar-arquivos-digitais-para-impressao-checklist-de-qualidade/index.html",
         "blog/como-revisar-fotografias-de-eventos-para-compartilhar-checklist-de-qualidade/index.html",
         "blog/como-revisar-fotografias-de-imoveis-para-anuncios-checklist-de-qualidade/index.html",
         "blog/como-revisar-fotografias-para-catalogos-impressos-checklist-de-qualidade/index.html",
@@ -24458,7 +24550,6 @@
     {
       "text": "keep the original and export a separate copy at the delivery size. compare a fine edge, a small label or another important detail in both versions.",
       "files": [
-        "en/blog/como-melhorar-arquivos-digitais-para-impressao-erros-comuns-e-como-evita-los/index.html",
         "en/blog/como-melhorar-fotografias-de-eventos-para-compartilhar-erros-comuns-e-como-evita-los/index.html",
         "en/blog/como-melhorar-fotografias-de-imoveis-para-anuncios-erros-comuns-e-como-evita-los/index.html",
         "en/blog/como-melhorar-fotos-de-perfil-profissional-erros-comuns-e-como-evita-los/index.html",
@@ -24478,7 +24569,6 @@
     {
       "text": "guarda el original y exporta una copia al tamaño de entrega. compara un borde fino, un rótulo pequeño u otro detalle importante en ambas versiones.",
       "files": [
-        "es/blog/como-melhorar-arquivos-digitais-para-impressao-erros-comuns-e-como-evita-los/index.html",
         "es/blog/como-melhorar-fotografias-de-eventos-para-compartilhar-erros-comuns-e-como-evita-los/index.html",
         "es/blog/como-melhorar-fotografias-de-imoveis-para-anuncios-erros-comuns-e-como-evita-los/index.html",
         "es/blog/como-melhorar-fotos-de-perfil-profissional-erros-comuns-e-como-evita-los/index.html",
@@ -24493,101 +24583,6 @@
         "es/blog/como-melhorar-imagens-para-blogs-e-portais-erros-comuns-e-como-evita-los/index.html",
         "es/blog/como-melhorar-imagens-para-cardapios-digitais-erros-comuns-e-como-evita-los/index.html",
         "es/blog/como-melhorar-imagens-para-materiais-educativos-erros-comuns-e-como-evita-los/index.html"
-      ]
-    },
-    {
-      "text": "teste a estrutura com duas buscas reais. cronometre quanto demora para localizar o item certo e confira se o nome é suficiente para distingui-lo de uma versão anterior.",
-      "files": [
-        "blog/como-escolher-arquivamento-de-materiais-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-arquivos-antigos-sem-identificacao-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-arquivos-de-trabalho-remoto-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-arquivos-temporarios-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-bibliotecas-de-midia-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-colecoes-de-fotografias-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-controle-de-versoes-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-documentos-de-uso-recorrente-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-materiais-de-projetos-encerrados-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-nomes-de-arquivos-em-equipes-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-pastas-de-estudos-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-pastas-de-projetos-digitais-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-pastas-de-referencia-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-versoes-de-documentos-criterios-para-escolher-a-melhor-solucao/index.html"
-      ]
-    },
-    {
-      "text": "se surgirem duas versões candidatas, compare o conteúdo e o registro de aprovação. o arquivo modificado mais recentemente pode ser apenas uma cópia feita depois.",
-      "files": [
-        "blog/como-melhorar-arquivamento-de-materiais-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-arquivos-antigos-sem-identificacao-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-arquivos-de-trabalho-remoto-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-arquivos-temporarios-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-bibliotecas-de-midia-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-colecoes-de-fotografias-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-controle-de-versoes-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-documentos-de-uso-recorrente-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-materiais-de-projetos-encerrados-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-nomes-de-arquivos-em-equipes-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-pastas-de-estudos-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-pastas-de-projetos-digitais-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-pastas-de-referencia-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-versoes-de-documentos-erros-comuns-e-como-evita-los/index.html"
-      ]
-    },
-    {
-      "text": "use uma referência estável, como projeto, data ou assunto. evite que a localização de um documento dependa de lembrar quem o enviou ou em qual conversa ele apareceu.",
-      "files": [
-        "blog/como-organizar-arquivamento-de-materiais-passo-a-passo/index.html",
-        "blog/como-organizar-arquivos-antigos-sem-identificacao-passo-a-passo/index.html",
-        "blog/como-organizar-arquivos-de-trabalho-remoto-passo-a-passo/index.html",
-        "blog/como-organizar-arquivos-temporarios-passo-a-passo/index.html",
-        "blog/como-organizar-bibliotecas-de-midia-passo-a-passo/index.html",
-        "blog/como-organizar-colecoes-de-fotografias-passo-a-passo/index.html",
-        "blog/como-organizar-controle-de-versoes-passo-a-passo/index.html",
-        "blog/como-organizar-documentos-de-uso-recorrente-passo-a-passo/index.html",
-        "blog/como-organizar-materiais-de-projetos-encerrados-passo-a-passo/index.html",
-        "blog/como-organizar-nomes-de-arquivos-em-equipes-passo-a-passo/index.html",
-        "blog/como-organizar-pastas-de-estudos-passo-a-passo/index.html",
-        "blog/como-organizar-pastas-de-projetos-digitais-passo-a-passo/index.html",
-        "blog/como-organizar-pastas-de-referencia-passo-a-passo/index.html",
-        "blog/como-organizar-versoes-de-documentos-passo-a-passo/index.html"
-      ]
-    },
-    {
-      "text": "escolha um conjunto pequeno que represente o acervo. antes de mover tudo, veja se os nomes e as categorias permitem localizar tanto um item recente quanto um antigo.",
-      "files": [
-        "blog/como-preparar-arquivamento-de-materiais-um-guia-pratico/index.html",
-        "blog/como-preparar-arquivos-antigos-sem-identificacao-um-guia-pratico/index.html",
-        "blog/como-preparar-arquivos-de-trabalho-remoto-um-guia-pratico/index.html",
-        "blog/como-preparar-arquivos-temporarios-um-guia-pratico/index.html",
-        "blog/como-preparar-bibliotecas-de-midia-um-guia-pratico/index.html",
-        "blog/como-preparar-colecoes-de-fotografias-um-guia-pratico/index.html",
-        "blog/como-preparar-controle-de-versoes-um-guia-pratico/index.html",
-        "blog/como-preparar-documentos-de-uso-recorrente-um-guia-pratico/index.html",
-        "blog/como-preparar-materiais-de-projetos-encerrados-um-guia-pratico/index.html",
-        "blog/como-preparar-nomes-de-arquivos-em-equipes-um-guia-pratico/index.html",
-        "blog/como-preparar-pastas-de-estudos-um-guia-pratico/index.html",
-        "blog/como-preparar-pastas-de-projetos-digitais-um-guia-pratico/index.html",
-        "blog/como-preparar-pastas-de-referencia-um-guia-pratico/index.html",
-        "blog/como-preparar-versoes-de-documentos-um-guia-pratico/index.html"
-      ]
-    },
-    {
-      "text": "peça a outra pessoa que encontre uma entrega sem indicar a pasta exata. observe em qual nome ou divisão ela hesita e ajuste esse ponto antes de reorganizar o restante.",
-      "files": [
-        "blog/como-revisar-arquivamento-de-materiais-checklist-de-qualidade/index.html",
-        "blog/como-revisar-arquivos-antigos-sem-identificacao-checklist-de-qualidade/index.html",
-        "blog/como-revisar-arquivos-de-trabalho-remoto-checklist-de-qualidade/index.html",
-        "blog/como-revisar-arquivos-temporarios-checklist-de-qualidade/index.html",
-        "blog/como-revisar-bibliotecas-de-midia-checklist-de-qualidade/index.html",
-        "blog/como-revisar-colecoes-de-fotografias-checklist-de-qualidade/index.html",
-        "blog/como-revisar-controle-de-versoes-checklist-de-qualidade/index.html",
-        "blog/como-revisar-documentos-de-uso-recorrente-checklist-de-qualidade/index.html",
-        "blog/como-revisar-materiais-de-projetos-encerrados-checklist-de-qualidade/index.html",
-        "blog/como-revisar-nomes-de-arquivos-em-equipes-checklist-de-qualidade/index.html",
-        "blog/como-revisar-pastas-de-estudos-checklist-de-qualidade/index.html",
-        "blog/como-revisar-pastas-de-projetos-digitais-checklist-de-qualidade/index.html",
-        "blog/como-revisar-pastas-de-referencia-checklist-de-qualidade/index.html",
-        "blog/como-revisar-versoes-de-documentos-checklist-de-qualidade/index.html"
       ]
     },
     {
@@ -24735,21 +24730,21 @@
       ]
     },
     {
-      "text": "experimente as opções na mesma tela, com os mesmos dados. observe tanto a primeira visita quanto o retorno, quando parte dos recursos já pode estar em cache.",
+      "text": "teste a estrutura com duas buscas reais. cronometre quanto demora para localizar o item certo e confira se o nome é suficiente para distingui-lo de uma versão anterior.",
       "files": [
-        "blog/como-escolher-arquivos-estaticos-de-um-site-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-arquivos-javascript-no-navegador-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-arquivos-temporarios-do-navegador-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-componentes-reutilizaveis-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-conteudo-para-dispositivos-moveis-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-conteudo-para-paginas-rapidas-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-conteudo-para-sites-estaticos-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-folhas-de-estilo-css-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-fontes-web-em-projetos-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-imagens-acima-da-dobra-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-imagens-em-paginas-responsivas-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-interfaces-para-dispositivos-moveis-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-recursos-carregados-por-cdn-criterios-para-escolher-a-melhor-solucao/index.html"
+        "blog/como-escolher-arquivos-antigos-sem-identificacao-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-arquivos-de-trabalho-remoto-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-arquivos-temporarios-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-bibliotecas-de-midia-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-colecoes-de-fotografias-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-controle-de-versoes-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-documentos-de-uso-recorrente-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-materiais-de-projetos-encerrados-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-nomes-de-arquivos-em-equipes-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-pastas-de-estudos-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-pastas-de-projetos-digitais-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-pastas-de-referencia-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-versoes-de-documentos-criterios-para-escolher-a-melhor-solucao/index.html"
       ]
     },
     {
@@ -24771,21 +24766,21 @@
       ]
     },
     {
-      "text": "altere um recurso e repita o mesmo percurso. se o problema aparecer apenas em uma largura de tela, investigue as regras e os arquivos usados naquele tamanho.",
+      "text": "se surgirem duas versões candidatas, compare o conteúdo e o registro de aprovação. o arquivo modificado mais recentemente pode ser apenas uma cópia feita depois.",
       "files": [
-        "blog/como-melhorar-arquivos-estaticos-de-um-site-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-arquivos-javascript-no-navegador-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-arquivos-temporarios-do-navegador-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-componentes-reutilizaveis-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-conteudo-para-dispositivos-moveis-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-conteudo-para-paginas-rapidas-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-conteudo-para-sites-estaticos-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-folhas-de-estilo-css-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-fontes-web-em-projetos-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-imagens-acima-da-dobra-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-imagens-em-paginas-responsivas-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-interfaces-para-dispositivos-moveis-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-recursos-carregados-por-cdn-erros-comuns-e-como-evita-los/index.html"
+        "blog/como-melhorar-arquivos-antigos-sem-identificacao-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-arquivos-de-trabalho-remoto-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-arquivos-temporarios-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-bibliotecas-de-midia-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-colecoes-de-fotografias-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-controle-de-versoes-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-documentos-de-uso-recorrente-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-materiais-de-projetos-encerrados-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-nomes-de-arquivos-em-equipes-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-pastas-de-estudos-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-pastas-de-projetos-digitais-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-pastas-de-referencia-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-versoes-de-documentos-erros-comuns-e-como-evita-los/index.html"
       ]
     },
     {
@@ -24807,21 +24802,21 @@
       ]
     },
     {
-      "text": "separe o que todas as páginas usam do que pertence a uma tela específica. registre onde o recurso é carregado e quais interações dependem dele.",
+      "text": "use uma referência estável, como projeto, data ou assunto. evite que a localização de um documento dependa de lembrar quem o enviou ou em qual conversa ele apareceu.",
       "files": [
-        "blog/como-organizar-arquivos-estaticos-de-um-site-passo-a-passo/index.html",
-        "blog/como-organizar-arquivos-javascript-no-navegador-passo-a-passo/index.html",
-        "blog/como-organizar-arquivos-temporarios-do-navegador-passo-a-passo/index.html",
-        "blog/como-organizar-componentes-reutilizaveis-passo-a-passo/index.html",
-        "blog/como-organizar-conteudo-para-dispositivos-moveis-passo-a-passo/index.html",
-        "blog/como-organizar-conteudo-para-paginas-rapidas-passo-a-passo/index.html",
-        "blog/como-organizar-conteudo-para-sites-estaticos-passo-a-passo/index.html",
-        "blog/como-organizar-folhas-de-estilo-css-passo-a-passo/index.html",
-        "blog/como-organizar-fontes-web-em-projetos-passo-a-passo/index.html",
-        "blog/como-organizar-imagens-acima-da-dobra-passo-a-passo/index.html",
-        "blog/como-organizar-imagens-em-paginas-responsivas-passo-a-passo/index.html",
-        "blog/como-organizar-interfaces-para-dispositivos-moveis-passo-a-passo/index.html",
-        "blog/como-organizar-recursos-carregados-por-cdn-passo-a-passo/index.html"
+        "blog/como-organizar-arquivos-antigos-sem-identificacao-passo-a-passo/index.html",
+        "blog/como-organizar-arquivos-de-trabalho-remoto-passo-a-passo/index.html",
+        "blog/como-organizar-arquivos-temporarios-passo-a-passo/index.html",
+        "blog/como-organizar-bibliotecas-de-midia-passo-a-passo/index.html",
+        "blog/como-organizar-colecoes-de-fotografias-passo-a-passo/index.html",
+        "blog/como-organizar-controle-de-versoes-passo-a-passo/index.html",
+        "blog/como-organizar-documentos-de-uso-recorrente-passo-a-passo/index.html",
+        "blog/como-organizar-materiais-de-projetos-encerrados-passo-a-passo/index.html",
+        "blog/como-organizar-nomes-de-arquivos-em-equipes-passo-a-passo/index.html",
+        "blog/como-organizar-pastas-de-estudos-passo-a-passo/index.html",
+        "blog/como-organizar-pastas-de-projetos-digitais-passo-a-passo/index.html",
+        "blog/como-organizar-pastas-de-referencia-passo-a-passo/index.html",
+        "blog/como-organizar-versoes-de-documentos-passo-a-passo/index.html"
       ]
     },
     {
@@ -24843,21 +24838,21 @@
       ]
     },
     {
-      "text": "escolha uma página de entrada e uma página interna para o teste. guarde uma medição ou captura inicial com o dispositivo e as condições de conexão identificados.",
+      "text": "escolha um conjunto pequeno que represente o acervo. antes de mover tudo, veja se os nomes e as categorias permitem localizar tanto um item recente quanto um antigo.",
       "files": [
-        "blog/como-preparar-arquivos-estaticos-de-um-site-um-guia-pratico/index.html",
-        "blog/como-preparar-arquivos-javascript-no-navegador-um-guia-pratico/index.html",
-        "blog/como-preparar-arquivos-temporarios-do-navegador-um-guia-pratico/index.html",
-        "blog/como-preparar-componentes-reutilizaveis-um-guia-pratico/index.html",
-        "blog/como-preparar-conteudo-para-dispositivos-moveis-um-guia-pratico/index.html",
-        "blog/como-preparar-conteudo-para-paginas-rapidas-um-guia-pratico/index.html",
-        "blog/como-preparar-conteudo-para-sites-estaticos-um-guia-pratico/index.html",
-        "blog/como-preparar-folhas-de-estilo-css-um-guia-pratico/index.html",
-        "blog/como-preparar-fontes-web-em-projetos-um-guia-pratico/index.html",
-        "blog/como-preparar-imagens-acima-da-dobra-um-guia-pratico/index.html",
-        "blog/como-preparar-imagens-em-paginas-responsivas-um-guia-pratico/index.html",
-        "blog/como-preparar-interfaces-para-dispositivos-moveis-um-guia-pratico/index.html",
-        "blog/como-preparar-recursos-carregados-por-cdn-um-guia-pratico/index.html"
+        "blog/como-preparar-arquivos-antigos-sem-identificacao-um-guia-pratico/index.html",
+        "blog/como-preparar-arquivos-de-trabalho-remoto-um-guia-pratico/index.html",
+        "blog/como-preparar-arquivos-temporarios-um-guia-pratico/index.html",
+        "blog/como-preparar-bibliotecas-de-midia-um-guia-pratico/index.html",
+        "blog/como-preparar-colecoes-de-fotografias-um-guia-pratico/index.html",
+        "blog/como-preparar-controle-de-versoes-um-guia-pratico/index.html",
+        "blog/como-preparar-documentos-de-uso-recorrente-um-guia-pratico/index.html",
+        "blog/como-preparar-materiais-de-projetos-encerrados-um-guia-pratico/index.html",
+        "blog/como-preparar-nomes-de-arquivos-em-equipes-um-guia-pratico/index.html",
+        "blog/como-preparar-pastas-de-estudos-um-guia-pratico/index.html",
+        "blog/como-preparar-pastas-de-projetos-digitais-um-guia-pratico/index.html",
+        "blog/como-preparar-pastas-de-referencia-um-guia-pratico/index.html",
+        "blog/como-preparar-versoes-de-documentos-um-guia-pratico/index.html"
       ]
     },
     {
@@ -24879,21 +24874,21 @@
       ]
     },
     {
-      "text": "faça uma visita com o cache vazio e percorra a primeira ação disponível. depois volte à página e compare o que muda quando os recursos já foram carregados.",
+      "text": "peça a outra pessoa que encontre uma entrega sem indicar a pasta exata. observe em qual nome ou divisão ela hesita e ajuste esse ponto antes de reorganizar o restante.",
       "files": [
-        "blog/como-revisar-arquivos-estaticos-de-um-site-checklist-de-qualidade/index.html",
-        "blog/como-revisar-arquivos-javascript-no-navegador-checklist-de-qualidade/index.html",
-        "blog/como-revisar-arquivos-temporarios-do-navegador-checklist-de-qualidade/index.html",
-        "blog/como-revisar-componentes-reutilizaveis-checklist-de-qualidade/index.html",
-        "blog/como-revisar-conteudo-para-dispositivos-moveis-checklist-de-qualidade/index.html",
-        "blog/como-revisar-conteudo-para-paginas-rapidas-checklist-de-qualidade/index.html",
-        "blog/como-revisar-conteudo-para-sites-estaticos-checklist-de-qualidade/index.html",
-        "blog/como-revisar-folhas-de-estilo-css-checklist-de-qualidade/index.html",
-        "blog/como-revisar-fontes-web-em-projetos-checklist-de-qualidade/index.html",
-        "blog/como-revisar-imagens-acima-da-dobra-checklist-de-qualidade/index.html",
-        "blog/como-revisar-imagens-em-paginas-responsivas-checklist-de-qualidade/index.html",
-        "blog/como-revisar-interfaces-para-dispositivos-moveis-checklist-de-qualidade/index.html",
-        "blog/como-revisar-recursos-carregados-por-cdn-checklist-de-qualidade/index.html"
+        "blog/como-revisar-arquivos-antigos-sem-identificacao-checklist-de-qualidade/index.html",
+        "blog/como-revisar-arquivos-de-trabalho-remoto-checklist-de-qualidade/index.html",
+        "blog/como-revisar-arquivos-temporarios-checklist-de-qualidade/index.html",
+        "blog/como-revisar-bibliotecas-de-midia-checklist-de-qualidade/index.html",
+        "blog/como-revisar-colecoes-de-fotografias-checklist-de-qualidade/index.html",
+        "blog/como-revisar-controle-de-versoes-checklist-de-qualidade/index.html",
+        "blog/como-revisar-documentos-de-uso-recorrente-checklist-de-qualidade/index.html",
+        "blog/como-revisar-materiais-de-projetos-encerrados-checklist-de-qualidade/index.html",
+        "blog/como-revisar-nomes-de-arquivos-em-equipes-checklist-de-qualidade/index.html",
+        "blog/como-revisar-pastas-de-estudos-checklist-de-qualidade/index.html",
+        "blog/como-revisar-pastas-de-projetos-digitais-checklist-de-qualidade/index.html",
+        "blog/como-revisar-pastas-de-referencia-checklist-de-qualidade/index.html",
+        "blog/como-revisar-versoes-de-documentos-checklist-de-qualidade/index.html"
       ]
     },
     {
@@ -25076,6 +25071,23 @@
       ]
     },
     {
+      "text": "experimente as opções na mesma tela, com os mesmos dados. observe tanto a primeira visita quanto o retorno, quando parte dos recursos já pode estar em cache.",
+      "files": [
+        "blog/como-escolher-arquivos-javascript-no-navegador-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-arquivos-temporarios-do-navegador-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-componentes-reutilizaveis-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-conteudo-para-dispositivos-moveis-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-conteudo-para-paginas-rapidas-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-conteudo-para-sites-estaticos-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-folhas-de-estilo-css-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-fontes-web-em-projetos-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-imagens-acima-da-dobra-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-imagens-em-paginas-responsivas-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-interfaces-para-dispositivos-moveis-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-recursos-carregados-por-cdn-criterios-para-escolher-a-melhor-solucao/index.html"
+      ]
+    },
+    {
       "text": "quando a função falhar, repita com uma entrada pequena e sem dados pessoais. depois varie tamanho e formato separadamente para descobrir o que muda o resultado.",
       "files": [
         "blog/como-melhorar-arquivos-enviados-a-conversores-online-erros-comuns-e-como-evita-los/index.html",
@@ -25090,6 +25102,23 @@
         "blog/como-melhorar-servicos-digitais-sem-cadastro-erros-comuns-e-como-evita-los/index.html",
         "blog/como-melhorar-utilitarios-para-desenvolvedores-erros-comuns-e-como-evita-los/index.html",
         "blog/como-melhorar-utilitarios-para-estudantes-erros-comuns-e-como-evita-los/index.html"
+      ]
+    },
+    {
+      "text": "altere um recurso e repita o mesmo percurso. se o problema aparecer apenas em uma largura de tela, investigue as regras e os arquivos usados naquele tamanho.",
+      "files": [
+        "blog/como-melhorar-arquivos-javascript-no-navegador-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-arquivos-temporarios-do-navegador-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-componentes-reutilizaveis-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-conteudo-para-dispositivos-moveis-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-conteudo-para-paginas-rapidas-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-conteudo-para-sites-estaticos-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-folhas-de-estilo-css-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-fontes-web-em-projetos-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-imagens-acima-da-dobra-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-imagens-em-paginas-responsivas-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-interfaces-para-dispositivos-moveis-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-recursos-carregados-por-cdn-erros-comuns-e-como-evita-los/index.html"
       ]
     },
     {
@@ -25110,6 +25139,23 @@
       ]
     },
     {
+      "text": "separe o que todas as páginas usam do que pertence a uma tela específica. registre onde o recurso é carregado e quais interações dependem dele.",
+      "files": [
+        "blog/como-organizar-arquivos-javascript-no-navegador-passo-a-passo/index.html",
+        "blog/como-organizar-arquivos-temporarios-do-navegador-passo-a-passo/index.html",
+        "blog/como-organizar-componentes-reutilizaveis-passo-a-passo/index.html",
+        "blog/como-organizar-conteudo-para-dispositivos-moveis-passo-a-passo/index.html",
+        "blog/como-organizar-conteudo-para-paginas-rapidas-passo-a-passo/index.html",
+        "blog/como-organizar-conteudo-para-sites-estaticos-passo-a-passo/index.html",
+        "blog/como-organizar-folhas-de-estilo-css-passo-a-passo/index.html",
+        "blog/como-organizar-fontes-web-em-projetos-passo-a-passo/index.html",
+        "blog/como-organizar-imagens-acima-da-dobra-passo-a-passo/index.html",
+        "blog/como-organizar-imagens-em-paginas-responsivas-passo-a-passo/index.html",
+        "blog/como-organizar-interfaces-para-dispositivos-moveis-passo-a-passo/index.html",
+        "blog/como-organizar-recursos-carregados-por-cdn-passo-a-passo/index.html"
+      ]
+    },
+    {
       "text": "escolha uma tarefa que tenha começo e fim observáveis. por exemplo, importar um arquivo de amostra, fazer uma alteração e abrir a saída fora da ferramenta.",
       "files": [
         "blog/como-preparar-arquivos-enviados-a-conversores-online-um-guia-pratico/index.html",
@@ -25127,6 +25173,23 @@
       ]
     },
     {
+      "text": "escolha uma página de entrada e uma página interna para o teste. guarde uma medição ou captura inicial com o dispositivo e as condições de conexão identificados.",
+      "files": [
+        "blog/como-preparar-arquivos-javascript-no-navegador-um-guia-pratico/index.html",
+        "blog/como-preparar-arquivos-temporarios-do-navegador-um-guia-pratico/index.html",
+        "blog/como-preparar-componentes-reutilizaveis-um-guia-pratico/index.html",
+        "blog/como-preparar-conteudo-para-dispositivos-moveis-um-guia-pratico/index.html",
+        "blog/como-preparar-conteudo-para-paginas-rapidas-um-guia-pratico/index.html",
+        "blog/como-preparar-conteudo-para-sites-estaticos-um-guia-pratico/index.html",
+        "blog/como-preparar-folhas-de-estilo-css-um-guia-pratico/index.html",
+        "blog/como-preparar-fontes-web-em-projetos-um-guia-pratico/index.html",
+        "blog/como-preparar-imagens-acima-da-dobra-um-guia-pratico/index.html",
+        "blog/como-preparar-imagens-em-paginas-responsivas-um-guia-pratico/index.html",
+        "blog/como-preparar-interfaces-para-dispositivos-moveis-um-guia-pratico/index.html",
+        "blog/como-preparar-recursos-carregados-por-cdn-um-guia-pratico/index.html"
+      ]
+    },
+    {
       "text": "use o tipo de conta de quem fará o trabalho. um teste no perfil de administrador pode esconder restrições de edição ou de exportação que afetam os demais.",
       "files": [
         "blog/como-revisar-arquivos-enviados-a-conversores-online-checklist-de-qualidade/index.html",
@@ -25141,6 +25204,23 @@
         "blog/como-revisar-servicos-digitais-sem-cadastro-checklist-de-qualidade/index.html",
         "blog/como-revisar-utilitarios-para-desenvolvedores-checklist-de-qualidade/index.html",
         "blog/como-revisar-utilitarios-para-estudantes-checklist-de-qualidade/index.html"
+      ]
+    },
+    {
+      "text": "faça uma visita com o cache vazio e percorra a primeira ação disponível. depois volte à página e compare o que muda quando os recursos já foram carregados.",
+      "files": [
+        "blog/como-revisar-arquivos-javascript-no-navegador-checklist-de-qualidade/index.html",
+        "blog/como-revisar-arquivos-temporarios-do-navegador-checklist-de-qualidade/index.html",
+        "blog/como-revisar-componentes-reutilizaveis-checklist-de-qualidade/index.html",
+        "blog/como-revisar-conteudo-para-dispositivos-moveis-checklist-de-qualidade/index.html",
+        "blog/como-revisar-conteudo-para-paginas-rapidas-checklist-de-qualidade/index.html",
+        "blog/como-revisar-conteudo-para-sites-estaticos-checklist-de-qualidade/index.html",
+        "blog/como-revisar-folhas-de-estilo-css-checklist-de-qualidade/index.html",
+        "blog/como-revisar-fontes-web-em-projetos-checklist-de-qualidade/index.html",
+        "blog/como-revisar-imagens-acima-da-dobra-checklist-de-qualidade/index.html",
+        "blog/como-revisar-imagens-em-paginas-responsivas-checklist-de-qualidade/index.html",
+        "blog/como-revisar-interfaces-para-dispositivos-moveis-checklist-de-qualidade/index.html",
+        "blog/como-revisar-recursos-carregados-por-cdn-checklist-de-qualidade/index.html"
       ]
     },
     {
@@ -25288,38 +25368,6 @@
       ]
     },
     {
-      "text": "start from an internal page on a first visit and complete its main action. repeat the visit with the same screen size to distinguish loading issues from layout issues.",
-      "files": [
-        "en/blog/como-melhorar-arquivos-estaticos-de-um-site-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-arquivos-javascript-no-navegador-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-componentes-reutilizaveis-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-conteudo-para-dispositivos-moveis-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-conteudo-para-paginas-rapidas-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-conteudo-para-sites-estaticos-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-folhas-de-estilo-css-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-fontes-web-em-projetos-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-imagens-acima-da-dobra-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-imagens-em-paginas-responsivas-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-interfaces-para-dispositivos-moveis-erros-comuns-e-como-evita-los/index.html"
-      ]
-    },
-    {
-      "text": "empieza en una página interna en una primera visita y completa la acción principal. repite con la misma pantalla para distinguir fallos de carga y de diseño.",
-      "files": [
-        "es/blog/como-melhorar-arquivos-estaticos-de-um-site-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-arquivos-javascript-no-navegador-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-componentes-reutilizaveis-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-conteudo-para-dispositivos-moveis-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-conteudo-para-paginas-rapidas-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-conteudo-para-sites-estaticos-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-folhas-de-estilo-css-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-fontes-web-em-projetos-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-imagens-acima-da-dobra-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-imagens-em-paginas-responsivas-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-interfaces-para-dispositivos-moveis-erros-comuns-e-como-evita-los/index.html"
-      ]
-    },
-    {
       "text": "examine uma página inicial, uma intermediária e a última. em documentos longos, confira também a transição entre páginas para localizar conteúdo cortado ou fora de ordem.",
       "files": [
         "blog/como-revisar-arquivos-pdf-acessiveis-checklist-de-qualidade/index.html",
@@ -25335,6 +25383,21 @@
       ]
     },
     {
+      "text": "start from an internal page on a first visit and complete its main action. repeat the visit with the same screen size to distinguish loading issues from layout issues.",
+      "files": [
+        "en/blog/como-melhorar-arquivos-javascript-no-navegador-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-componentes-reutilizaveis-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-conteudo-para-dispositivos-moveis-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-conteudo-para-paginas-rapidas-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-conteudo-para-sites-estaticos-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-folhas-de-estilo-css-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-fontes-web-em-projetos-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-imagens-acima-da-dobra-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-imagens-em-paginas-responsivas-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-interfaces-para-dispositivos-moveis-erros-comuns-e-como-evita-los/index.html"
+      ]
+    },
+    {
       "text": "follow one complete interaction from finding the control to understanding the result. check the same route without relying on the visual cue under review.",
       "files": [
         "en/blog/como-melhorar-campos-de-formulario-identificados-erros-comuns-e-como-evita-los/index.html",
@@ -25347,6 +25410,21 @@
         "en/blog/como-melhorar-links-descritivos-em-sites-erros-comuns-e-como-evita-los/index.html",
         "en/blog/como-melhorar-mensagens-de-erro-em-formularios-erros-comuns-e-como-evita-los/index.html",
         "en/blog/como-melhorar-navegacao-por-teclado-em-sites-erros-comuns-e-como-evita-los/index.html"
+      ]
+    },
+    {
+      "text": "empieza en una página interna en una primera visita y completa la acción principal. repite con la misma pantalla para distinguir fallos de carga y de diseño.",
+      "files": [
+        "es/blog/como-melhorar-arquivos-javascript-no-navegador-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-componentes-reutilizaveis-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-conteudo-para-dispositivos-moveis-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-conteudo-para-paginas-rapidas-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-conteudo-para-sites-estaticos-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-folhas-de-estilo-css-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-fontes-web-em-projetos-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-imagens-acima-da-dobra-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-imagens-em-paginas-responsivas-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-interfaces-para-dispositivos-moveis-erros-comuns-e-como-evita-los/index.html"
       ]
     },
     {
@@ -26265,56 +26343,6 @@
       ]
     },
     {
-      "text": "compare a saída no aplicativo em que o texto será usado. observe sinais, quebras e palavras próximas ao limite, pois esses detalhes podem mudar a interpretação.",
-      "files": [
-        "blog/como-escolher-contadores-de-palavras-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-conteudo-com-espacos-duplicados-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-formatadores-de-texto-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-textos-com-caracteres-especiais-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-textos-copiados-de-pdfs-criterios-para-escolher-a-melhor-solucao/index.html"
-      ]
-    },
-    {
-      "text": "localize a primeira diferença em relação ao original. repita apenas a colagem ou a conversão responsável por ela, mantendo as outras etapas iguais.",
-      "files": [
-        "blog/como-melhorar-contadores-de-palavras-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-conteudo-com-espacos-duplicados-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-formatadores-de-texto-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-textos-com-caracteres-especiais-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-textos-copiados-de-pdfs-erros-comuns-e-como-evita-los/index.html"
-      ]
-    },
-    {
-      "text": "separe as partes que obedecem a regras diferentes, como texto corrido, citações e blocos com espaçamento intencional. faça a limpeza em uma cópia.",
-      "files": [
-        "blog/como-organizar-contadores-de-palavras-passo-a-passo/index.html",
-        "blog/como-organizar-conteudo-com-espacos-duplicados-passo-a-passo/index.html",
-        "blog/como-organizar-formatadores-de-texto-passo-a-passo/index.html",
-        "blog/como-organizar-textos-com-caracteres-especiais-passo-a-passo/index.html",
-        "blog/como-organizar-textos-copiados-de-pdfs-passo-a-passo/index.html"
-      ]
-    },
-    {
-      "text": "monte uma amostra que inclua um nome acentuado, uma lista e uma quebra de parágrafo. preserve o original para comparar o que mudou.",
-      "files": [
-        "blog/como-preparar-contadores-de-palavras-um-guia-pratico/index.html",
-        "blog/como-preparar-conteudo-com-espacos-duplicados-um-guia-pratico/index.html",
-        "blog/como-preparar-formatadores-de-texto-um-guia-pratico/index.html",
-        "blog/como-preparar-textos-com-caracteres-especiais-um-guia-pratico/index.html",
-        "blog/como-preparar-textos-copiados-de-pdfs-um-guia-pratico/index.html"
-      ]
-    },
-    {
-      "text": "cole o resultado em um editor simples e confira o começo, o fim e um trecho com sinais especiais. procure também espaços ou quebras que tenham desaparecido.",
-      "files": [
-        "blog/como-revisar-contadores-de-palavras-checklist-de-qualidade/index.html",
-        "blog/como-revisar-conteudo-com-espacos-duplicados-checklist-de-qualidade/index.html",
-        "blog/como-revisar-formatadores-de-texto-checklist-de-qualidade/index.html",
-        "blog/como-revisar-textos-com-caracteres-especiais-checklist-de-qualidade/index.html",
-        "blog/como-revisar-textos-copiados-de-pdfs-checklist-de-qualidade/index.html"
-      ]
-    },
-    {
       "text": "fontes primárias: comunicado oficial de disponibilidade da rockstar games e galeria oficial de capturas de tela de gta vi . consulte os canais oficiais para alterações de disponibilidade, edições e informações do jogo. imagem de divulgação creditada à rockstar games.",
       "files": [
         "blog/gta-6-comecar-campanha-primeiras-horas-dicas/index.html",
@@ -26355,16 +26383,6 @@
       ]
     },
     {
-      "text": "pick a recent item and an older one. ask someone to locate both from their names and descriptions without looking through your message history.",
-      "files": [
-        "en/blog/como-melhorar-arquivamento-de-materiais-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-arquivos-antigos-sem-identificacao-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-arquivos-de-trabalho-remoto-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-documentos-de-uso-recorrente-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-materiais-de-projetos-encerrados-erros-comuns-e-como-evita-los/index.html"
-      ]
-    },
-    {
       "text": "preview the published version in the channel your audience will use. follow the main link and check that the destination delivers what the text promises.",
       "files": [
         "en/blog/como-melhorar-conteudo-de-newsletters-erros-comuns-e-como-evita-los/index.html",
@@ -26382,16 +26400,6 @@
         "en/blog/gta-6-mapa-leonida-regioes-vice-city/index.html",
         "en/blog/gta-6-plataformas-edicoes-atualizacoes-guia-compra/index.html",
         "en/blog/gta-6-veiculos-carros-motos-barcos-guia/index.html"
-      ]
-    },
-    {
-      "text": "escoge un elemento reciente y otro antiguo. pide a alguien que los localice por sus nombres y descripciones sin revisar el historial de mensajes.",
-      "files": [
-        "es/blog/como-melhorar-arquivamento-de-materiais-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-arquivos-antigos-sem-identificacao-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-arquivos-de-trabalho-remoto-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-documentos-de-uso-recorrente-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-materiais-de-projetos-encerrados-erros-comuns-e-como-evita-los/index.html"
       ]
     },
     {
@@ -26434,12 +26442,30 @@
       ]
     },
     {
+      "text": "compare a saída no aplicativo em que o texto será usado. observe sinais, quebras e palavras próximas ao limite, pois esses detalhes podem mudar a interpretação.",
+      "files": [
+        "blog/como-escolher-contadores-de-palavras-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-formatadores-de-texto-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-textos-com-caracteres-especiais-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-textos-copiados-de-pdfs-criterios-para-escolher-a-melhor-solucao/index.html"
+      ]
+    },
+    {
       "text": "se já informou uma credencial em uma página inesperada, entre no serviço pelo endereço conhecido e consulte as opções de proteção da conta.",
       "files": [
         "blog/como-melhorar-arquivos-recebidos-de-terceiros-erros-comuns-e-como-evita-los/index.html",
         "blog/como-melhorar-arquivos-recebidos-por-e-mail-erros-comuns-e-como-evita-los/index.html",
         "blog/como-melhorar-contas-usadas-em-computadores-publicos-erros-comuns-e-como-evita-los/index.html",
         "blog/como-melhorar-links-recebidos-em-mensagens-erros-comuns-e-como-evita-los/index.html"
+      ]
+    },
+    {
+      "text": "localize a primeira diferença em relação ao original. repita apenas a colagem ou a conversão responsável por ela, mantendo as outras etapas iguais.",
+      "files": [
+        "blog/como-melhorar-contadores-de-palavras-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-formatadores-de-texto-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-textos-com-caracteres-especiais-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-textos-copiados-de-pdfs-erros-comuns-e-como-evita-los/index.html"
       ]
     },
     {
@@ -26452,6 +26478,15 @@
       ]
     },
     {
+      "text": "separe as partes que obedecem a regras diferentes, como texto corrido, citações e blocos com espaçamento intencional. faça a limpeza em uma cópia.",
+      "files": [
+        "blog/como-organizar-contadores-de-palavras-passo-a-passo/index.html",
+        "blog/como-organizar-formatadores-de-texto-passo-a-passo/index.html",
+        "blog/como-organizar-textos-com-caracteres-especiais-passo-a-passo/index.html",
+        "blog/como-organizar-textos-copiados-de-pdfs-passo-a-passo/index.html"
+      ]
+    },
+    {
       "text": "se a mensagem pede urgência, procure a conversa anterior por conta própria. confirme o nome do arquivo esperado antes de abrir o anexo ou seguir o endereço recebido.",
       "files": [
         "blog/como-preparar-arquivos-recebidos-de-terceiros-um-guia-pratico/index.html",
@@ -26461,12 +26496,30 @@
       ]
     },
     {
+      "text": "monte uma amostra que inclua um nome acentuado, uma lista e uma quebra de parágrafo. preserve o original para comparar o que mudou.",
+      "files": [
+        "blog/como-preparar-contadores-de-palavras-um-guia-pratico/index.html",
+        "blog/como-preparar-formatadores-de-texto-um-guia-pratico/index.html",
+        "blog/como-preparar-textos-com-caracteres-especiais-um-guia-pratico/index.html",
+        "blog/como-preparar-textos-copiados-de-pdfs-um-guia-pratico/index.html"
+      ]
+    },
+    {
       "text": "faça a conferência pelo canal que você já usava antes de receber a mensagem. responder dentro da própria conversa pode levar a dúvida de volta à mesma pessoa que fez o pedido.",
       "files": [
         "blog/como-revisar-arquivos-recebidos-de-terceiros-checklist-de-qualidade/index.html",
         "blog/como-revisar-arquivos-recebidos-por-e-mail-checklist-de-qualidade/index.html",
         "blog/como-revisar-contas-usadas-em-computadores-publicos-checklist-de-qualidade/index.html",
         "blog/como-revisar-links-recebidos-em-mensagens-checklist-de-qualidade/index.html"
+      ]
+    },
+    {
+      "text": "cole o resultado em um editor simples e confira o começo, o fim e um trecho com sinais especiais. procure também espaços ou quebras que tenham desaparecido.",
+      "files": [
+        "blog/como-revisar-contadores-de-palavras-checklist-de-qualidade/index.html",
+        "blog/como-revisar-formatadores-de-texto-checklist-de-qualidade/index.html",
+        "blog/como-revisar-textos-com-caracteres-especiais-checklist-de-qualidade/index.html",
+        "blog/como-revisar-textos-copiados-de-pdfs-checklist-de-qualidade/index.html"
       ]
     },
     {
@@ -26533,6 +26586,15 @@
       ]
     },
     {
+      "text": "pick a recent item and an older one. ask someone to locate both from their names and descriptions without looking through your message history.",
+      "files": [
+        "en/blog/como-melhorar-arquivos-antigos-sem-identificacao-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-arquivos-de-trabalho-remoto-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-documentos-de-uso-recorrente-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-materiais-de-projetos-encerrados-erros-comuns-e-como-evita-los/index.html"
+      ]
+    },
+    {
       "text": "choose a small sample and a file close to the size you expect to use. check the output in the receiving application before handling the full batch.",
       "files": [
         "en/blog/como-melhorar-arquivos-para-transferencia-entre-dispositivos-erros-comuns-e-como-evita-los/index.html",
@@ -26584,6 +26646,15 @@
         "es/blog/como-melhorar-arquivos-recebidos-de-terceiros-erros-comuns-e-como-evita-los/index.html",
         "es/blog/como-melhorar-arquivos-recebidos-por-e-mail-erros-comuns-e-como-evita-los/index.html",
         "es/blog/como-melhorar-links-recebidos-em-mensagens-erros-comuns-e-como-evita-los/index.html"
+      ]
+    },
+    {
+      "text": "escoge un elemento reciente y otro antiguo. pide a alguien que los localice por sus nombres y descripciones sin revisar el historial de mensajes.",
+      "files": [
+        "es/blog/como-melhorar-arquivos-antigos-sem-identificacao-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-arquivos-de-trabalho-remoto-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-documentos-de-uso-recorrente-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-materiais-de-projetos-encerrados-erros-comuns-e-como-evita-los/index.html"
       ]
     },
     {
@@ -26662,14 +26733,6 @@
       ]
     },
     {
-      "text": "keep a copy containing punctuation, accented letters and line breaks. compare those details after pasting the result into the destination editor.",
-      "files": [
-        "en/blog/como-melhorar-contadores-de-palavras-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-conteudo-com-espacos-duplicados-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-formatadores-de-texto-erros-comuns-e-como-evita-los/index.html"
-      ]
-    },
-    {
       "text": "a qr code encodes data in a matrix that can be read by a camera or an app. scanning depends on the content, printed size, contrast, quality and distance. the code should lead to a clear and trustworthy destination.",
       "files": [
         "en/blog/qr-code-cartao-visita/index.html",
@@ -26683,14 +26746,6 @@
         "es/blog/ark-domar-gacha-cristais-recursos/index.html",
         "es/blog/ark-domar-hyaenodon-carne-mochila/index.html",
         "es/blog/ark-domar-procoptodon-bolsa-filhotes/index.html"
-      ]
-    },
-    {
-      "text": "conserva una copia con signos, letras acentuadas y saltos de línea. compara esos detalles tras pegar el resultado en el editor de destino.",
-      "files": [
-        "es/blog/como-melhorar-contadores-de-palavras-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-conteudo-com-espacos-duplicados-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-formatadores-de-texto-erros-comuns-e-como-evita-los/index.html"
       ]
     },
     {
@@ -26786,6 +26841,13 @@
       ]
     },
     {
+      "text": "keep a copy containing punctuation, accented letters and line breaks. compare those details after pasting the result into the destination editor.",
+      "files": [
+        "en/blog/como-melhorar-contadores-de-palavras-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-formatadores-de-texto-erros-comuns-e-como-evita-los/index.html"
+      ]
+    },
+    {
       "text": "match the document to its owner, reference and intended recipient. keep the original so that discrepancies can be checked against the issued file.",
       "files": [
         "en/blog/como-melhorar-documentos-com-assinaturas-digitais-erros-comuns-e-como-evita-los/index.html",
@@ -26825,6 +26887,13 @@
       "files": [
         "es/blog/ark-domar-karkinos-catapult-cannon-aberration/index.html",
         "es/blog/ark-domar-moschops-passivo-recursos/index.html"
+      ]
+    },
+    {
+      "text": "conserva una copia con signos, letras acentuadas y saltos de línea. compara esos detalles tras pegar el resultado en el editor de destino.",
+      "files": [
+        "es/blog/como-melhorar-contadores-de-palavras-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-formatadores-de-texto-erros-comuns-e-como-evita-los/index.html"
       ]
     },
     {
