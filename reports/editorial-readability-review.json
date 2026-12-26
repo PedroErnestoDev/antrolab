@@ -1,6 +1,6 @@
 {
-  "scanned": 2566,
-  "changed": 173,
+  "scanned": 2571,
+  "changed": 172,
   "articles": [
     {
       "file": "blog/007-first-light-guia-jogo-james-bond/index.html",
@@ -2415,6 +2415,15 @@
       ]
     },
     {
+      "file": "blog/chatgpt-voz-camera-gpt-live-1-2-como-usar/index.html",
+      "title": "ChatGPT com câmera ao vivo: como usar o GPT-Live-1.2",
+      "words": 2007,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
+    },
+    {
       "file": "blog/chaves-ssh-gerar-adicionar-github-windows/index.html",
       "title": "Chave SSH no Windows: gerar e configurar no GitHub",
       "words": 488,
@@ -2488,6 +2497,15 @@
       "flags": [
         "no-external-reference"
       ]
+    },
+    {
+      "file": "blog/claude-opus-5-6-sonnet-5-6-novidades-como-usar/index.html",
+      "title": "Claude Opus 5.6 e Sonnet 5.6: novidades e como usar",
+      "words": 2268,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/cloud-gaming-rede-latencia-perda-pacotes/index.html",
@@ -2632,27 +2650,21 @@
     },
     {
       "file": "blog/como-escolher-anexos-para-envio-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher anexos para envio: critérios para escolher a melhor solução",
-      "words": 149,
+      "title": "Anexos para envio: como preparar sem erro nem risco",
+      "words": 2097,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-aplicativos-web-gratuitos-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher aplicativos web gratuitos: critérios para escolher a melhor solução",
-      "words": 145,
+      "title": "Aplicativos web gratuitos: como escolher com segurança",
+      "words": 2144,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-apostilas-para-leitura-em-celular-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -5062,27 +5074,11 @@
     },
     {
       "file": "blog/como-melhorar-anexos-para-envio-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar anexos para envio: erros comuns e como evitá-los",
-      "words": 144,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-aplicativos-web-gratuitos-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar aplicativos web gratuitos: erros comuns e como evitá-los",
-      "words": 138,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-apostilas-para-leitura-em-celular-erros-comuns-e-como-evita-los/index.html",
@@ -7354,27 +7350,11 @@
     },
     {
       "file": "blog/como-organizar-anexos-para-envio-passo-a-passo/index.html",
-      "title": "Como organizar anexos para envio: passo a passo",
-      "words": 141,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-aplicativos-web-gratuitos-passo-a-passo/index.html",
-      "title": "Como organizar aplicativos web gratuitos: passo a passo",
-      "words": 139,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-apostilas-para-leitura-em-celular-passo-a-passo/index.html",
@@ -9634,27 +9614,11 @@
     },
     {
       "file": "blog/como-preparar-anexos-para-envio-um-guia-pratico/index.html",
-      "title": "Como preparar anexos para envio: um guia prático",
-      "words": 137,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-aplicativos-web-gratuitos-um-guia-pratico/index.html",
-      "title": "Como preparar aplicativos web gratuitos: um guia prático",
-      "words": 129,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-apostilas-para-leitura-em-celular-um-guia-pratico/index.html",
@@ -11948,27 +11912,11 @@
     },
     {
       "file": "blog/como-revisar-anexos-para-envio-checklist-de-qualidade/index.html",
-      "title": "Como revisar anexos para envio: checklist de qualidade",
-      "words": 141,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-aplicativos-web-gratuitos-checklist-de-qualidade/index.html",
-      "title": "Como revisar aplicativos web gratuitos: checklist de qualidade",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-apostilas-para-leitura-em-celular-checklist-de-qualidade/index.html",
@@ -16407,6 +16355,15 @@
       ]
     },
     {
+      "file": "blog/nano-banana-3-camadas-fundo-transparente-como-usar/index.html",
+      "title": "Nano Banana 3: camadas e fundo transparente, como usar",
+      "words": 1432,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
+    },
+    {
       "file": "blog/nintendo-direct-filme-zelda-hoje-11h-primeiras-cenas/index.html",
       "title": "Primeiro trailer do filme de Zelda é revelado: Hyrule, Ganondorf e elenco completo",
       "words": 653,
@@ -16524,6 +16481,15 @@
       "flags": [
         "no-external-reference"
       ]
+    },
+    {
+      "file": "blog/nubank-ias-chatgpt-claude-pix-como-funciona/index.html",
+      "title": "Nubank para IAs: ChatGPT e Claude preparam o Pix",
+      "words": 1498,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/nvidia-gtc-2027-data-ia-gpus/index.html",
@@ -18200,6 +18166,15 @@
       ]
     },
     {
+      "file": "blog/whatsapp-criptografia-pos-quantica-o-que-muda/index.html",
+      "title": "WhatsApp com criptografia pós-quântica: o que muda",
+      "words": 1395,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
+    },
+    {
       "file": "blog/whatsapp-web-como-usar-pc-desconectar-seguranca/index.html",
       "title": "WhatsApp Web no PC: como conectar pelo QR Code e desconectar com segurança",
       "words": 1003,
@@ -19141,27 +19116,11 @@
     },
     {
       "file": "en/blog/como-melhorar-anexos-para-envio-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve attachments for sending: common mistakes and how to avoid them",
-      "words": 124,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-aplicativos-web-gratuitos-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve free web apps: common mistakes and how to avoid them",
-      "words": 116,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-apostilas-para-leitura-em-celular-erros-comuns-e-como-evita-los/index.html",
@@ -22443,27 +22402,11 @@
     },
     {
       "file": "es/blog/como-melhorar-anexos-para-envio-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar anexos para envío: errores comunes y cómo evitarlos",
-      "words": 114,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-aplicativos-web-gratuitos-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar aplicaciones web gratuitas: errores comunes y cómo evitarlos",
-      "words": 116,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-apostilas-para-leitura-em-celular-erros-comuns-e-como-evita-los/index.html",
@@ -25844,27 +25787,11 @@
     },
     {
       "file": "zh/blog/como-melhorar-anexos-para-envio-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进待发送的附件：常见错误及如何避免",
-      "words": 20,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-aplicativos-web-gratuitos-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进免费网络应用：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-apostilas-para-leitura-em-celular-erros-comuns-e-como-evita-los/index.html",

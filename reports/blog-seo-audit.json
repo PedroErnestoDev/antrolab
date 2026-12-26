@@ -1,23 +1,23 @@
 {
   "summary": {
-    "articlePagesScanned": 1642,
+    "articlePagesScanned": 1647,
     "issueCounts": {
-      "thin-content-review": 1122,
-      "description-length": 172,
-      "article-content-missing": 56,
-      "no-images-review": 242,
-      "no-internal-blog-links": 56,
+      "thin-content-review": 1120,
+      "description-length": 171,
+      "article-content-missing": 64,
+      "no-images-review": 248,
+      "no-internal-blog-links": 64,
       "duplicate-title": 1,
-      "duplicate-description": 84,
+      "duplicate-description": 86,
       "duplicate-body": 1
     },
-    "noindexPages": 376,
+    "noindexPages": 382,
     "pagesMissingFromSitemap": 0,
-    "noindexPagesCorrectlyExcludedFromSitemap": 376,
-    "pagesWithImages": 1266,
-    "pagesBelow250Words": 1122,
+    "noindexPagesCorrectlyExcludedFromSitemap": 382,
+    "pagesWithImages": 1265,
+    "pagesBelow250Words": 1120,
     "duplicateTitleGroups": 1,
-    "duplicateDescriptionGroups": 84,
+    "duplicateDescriptionGroups": 86,
     "duplicateBodyGroups": 1
   },
   "issues": [
@@ -647,24 +647,6 @@
     {
       "type": "no-internal-blog-links",
       "url": "/blog/como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-anexos-para-envio-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-anexos-para-envio-criterios-para-escolher-a-melhor-solucao/",
-      "words": 149
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-aplicativos-web-gratuitos-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-aplicativos-web-gratuitos-criterios-para-escolher-a-melhor-solucao/",
-      "words": 145
     },
     {
       "type": "no-images-review",
@@ -2533,14 +2515,38 @@
       "words": 149
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-anexos-para-envio-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-anexos-para-envio-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-anexos-para-envio-erros-comuns-e-como-evita-los/",
-      "words": 144
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-anexos-para-envio-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-aplicativos-web-gratuitos-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-aplicativos-web-gratuitos-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-aplicativos-web-gratuitos-erros-comuns-e-como-evita-los/",
-      "words": 138
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-aplicativos-web-gratuitos-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "article-content-missing",
@@ -3831,14 +3837,38 @@
       "url": "/blog/como-organizar-anexos-de-remetentes-desconhecidos-passo-a-passo/"
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-anexos-para-envio-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-anexos-para-envio-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-anexos-para-envio-passo-a-passo/",
-      "words": 141
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-anexos-para-envio-passo-a-passo/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-aplicativos-web-gratuitos-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-aplicativos-web-gratuitos-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-aplicativos-web-gratuitos-passo-a-passo/",
-      "words": 139
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-aplicativos-web-gratuitos-passo-a-passo/"
     },
     {
       "type": "article-content-missing",
@@ -5114,14 +5144,38 @@
       "url": "/blog/como-preparar-anexos-de-remetentes-desconhecidos-um-guia-pratico/"
     },
     {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-anexos-para-envio-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-anexos-para-envio-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-anexos-para-envio-um-guia-pratico/",
-      "words": 137
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-anexos-para-envio-um-guia-pratico/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-aplicativos-web-gratuitos-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-aplicativos-web-gratuitos-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-aplicativos-web-gratuitos-um-guia-pratico/",
-      "words": 129
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-aplicativos-web-gratuitos-um-guia-pratico/"
     },
     {
       "type": "article-content-missing",
@@ -6387,19 +6441,38 @@
       "url": "/blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/"
     },
     {
-      "type": "description-length",
-      "url": "/blog/como-revisar-anexos-para-envio-checklist-de-qualidade/",
-      "length": 65
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-anexos-para-envio-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-anexos-para-envio-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-anexos-para-envio-checklist-de-qualidade/",
-      "words": 141
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-anexos-para-envio-checklist-de-qualidade/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-aplicativos-web-gratuitos-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-aplicativos-web-gratuitos-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-aplicativos-web-gratuitos-checklist-de-qualidade/",
-      "words": 146
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-aplicativos-web-gratuitos-checklist-de-qualidade/"
     },
     {
       "type": "article-content-missing",
@@ -7911,6 +7984,8 @@
       "type": "duplicate-title",
       "urls": [
         "/blog/como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-melhorar-anexos-para-envio-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-aplicativos-web-gratuitos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-apostilas-para-leitura-em-celular-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-apresentacoes-exportadas-em-pdf-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/",
@@ -7925,6 +8000,8 @@
         "/blog/como-melhorar-qr-codes-em-ambientes-de-trabalho-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-cardapios-erros-comuns-e-como-evita-los/",
         "/blog/como-organizar-anexos-de-remetentes-desconhecidos-passo-a-passo/",
+        "/blog/como-organizar-anexos-para-envio-passo-a-passo/",
+        "/blog/como-organizar-aplicativos-web-gratuitos-passo-a-passo/",
         "/blog/como-organizar-apostilas-para-leitura-em-celular-passo-a-passo/",
         "/blog/como-organizar-apresentacoes-exportadas-em-pdf-passo-a-passo/",
         "/blog/como-organizar-arquivos-baixados-da-internet-passo-a-passo/",
@@ -7939,6 +8016,8 @@
         "/blog/como-organizar-qr-codes-em-ambientes-de-trabalho-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-cardapios-passo-a-passo/",
         "/blog/como-preparar-anexos-de-remetentes-desconhecidos-um-guia-pratico/",
+        "/blog/como-preparar-anexos-para-envio-um-guia-pratico/",
+        "/blog/como-preparar-aplicativos-web-gratuitos-um-guia-pratico/",
         "/blog/como-preparar-apostilas-para-leitura-em-celular-um-guia-pratico/",
         "/blog/como-preparar-apresentacoes-exportadas-em-pdf-um-guia-pratico/",
         "/blog/como-preparar-arquivos-baixados-da-internet-um-guia-pratico/",
@@ -7953,6 +8032,8 @@
         "/blog/como-preparar-qr-codes-em-ambientes-de-trabalho-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-cardapios-um-guia-pratico/",
         "/blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/",
+        "/blog/como-revisar-anexos-para-envio-checklist-de-qualidade/",
+        "/blog/como-revisar-aplicativos-web-gratuitos-checklist-de-qualidade/",
         "/blog/como-revisar-apostilas-para-leitura-em-celular-checklist-de-qualidade/",
         "/blog/como-revisar-apresentacoes-exportadas-em-pdf-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-baixados-da-internet-checklist-de-qualidade/",
@@ -7998,22 +8079,6 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-escolher-aplicativos-web-gratuitos-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-arquivos-enviados-a-conversores-online-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-ferramentas-de-organizacao-pessoal-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-ferramentas-de-produtividade-online-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-ferramentas-para-criadores-de-conteudo-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-ferramentas-para-pequenos-negocios-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-ferramentas-para-trabalho-remoto-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-ferramentas-para-uso-em-celular-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-privacidade-em-ferramentas-digitais-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-servicos-digitais-sem-cadastro-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-utilitarios-para-estudantes-criterios-para-escolher-a-melhor-solucao/"
-      ]
-    },
-    {
-      "type": "duplicate-description",
-      "urls": [
         "/blog/como-escolher-arquivamento-de-materiais-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-arquivos-de-trabalho-remoto-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-arquivos-temporarios-criterios-para-escolher-a-melhor-solucao/",
@@ -8047,6 +8112,21 @@
         "/blog/como-escolher-fotos-para-documentos-academicos-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-fotos-para-marketplaces-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-imagens-de-produtos-com-fundo-transparente-criterios-para-escolher-a-melhor-solucao/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
+        "/blog/como-escolher-arquivos-enviados-a-conversores-online-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-ferramentas-de-organizacao-pessoal-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-ferramentas-de-produtividade-online-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-ferramentas-para-criadores-de-conteudo-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-ferramentas-para-pequenos-negocios-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-ferramentas-para-trabalho-remoto-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-ferramentas-para-uso-em-celular-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-privacidade-em-ferramentas-digitais-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-servicos-digitais-sem-cadastro-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-utilitarios-para-estudantes-criterios-para-escolher-a-melhor-solucao/"
       ]
     },
     {
@@ -8175,6 +8255,24 @@
         "/blog/como-escolher-listas-de-tarefas-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-reunioes-remotas-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-tarefas-repetitivas-no-escritorio-criterios-para-escolher-a-melhor-solucao/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
+        "/blog/como-melhorar-anexos-para-envio-erros-comuns-e-como-evita-los/",
+        "/blog/como-organizar-anexos-para-envio-passo-a-passo/",
+        "/blog/como-preparar-anexos-para-envio-um-guia-pratico/",
+        "/blog/como-revisar-anexos-para-envio-checklist-de-qualidade/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
+        "/blog/como-melhorar-aplicativos-web-gratuitos-erros-comuns-e-como-evita-los/",
+        "/blog/como-organizar-aplicativos-web-gratuitos-passo-a-passo/",
+        "/blog/como-preparar-aplicativos-web-gratuitos-um-guia-pratico/",
+        "/blog/como-revisar-aplicativos-web-gratuitos-checklist-de-qualidade/"
       ]
     },
     {
@@ -8346,34 +8444,6 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-organizar-anexos-para-envio-passo-a-passo/",
-        "/blog/como-organizar-compressores-de-arquivos-online-passo-a-passo/",
-        "/blog/como-organizar-conversores-de-midia-passo-a-passo/",
-        "/blog/como-organizar-documentos-pdf-para-envio-por-e-mail-passo-a-passo/",
-        "/blog/como-organizar-servicos-de-compartilhamento-de-arquivos-passo-a-passo/",
-        "/blog/como-organizar-utilitarios-para-documentos-passo-a-passo/"
-      ]
-    },
-    {
-      "type": "duplicate-description",
-      "urls": [
-        "/blog/como-organizar-aplicativos-web-gratuitos-passo-a-passo/",
-        "/blog/como-organizar-arquivos-enviados-a-conversores-online-passo-a-passo/",
-        "/blog/como-organizar-ferramentas-de-organizacao-pessoal-passo-a-passo/",
-        "/blog/como-organizar-ferramentas-de-produtividade-online-passo-a-passo/",
-        "/blog/como-organizar-ferramentas-executadas-no-navegador-passo-a-passo/",
-        "/blog/como-organizar-ferramentas-para-criadores-de-conteudo-passo-a-passo/",
-        "/blog/como-organizar-ferramentas-para-pequenos-negocios-passo-a-passo/",
-        "/blog/como-organizar-ferramentas-para-trabalho-remoto-passo-a-passo/",
-        "/blog/como-organizar-ferramentas-para-uso-em-celular-passo-a-passo/",
-        "/blog/como-organizar-privacidade-em-ferramentas-digitais-passo-a-passo/",
-        "/blog/como-organizar-servicos-digitais-sem-cadastro-passo-a-passo/",
-        "/blog/como-organizar-utilitarios-para-desenvolvedores-passo-a-passo/"
-      ]
-    },
-    {
-      "type": "duplicate-description",
-      "urls": [
         "/blog/como-organizar-arquivamento-de-materiais-passo-a-passo/",
         "/blog/como-organizar-arquivos-antigos-sem-identificacao-passo-a-passo/",
         "/blog/como-organizar-arquivos-temporarios-passo-a-passo/",
@@ -8418,6 +8488,22 @@
         "/blog/como-organizar-imagens-para-cardapios-digitais-passo-a-passo/",
         "/blog/como-organizar-imagens-para-materiais-educativos-passo-a-passo/",
         "/blog/como-organizar-redimensionadores-de-imagens-passo-a-passo/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
+        "/blog/como-organizar-arquivos-enviados-a-conversores-online-passo-a-passo/",
+        "/blog/como-organizar-ferramentas-de-organizacao-pessoal-passo-a-passo/",
+        "/blog/como-organizar-ferramentas-de-produtividade-online-passo-a-passo/",
+        "/blog/como-organizar-ferramentas-executadas-no-navegador-passo-a-passo/",
+        "/blog/como-organizar-ferramentas-para-criadores-de-conteudo-passo-a-passo/",
+        "/blog/como-organizar-ferramentas-para-pequenos-negocios-passo-a-passo/",
+        "/blog/como-organizar-ferramentas-para-trabalho-remoto-passo-a-passo/",
+        "/blog/como-organizar-ferramentas-para-uso-em-celular-passo-a-passo/",
+        "/blog/como-organizar-privacidade-em-ferramentas-digitais-passo-a-passo/",
+        "/blog/como-organizar-servicos-digitais-sem-cadastro-passo-a-passo/",
+        "/blog/como-organizar-utilitarios-para-desenvolvedores-passo-a-passo/"
       ]
     },
     {
@@ -8513,6 +8599,16 @@
     {
       "type": "duplicate-description",
       "urls": [
+        "/blog/como-organizar-compressores-de-arquivos-online-passo-a-passo/",
+        "/blog/como-organizar-conversores-de-midia-passo-a-passo/",
+        "/blog/como-organizar-documentos-pdf-para-envio-por-e-mail-passo-a-passo/",
+        "/blog/como-organizar-servicos-de-compartilhamento-de-arquivos-passo-a-passo/",
+        "/blog/como-organizar-utilitarios-para-documentos-passo-a-passo/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
         "/blog/como-organizar-contadores-de-palavras-passo-a-passo/",
         "/blog/como-organizar-conteudo-com-espacos-duplicados-passo-a-passo/",
         "/blog/como-organizar-formatadores-de-texto-passo-a-passo/",
@@ -8578,32 +8674,6 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-preparar-anexos-para-envio-um-guia-pratico/",
-        "/blog/como-preparar-arquivos-para-transferencia-entre-dispositivos-um-guia-pratico/",
-        "/blog/como-preparar-conversores-de-midia-um-guia-pratico/",
-        "/blog/como-preparar-documentos-pdf-para-envio-por-e-mail-um-guia-pratico/",
-        "/blog/como-preparar-servicos-de-compartilhamento-de-arquivos-um-guia-pratico/",
-        "/blog/como-preparar-utilitarios-para-documentos-um-guia-pratico/"
-      ]
-    },
-    {
-      "type": "duplicate-description",
-      "urls": [
-        "/blog/como-preparar-aplicativos-web-gratuitos-um-guia-pratico/",
-        "/blog/como-preparar-ferramentas-de-organizacao-pessoal-um-guia-pratico/",
-        "/blog/como-preparar-ferramentas-de-produtividade-online-um-guia-pratico/",
-        "/blog/como-preparar-ferramentas-executadas-no-navegador-um-guia-pratico/",
-        "/blog/como-preparar-ferramentas-para-criadores-de-conteudo-um-guia-pratico/",
-        "/blog/como-preparar-ferramentas-para-pequenos-negocios-um-guia-pratico/",
-        "/blog/como-preparar-ferramentas-para-trabalho-remoto-um-guia-pratico/",
-        "/blog/como-preparar-ferramentas-para-uso-em-celular-um-guia-pratico/",
-        "/blog/como-preparar-privacidade-em-ferramentas-digitais-um-guia-pratico/",
-        "/blog/como-preparar-utilitarios-para-desenvolvedores-um-guia-pratico/"
-      ]
-    },
-    {
-      "type": "duplicate-description",
-      "urls": [
         "/blog/como-preparar-arquivamento-de-materiais-um-guia-pratico/",
         "/blog/como-preparar-arquivos-antigos-sem-identificacao-um-guia-pratico/",
         "/blog/como-preparar-arquivos-temporarios-um-guia-pratico/",
@@ -8644,6 +8714,16 @@
         "/blog/como-preparar-fontes-web-em-projetos-um-guia-pratico/",
         "/blog/como-preparar-interfaces-para-dispositivos-moveis-um-guia-pratico/",
         "/blog/como-preparar-recursos-carregados-por-cdn-um-guia-pratico/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
+        "/blog/como-preparar-arquivos-para-transferencia-entre-dispositivos-um-guia-pratico/",
+        "/blog/como-preparar-conversores-de-midia-um-guia-pratico/",
+        "/blog/como-preparar-documentos-pdf-para-envio-por-e-mail-um-guia-pratico/",
+        "/blog/como-preparar-servicos-de-compartilhamento-de-arquivos-um-guia-pratico/",
+        "/blog/como-preparar-utilitarios-para-documentos-um-guia-pratico/"
       ]
     },
     {
@@ -8753,6 +8833,20 @@
     {
       "type": "duplicate-description",
       "urls": [
+        "/blog/como-preparar-ferramentas-de-organizacao-pessoal-um-guia-pratico/",
+        "/blog/como-preparar-ferramentas-de-produtividade-online-um-guia-pratico/",
+        "/blog/como-preparar-ferramentas-executadas-no-navegador-um-guia-pratico/",
+        "/blog/como-preparar-ferramentas-para-criadores-de-conteudo-um-guia-pratico/",
+        "/blog/como-preparar-ferramentas-para-pequenos-negocios-um-guia-pratico/",
+        "/blog/como-preparar-ferramentas-para-trabalho-remoto-um-guia-pratico/",
+        "/blog/como-preparar-ferramentas-para-uso-em-celular-um-guia-pratico/",
+        "/blog/como-preparar-privacidade-em-ferramentas-digitais-um-guia-pratico/",
+        "/blog/como-preparar-utilitarios-para-desenvolvedores-um-guia-pratico/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
         "/blog/como-preparar-fotografias-de-eventos-para-compartilhar-um-guia-pratico/",
         "/blog/como-preparar-fotografias-de-imoveis-para-anuncios-um-guia-pratico/",
         "/blog/como-preparar-fotografias-para-catalogos-impressos-um-guia-pratico/",
@@ -8798,22 +8892,6 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-revisar-aplicativos-web-gratuitos-checklist-de-qualidade/",
-        "/blog/como-revisar-arquivos-enviados-a-conversores-online-checklist-de-qualidade/",
-        "/blog/como-revisar-ferramentas-de-organizacao-pessoal-checklist-de-qualidade/",
-        "/blog/como-revisar-ferramentas-de-produtividade-online-checklist-de-qualidade/",
-        "/blog/como-revisar-ferramentas-executadas-no-navegador-checklist-de-qualidade/",
-        "/blog/como-revisar-ferramentas-para-criadores-de-conteudo-checklist-de-qualidade/",
-        "/blog/como-revisar-ferramentas-para-pequenos-negocios-checklist-de-qualidade/",
-        "/blog/como-revisar-ferramentas-para-uso-em-celular-checklist-de-qualidade/",
-        "/blog/como-revisar-privacidade-em-ferramentas-digitais-checklist-de-qualidade/",
-        "/blog/como-revisar-utilitarios-para-desenvolvedores-checklist-de-qualidade/",
-        "/blog/como-revisar-utilitarios-para-estudantes-checklist-de-qualidade/"
-      ]
-    },
-    {
-      "type": "duplicate-description",
-      "urls": [
         "/blog/como-revisar-arquivamento-de-materiais-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-antigos-sem-identificacao-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-temporarios-checklist-de-qualidade/",
@@ -8847,6 +8925,21 @@
         "/blog/como-revisar-imagens-para-cardapios-digitais-checklist-de-qualidade/",
         "/blog/como-revisar-metadados-em-fotografias-checklist-de-qualidade/",
         "/blog/como-revisar-redimensionadores-de-imagens-checklist-de-qualidade/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
+        "/blog/como-revisar-arquivos-enviados-a-conversores-online-checklist-de-qualidade/",
+        "/blog/como-revisar-ferramentas-de-organizacao-pessoal-checklist-de-qualidade/",
+        "/blog/como-revisar-ferramentas-de-produtividade-online-checklist-de-qualidade/",
+        "/blog/como-revisar-ferramentas-executadas-no-navegador-checklist-de-qualidade/",
+        "/blog/como-revisar-ferramentas-para-criadores-de-conteudo-checklist-de-qualidade/",
+        "/blog/como-revisar-ferramentas-para-pequenos-negocios-checklist-de-qualidade/",
+        "/blog/como-revisar-ferramentas-para-uso-em-celular-checklist-de-qualidade/",
+        "/blog/como-revisar-privacidade-em-ferramentas-digitais-checklist-de-qualidade/",
+        "/blog/como-revisar-utilitarios-para-desenvolvedores-checklist-de-qualidade/",
+        "/blog/como-revisar-utilitarios-para-estudantes-checklist-de-qualidade/"
       ]
     },
     {
@@ -9007,6 +9100,8 @@
       "type": "duplicate-body",
       "urls": [
         "/blog/como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-melhorar-anexos-para-envio-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-aplicativos-web-gratuitos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-apostilas-para-leitura-em-celular-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-apresentacoes-exportadas-em-pdf-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/",
@@ -9021,6 +9116,8 @@
         "/blog/como-melhorar-qr-codes-em-ambientes-de-trabalho-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-cardapios-erros-comuns-e-como-evita-los/",
         "/blog/como-organizar-anexos-de-remetentes-desconhecidos-passo-a-passo/",
+        "/blog/como-organizar-anexos-para-envio-passo-a-passo/",
+        "/blog/como-organizar-aplicativos-web-gratuitos-passo-a-passo/",
         "/blog/como-organizar-apostilas-para-leitura-em-celular-passo-a-passo/",
         "/blog/como-organizar-apresentacoes-exportadas-em-pdf-passo-a-passo/",
         "/blog/como-organizar-arquivos-baixados-da-internet-passo-a-passo/",
@@ -9035,6 +9132,8 @@
         "/blog/como-organizar-qr-codes-em-ambientes-de-trabalho-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-cardapios-passo-a-passo/",
         "/blog/como-preparar-anexos-de-remetentes-desconhecidos-um-guia-pratico/",
+        "/blog/como-preparar-anexos-para-envio-um-guia-pratico/",
+        "/blog/como-preparar-aplicativos-web-gratuitos-um-guia-pratico/",
         "/blog/como-preparar-apostilas-para-leitura-em-celular-um-guia-pratico/",
         "/blog/como-preparar-apresentacoes-exportadas-em-pdf-um-guia-pratico/",
         "/blog/como-preparar-arquivos-baixados-da-internet-um-guia-pratico/",
@@ -9049,6 +9148,8 @@
         "/blog/como-preparar-qr-codes-em-ambientes-de-trabalho-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-cardapios-um-guia-pratico/",
         "/blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/",
+        "/blog/como-revisar-anexos-para-envio-checklist-de-qualidade/",
+        "/blog/como-revisar-aplicativos-web-gratuitos-checklist-de-qualidade/",
         "/blog/como-revisar-apostilas-para-leitura-em-celular-checklist-de-qualidade/",
         "/blog/como-revisar-apresentacoes-exportadas-em-pdf-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-baixados-da-internet-checklist-de-qualidade/",
@@ -12547,6 +12648,21 @@
       "bodyFingerprint": "1dabf6cc"
     },
     {
+      "url": "/blog/chatgpt-voz-camera-gpt-live-1-2-como-usar/",
+      "title": "ChatGPT com câmera ao vivo: como usar o GPT-Live-1.2 | AntroLab",
+      "h1": "ChatGPT com câmera ao vivo: como usar o GPT-Live-1.2",
+      "description": "ChatGPT com câmera e tela ao vivo chegou com o GPT-Live-1.2 em 18/12/2026. Veja como ativar, quais planos têm, usos práticos e cuidados de privacidade.",
+      "canonical": "https://antrolab.com.br/blog/chatgpt-voz-camera-gpt-live-1-2-como-usar/",
+      "robots": "index,follow",
+      "words": 2007,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 6,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "e77b34fe"
+    },
+    {
       "url": "/blog/chaves-ssh-gerar-adicionar-github-windows/",
       "title": "Chave SSH no Windows: gerar e configurar no GitHub | AntroLab",
       "h1": "Chave SSH no Windows: gerar e configurar no GitHub",
@@ -12650,6 +12766,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "30d7820e"
+    },
+    {
+      "url": "/blog/claude-opus-5-6-sonnet-5-6-novidades-como-usar/",
+      "title": "Claude Opus 5.6 e Sonnet 5.6: novidades e como usar | AntroLab",
+      "h1": "Claude Opus 5.6 e Sonnet 5.6: novidades e como usar",
+      "description": "Claude Opus 5.6 e Sonnet 5.6 chegaram em 21/12/2026 pelo mesmo preço, com modelagem 3D e restrições novas. Veja quem recebe, como usar e os limites.",
+      "canonical": "https://antrolab.com.br/blog/claude-opus-5-6-sonnet-5-6-novidades-como-usar/",
+      "robots": "index,follow",
+      "words": 2268,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 6,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "9fb28b35"
     },
     {
       "url": "/blog/cloud-gaming-rede-latencia-perda-pacotes/",
@@ -12863,33 +12994,33 @@
     },
     {
       "url": "/blog/como-escolher-anexos-para-envio-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher anexos para envio: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher anexos para envio: critérios para escolher a melhor solução",
-      "description": "Se o arquivo ultrapassar o limite da caixa postal, considere um link com acesso restrito.",
+      "title": "Anexos para envio: como preparar sem erro nem risco | AntroLab",
+      "h1": "Anexos para envio: como preparar sem erro nem risco",
+      "description": "Prepare anexos para e-mail e WhatsApp sem erro: formato, tamanho, nome do arquivo, compressão, PDF, segurança ao enviar e receber e checklist final.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-anexos-para-envio-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 149,
-      "images": 0,
+      "robots": "index,follow",
+      "words": 2097,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "a05b322c"
+      "inSitemap": true,
+      "bodyFingerprint": "7ffaa0c4"
     },
     {
       "url": "/blog/como-escolher-aplicativos-web-gratuitos-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher aplicativos web gratuitos: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher aplicativos web gratuitos: critérios para escolher a melhor solução",
-      "description": "Teste a mesma tarefa nas duas opções. Compare os passos até obter um resultado utilizável, inclusive cadastro, recursos pagos, limites e possibilidade de...",
+      "title": "Aplicativos web gratuitos: como escolher com segurança | AntroLab",
+      "h1": "Aplicativos web gratuitos: como escolher com segurança",
+      "description": "Aprenda a escolher aplicativos web gratuitos sem expor arquivos: privacidade, limites do plano grátis, exportação, conta, offline e sinais de golpe.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-aplicativos-web-gratuitos-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 145,
-      "images": 0,
+      "robots": "index,follow",
+      "words": 2144,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "bab5c793"
+      "inSitemap": true,
+      "bodyFingerprint": "1fd8f888"
     },
     {
       "url": "/blog/como-escolher-apostilas-para-leitura-em-celular-criterios-para-escolher-a-melhor-solucao/",
@@ -15953,33 +16084,33 @@
     },
     {
       "url": "/blog/como-melhorar-anexos-para-envio-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar anexos para envio: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar anexos para envio: erros comuns e como evitá-los",
-      "description": "Um link privado pode funcionar para o autor e pedir acesso ao destinatário.",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Anexos para envio: como preparar sem erro nem risco .",
       "canonical": "https://antrolab.com.br/blog/como-melhorar-anexos-para-envio-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow",
-      "words": 144,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "89a9a724"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-aplicativos-web-gratuitos-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar aplicativos web gratuitos: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar aplicativos web gratuitos: erros comuns e como evitá-los",
-      "description": "Descobrir uma restrição só na hora de baixar pode obrigar você a refazer o trabalho.",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Aplicativos web gratuitos: como escolher com segurança .",
       "canonical": "https://antrolab.com.br/blog/como-melhorar-aplicativos-web-gratuitos-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow",
-      "words": 138,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "2c30bcba"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-apostilas-para-leitura-em-celular-erros-comuns-e-como-evita-los/",
@@ -18968,33 +19099,33 @@
     },
     {
       "url": "/blog/como-organizar-anexos-para-envio-passo-a-passo/",
-      "title": "Como organizar anexos para envio: passo a passo | AntroLab",
-      "h1": "Como organizar anexos para envio: passo a passo",
-      "description": "Separe entrada e saída em duas pastas. Depois de conferir a quantidade de itens, abra um arquivo de cada formato diretamente na pasta que será entregue....",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Anexos para envio: como preparar sem erro nem risco .",
       "canonical": "https://antrolab.com.br/blog/como-organizar-anexos-para-envio-passo-a-passo/",
-      "robots": "index,follow",
-      "words": 141,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "ad655a9a"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-aplicativos-web-gratuitos-passo-a-passo/",
-      "title": "Como organizar aplicativos web gratuitos: passo a passo | AntroLab",
-      "h1": "Como organizar aplicativos web gratuitos: passo a passo",
-      "description": "Anote onde ficam os dados de entrada e quem guarda os resultados. Faça uma exportação enquanto ainda tem acesso ao serviço e identifique o aplicativo...",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Aplicativos web gratuitos: como escolher com segurança .",
       "canonical": "https://antrolab.com.br/blog/como-organizar-aplicativos-web-gratuitos-passo-a-passo/",
-      "robots": "index,follow",
-      "words": 139,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "deda86e"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-apostilas-para-leitura-em-celular-passo-a-passo/",
@@ -21968,33 +22099,33 @@
     },
     {
       "url": "/blog/como-preparar-anexos-para-envio-um-guia-pratico/",
-      "title": "Como preparar anexos para envio: um guia prático | AntroLab",
-      "h1": "Como preparar anexos para envio: um guia prático",
-      "description": "Monte uma amostra com um arquivo pequeno e outro próximo do tamanho que pretende usar. Assim você identifica tanto erros de formato quanto limites que só...",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Anexos para envio: como preparar sem erro nem risco .",
       "canonical": "https://antrolab.com.br/blog/como-preparar-anexos-para-envio-um-guia-pratico/",
-      "robots": "index,follow",
-      "words": 137,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "f70a9987"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-aplicativos-web-gratuitos-um-guia-pratico/",
-      "title": "Como preparar aplicativos web gratuitos: um guia prático | AntroLab",
-      "h1": "Como preparar aplicativos web gratuitos: um guia prático",
-      "description": "Escolha uma tarefa que tenha começo e fim observáveis. Por exemplo, importar um arquivo de amostra, fazer uma alteração e abrir a saída fora da...",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Aplicativos web gratuitos: como escolher com segurança .",
       "canonical": "https://antrolab.com.br/blog/como-preparar-aplicativos-web-gratuitos-um-guia-pratico/",
-      "robots": "index,follow",
-      "words": 129,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "aad4e581"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-apostilas-para-leitura-em-celular-um-guia-pratico/",
@@ -25013,33 +25144,33 @@
     },
     {
       "url": "/blog/como-revisar-anexos-para-envio-checklist-de-qualidade/",
-      "title": "Como revisar anexos para envio: checklist de qualidade | AntroLab",
-      "h1": "Como revisar anexos para envio: checklist de qualidade",
-      "description": "Confira destinatários, número de anexos e versão de cada arquivo.",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Anexos para envio: como preparar sem erro nem risco .",
       "canonical": "https://antrolab.com.br/blog/como-revisar-anexos-para-envio-checklist-de-qualidade/",
-      "robots": "index,follow",
-      "words": 141,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "d7ce2438"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-aplicativos-web-gratuitos-checklist-de-qualidade/",
-      "title": "Como revisar aplicativos web gratuitos: checklist de qualidade | AntroLab",
-      "h1": "Como revisar aplicativos web gratuitos: checklist de qualidade",
-      "description": "Use o tipo de conta de quem fará o trabalho. Um teste no perfil de administrador pode esconder restrições de edição ou de exportação que afetam os demais....",
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "Este artigo foi consolidado em uma página mais completa: Aplicativos web gratuitos: como escolher com segurança .",
       "canonical": "https://antrolab.com.br/blog/como-revisar-aplicativos-web-gratuitos-checklist-de-qualidade/",
-      "robots": "index,follow",
-      "words": 146,
-      "images": 1,
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "9b1dd8"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-apostilas-para-leitura-em-celular-checklist-de-qualidade/",
@@ -31057,6 +31188,21 @@
       "bodyFingerprint": "60ebe40e"
     },
     {
+      "url": "/blog/nano-banana-3-camadas-fundo-transparente-como-usar/",
+      "title": "Nano Banana 3: camadas e fundo transparente, como usar | AntroLab",
+      "h1": "Nano Banana 3: camadas e fundo transparente, como usar",
+      "description": "Nano Banana 3 separa camadas, cria fundo transparente e edita um objeto sem refazer a imagem. Veja como usar no Gemini, prompts prontos e limites.",
+      "canonical": "https://antrolab.com.br/blog/nano-banana-3-camadas-fundo-transparente-como-usar/",
+      "robots": "index,follow",
+      "words": 1432,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 6,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "e948fcdd"
+    },
+    {
       "url": "/blog/nintendo-direct-filme-zelda-hoje-11h-primeiras-cenas/",
       "title": "Primeiro trailer do filme de Zelda é revelado: Hyrule, Ganondorf e elenco completo | AntroLab",
       "h1": "Primeiro trailer do filme de Zelda é revelado: Hyrule, Ganondorf e elenco completo",
@@ -31220,6 +31366,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "c3132fae"
+    },
+    {
+      "url": "/blog/nubank-ias-chatgpt-claude-pix-como-funciona/",
+      "title": "Nubank para IAs: ChatGPT e Claude preparam o Pix | AntroLab",
+      "h1": "Nubank para IAs: ChatGPT e Claude preparam o Pix",
+      "description": "Nubank para IAs conecta ChatGPT e Claude à conta para consultar saldo e preparar Pix de compras. Veja como funciona, quem tem acesso e os riscos.",
+      "canonical": "https://antrolab.com.br/blog/nubank-ias-chatgpt-claude-pix-como-funciona/",
+      "robots": "index,follow",
+      "words": 1498,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 6,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "bc3fcc36"
     },
     {
       "url": "/blog/nvidia-gtc-2027-data-ia-gpus/",
@@ -33500,6 +33661,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "b645a31f"
+    },
+    {
+      "url": "/blog/whatsapp-criptografia-pos-quantica-o-que-muda/",
+      "title": "WhatsApp com criptografia pós-quântica: o que muda | AntroLab",
+      "h1": "WhatsApp com criptografia pós-quântica: o que muda",
+      "description": "WhatsApp começou a proteger conversas individuais contra futuros computadores quânticos. Entenda o que muda, se precisa ativar e quais são os limites.",
+      "canonical": "https://antrolab.com.br/blog/whatsapp-criptografia-pos-quantica-o-que-muda/",
+      "robots": "index,follow",
+      "words": 1395,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 6,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "e969387d"
     },
     {
       "url": "/blog/whatsapp-web-como-usar-pc-desconectar-seguranca/",
