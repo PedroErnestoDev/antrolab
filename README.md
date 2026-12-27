@@ -46,3 +46,11 @@ Abra [localhost:8000](http://localhost:8000/). O servidor local permite testar o
 - O [checklist de QA](docs/QA-CHECKLIST.md) cobre testes manuais de navegação, responsividade, ferramentas e consentimento.
 - O GitHub Pages publica os arquivos estáticos da raiz de `main`, sem etapa de build. O [CNAME](CNAME) define o domínio `antrolab.com.br`.
 - Para sugerir uma correção em um artigo ou relatar um problema em uma ferramenta, use a [página de contato](https://antrolab.com.br/contato/) e inclua o endereço da página.
+
+## Publicar alterações do catálogo
+
+Depois de atualizar os catálogos, execute `node scripts/publish-static.mjs` e inclua os HTMLs e o sitemap regenerados no commit. O comando atualiza os seis destaques de cada idioma e as páginas de arquivo com 60 entradas. Ao reduzir o número de páginas, revise os arquivos obsoletos e os redirecionamentos antes de publicar.
+
+Valide com `node scripts/validate-site.mjs`, `node scripts/validate-localized-site.mjs`, `node scripts/audit-sitewide-seo.mjs` e `node scripts/check-runtime.mjs`. A auditoria profunda grava relatórios em reports/. A correção de links antigos agora depende da opção explícita `--fix`.
+
+A publicidade fica desativada nas páginas de processamento das ferramentas e nos arquivos de navegação. Eventos de uso medem a ação e a ferramenta sem enviar conteúdo de arquivo, textos ou o termo da busca nos eventos personalizados. O evento article_end_view registra visibilidade do fim do artigo e não comprova leitura integral.

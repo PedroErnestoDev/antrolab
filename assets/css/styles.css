@@ -309,3 +309,12 @@ html:not([data-theme]),html[data-theme=dark]{--bg:#09090c;--surface:#15151a;--su
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 
+
+.cookie-consent{max-height:75vh;overflow:auto;overscroll-behavior:contain}
+.cookie-consent p,.cookie-consent a,.cookie-actions .button{font-size:14px;line-height:1.45}
+.cookie-actions .button{min-height:44px}
+.cookie-actions{flex:1 0 42%}
+@media(max-width:760px){.cookie-consent{flex-direction:column;align-items:stretch}.cookie-actions{display:grid;grid-template-columns:1fr 1fr}}
+.blog-card-cover{aspect-ratio:16/9;object-fit:cover}
+.blog-pagination a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:8px;color:var(--ink);border:1px solid var(--line);border-radius:10px}
+.blog-pagination a[aria-current]{background:var(--brand);color:white}

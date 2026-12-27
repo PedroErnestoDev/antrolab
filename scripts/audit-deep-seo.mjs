@@ -43,7 +43,7 @@ for(const file of files.filter(f=>f.endsWith(".html"))){
   let p;try{p=decodeURIComponent(u.pathname).replace(/^\//,"");}catch{return tag;}
   if(exists(p))return tag;
   // Repair only legacy .html links when the exact pretty route exists.
-  if(kind==="a"&&p.endsWith(".html")&&known.has(p.slice(0,-5)+"/index.html")){
+  if(process.argv.includes("--fix")&&kind==="a"&&p.endsWith(".html")&&known.has(p.slice(0,-5)+"/index.html")){
    const fixed="/"+p.slice(0,-5)+"/"+u.search+u.hash;
    add("legacy-link-fixed",file,raw);
    return tag.replace(/(\bhref\s*=\s*)(["'])(.*?)\2/i,(_,a,q)=>a+q+fixed.replaceAll("&","&amp;")+q);
