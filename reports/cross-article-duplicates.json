@@ -2363,24 +2363,6 @@
       "sharedRatio": 0.5714285714285714
     },
     {
-      "file": "blog/como-melhorar-arquivos-antigos-sem-identificacao-erros-comuns-e-como-evita-los/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-melhorar-arquivos-compartilhados-na-nuvem-erros-comuns-e-como-evita-los/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
       "file": "blog/como-melhorar-arquivos-de-trabalho-remoto-erros-comuns-e-como-evita-los/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -8760,6 +8742,24 @@
       "shared": 1,
       "emptyHeadings": [],
       "sharedRatio": 0.5
+    },
+    {
+      "file": "blog/como-melhorar-arquivos-antigos-sem-identificacao-erros-comuns-e-como-evita-los/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 3,
+      "shared": 1,
+      "emptyHeadings": [],
+      "sharedRatio": 0.3333333333333333
+    },
+    {
+      "file": "blog/como-melhorar-arquivos-compartilhados-na-nuvem-erros-comuns-e-como-evita-los/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 3,
+      "shared": 1,
+      "emptyHeadings": [],
+      "sharedRatio": 0.3333333333333333
     },
     {
       "file": "blog/como-revisar-comunicacao-entre-equipes-checklist-de-qualidade/index.html",
