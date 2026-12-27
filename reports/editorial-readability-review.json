@@ -5113,11 +5113,12 @@
     {
       "file": "blog/como-melhorar-arquivos-antigos-sem-identificacao-erros-comuns-e-como-evita-los/index.html",
       "title": "Como melhorar arquivos antigos sem identificação: erros comuns e como evitá-los",
-      "words": 304,
+      "words": 141,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
       "flags": [
+        "short-content",
         "no-external-reference"
       ]
     },
@@ -5132,11 +5133,13 @@
     {
       "file": "blog/como-melhorar-arquivos-compartilhados-na-nuvem-erros-comuns-e-como-evita-los/index.html",
       "title": "Como melhorar arquivos compartilhados na nuvem: erros comuns e como evitá-los",
-      "words": 307,
+      "words": 151,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": []
+      "flags": [
+        "short-content"
+      ]
     },
     {
       "file": "blog/como-melhorar-arquivos-de-trabalho-remoto-erros-comuns-e-como-evita-los/index.html",

@@ -68,7 +68,7 @@ for (const slug of pageSlugs.filter((name) => name.startsWith("ark-"))) {
   let html = fs.readFileSync(file, "utf8");
   const url = ORIGIN + "/blog/" + slug + "/";
   const indexable = keep.has(slug);
-  html = setMeta(html, "robots", indexable ? "index,follow" : "noindex,follow");
+  html = setMeta(html, "robots", indexable ? "index,follow,max-image-preview:large" : "noindex,follow");
   html = setCanonical(html, url);
   const articleMatch = html.match(/<article\b[^>]*class=["'][^"']*article-content[^"']*["'][\s\S]*?<\/article>/i);
   if (articleMatch) {
