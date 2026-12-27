@@ -187,13 +187,13 @@ for(const file of articleFiles){
   html=setTag(html,/<meta\s+property=["']og:description["'][^>]*>/i,'<meta property="og:description" content="'+d.description+'">');
   html=setTag(html,/<meta\s+name=["']twitter:title["'][^>]*>/i,'<meta name="twitter:title" content="'+d.title+'">');
   html=setTag(html,/<meta\s+name=["']twitter:description["'][^>]*>/i,'<meta name="twitter:description" content="'+d.description+'">');
-  html=setTag(html,/<meta\s+name=["']robots["'][^>]*>/i,'<meta name="robots" content="index,follow">');
+  html=setTag(html,/<meta\s+name=["']robots["'][^>]*>/i,'<meta name="robots" content="index,follow,max-image-preview:large">');
   const sm=html.match(/<script type=["']application\/ld\+json["']>([\s\S]*?)<\/script>/i);
   if(sm){const schema=JSON.parse(sm[1]);schema.headline=d.title;schema.description=d.description;schema.dateModified=TODAY;html=html.replace(sm[0],'<script type="application/ld+json">'+JSON.stringify(schema)+'</script>')}
   rewritten++;
  }
  const shouldNoindex = !editorial[slug] && !isConsolidated(html) && (isTemplateHold(slug) || isNoindex(html));
- html=setTag(html,/<meta\s+name=["']robots["'][^>]*>/i,shouldNoindex?'<meta name="robots" content="noindex,follow">':'<meta name="robots" content="index,follow">');
+ html=setTag(html,/<meta\s+name=["']robots["'][^>]*>/i,shouldNoindex?'<meta name="robots" content="noindex,follow">':'<meta name="robots" content="index,follow,max-image-preview:large">');
  if(shouldNoindex) noindex++;
  fs.writeFileSync(file,html);
 }

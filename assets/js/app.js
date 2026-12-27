@@ -61,14 +61,14 @@ const TOOLS_PT=[
 {name:"Contador de palavras",desc:"Conte palavras, caracteres, frases e parágrafos em tempo real.",icon:"text-cursor-input",category:"Texto",url:"/ferramentas/contador-palavras/",tags:"palavras caracteres texto"},
 {name:"Formatador de texto",desc:"Ajuste maiúsculas, minúsculas, espaços e linhas.",icon:"type",category:"Texto",url:"/ferramentas/formatador-texto/",tags:"formatar texto maiuscula minuscula"}
 ];
-const TOOLS=TOOLS_PT.map((t,i)=>LANG==="pt"?t:{...t,name:T.tools[i].name,desc:T.tools[i].desc});
+const TOOLS=TOOLS_PT.map((t,i)=>LANG==="pt"?t:{...t,url:langPrefix(t.url),name:T.tools[i].name,desc:T.tools[i].desc});
 const safe=(key,fallback)=>{try{return localStorage.getItem(key)||fallback}catch{return fallback}};
 const write=(key,value)=>{try{localStorage.setItem(key,value)}catch{}};
 const iconRefresh=()=>{if(window.lucide?.createIcons)window.lucide.createIcons()};
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const header=document.querySelector("#site-header");
 const langLinks=["pt","en","es","zh"].map(l=>'<a href="'+esc(langUrl(l))+'"'+(l===LANG?' aria-current="true"':"")+'>'+({pt:"PT",en:"EN",es:"ES",zh:"中文"})[l]+"</a>").join(" | ");
-if(header){header.innerHTML='<header class="site-header"><div class="wrap nav"><a class="brand" href="'+langPrefix("/")+'" aria-label="AntroLab — página inicial"><span class="brand-mark">A<span>.</span></span> antrolab</a><nav class="nav-links" id="nav-links" aria-label="Navegação principal"><a href="'+langPrefix("/")+'">'+T.nav[0]+'</a><a href="'+langPrefix("/ferramentas/")+'">'+T.nav[1]+'</a><a href="'+langPrefix("/blog/")+'">'+T.nav[2]+'</a><a href="'+langPrefix("/sobre/")+'">'+T.nav[3]+'</a><a href="'+langPrefix("/contato/")+'">'+T.nav[4]+'</a><div class="lang-switcher lang-switcher-menu" aria-label="Idioma">'+langLinks+'</div></nav><nav class="lang-switcher" aria-label="Idioma">'+langLinks+'</nav><div class="nav-actions"><form class="header-search" id="header-search" data-site-search role="search" action="'+langPrefix("/blog/")+'" method="get"><input type="search" name="q" placeholder="'+T.searchPlaceholder+'" aria-label="'+T.searchLabel+'" autocomplete="off"><button type="submit" aria-label="'+T.searchLabel+'"><i data-lucide="search"></i></button></form><a class="nav-cta" href="'+langPrefix("/ferramentas/")+'">'+T.cta+'</a><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar tema"><i data-lucide="moon"></i></button><button class="menu-toggle" id="menu-toggle" type="button" aria-label="'+T.menuOpen+'" aria-expanded="false"><i data-lucide="menu"></i></button></div></div></header>';
+if(header){header.innerHTML='<header class="site-header"><div class="wrap nav"><a class="brand" href="'+langPrefix("/")+'" aria-label="AntroLab"><span class="brand-mark">A<span>.</span></span> antrolab</a><nav class="nav-links" id="nav-links" aria-label="'+({pt:"Navegação principal",en:"Main navigation",es:"Navegación principal",zh:"主导航"})[LANG]+'"><a href="'+langPrefix("/")+'">'+T.nav[0]+'</a><a href="'+langPrefix("/ferramentas/")+'">'+T.nav[1]+'</a><a href="'+langPrefix("/blog/")+'">'+T.nav[2]+'</a><a href="'+langPrefix("/sobre/")+'">'+T.nav[3]+'</a><a href="'+langPrefix("/contato/")+'">'+T.nav[4]+'</a><div class="lang-switcher lang-switcher-menu" aria-label="Language">'+langLinks+'</div></nav><nav class="lang-switcher" aria-label="Language">'+langLinks+'</nav><div class="nav-actions"><form class="header-search" id="header-search" data-site-search role="search" action="'+langPrefix("/blog/")+'" method="get"><input type="search" name="q" placeholder="'+T.searchPlaceholder+'" aria-label="'+T.searchLabel+'" autocomplete="off"><button type="submit" aria-label="'+T.searchLabel+'"><i data-lucide="search"></i></button></form><a class="nav-cta" href="'+langPrefix("/ferramentas/")+'">'+T.cta+'</a><button class="theme-toggle" id="theme-toggle" type="button" aria-label="'+(safe("antrolab-theme","dark")==="dark"?T.themeLight:T.themeDark)+'"><i data-lucide="moon"></i></button><button class="menu-toggle" id="menu-toggle" type="button" aria-label="'+T.menuOpen+'" aria-expanded="false"><i data-lucide="menu"></i></button></div></div></header>';
 const current=location.pathname;header.querySelectorAll(".nav-links a").forEach(a=>{if(a.getAttribute("href")===current||(current.startsWith(langPrefix("/ferramentas/"))&&a.getAttribute("href")===langPrefix("/ferramentas/")))a.setAttribute("aria-current","page")})}
 const footer=document.querySelector("#site-footer");
 if(footer)footer.innerHTML='<footer class="site-footer"><div class="wrap"><div class="footer-top"><div class="footer-brand"><a class="brand" href="'+langPrefix("/")+'"><span class="brand-mark">A<span>.</span></span> antrolab</a><p>'+T.footerTagline+'</p></div><div class="footer-links"><div><b>'+T.footerExplore+'</b><a href="'+langPrefix("/ferramentas/")+'">'+T.footerTools+'</a><a href="'+langPrefix("/blog/")+'">'+T.footerGames+'</a><a href="'+langPrefix("/sobre/")+'">'+T.footerAbout+'</a><a href="'+langPrefix("/contato/")+'">'+T.footerContact+'</a></div><div><b>'+T.footerInfo+'</b><a href="'+langPrefix("/privacidade/")+'">'+T.footerPrivacy+'</a><a href="'+langPrefix("/termos/")+'">'+T.footerTerms+'</a><a href="'+langPrefix("/cookies/")+'">'+T.footerCookies+'</a></div></div></div><div class="footer-bottom"><span>© '+new Date().getFullYear()+' AntroLab. '+T.footerRights+'</span><span>'+T.footerMotto+'</span></div></div></footer>';
@@ -82,28 +82,21 @@ document.querySelectorAll("form[data-site-search]").forEach(form=>{
  submitBtn?.addEventListener("click",e=>{if(form.classList.contains("header-search")&&isCompactSearch()&&!form.classList.contains("expanded")&&!(input?.value||"").trim()){e.preventDefault();document.querySelector("#nav-links")?.classList.remove("open");form.classList.add("expanded");input?.focus()}});
  input?.addEventListener("keydown",e=>{if(e.key==="Escape"){form.classList.remove("expanded");input.blur()}});
 });
-const latestGrid=document.querySelector("#latest-articles");
-if(latestGrid){
- const latestSection=document.querySelector("#latest-articles-section");
- fetch(langPrefix("/blog/all-articles.json"),{credentials:"same-origin"}).then(r=>{if(!r.ok)throw new Error("latest articles unavailable");return r.json()}).then(articles=>{
-  const newest=[...articles].sort((a,b)=>Date.parse(b.publishedAt||"")-Date.parse(a.publishedAt||"")||String(a.title||"").localeCompare(String(b.title||""),LOCALE)).slice(0,6);
-  if(!newest.length)throw new Error("no articles");
-  latestGrid.innerHTML=newest.map(a=>{const d=a.publishedAt?new Date(a.publishedAt+"T12:00:00"):null;const date=d&&!Number.isNaN(d.getTime())?new Intl.DateTimeFormat(LOCALE,{day:"numeric",month:"short",year:"numeric"}).format(d):"";const cover=a.image?'<img class="blog-card-cover" src="'+esc(a.image)+'" alt="'+esc(a.imageAlt||a.title)+'" loading="lazy" decoding="async">':"";return '<a class="blog-card'+(a.image?" has-cover":"")+'" href="'+esc(a.url)+'">'+cover+'<span class="eyebrow">'+esc([a.category,a.contentType].filter(Boolean).join(" · ")||UI.article)+'</span><h2>'+esc(a.title)+'</h2><p>'+esc(a.description||"")+'</p>'+(date?'<span class="blog-date">'+esc(date)+'</span>':"")+'<span class="blog-read">'+UI.read+' <i data-lucide="arrow-up-right"></i></span></a>'}).join("");
-  document.querySelector("#latest-status")?.remove();
-  if(latestSection)latestSection.hidden=false;
-  iconRefresh();
- }).catch(()=>{if(latestSection)latestSection.hidden=true});
-}
+// Recent articles are rendered at publication time.
 function card(t){return '<a class="tool-card" href="'+t.url+'"><span class="card-arrow"><i data-lucide="arrow-up-right"></i></span><span class="tool-icon"><i data-lucide="'+t.icon+'"></i></span><h3>'+t.name+'</h3><p>'+t.desc+'</p><span class="tool-card-meta"><i data-lucide="check-circle-2"></i> '+UI.free+'</span></a>'}
 const featured=document.querySelector("#featured-tools");if(featured)featured.innerHTML=TOOLS.slice(0,6).map(card).join("");
 const catalog=document.querySelector("#tool-catalog");
-function renderCatalog(){if(!catalog)return;const q=(document.querySelector("#tool-search")?.value||"").trim().toLocaleLowerCase("pt-BR");const cat=document.querySelector(".filter-btn.active")?.dataset.category||"Todas";const list=TOOLS.filter(t=>(cat==="Todas"||t.category===cat)&&(t.name+" "+t.desc+" "+t.tags).toLocaleLowerCase("pt-BR").includes(q));catalog.innerHTML=list.length?list.map(card).join(""):'<div class="empty-state"><strong>'+UI.none+'</strong>'+UI.tryAgain+'</div>';const count=document.querySelector("#catalog-count");if(count)count.textContent=list.length+" "+(list.length===1?UI.one:UI.many);iconRefresh()}
+function renderCatalog(){if(!catalog)return;const q=(document.querySelector("#tool-search")?.value||"").trim().toLocaleLowerCase(LOCALE);const cat=document.querySelector(".filter-btn.active")?.dataset.category||"Todas";const list=TOOLS.filter(t=>(cat==="Todas"||t.category===cat)&&(t.name+" "+t.desc+" "+t.tags).toLocaleLowerCase(LOCALE).includes(q));catalog.innerHTML=list.length?list.map(card).join(""):'<div class="empty-state"><strong>'+UI.none+'</strong>'+UI.tryAgain+'</div>';const count=document.querySelector("#catalog-count");if(count)count.textContent=list.length+" "+(list.length===1?UI.one:UI.many);iconRefresh()}
 renderCatalog();document.querySelector("#tool-search")?.addEventListener("input",renderCatalog);document.querySelectorAll(".filter-btn").forEach(b=>b.addEventListener("click",()=>{document.querySelector(".filter-btn.active")?.classList.remove("active");b.classList.add("active");renderCatalog()}));
 document.querySelectorAll("[data-tool]").forEach(el=>el.addEventListener("click",()=>{try{const key=el.dataset.tool,history=JSON.parse(safe("antrolab-history","[]"));write("antrolab-history",JSON.stringify([key,...history.filter(x=>x!==key)].slice(0,10)))}catch{}}));
 function toast(msg){let n=document.querySelector(".toast");if(!n){n=document.createElement("div");n.className="toast";n.setAttribute("role","status");n.setAttribute("aria-live","polite");document.body.append(n)}n.textContent=msg;clearTimeout(window.__antrolabToast);window.__antrolabToast=setTimeout(()=>n.remove(),3200)}
 const CONSENT_KEY="antrolab-analytics-consent",ADS_CONSENT_KEY="antrolab-ads-consent";
-function loadAnalytics(){if(window.__antrolabAnalyticsLoaded)return;window.__antrolabAnalyticsLoaded=true;window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments)};window.gtag("js",new Date());window.gtag("config","G-6QDWRHEDKF");const s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-6QDWRHEDKF";document.head.append(s)}
+function loadAnalytics(){if(window.__antrolabAnalyticsLoaded)return;window.__antrolabAnalyticsLoaded=true;window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments)};window.gtag("js",new Date());window.gtag("config","G-6QDWRHEDKF",{page_location:location.origin+location.pathname+safeCampaign(),page_referrer:cleanReferrer()});const s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-6QDWRHEDKF";document.head.append(s)}
 function adsAllowed(){
+ const body=document.querySelector(".article-content");
+ if(body && [...body.querySelectorAll(":scope > p")].map(p=>p.textContent.trim()).join(" ").length<800)return false;
+ if(document.querySelector("[data-tool]") || pagePath.startsWith("/ferramentas/") && pagePath!=="/ferramentas/")return false;
+ if(pagePath.startsWith("/arquivo/"))return false;
  const path = pagePath.replace(/\/index\.html$/, "/").replace(/\/+$/, "/");
  const normalizedPath = path.endsWith("/") || path.endsWith(".html") ? path : path + "/";
  const blockedByRobots = [...document.querySelectorAll("meta[name][content]")].some(meta =>
@@ -160,14 +153,89 @@ function prepareAdSlots(){
  }
 }
 function appendAdScript(src,container,async=true){return new Promise((resolve,reject)=>{const s=document.createElement("script");let settled=false;const finish=(error)=>{if(settled)return;settled=true;clearTimeout(timer);s.onload=null;s.onerror=null;if(error){s.remove();reject(error)}else resolve(s)};const timer=setTimeout(()=>finish(new Error("Tempo esgotado ao carregar anúncio: "+src)),15000);s.src=src;s.async=async;s.setAttribute("data-cfasync","false");s.onload=()=>finish();s.onerror=()=>finish(new Error("Falha ao carregar anúncio: "+src));container.append(s)})}
-function showAdError(slot,retry){slot.dataset.adError="true";let notice=slot.querySelector(".ad-error");if(!notice){notice=document.createElement("div");notice.className="ad-error";notice.setAttribute("role","status");notice.textContent="Não foi possível carregar este anúncio. Verifique sua conexão ou tente novamente.";const button=document.createElement("button");button.type="button";button.className="button button-outline";button.textContent="Tentar novamente";button.addEventListener("click",()=>{button.disabled=true;retry().finally(()=>{button.disabled=false})});notice.append(button);slot.querySelector(".ad-content")?.append(notice)}}
+function showAdError(slot){slot.dataset.enabled="false"}
 async function loadIframeAd(target,{key,height,width}){const options=document.createElement("script");options.textContent="window.atOptions = "+JSON.stringify({key,format:"iframe",height,width,params:{}})+";";target.append(options);return appendAdScript("https://bauval.org/22/"+key,target,false)}
-async function loadAds(){if(!adsAllowed()||window.__antrolabAdsLoading||window.__antrolabAdsLoaded)return;window.__antrolabAdsLoading=true;prepareAdSlots();const slots=[...document.querySelectorAll(".ad-slot")];const tasks=slots.map(async slot=>{if(slot.dataset.loaded==="true"||slot.dataset.loading==="true")return;const target=slot.querySelector(".ad-content");if(!target)return;slot.dataset.enabled="true";slot.dataset.loading="true";slot.querySelector(".ad-error")?.remove();slot.dataset.adError="false";try{if(slot.dataset.adKind==="native"){target.id="container-bd66deb3de0d53db0";await appendAdScript("https://bauval.org/21/bd4504a95cb4c70bd66deb3de0d53db0",target,true)}else if(slot.dataset.adKind==="rectangle"){await loadIframeAd(target,{key:"6764fe749db049f75a1761b1a7223cd8",height:250,width:300})}else if(slot.dataset.adKind==="leaderboard"){const mobile=window.matchMedia("(max-width: 760px)").matches;if(mobile)await loadIframeAd(target,{key:"6764fe749db049f75a1761b1a7223cd8",height:250,width:300});else await loadIframeAd(target,{key:"8d2522e9c4af6cef77ec4e422b507b50",height:90,width:728})}slot.dataset.loaded="true"}catch(error){console.error("[AntroLab Ads]",error);showAdError(slot,()=>loadAds())}finally{slot.dataset.loading="false"}});
+async function loadAds(){if(!adsAllowed()||window.__antrolabAdsLoading||window.__antrolabAdsLoaded)return;window.__antrolabAdsLoading=true;prepareAdSlots();const slots=[...document.querySelectorAll(".ad-slot")];const tasks=slots.map(async slot=>{if(slot.dataset.loaded==="true"||slot.dataset.loading==="true")return;const target=slot.querySelector(".ad-content");if(!target)return;slot.dataset.enabled="true";slot.dataset.loading="true";slot.querySelector(".ad-error")?.remove();slot.dataset.adError="false";try{if(slot.dataset.adKind==="native"){target.id="container-bd66deb3de0d53db0";await appendAdScript("https://bauval.org/21/bd4504a95cb4c70bd66deb3de0d53db0",target,true)}else if(slot.dataset.adKind==="rectangle"){await loadIframeAd(target,{key:"6764fe749db049f75a1761b1a7223cd8",height:250,width:300})}else if(slot.dataset.adKind==="leaderboard"){const mobile=window.matchMedia("(max-width: 760px)").matches;if(mobile)await loadIframeAd(target,{key:"6764fe749db049f75a1761b1a7223cd8",height:250,width:300});else await loadIframeAd(target,{key:"8d2522e9c4af6cef77ec4e422b507b50",height:90,width:728})}slot.dataset.loaded="true"}catch(error){console.error("[AntroLab Ads]",error);showAdError(slot)}finally{slot.dataset.loading="false"}});
 await Promise.allSettled(tasks);window.__antrolabAdsLoaded=slots.length>0&&slots.every(slot=>slot.dataset.loaded==="true");window.__antrolabAdsLoading=false}
-function applyConsent({analytics=false,ads=false}){try{localStorage.setItem(CONSENT_KEY,analytics?"accepted":"rejected");localStorage.setItem(ADS_CONSENT_KEY,ads?"accepted":"rejected")}catch{}window.location.reload()}
-function showConsent(){const analytics=safe(CONSENT_KEY,null),ads=safe(ADS_CONSENT_KEY,null);if(analytics==="accepted")loadAnalytics();if(ads==="accepted")loadAds();if(analytics!==null&&ads!==null)return;const banner=document.createElement("section");banner.id="cookie-consent";banner.className="cookie-consent";banner.setAttribute("role","region");banner.setAttribute("aria-label","Preferências de privacidade");banner.innerHTML='<div><strong>Privacidade, cookies e publicidade</strong><p>A Adsterra exibe publicidade e o Google Analytics mede audiência. Os anúncios são carregados após sua autorização para publicidade; as estatísticas dependem de autorização separada. Você pode continuar usando o AntroLab mesmo se recusar.</p><a href="'+langPrefix("/privacidade/")+'">Privacidade</a> · <a href="'+langPrefix("/cookies/")+'">Política de cookies</a></div><div class="cookie-actions"><button type="button" class="button button-outline" id="cookie-reject">Somente necessários</button><button type="button" class="button button-outline" id="cookie-ads">Aceitar anúncios</button><button type="button" class="button button-primary" id="cookie-accept">Aceitar tudo</button></div>';document.body.append(banner);banner.querySelector("#cookie-reject").addEventListener("click",()=>applyConsent({}));banner.querySelector("#cookie-ads").addEventListener("click",()=>applyConsent({ads:true}));banner.querySelector("#cookie-accept").addEventListener("click",()=>applyConsent({analytics:true,ads:true}))}
-function manageConsent(){try{localStorage.removeItem(CONSENT_KEY);localStorage.removeItem(ADS_CONSENT_KEY)}catch{}window.location.reload()}
-const footerBottom=document.querySelector(".footer-bottom");if(footerBottom){const b=document.createElement("button");b.type="button";b.className="cookie-settings";b.textContent="Preferências de cookies";b.addEventListener("click",manageConsent);footerBottom.append(b)}
+
+function safeCampaign(){
+ const clean=new URLSearchParams();
+ for(const [k,v] of new URLSearchParams(location.search))
+  if(/^utm_(source|medium|campaign|content|term)$|^(gclid|gbraid|wbraid)$/.test(k))clean.set(k,v);
+ return clean.size?"?"+clean:"";
+}
+function cleanReferrer(){
+ try{const ref=new URL(document.referrer);return ref.origin+ref.pathname}catch{return ""}
+}
+function track(event,fields={}){
+ if(!window["ga-disable-G-6QDWRHEDKF"] && window.__antrolabAnalyticsLoaded && typeof window.gtag==="function")
+  window.gtag("event",event,{...fields,language:LANG});
+}
+const consentText={
+ pt:["Preferências de cookies","Escolha se permite estatísticas com o Google Analytics e publicidade da Adsterra. Você pode mudar sua escolha no rodapé.","Somente necessários","Só estatísticas","Só anúncios","Aceitar tudo"],
+ en:["Cookie settings","Choose whether to allow Google Analytics statistics and Adsterra ads. Change your choices in the footer.","Essential only","Statistics only","Ads only","Accept all"],
+ es:["Preferencias de cookies","Elige si permites estadísticas de Google Analytics y anuncios de Adsterra. Puedes cambiar tu elección en el pie de página.","Solo necesarias","Solo estadísticas","Solo anuncios","Aceptar todo"],
+ zh:["Cookie 设置","选择是否允许 Google Analytics 统计和 Adsterra 广告。可在页脚更改设置。","仅必要项","仅统计","仅广告","全部接受"]
+}[LANG];
+function showConsent(manage=false){
+ const analytics=safe(CONSENT_KEY,null),ads=safe(ADS_CONSENT_KEY,null);
+ if(!manage){
+  if(analytics==="accepted")loadAnalytics();
+  if(ads==="accepted")loadAds();
+  if(analytics!==null&&ads!==null)return;
+ }
+ const existing=document.querySelector("#cookie-consent");
+ if(existing){existing.querySelector("button").focus();return}
+ document.querySelector("#lang-banner")?.remove();
+ const banner=document.createElement("section");
+ banner.id="cookie-consent";banner.className="cookie-consent";
+ banner.setAttribute("aria-label",consentText[0]);
+ banner.innerHTML='<div><strong>'+consentText[0]+'</strong><p>'+consentText[1]+'</p><a href="'+langPrefix("/privacidade/")+'">'+T.footerPrivacy+'</a> · <a href="'+langPrefix("/cookies/")+'">'+T.footerCookies+'</a></div><div class="cookie-actions"></div>';
+ for(const [i,id] of ["reject","analytics","ads","accept"].entries()){
+  const b=document.createElement("button");
+  b.type="button";b.id="cookie-"+id;b.className="button button-outline";b.textContent=consentText[i+2];
+  b.onclick=()=>{
+   const a=!!(i&1),d=!!(i&2);
+   write(CONSENT_KEY,a?"accepted":"rejected");write(ADS_CONSENT_KEY,d?"accepted":"rejected");
+   banner.remove();
+   if(!a){
+    window["ga-disable-G-6QDWRHEDKF"]=true;
+    for(const cookie of document.cookie.split(";")){
+     const name=cookie.trim().split("=")[0];
+     if(/^_ga(?:_|$)/.test(name))for(const domain of ["","; Domain=antrolab.com.br","; Domain="+location.hostname])
+      document.cookie=name+"=; Max-Age=0; Path=/"+domain;
+    }
+   }else{window["ga-disable-G-6QDWRHEDKF"]=false;loadAnalytics()}
+   if(!d&&document.querySelector(".ad-slot[data-enabled]")){location.reload();return}
+   if(d)loadAds();
+   if(manage)document.querySelector(".cookie-settings")?.focus();
+  };
+  banner.lastElementChild.append(b);
+ }
+ document.body.append(banner);
+ if(manage)banner.querySelector("button").focus();
+}
+function manageConsent(){showConsent(true)}
+const footerBottom=document.querySelector(".footer-bottom");
+if(footerBottom){
+ const b=document.createElement("button");b.type="button";b.className="cookie-settings";b.textContent=consentText[0];b.onclick=manageConsent;footerBottom.append(b);
+}
+document.addEventListener("click",e=>{
+ const link=e.target.closest("a");if(!link)return;
+ if(link.closest(".lang-switcher"))track("language_changed",{target_language:link.textContent});
+ if(link.closest(".related-articles"))track("related_article_click",{target_path:link.pathname});
+ if(link.relList.contains("sponsored"))track("affiliate_click",{partner:link.hostname});
+});
+document.addEventListener("submit",e=>{if(e.target.matches("[data-site-search]")&&e.target.querySelector("input")?.value.trim())track("site_search")});
+const article=document.querySelector(".article-content");
+if(article?.lastElementChild && "IntersectionObserver" in window){
+ const observer=new IntersectionObserver(entries=>{
+  if(entries.some(x=>x.isIntersecting)&&window.__antrolabAnalyticsLoaded){
+   track("article_end_view");observer.disconnect();
+  }
+ });
+ observer.observe(article.lastElementChild);
+}
 const LANG_BANNER_KEY="antrolab-lang-banner-dismissed";
 const LANG_BANNER_TEXT={en:{text:"This page is also available in English.",cta:"Switch to English",close:"Close"},es:{text:"Esta página también está disponible en español.",cta:"Cambiar a español",close:"Cerrar"},zh:{text:"此页面也有中文版本。",cta:"切换到中文",close:"关闭"}};
 function showLangBanner(){
@@ -182,5 +250,5 @@ function showLangBanner(){
  const t=LANG_BANNER_TEXT[target];const banner=document.createElement("section");banner.id="lang-banner";banner.className="cookie-consent";banner.setAttribute("role","region");banner.setAttribute("aria-label",t.cta);banner.innerHTML='<div><strong>'+esc(t.text)+'</strong></div><div class="cookie-actions"><a class="button button-primary" href="'+esc(url)+'">'+esc(t.cta)+'</a><button type="button" class="button button-outline" id="lang-banner-close" aria-label="'+esc(t.close)+'">\u2715</button></div>';document.body.append(banner);banner.querySelector("#lang-banner-close").addEventListener("click",()=>{try{localStorage.setItem(LANG_BANNER_KEY,"1")}catch{}banner.remove()});
 }
 if(document.querySelector(".article-content")){const bar=document.createElement("div");bar.id="reading-progress";bar.setAttribute("aria-hidden","true");document.body.append(bar);const updateProgress=()=>{const h=document.documentElement;const max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?Math.min(100,Math.max(0,h.scrollTop/max*100)):0)+"%" };addEventListener("scroll",updateProgress,{passive:true});addEventListener("resize",updateProgress);updateProgress()}
-prepareAdSlots();window.AntroLab={TOOLS,toast,icons:iconRefresh,manageConsent};showConsent();showLangBanner();iconRefresh();
+prepareAdSlots();window.AntroLab={track,TOOLS,toast,icons:iconRefresh,manageConsent};showConsent();showLangBanner();iconRefresh();
 })();

@@ -127,6 +127,13 @@ for (const slug of slugs) {
     ...(image ? image : {})
   });
 }
+const categoryNames=new Map(articles.filter(x=>x.category&&x.category!==x.category.toUpperCase()).map(x=>[x.category.toLowerCase(),x.category]));
+for(const item of articles){
+ item.category=categoryNames.get(item.category?.toLowerCase())||item.category;
+ if(item.franchise==="GTA"&&!/gta|grand theft auto/i.test(item.title))delete item.franchise;
+ if(item.url.startsWith("/blog/007-first-light-"))item.franchise="James Bond";
+ if(item.url==="/blog/ananta-lancamento-15-janeiro-2027-gratis-pre-registro/")Object.assign(item,{franchise:"ANANTA",platform:["PC","PlayStation","iOS","Android"],contentType:"Notícia"});
+}
 fs.writeFileSync(path.join(blogDir, "all-articles.json"), JSON.stringify(articles) + "\n");
 const escapeHtml = (value = "") => String(value).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const recent = [...articles].sort((a,b)=>(Date.parse(b.publishedAt||"")||0)-(Date.parse(a.publishedAt||"")||0)||a.title.localeCompare(b.title,"pt-BR")).slice(0,20);
@@ -153,3 +160,4 @@ console.log(JSON.stringify({articles:articles.length,staticFeatured:recent.lengt
 // commita só o catálogo, então o sitemap gerado ali aparece no próximo
 // push com curadoria.
 generateSitemap();
+await import("./publish-static.mjs");
