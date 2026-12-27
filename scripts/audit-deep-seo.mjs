@@ -39,7 +39,7 @@ for(const file of files.filter(f=>f.endsWith(".html"))){
   if(kind==="img"&&attr(tag,"alt")===null)add("missing-alt",file,raw||"");
   if(!raw||raw.startsWith("#")||/^(data|blob|mailto|tel|javascript):/i.test(raw))return tag;
   let u;try{u=new URL(raw.replaceAll("&amp;","&"),url);}catch{return tag;}
-  if(u.origin!==origin){if(/@latest(?:[/?#]|$)/.test(raw))add("unpinned-dependency",file,raw);return tag;}
+  if(u.origin!==origin){if(kind==="script"&&/@latest(?:[/?#]|$)/.test(raw))add("unpinned-dependency",file,raw);return tag;}
   let p;try{p=decodeURIComponent(u.pathname).replace(/^\//,"");}catch{return tag;}
   if(exists(p))return tag;
   // Repair only legacy .html links when the exact pretty route exists.
