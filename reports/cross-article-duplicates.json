@@ -1,7 +1,7 @@
 {
   "scanned": 2587,
-  "affected": 1411,
-  "indexableAffected": 1104,
+  "affected": 1374,
+  "indexableAffected": 1072,
   "identicalBodyGroups": [
     [
       "blog/diminuir-imagens-para-email/index.html",
@@ -399,15 +399,6 @@
       "sharedRatio": 1
     },
     {
-      "file": "en/blog/como-melhorar-arquivos-compartilhados-na-nuvem-erros-comuns-e-como-evita-los/index.html",
-      "lang": "en",
-      "indexable": true,
-      "paragraphs": 1,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 1
-    },
-    {
       "file": "en/blog/como-melhorar-arquivos-de-trabalho-remoto-erros-comuns-e-como-evita-los/index.html",
       "lang": "en",
       "indexable": true,
@@ -417,25 +408,7 @@
       "sharedRatio": 1
     },
     {
-      "file": "en/blog/como-melhorar-arquivos-enviados-a-conversores-online-erros-comuns-e-como-evita-los/index.html",
-      "lang": "en",
-      "indexable": true,
-      "paragraphs": 1,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 1
-    },
-    {
       "file": "en/blog/como-melhorar-arquivos-para-transferencia-entre-dispositivos-erros-comuns-e-como-evita-los/index.html",
-      "lang": "en",
-      "indexable": true,
-      "paragraphs": 1,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 1
-    },
-    {
-      "file": "en/blog/como-melhorar-arquivos-pdf-com-tabelas-erros-comuns-e-como-evita-los/index.html",
       "lang": "en",
       "indexable": true,
       "paragraphs": 1,
@@ -481,15 +454,6 @@
     },
     {
       "file": "en/blog/como-melhorar-comunicacao-entre-equipes-erros-comuns-e-como-evita-los/index.html",
-      "lang": "en",
-      "indexable": true,
-      "paragraphs": 1,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 1
-    },
-    {
-      "file": "en/blog/como-melhorar-contadores-de-palavras-erros-comuns-e-como-evita-los/index.html",
       "lang": "en",
       "indexable": true,
       "paragraphs": 1,
@@ -777,15 +741,6 @@
       "sharedRatio": 1
     },
     {
-      "file": "en/blog/como-melhorar-formatadores-de-texto-erros-comuns-e-como-evita-los/index.html",
-      "lang": "en",
-      "indexable": true,
-      "paragraphs": 1,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 1
-    },
-    {
       "file": "en/blog/como-melhorar-formularios-acessiveis-erros-comuns-e-como-evita-los/index.html",
       "lang": "en",
       "indexable": true,
@@ -796,15 +751,6 @@
     },
     {
       "file": "en/blog/como-melhorar-formularios-para-leitores-de-tela-erros-comuns-e-como-evita-los/index.html",
-      "lang": "en",
-      "indexable": true,
-      "paragraphs": 1,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 1
-    },
-    {
-      "file": "en/blog/como-melhorar-fotografias-de-imoveis-para-anuncios-erros-comuns-e-como-evita-los/index.html",
       "lang": "en",
       "indexable": true,
       "paragraphs": 1,
@@ -1047,15 +993,6 @@
       "sharedRatio": 1
     },
     {
-      "file": "es/blog/como-melhorar-arquivos-compartilhados-na-nuvem-erros-comuns-e-como-evita-los/index.html",
-      "lang": "es",
-      "indexable": true,
-      "paragraphs": 1,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 1
-    },
-    {
       "file": "es/blog/como-melhorar-arquivos-de-trabalho-remoto-erros-comuns-e-como-evita-los/index.html",
       "lang": "es",
       "indexable": true,
@@ -1065,25 +1002,7 @@
       "sharedRatio": 1
     },
     {
-      "file": "es/blog/como-melhorar-arquivos-enviados-a-conversores-online-erros-comuns-e-como-evita-los/index.html",
-      "lang": "es",
-      "indexable": true,
-      "paragraphs": 1,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 1
-    },
-    {
       "file": "es/blog/como-melhorar-arquivos-para-transferencia-entre-dispositivos-erros-comuns-e-como-evita-los/index.html",
-      "lang": "es",
-      "indexable": true,
-      "paragraphs": 1,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 1
-    },
-    {
-      "file": "es/blog/como-melhorar-arquivos-pdf-com-tabelas-erros-comuns-e-como-evita-los/index.html",
       "lang": "es",
       "indexable": true,
       "paragraphs": 1,
@@ -1129,15 +1048,6 @@
     },
     {
       "file": "es/blog/como-melhorar-comunicacao-entre-equipes-erros-comuns-e-como-evita-los/index.html",
-      "lang": "es",
-      "indexable": true,
-      "paragraphs": 1,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 1
-    },
-    {
-      "file": "es/blog/como-melhorar-contadores-de-palavras-erros-comuns-e-como-evita-los/index.html",
       "lang": "es",
       "indexable": true,
       "paragraphs": 1,
@@ -1434,15 +1344,6 @@
       "sharedRatio": 1
     },
     {
-      "file": "es/blog/como-melhorar-formatadores-de-texto-erros-comuns-e-como-evita-los/index.html",
-      "lang": "es",
-      "indexable": true,
-      "paragraphs": 1,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 1
-    },
-    {
       "file": "es/blog/como-melhorar-formularios-acessiveis-erros-comuns-e-como-evita-los/index.html",
       "lang": "es",
       "indexable": true,
@@ -1453,15 +1354,6 @@
     },
     {
       "file": "es/blog/como-melhorar-formularios-para-leitores-de-tela-erros-comuns-e-como-evita-los/index.html",
-      "lang": "es",
-      "indexable": true,
-      "paragraphs": 1,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 1
-    },
-    {
-      "file": "es/blog/como-melhorar-fotografias-de-imoveis-para-anuncios-erros-comuns-e-como-evita-los/index.html",
       "lang": "es",
       "indexable": true,
       "paragraphs": 1,
@@ -2228,25 +2120,7 @@
       "sharedRatio": 0.5
     },
     {
-      "file": "blog/como-melhorar-arquivos-enviados-a-conversores-online-erros-comuns-e-como-evita-los/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
       "file": "blog/como-melhorar-arquivos-para-transferencia-entre-dispositivos-erros-comuns-e-como-evita-los/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-melhorar-arquivos-pdf-com-tabelas-erros-comuns-e-como-evita-los/index.html",
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 2,
@@ -2346,15 +2220,6 @@
     },
     {
       "file": "blog/como-melhorar-comunicacao-entre-equipes-erros-comuns-e-como-evita-los/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-melhorar-contadores-de-palavras-erros-comuns-e-como-evita-los/index.html",
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 2,
@@ -2787,15 +2652,6 @@
     },
     {
       "file": "blog/como-melhorar-formularios-preenchiveis-erros-comuns-e-como-evita-los/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-melhorar-fotografias-de-imoveis-para-anuncios-erros-comuns-e-como-evita-los/index.html",
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 2,
@@ -3731,15 +3587,6 @@
       "sharedRatio": 0.5
     },
     {
-      "file": "blog/como-organizar-arquivos-compartilhados-na-nuvem-passo-a-passo/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
       "file": "blog/como-organizar-arquivos-de-trabalho-remoto-passo-a-passo/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -3749,25 +3596,7 @@
       "sharedRatio": 0.5
     },
     {
-      "file": "blog/como-organizar-arquivos-enviados-a-conversores-online-passo-a-passo/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
       "file": "blog/como-organizar-arquivos-para-transferencia-entre-dispositivos-passo-a-passo/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-organizar-arquivos-pdf-com-tabelas-passo-a-passo/index.html",
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 2,
@@ -3867,15 +3696,6 @@
     },
     {
       "file": "blog/como-organizar-comunicacao-entre-equipes-passo-a-passo/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-organizar-contadores-de-palavras-passo-a-passo/index.html",
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 2,
@@ -4308,15 +4128,6 @@
     },
     {
       "file": "blog/como-organizar-formularios-preenchiveis-passo-a-passo/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-organizar-fotografias-de-imoveis-para-anuncios-passo-a-passo/index.html",
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 2,
@@ -5252,15 +5063,6 @@
       "sharedRatio": 0.5
     },
     {
-      "file": "blog/como-preparar-arquivos-compartilhados-na-nuvem-um-guia-pratico/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
       "file": "blog/como-preparar-arquivos-de-trabalho-remoto-um-guia-pratico/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -5270,25 +5072,7 @@
       "sharedRatio": 0.5
     },
     {
-      "file": "blog/como-preparar-arquivos-enviados-a-conversores-online-um-guia-pratico/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
       "file": "blog/como-preparar-arquivos-para-transferencia-entre-dispositivos-um-guia-pratico/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-preparar-arquivos-pdf-com-tabelas-um-guia-pratico/index.html",
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 2,
@@ -5388,15 +5172,6 @@
     },
     {
       "file": "blog/como-preparar-comunicacao-entre-equipes-um-guia-pratico/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-preparar-contadores-de-palavras-um-guia-pratico/index.html",
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 2,
@@ -5829,15 +5604,6 @@
     },
     {
       "file": "blog/como-preparar-formularios-preenchiveis-um-guia-pratico/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-preparar-fotografias-de-imoveis-para-anuncios-um-guia-pratico/index.html",
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 2,
@@ -6773,15 +6539,6 @@
       "sharedRatio": 0.5
     },
     {
-      "file": "blog/como-revisar-arquivos-compartilhados-na-nuvem-checklist-de-qualidade/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
       "file": "blog/como-revisar-arquivos-de-trabalho-remoto-checklist-de-qualidade/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -6791,25 +6548,7 @@
       "sharedRatio": 0.5
     },
     {
-      "file": "blog/como-revisar-arquivos-enviados-a-conversores-online-checklist-de-qualidade/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
       "file": "blog/como-revisar-arquivos-para-transferencia-entre-dispositivos-checklist-de-qualidade/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-revisar-arquivos-pdf-com-tabelas-checklist-de-qualidade/index.html",
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 2,
@@ -6900,15 +6639,6 @@
     },
     {
       "file": "blog/como-revisar-comprovantes-digitais-checklist-de-qualidade/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-revisar-contadores-de-palavras-checklist-de-qualidade/index.html",
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 2,
@@ -7332,15 +7062,6 @@
     },
     {
       "file": "blog/como-revisar-formularios-preenchiveis-checklist-de-qualidade/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-revisar-fotografias-de-imoveis-para-anuncios-checklist-de-qualidade/index.html",
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 2,
@@ -8301,15 +8022,6 @@
       "shared": 1,
       "emptyHeadings": [],
       "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-melhorar-arquivos-compartilhados-na-nuvem-erros-comuns-e-como-evita-los/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 3,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.3333333333333333
     },
     {
       "file": "blog/como-revisar-comunicacao-entre-equipes-checklist-de-qualidade/index.html",
@@ -10952,6 +10664,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/como-escolher-arquivos-compartilhados-na-nuvem-criterios-para-escolher-a-melhor-solucao/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 20,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/como-escolher-arquivos-digitais-para-impressao-criterios-para-escolher-a-melhor-solucao/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -10965,6 +10686,15 @@
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 19,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-escolher-arquivos-enviados-a-conversores-online-criterios-para-escolher-a-melhor-solucao/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 14,
       "shared": 0,
       "emptyHeadings": [],
       "sharedRatio": 0
@@ -10997,6 +10727,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/como-escolher-arquivos-pdf-com-tabelas-criterios-para-escolher-a-melhor-solucao/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 16,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/como-escolher-campos-de-formulario-identificados-criterios-para-escolher-a-melhor-solucao/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -11019,6 +10758,15 @@
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 18,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-escolher-contadores-de-palavras-criterios-para-escolher-a-melhor-solucao/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 20,
       "shared": 0,
       "emptyHeadings": [],
       "sharedRatio": 0
@@ -11093,6 +10841,15 @@
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 19,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-escolher-fotografias-de-imoveis-para-anuncios-criterios-para-escolher-a-melhor-solucao/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 14,
       "shared": 0,
       "emptyHeadings": [],
       "sharedRatio": 0
@@ -14532,6 +14289,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "en/blog/como-melhorar-formatadores-de-texto-erros-comuns-e-como-evita-los/index.html",
+      "lang": "en",
+      "indexable": true,
+      "paragraphs": 1,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "en/blog/como-melhorar-formularios-com-limite-de-caracteres-erros-comuns-e-como-evita-los/index.html",
       "lang": "en",
       "indexable": true,
@@ -15889,6 +15655,15 @@
       "lang": "es",
       "indexable": true,
       "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "es/blog/como-melhorar-formatadores-de-texto-erros-comuns-e-como-evita-los/index.html",
+      "lang": "es",
+      "indexable": true,
+      "paragraphs": 1,
       "shared": 0,
       "emptyHeadings": [],
       "sharedRatio": 0
@@ -17352,15 +17127,6 @@
       "sharedRatio": 0
     },
     {
-      "file": "zh/blog/como-melhorar-arquivos-compartilhados-na-nuvem-erros-comuns-e-como-evita-los/index.html",
-      "lang": "zh-Hans",
-      "indexable": true,
-      "paragraphs": 0,
-      "shared": 0,
-      "emptyHeadings": [],
-      "sharedRatio": 0
-    },
-    {
       "file": "zh/blog/como-melhorar-arquivos-de-trabalho-remoto-erros-comuns-e-como-evita-los/index.html",
       "lang": "zh-Hans",
       "indexable": true,
@@ -17370,25 +17136,7 @@
       "sharedRatio": 0
     },
     {
-      "file": "zh/blog/como-melhorar-arquivos-enviados-a-conversores-online-erros-comuns-e-como-evita-los/index.html",
-      "lang": "zh-Hans",
-      "indexable": true,
-      "paragraphs": 0,
-      "shared": 0,
-      "emptyHeadings": [],
-      "sharedRatio": 0
-    },
-    {
       "file": "zh/blog/como-melhorar-arquivos-para-transferencia-entre-dispositivos-erros-comuns-e-como-evita-los/index.html",
-      "lang": "zh-Hans",
-      "indexable": true,
-      "paragraphs": 0,
-      "shared": 0,
-      "emptyHeadings": [],
-      "sharedRatio": 0
-    },
-    {
-      "file": "zh/blog/como-melhorar-arquivos-pdf-com-tabelas-erros-comuns-e-como-evita-los/index.html",
       "lang": "zh-Hans",
       "indexable": true,
       "paragraphs": 0,
@@ -17488,15 +17236,6 @@
     },
     {
       "file": "zh/blog/como-melhorar-comunicacao-entre-equipes-erros-comuns-e-como-evita-los/index.html",
-      "lang": "zh-Hans",
-      "indexable": true,
-      "paragraphs": 0,
-      "shared": 0,
-      "emptyHeadings": [],
-      "sharedRatio": 0
-    },
-    {
-      "file": "zh/blog/como-melhorar-contadores-de-palavras-erros-comuns-e-como-evita-los/index.html",
       "lang": "zh-Hans",
       "indexable": true,
       "paragraphs": 0,
@@ -17929,15 +17668,6 @@
     },
     {
       "file": "zh/blog/como-melhorar-formularios-preenchiveis-erros-comuns-e-como-evita-los/index.html",
-      "lang": "zh-Hans",
-      "indexable": true,
-      "paragraphs": 0,
-      "shared": 0,
-      "emptyHeadings": [],
-      "sharedRatio": 0
-    },
-    {
-      "file": "zh/blog/como-melhorar-fotografias-de-imoveis-para-anuncios-erros-comuns-e-como-evita-los/index.html",
       "lang": "zh-Hans",
       "indexable": true,
       "paragraphs": 0,
@@ -20017,15 +19747,6 @@
       "sharedRatio": 0.6
     },
     {
-      "file": "blog/como-escolher-arquivos-compartilhados-na-nuvem-criterios-para-escolher-a-melhor-solucao/index.html",
-      "lang": "pt-BR",
-      "indexable": false,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
       "file": "blog/como-escolher-arquivos-de-trabalho-remoto-criterios-para-escolher-a-melhor-solucao/index.html",
       "lang": "pt-BR",
       "indexable": false,
@@ -20035,25 +19756,7 @@
       "sharedRatio": 0.5
     },
     {
-      "file": "blog/como-escolher-arquivos-enviados-a-conversores-online-criterios-para-escolher-a-melhor-solucao/index.html",
-      "lang": "pt-BR",
-      "indexable": false,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
       "file": "blog/como-escolher-arquivos-para-transferencia-entre-dispositivos-criterios-para-escolher-a-melhor-solucao/index.html",
-      "lang": "pt-BR",
-      "indexable": false,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-escolher-arquivos-pdf-com-tabelas-criterios-para-escolher-a-melhor-solucao/index.html",
       "lang": "pt-BR",
       "indexable": false,
       "paragraphs": 2,
@@ -20153,15 +19856,6 @@
     },
     {
       "file": "blog/como-escolher-comunicacao-entre-equipes-criterios-para-escolher-a-melhor-solucao/index.html",
-      "lang": "pt-BR",
-      "indexable": false,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-escolher-contadores-de-palavras-criterios-para-escolher-a-melhor-solucao/index.html",
       "lang": "pt-BR",
       "indexable": false,
       "paragraphs": 2,
@@ -20594,15 +20288,6 @@
     },
     {
       "file": "blog/como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao/index.html",
-      "lang": "pt-BR",
-      "indexable": false,
-      "paragraphs": 2,
-      "shared": 1,
-      "emptyHeadings": [],
-      "sharedRatio": 0.5
-    },
-    {
-      "file": "blog/como-escolher-fotografias-de-imoveis-para-anuncios-criterios-para-escolher-a-melhor-solucao/index.html",
       "lang": "pt-BR",
       "indexable": false,
       "paragraphs": 2,
@@ -21970,6 +21655,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/como-melhorar-arquivos-compartilhados-na-nuvem-erros-comuns-e-como-evita-los/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/como-melhorar-arquivos-digitais-para-impressao-erros-comuns-e-como-evita-los/index.html",
       "lang": "pt-BR",
       "indexable": false,
@@ -21980,6 +21674,15 @@
     },
     {
       "file": "blog/como-melhorar-arquivos-duplicados-com-dados-sensiveis-erros-comuns-e-como-evita-los/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-melhorar-arquivos-enviados-a-conversores-online-erros-comuns-e-como-evita-los/index.html",
       "lang": "pt-BR",
       "indexable": false,
       "paragraphs": 0,
@@ -22015,6 +21718,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/como-melhorar-arquivos-pdf-com-tabelas-erros-comuns-e-como-evita-los/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/como-melhorar-campos-de-formulario-identificados-erros-comuns-e-como-evita-los/index.html",
       "lang": "pt-BR",
       "indexable": false,
@@ -22034,6 +21746,15 @@
     },
     {
       "file": "blog/como-melhorar-compressores-de-arquivos-online-erros-comuns-e-como-evita-los/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-melhorar-contadores-de-palavras-erros-comuns-e-como-evita-los/index.html",
       "lang": "pt-BR",
       "indexable": false,
       "paragraphs": 0,
@@ -22106,6 +21827,15 @@
     },
     {
       "file": "blog/como-melhorar-fotografias-de-eventos-para-compartilhar-erros-comuns-e-como-evita-los/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-melhorar-fotografias-de-imoveis-para-anuncios-erros-comuns-e-como-evita-los/index.html",
       "lang": "pt-BR",
       "indexable": false,
       "paragraphs": 0,
@@ -22249,6 +21979,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/como-organizar-arquivos-compartilhados-na-nuvem-passo-a-passo/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/como-organizar-arquivos-digitais-para-impressao-passo-a-passo/index.html",
       "lang": "pt-BR",
       "indexable": false,
@@ -22259,6 +21998,15 @@
     },
     {
       "file": "blog/como-organizar-arquivos-duplicados-com-dados-sensiveis-passo-a-passo/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-organizar-arquivos-enviados-a-conversores-online-passo-a-passo/index.html",
       "lang": "pt-BR",
       "indexable": false,
       "paragraphs": 0,
@@ -22294,6 +22042,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/como-organizar-arquivos-pdf-com-tabelas-passo-a-passo/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/como-organizar-campos-de-formulario-identificados-passo-a-passo/index.html",
       "lang": "pt-BR",
       "indexable": false,
@@ -22313,6 +22070,15 @@
     },
     {
       "file": "blog/como-organizar-compressores-de-arquivos-online-passo-a-passo/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-organizar-contadores-de-palavras-passo-a-passo/index.html",
       "lang": "pt-BR",
       "indexable": false,
       "paragraphs": 0,
@@ -22385,6 +22151,15 @@
     },
     {
       "file": "blog/como-organizar-fotografias-de-eventos-para-compartilhar-passo-a-passo/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-organizar-fotografias-de-imoveis-para-anuncios-passo-a-passo/index.html",
       "lang": "pt-BR",
       "indexable": false,
       "paragraphs": 0,
@@ -22528,6 +22303,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/como-preparar-arquivos-compartilhados-na-nuvem-um-guia-pratico/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/como-preparar-arquivos-digitais-para-impressao-um-guia-pratico/index.html",
       "lang": "pt-BR",
       "indexable": false,
@@ -22538,6 +22322,15 @@
     },
     {
       "file": "blog/como-preparar-arquivos-duplicados-com-dados-sensiveis-um-guia-pratico/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-preparar-arquivos-enviados-a-conversores-online-um-guia-pratico/index.html",
       "lang": "pt-BR",
       "indexable": false,
       "paragraphs": 0,
@@ -22573,6 +22366,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/como-preparar-arquivos-pdf-com-tabelas-um-guia-pratico/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/como-preparar-campos-de-formulario-identificados-um-guia-pratico/index.html",
       "lang": "pt-BR",
       "indexable": false,
@@ -22592,6 +22394,15 @@
     },
     {
       "file": "blog/como-preparar-compressores-de-arquivos-online-um-guia-pratico/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-preparar-contadores-de-palavras-um-guia-pratico/index.html",
       "lang": "pt-BR",
       "indexable": false,
       "paragraphs": 0,
@@ -22664,6 +22475,15 @@
     },
     {
       "file": "blog/como-preparar-fotografias-de-eventos-para-compartilhar-um-guia-pratico/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-preparar-fotografias-de-imoveis-para-anuncios-um-guia-pratico/index.html",
       "lang": "pt-BR",
       "indexable": false,
       "paragraphs": 0,
@@ -22807,6 +22627,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/como-revisar-arquivos-compartilhados-na-nuvem-checklist-de-qualidade/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/como-revisar-arquivos-digitais-para-impressao-checklist-de-qualidade/index.html",
       "lang": "pt-BR",
       "indexable": false,
@@ -22817,6 +22646,15 @@
     },
     {
       "file": "blog/como-revisar-arquivos-duplicados-com-dados-sensiveis-checklist-de-qualidade/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-revisar-arquivos-enviados-a-conversores-online-checklist-de-qualidade/index.html",
       "lang": "pt-BR",
       "indexable": false,
       "paragraphs": 0,
@@ -22852,6 +22690,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "blog/como-revisar-arquivos-pdf-com-tabelas-checklist-de-qualidade/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "blog/como-revisar-campos-de-formulario-identificados-checklist-de-qualidade/index.html",
       "lang": "pt-BR",
       "indexable": false,
@@ -22871,6 +22718,15 @@
     },
     {
       "file": "blog/como-revisar-compressores-de-arquivos-online-checklist-de-qualidade/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-revisar-contadores-de-palavras-checklist-de-qualidade/index.html",
       "lang": "pt-BR",
       "indexable": false,
       "paragraphs": 0,
@@ -22943,6 +22799,15 @@
     },
     {
       "file": "blog/como-revisar-fotografias-de-eventos-para-compartilhar-checklist-de-qualidade/index.html",
+      "lang": "pt-BR",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "blog/como-revisar-fotografias-de-imoveis-para-anuncios-checklist-de-qualidade/index.html",
       "lang": "pt-BR",
       "indexable": false,
       "paragraphs": 0,
@@ -23077,6 +22942,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "en/blog/como-melhorar-arquivos-compartilhados-na-nuvem-erros-comuns-e-como-evita-los/index.html",
+      "lang": "en",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "en/blog/como-melhorar-arquivos-digitais-para-impressao-erros-comuns-e-como-evita-los/index.html",
       "lang": "en",
       "indexable": false,
@@ -23087,6 +22961,15 @@
     },
     {
       "file": "en/blog/como-melhorar-arquivos-duplicados-com-dados-sensiveis-erros-comuns-e-como-evita-los/index.html",
+      "lang": "en",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "en/blog/como-melhorar-arquivos-enviados-a-conversores-online-erros-comuns-e-como-evita-los/index.html",
       "lang": "en",
       "indexable": false,
       "paragraphs": 0,
@@ -23122,6 +23005,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "en/blog/como-melhorar-arquivos-pdf-com-tabelas-erros-comuns-e-como-evita-los/index.html",
+      "lang": "en",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "en/blog/como-melhorar-campos-de-formulario-identificados-erros-comuns-e-como-evita-los/index.html",
       "lang": "en",
       "indexable": false,
@@ -23141,6 +23033,15 @@
     },
     {
       "file": "en/blog/como-melhorar-compressores-de-arquivos-online-erros-comuns-e-como-evita-los/index.html",
+      "lang": "en",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "en/blog/como-melhorar-contadores-de-palavras-erros-comuns-e-como-evita-los/index.html",
       "lang": "en",
       "indexable": false,
       "paragraphs": 0,
@@ -23213,6 +23114,15 @@
     },
     {
       "file": "en/blog/como-melhorar-fotografias-de-eventos-para-compartilhar-erros-comuns-e-como-evita-los/index.html",
+      "lang": "en",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "en/blog/como-melhorar-fotografias-de-imoveis-para-anuncios-erros-comuns-e-como-evita-los/index.html",
       "lang": "en",
       "indexable": false,
       "paragraphs": 0,
@@ -23311,6 +23221,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "es/blog/como-melhorar-arquivos-compartilhados-na-nuvem-erros-comuns-e-como-evita-los/index.html",
+      "lang": "es",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "es/blog/como-melhorar-arquivos-digitais-para-impressao-erros-comuns-e-como-evita-los/index.html",
       "lang": "es",
       "indexable": false,
@@ -23321,6 +23240,15 @@
     },
     {
       "file": "es/blog/como-melhorar-arquivos-duplicados-com-dados-sensiveis-erros-comuns-e-como-evita-los/index.html",
+      "lang": "es",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "es/blog/como-melhorar-arquivos-enviados-a-conversores-online-erros-comuns-e-como-evita-los/index.html",
       "lang": "es",
       "indexable": false,
       "paragraphs": 0,
@@ -23356,6 +23284,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "es/blog/como-melhorar-arquivos-pdf-com-tabelas-erros-comuns-e-como-evita-los/index.html",
+      "lang": "es",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "es/blog/como-melhorar-campos-de-formulario-identificados-erros-comuns-e-como-evita-los/index.html",
       "lang": "es",
       "indexable": false,
@@ -23375,6 +23312,15 @@
     },
     {
       "file": "es/blog/como-melhorar-compressores-de-arquivos-online-erros-comuns-e-como-evita-los/index.html",
+      "lang": "es",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "es/blog/como-melhorar-contadores-de-palavras-erros-comuns-e-como-evita-los/index.html",
       "lang": "es",
       "indexable": false,
       "paragraphs": 0,
@@ -23447,6 +23393,15 @@
     },
     {
       "file": "es/blog/como-melhorar-fotografias-de-eventos-para-compartilhar-erros-comuns-e-como-evita-los/index.html",
+      "lang": "es",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "es/blog/como-melhorar-fotografias-de-imoveis-para-anuncios-erros-comuns-e-como-evita-los/index.html",
       "lang": "es",
       "indexable": false,
       "paragraphs": 0,
@@ -23563,6 +23518,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "zh/blog/como-melhorar-arquivos-compartilhados-na-nuvem-erros-comuns-e-como-evita-los/index.html",
+      "lang": "zh-Hans",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "zh/blog/como-melhorar-arquivos-digitais-para-impressao-erros-comuns-e-como-evita-los/index.html",
       "lang": "zh-Hans",
       "indexable": false,
@@ -23573,6 +23537,15 @@
     },
     {
       "file": "zh/blog/como-melhorar-arquivos-duplicados-com-dados-sensiveis-erros-comuns-e-como-evita-los/index.html",
+      "lang": "zh-Hans",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "zh/blog/como-melhorar-arquivos-enviados-a-conversores-online-erros-comuns-e-como-evita-los/index.html",
       "lang": "zh-Hans",
       "indexable": false,
       "paragraphs": 0,
@@ -23608,6 +23581,15 @@
       "sharedRatio": 0
     },
     {
+      "file": "zh/blog/como-melhorar-arquivos-pdf-com-tabelas-erros-comuns-e-como-evita-los/index.html",
+      "lang": "zh-Hans",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
       "file": "zh/blog/como-melhorar-campos-de-formulario-identificados-erros-comuns-e-como-evita-los/index.html",
       "lang": "zh-Hans",
       "indexable": false,
@@ -23627,6 +23609,15 @@
     },
     {
       "file": "zh/blog/como-melhorar-compressores-de-arquivos-online-erros-comuns-e-como-evita-los/index.html",
+      "lang": "zh-Hans",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "zh/blog/como-melhorar-contadores-de-palavras-erros-comuns-e-como-evita-los/index.html",
       "lang": "zh-Hans",
       "indexable": false,
       "paragraphs": 0,
@@ -23699,6 +23690,15 @@
     },
     {
       "file": "zh/blog/como-melhorar-fotografias-de-eventos-para-compartilhar-erros-comuns-e-como-evita-los/index.html",
+      "lang": "zh-Hans",
+      "indexable": false,
+      "paragraphs": 0,
+      "shared": 0,
+      "emptyHeadings": [],
+      "sharedRatio": 0
+    },
+    {
+      "file": "zh/blog/como-melhorar-fotografias-de-imoveis-para-anuncios-erros-comuns-e-como-evita-los/index.html",
       "lang": "zh-Hans",
       "indexable": false,
       "paragraphs": 0,
@@ -24486,7 +24486,6 @@
     {
       "text": "compare os candidatos lado a lado no tamanho de publicação. verifique se o detalhe que motivou a escolha da foto sobrevive ao corte e à redução.",
       "files": [
-        "blog/como-escolher-fotografias-de-imoveis-para-anuncios-criterios-para-escolher-a-melhor-solucao/index.html",
         "blog/como-escolher-fotografias-para-catalogos-impressos-criterios-para-escolher-a-melhor-solucao/index.html",
         "blog/como-escolher-fotos-de-perfil-profissional-criterios-para-escolher-a-melhor-solucao/index.html",
         "blog/como-escolher-fotos-para-anuncios-classificados-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -24508,7 +24507,6 @@
     {
       "text": "volte ao original quando as bordas ou os detalhes parecerem degradados. compare a imagem imediatamente após o corte e depois da exportação para localizar a mudança.",
       "files": [
-        "blog/como-melhorar-fotografias-de-imoveis-para-anuncios-erros-comuns-e-como-evita-los/index.html",
         "blog/como-melhorar-fotografias-para-catalogos-impressos-erros-comuns-e-como-evita-los/index.html",
         "blog/como-melhorar-fotos-de-perfil-profissional-erros-comuns-e-como-evita-los/index.html",
         "blog/como-melhorar-fotos-para-anuncios-classificados-erros-comuns-e-como-evita-los/index.html",
@@ -24530,7 +24528,6 @@
     {
       "text": "identifique o original e derive dele as versões de uso. inclua a finalidade no nome das exportações para distinguir uma imagem de impressão de uma miniatura.",
       "files": [
-        "blog/como-organizar-fotografias-de-imoveis-para-anuncios-passo-a-passo/index.html",
         "blog/como-organizar-fotografias-para-catalogos-impressos-passo-a-passo/index.html",
         "blog/como-organizar-fotos-de-perfil-profissional-passo-a-passo/index.html",
         "blog/como-organizar-fotos-para-anuncios-classificados-passo-a-passo/index.html",
@@ -24552,7 +24549,6 @@
     {
       "text": "prepare uma prova com o enquadramento e o tamanho de destino. escolha um detalhe que precise continuar reconhecível, como uma inscrição pequena ou a borda do objeto.",
       "files": [
-        "blog/como-preparar-fotografias-de-imoveis-para-anuncios-um-guia-pratico/index.html",
         "blog/como-preparar-fotografias-para-catalogos-impressos-um-guia-pratico/index.html",
         "blog/como-preparar-fotos-de-perfil-profissional-um-guia-pratico/index.html",
         "blog/como-preparar-fotos-para-anuncios-classificados-um-guia-pratico/index.html",
@@ -24574,7 +24570,6 @@
     {
       "text": "examine primeiro a imagem inteira e depois amplie as regiões importantes. procure cortes que mudem o sentido da cena e confirme a correspondência entre imagem e legenda.",
       "files": [
-        "blog/como-revisar-fotografias-de-imoveis-para-anuncios-checklist-de-qualidade/index.html",
         "blog/como-revisar-fotografias-para-catalogos-impressos-checklist-de-qualidade/index.html",
         "blog/como-revisar-fotos-de-perfil-profissional-checklist-de-qualidade/index.html",
         "blog/como-revisar-fotos-para-anuncios-classificados-checklist-de-qualidade/index.html",
@@ -24882,42 +24877,6 @@
       ]
     },
     {
-      "text": "keep the original and export a separate copy at the delivery size. compare a fine edge, a small label or another important detail in both versions.",
-      "files": [
-        "en/blog/como-melhorar-fotografias-de-imoveis-para-anuncios-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-fotos-de-perfil-profissional-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-fotos-para-anuncios-classificados-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-fotos-para-marketplaces-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-fotos-para-paginas-de-servicos-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-imagens-de-capa-para-redes-sociais-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-imagens-de-portfolio-profissional-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-imagens-de-produtos-com-fundo-transparente-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-imagens-panoramicas-para-paginas-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-imagens-para-apresentacoes-corporativas-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-imagens-para-blogs-e-portais-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-imagens-para-cardapios-digitais-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-imagens-para-materiais-educativos-erros-comuns-e-como-evita-los/index.html"
-      ]
-    },
-    {
-      "text": "guarda el original y exporta una copia al tamaño de entrega. compara un borde fino, un rótulo pequeño u otro detalle importante en ambas versiones.",
-      "files": [
-        "es/blog/como-melhorar-fotografias-de-imoveis-para-anuncios-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-fotos-de-perfil-profissional-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-fotos-para-anuncios-classificados-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-fotos-para-marketplaces-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-fotos-para-paginas-de-servicos-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-imagens-de-capa-para-redes-sociais-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-imagens-de-portfolio-profissional-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-imagens-de-produtos-com-fundo-transparente-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-imagens-panoramicas-para-paginas-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-imagens-para-apresentacoes-corporativas-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-imagens-para-blogs-e-portais-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-imagens-para-cardapios-digitais-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-imagens-para-materiais-educativos-erros-comuns-e-como-evita-los/index.html"
-      ]
-    },
-    {
       "text": "teste a estrutura com duas buscas reais. cronometre quanto demora para localizar o item certo e confira se o nome é suficiente para distingui-lo de uma versão anterior.",
       "files": [
         "blog/como-escolher-arquivos-de-trabalho-remoto-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -24932,23 +24891,6 @@
         "blog/como-escolher-pastas-de-projetos-digitais-criterios-para-escolher-a-melhor-solucao/index.html",
         "blog/como-escolher-pastas-de-referencia-criterios-para-escolher-a-melhor-solucao/index.html",
         "blog/como-escolher-versoes-de-documentos-criterios-para-escolher-a-melhor-solucao/index.html"
-      ]
-    },
-    {
-      "text": "teste a mesma tarefa nas duas opções. compare os passos até obter um resultado utilizável, inclusive cadastro, recursos pagos, limites e possibilidade de sair com seus dados.",
-      "files": [
-        "blog/como-escolher-arquivos-enviados-a-conversores-online-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-ferramentas-de-organizacao-pessoal-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-ferramentas-de-produtividade-online-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-ferramentas-executadas-no-navegador-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-ferramentas-para-criadores-de-conteudo-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-ferramentas-para-pequenos-negocios-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-ferramentas-para-trabalho-remoto-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-ferramentas-para-uso-em-celular-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-privacidade-em-ferramentas-digitais-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-servicos-digitais-sem-cadastro-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-utilitarios-para-desenvolvedores-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-utilitarios-para-estudantes-criterios-para-escolher-a-melhor-solucao/index.html"
       ]
     },
     {
@@ -24986,23 +24928,6 @@
       ]
     },
     {
-      "text": "quando a função falhar, repita com uma entrada pequena e sem dados pessoais. depois varie tamanho e formato separadamente para descobrir o que muda o resultado.",
-      "files": [
-        "blog/como-melhorar-arquivos-enviados-a-conversores-online-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-ferramentas-de-organizacao-pessoal-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-ferramentas-de-produtividade-online-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-ferramentas-executadas-no-navegador-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-ferramentas-para-criadores-de-conteudo-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-ferramentas-para-pequenos-negocios-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-ferramentas-para-trabalho-remoto-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-ferramentas-para-uso-em-celular-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-privacidade-em-ferramentas-digitais-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-servicos-digitais-sem-cadastro-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-utilitarios-para-desenvolvedores-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-utilitarios-para-estudantes-erros-comuns-e-como-evita-los/index.html"
-      ]
-    },
-    {
       "text": "quando a pessoa não consegue continuar, identifique a etapa exata: encontrar o elemento, entender a instrução ou acionar o controle. corrija esse ponto e repita o percurso.",
       "files": [
         "blog/como-melhorar-conteudo-para-baixa-visao-erros-comuns-e-como-evita-los/index.html",
@@ -25034,23 +24959,6 @@
         "blog/como-organizar-pastas-de-projetos-digitais-passo-a-passo/index.html",
         "blog/como-organizar-pastas-de-referencia-passo-a-passo/index.html",
         "blog/como-organizar-versoes-de-documentos-passo-a-passo/index.html"
-      ]
-    },
-    {
-      "text": "anote onde ficam os dados de entrada e quem guarda os resultados. faça uma exportação enquanto ainda tem acesso ao serviço e identifique o aplicativo necessário para reabri-la.",
-      "files": [
-        "blog/como-organizar-arquivos-enviados-a-conversores-online-passo-a-passo/index.html",
-        "blog/como-organizar-ferramentas-de-organizacao-pessoal-passo-a-passo/index.html",
-        "blog/como-organizar-ferramentas-de-produtividade-online-passo-a-passo/index.html",
-        "blog/como-organizar-ferramentas-executadas-no-navegador-passo-a-passo/index.html",
-        "blog/como-organizar-ferramentas-para-criadores-de-conteudo-passo-a-passo/index.html",
-        "blog/como-organizar-ferramentas-para-pequenos-negocios-passo-a-passo/index.html",
-        "blog/como-organizar-ferramentas-para-trabalho-remoto-passo-a-passo/index.html",
-        "blog/como-organizar-ferramentas-para-uso-em-celular-passo-a-passo/index.html",
-        "blog/como-organizar-privacidade-em-ferramentas-digitais-passo-a-passo/index.html",
-        "blog/como-organizar-servicos-digitais-sem-cadastro-passo-a-passo/index.html",
-        "blog/como-organizar-utilitarios-para-desenvolvedores-passo-a-passo/index.html",
-        "blog/como-organizar-utilitarios-para-estudantes-passo-a-passo/index.html"
       ]
     },
     {
@@ -25088,23 +24996,6 @@
       ]
     },
     {
-      "text": "escolha uma tarefa que tenha começo e fim observáveis. por exemplo, importar um arquivo de amostra, fazer uma alteração e abrir a saída fora da ferramenta.",
-      "files": [
-        "blog/como-preparar-arquivos-enviados-a-conversores-online-um-guia-pratico/index.html",
-        "blog/como-preparar-ferramentas-de-organizacao-pessoal-um-guia-pratico/index.html",
-        "blog/como-preparar-ferramentas-de-produtividade-online-um-guia-pratico/index.html",
-        "blog/como-preparar-ferramentas-executadas-no-navegador-um-guia-pratico/index.html",
-        "blog/como-preparar-ferramentas-para-criadores-de-conteudo-um-guia-pratico/index.html",
-        "blog/como-preparar-ferramentas-para-pequenos-negocios-um-guia-pratico/index.html",
-        "blog/como-preparar-ferramentas-para-trabalho-remoto-um-guia-pratico/index.html",
-        "blog/como-preparar-ferramentas-para-uso-em-celular-um-guia-pratico/index.html",
-        "blog/como-preparar-privacidade-em-ferramentas-digitais-um-guia-pratico/index.html",
-        "blog/como-preparar-servicos-digitais-sem-cadastro-um-guia-pratico/index.html",
-        "blog/como-preparar-utilitarios-para-desenvolvedores-um-guia-pratico/index.html",
-        "blog/como-preparar-utilitarios-para-estudantes-um-guia-pratico/index.html"
-      ]
-    },
-    {
       "text": "escolha uma tarefa completa, por exemplo localizar uma instrução e acionar seu controle. observe de que informações visuais e textuais cada etapa depende.",
       "files": [
         "blog/como-preparar-conteudo-para-baixa-visao-um-guia-pratico/index.html",
@@ -25139,23 +25030,6 @@
       ]
     },
     {
-      "text": "use o tipo de conta de quem fará o trabalho. um teste no perfil de administrador pode esconder restrições de edição ou de exportação que afetam os demais.",
-      "files": [
-        "blog/como-revisar-arquivos-enviados-a-conversores-online-checklist-de-qualidade/index.html",
-        "blog/como-revisar-ferramentas-de-organizacao-pessoal-checklist-de-qualidade/index.html",
-        "blog/como-revisar-ferramentas-de-produtividade-online-checklist-de-qualidade/index.html",
-        "blog/como-revisar-ferramentas-executadas-no-navegador-checklist-de-qualidade/index.html",
-        "blog/como-revisar-ferramentas-para-criadores-de-conteudo-checklist-de-qualidade/index.html",
-        "blog/como-revisar-ferramentas-para-pequenos-negocios-checklist-de-qualidade/index.html",
-        "blog/como-revisar-ferramentas-para-trabalho-remoto-checklist-de-qualidade/index.html",
-        "blog/como-revisar-ferramentas-para-uso-em-celular-checklist-de-qualidade/index.html",
-        "blog/como-revisar-privacidade-em-ferramentas-digitais-checklist-de-qualidade/index.html",
-        "blog/como-revisar-servicos-digitais-sem-cadastro-checklist-de-qualidade/index.html",
-        "blog/como-revisar-utilitarios-para-desenvolvedores-checklist-de-qualidade/index.html",
-        "blog/como-revisar-utilitarios-para-estudantes-checklist-de-qualidade/index.html"
-      ]
-    },
-    {
       "text": "comece fora do componente e tente entrar, agir e sair. verifique se o nome, a posição e o resultado da ação permanecem compreensíveis ao longo do percurso.",
       "files": [
         "blog/como-revisar-conteudo-para-baixa-visao-checklist-de-qualidade/index.html",
@@ -25170,6 +25044,40 @@
         "blog/como-revisar-navegacao-por-teclado-em-sites-checklist-de-qualidade/index.html",
         "blog/como-revisar-textos-alternativos-em-imagens-checklist-de-qualidade/index.html",
         "blog/como-revisar-titulos-e-hierarquia-de-paginas-checklist-de-qualidade/index.html"
+      ]
+    },
+    {
+      "text": "keep the original and export a separate copy at the delivery size. compare a fine edge, a small label or another important detail in both versions.",
+      "files": [
+        "en/blog/como-melhorar-fotos-de-perfil-profissional-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-fotos-para-anuncios-classificados-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-fotos-para-marketplaces-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-fotos-para-paginas-de-servicos-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-imagens-de-capa-para-redes-sociais-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-imagens-de-portfolio-profissional-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-imagens-de-produtos-com-fundo-transparente-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-imagens-panoramicas-para-paginas-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-imagens-para-apresentacoes-corporativas-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-imagens-para-blogs-e-portais-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-imagens-para-cardapios-digitais-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-imagens-para-materiais-educativos-erros-comuns-e-como-evita-los/index.html"
+      ]
+    },
+    {
+      "text": "guarda el original y exporta una copia al tamaño de entrega. compara un borde fino, un rótulo pequeño u otro detalle importante en ambas versiones.",
+      "files": [
+        "es/blog/como-melhorar-fotos-de-perfil-profissional-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-fotos-para-anuncios-classificados-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-fotos-para-marketplaces-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-fotos-para-paginas-de-servicos-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-imagens-de-capa-para-redes-sociais-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-imagens-de-portfolio-profissional-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-imagens-de-produtos-com-fundo-transparente-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-imagens-panoramicas-para-paginas-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-imagens-para-apresentacoes-corporativas-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-imagens-para-blogs-e-portais-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-imagens-para-cardapios-digitais-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-imagens-para-materiais-educativos-erros-comuns-e-como-evita-los/index.html"
       ]
     },
     {
@@ -25189,6 +25097,22 @@
       ]
     },
     {
+      "text": "teste a mesma tarefa nas duas opções. compare os passos até obter um resultado utilizável, inclusive cadastro, recursos pagos, limites e possibilidade de sair com seus dados.",
+      "files": [
+        "blog/como-escolher-ferramentas-de-organizacao-pessoal-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-ferramentas-de-produtividade-online-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-ferramentas-executadas-no-navegador-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-ferramentas-para-criadores-de-conteudo-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-ferramentas-para-pequenos-negocios-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-ferramentas-para-trabalho-remoto-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-ferramentas-para-uso-em-celular-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-privacidade-em-ferramentas-digitais-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-servicos-digitais-sem-cadastro-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-utilitarios-para-desenvolvedores-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-utilitarios-para-estudantes-criterios-para-escolher-a-melhor-solucao/index.html"
+      ]
+    },
+    {
       "text": "altere um recurso e repita o mesmo percurso. se o problema aparecer apenas em uma largura de tela, investigue as regras e os arquivos usados naquele tamanho.",
       "files": [
         "blog/como-melhorar-arquivos-temporarios-do-navegador-erros-comuns-e-como-evita-los/index.html",
@@ -25202,6 +25126,22 @@
         "blog/como-melhorar-imagens-em-paginas-responsivas-erros-comuns-e-como-evita-los/index.html",
         "blog/como-melhorar-interfaces-para-dispositivos-moveis-erros-comuns-e-como-evita-los/index.html",
         "blog/como-melhorar-recursos-carregados-por-cdn-erros-comuns-e-como-evita-los/index.html"
+      ]
+    },
+    {
+      "text": "quando a função falhar, repita com uma entrada pequena e sem dados pessoais. depois varie tamanho e formato separadamente para descobrir o que muda o resultado.",
+      "files": [
+        "blog/como-melhorar-ferramentas-de-organizacao-pessoal-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-ferramentas-de-produtividade-online-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-ferramentas-executadas-no-navegador-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-ferramentas-para-criadores-de-conteudo-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-ferramentas-para-pequenos-negocios-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-ferramentas-para-trabalho-remoto-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-ferramentas-para-uso-em-celular-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-privacidade-em-ferramentas-digitais-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-servicos-digitais-sem-cadastro-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-utilitarios-para-desenvolvedores-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-utilitarios-para-estudantes-erros-comuns-e-como-evita-los/index.html"
       ]
     },
     {
@@ -25221,6 +25161,22 @@
       ]
     },
     {
+      "text": "anote onde ficam os dados de entrada e quem guarda os resultados. faça uma exportação enquanto ainda tem acesso ao serviço e identifique o aplicativo necessário para reabri-la.",
+      "files": [
+        "blog/como-organizar-ferramentas-de-organizacao-pessoal-passo-a-passo/index.html",
+        "blog/como-organizar-ferramentas-de-produtividade-online-passo-a-passo/index.html",
+        "blog/como-organizar-ferramentas-executadas-no-navegador-passo-a-passo/index.html",
+        "blog/como-organizar-ferramentas-para-criadores-de-conteudo-passo-a-passo/index.html",
+        "blog/como-organizar-ferramentas-para-pequenos-negocios-passo-a-passo/index.html",
+        "blog/como-organizar-ferramentas-para-trabalho-remoto-passo-a-passo/index.html",
+        "blog/como-organizar-ferramentas-para-uso-em-celular-passo-a-passo/index.html",
+        "blog/como-organizar-privacidade-em-ferramentas-digitais-passo-a-passo/index.html",
+        "blog/como-organizar-servicos-digitais-sem-cadastro-passo-a-passo/index.html",
+        "blog/como-organizar-utilitarios-para-desenvolvedores-passo-a-passo/index.html",
+        "blog/como-organizar-utilitarios-para-estudantes-passo-a-passo/index.html"
+      ]
+    },
+    {
       "text": "escolha uma página de entrada e uma página interna para o teste. guarde uma medição ou captura inicial com o dispositivo e as condições de conexão identificados.",
       "files": [
         "blog/como-preparar-arquivos-temporarios-do-navegador-um-guia-pratico/index.html",
@@ -25234,6 +25190,22 @@
         "blog/como-preparar-imagens-em-paginas-responsivas-um-guia-pratico/index.html",
         "blog/como-preparar-interfaces-para-dispositivos-moveis-um-guia-pratico/index.html",
         "blog/como-preparar-recursos-carregados-por-cdn-um-guia-pratico/index.html"
+      ]
+    },
+    {
+      "text": "escolha uma tarefa que tenha começo e fim observáveis. por exemplo, importar um arquivo de amostra, fazer uma alteração e abrir a saída fora da ferramenta.",
+      "files": [
+        "blog/como-preparar-ferramentas-de-organizacao-pessoal-um-guia-pratico/index.html",
+        "blog/como-preparar-ferramentas-de-produtividade-online-um-guia-pratico/index.html",
+        "blog/como-preparar-ferramentas-executadas-no-navegador-um-guia-pratico/index.html",
+        "blog/como-preparar-ferramentas-para-criadores-de-conteudo-um-guia-pratico/index.html",
+        "blog/como-preparar-ferramentas-para-pequenos-negocios-um-guia-pratico/index.html",
+        "blog/como-preparar-ferramentas-para-trabalho-remoto-um-guia-pratico/index.html",
+        "blog/como-preparar-ferramentas-para-uso-em-celular-um-guia-pratico/index.html",
+        "blog/como-preparar-privacidade-em-ferramentas-digitais-um-guia-pratico/index.html",
+        "blog/como-preparar-servicos-digitais-sem-cadastro-um-guia-pratico/index.html",
+        "blog/como-preparar-utilitarios-para-desenvolvedores-um-guia-pratico/index.html",
+        "blog/como-preparar-utilitarios-para-estudantes-um-guia-pratico/index.html"
       ]
     },
     {
@@ -25253,138 +25225,19 @@
       ]
     },
     {
-      "text": "compare as opções a partir de três tarefas concretas: consultar, sugerir uma alteração e recuperar uma versão. use o nível de acesso previsto para cada participante.",
+      "text": "use o tipo de conta de quem fará o trabalho. um teste no perfil de administrador pode esconder restrições de edição ou de exportação que afetam os demais.",
       "files": [
-        "blog/como-escolher-arquivos-compartilhados-na-nuvem-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-compartilhamento-de-pastas-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-documentos-antes-de-compartilhar-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-documentos-colaborativos-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-documentos-compartilhados-em-equipe-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-documentos-de-clientes-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-fluxos-de-aprovacao-de-arquivos-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-permissoes-de-arquivos-na-nuvem-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-revisoes-de-documentos-em-equipe-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-trabalho-com-documentos-compartilhados-criterios-para-escolher-a-melhor-solucao/index.html"
-      ]
-    },
-    {
-      "text": "compare dois formatos no aparelho ou suporte de destino. uma versão pode favorecer a leitura contínua e outra preservar melhor a posição exata de cada elemento.",
-      "files": [
-        "blog/como-escolher-arquivos-pdf-com-tabelas-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-curriculos-em-pdf-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-documentos-com-ordem-de-leitura-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-documentos-para-impressao-domestica-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-documentos-pdf-acessiveis-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-manuais-tecnicos-em-pdf-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-portfolios-profissionais-em-pdf-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-relatorios-com-muitas-paginas-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-tabelas-em-documentos-digitais-criterios-para-escolher-a-melhor-solucao/index.html"
-      ]
-    },
-    {
-      "text": "ao encontrar uma cópia inesperada, confirme quem ainda a usa antes de retirar o acesso. corrija o link no ponto em que a equipe começa a tarefa.",
-      "files": [
-        "blog/como-melhorar-arquivos-compartilhados-na-nuvem-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-compartilhamento-de-pastas-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-documentos-antes-de-compartilhar-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-documentos-colaborativos-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-documentos-compartilhados-em-equipe-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-documentos-de-clientes-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-fluxos-de-aprovacao-de-arquivos-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-permissoes-de-arquivos-na-nuvem-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-revisoes-de-documentos-em-equipe-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-trabalho-com-documentos-compartilhados-erros-comuns-e-como-evita-los/index.html"
-      ]
-    },
-    {
-      "text": "localize primeiro a diferença entre o documento editável e o que foi entregue. se o defeito surgir na exportação, ajuste as opções e gere uma nova cópia a partir da origem.",
-      "files": [
-        "blog/como-melhorar-arquivos-pdf-com-tabelas-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-curriculos-em-pdf-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-documentos-com-ordem-de-leitura-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-documentos-para-impressao-domestica-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-documentos-pdf-acessiveis-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-formularios-preenchiveis-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-manuais-tecnicos-em-pdf-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-portfolios-profissionais-em-pdf-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-relatorios-com-muitas-paginas-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-tabelas-em-documentos-digitais-erros-comuns-e-como-evita-los/index.html"
-      ]
-    },
-    {
-      "text": "agrupe os documentos conforme público e etapa de trabalho. indique onde a equipe deve comentar para que a próxima rodada parta de uma única versão.",
-      "files": [
-        "blog/como-organizar-arquivos-compartilhados-na-nuvem-passo-a-passo/index.html",
-        "blog/como-organizar-compartilhamento-de-pastas-passo-a-passo/index.html",
-        "blog/como-organizar-documentos-antes-de-compartilhar-passo-a-passo/index.html",
-        "blog/como-organizar-documentos-colaborativos-passo-a-passo/index.html",
-        "blog/como-organizar-documentos-compartilhados-em-equipe-passo-a-passo/index.html",
-        "blog/como-organizar-documentos-de-clientes-passo-a-passo/index.html",
-        "blog/como-organizar-fluxos-de-aprovacao-de-arquivos-passo-a-passo/index.html",
-        "blog/como-organizar-permissoes-de-arquivos-na-nuvem-passo-a-passo/index.html",
-        "blog/como-organizar-revisoes-de-documentos-em-equipe-passo-a-passo/index.html",
-        "blog/como-organizar-trabalho-com-documentos-compartilhados-passo-a-passo/index.html"
-      ]
-    },
-    {
-      "text": "use estilos consistentes para títulos e guarde uma cópia editável. se a paginação mudar, você poderá corrigir a origem e exportar de novo sem remendar páginas soltas.",
-      "files": [
-        "blog/como-organizar-arquivos-pdf-com-tabelas-passo-a-passo/index.html",
-        "blog/como-organizar-curriculos-em-pdf-passo-a-passo/index.html",
-        "blog/como-organizar-documentos-com-ordem-de-leitura-passo-a-passo/index.html",
-        "blog/como-organizar-documentos-para-impressao-domestica-passo-a-passo/index.html",
-        "blog/como-organizar-documentos-pdf-acessiveis-passo-a-passo/index.html",
-        "blog/como-organizar-formularios-preenchiveis-passo-a-passo/index.html",
-        "blog/como-organizar-manuais-tecnicos-em-pdf-passo-a-passo/index.html",
-        "blog/como-organizar-portfolios-profissionais-em-pdf-passo-a-passo/index.html",
-        "blog/como-organizar-relatorios-com-muitas-paginas-passo-a-passo/index.html",
-        "blog/como-organizar-tabelas-em-documentos-digitais-passo-a-passo/index.html"
-      ]
-    },
-    {
-      "text": "defina quem precisa trabalhar no material e quem apenas o consulta. prepare uma cópia de distribuição quando houver notas internas ou dados restritos.",
-      "files": [
-        "blog/como-preparar-arquivos-compartilhados-na-nuvem-um-guia-pratico/index.html",
-        "blog/como-preparar-compartilhamento-de-pastas-um-guia-pratico/index.html",
-        "blog/como-preparar-documentos-antes-de-compartilhar-um-guia-pratico/index.html",
-        "blog/como-preparar-documentos-colaborativos-um-guia-pratico/index.html",
-        "blog/como-preparar-documentos-compartilhados-em-equipe-um-guia-pratico/index.html",
-        "blog/como-preparar-documentos-de-clientes-um-guia-pratico/index.html",
-        "blog/como-preparar-fluxos-de-aprovacao-de-arquivos-um-guia-pratico/index.html",
-        "blog/como-preparar-permissoes-de-arquivos-na-nuvem-um-guia-pratico/index.html",
-        "blog/como-preparar-revisoes-de-documentos-em-equipe-um-guia-pratico/index.html",
-        "blog/como-preparar-trabalho-com-documentos-compartilhados-um-guia-pratico/index.html"
-      ]
-    },
-    {
-      "text": "monte uma página de prova que reúna os elementos mais exigentes, como títulos longos, itens pequenos e uma quebra de página. faça a primeira exportação a partir dessa amostra.",
-      "files": [
-        "blog/como-preparar-arquivos-pdf-com-tabelas-um-guia-pratico/index.html",
-        "blog/como-preparar-curriculos-em-pdf-um-guia-pratico/index.html",
-        "blog/como-preparar-documentos-com-ordem-de-leitura-um-guia-pratico/index.html",
-        "blog/como-preparar-documentos-para-impressao-domestica-um-guia-pratico/index.html",
-        "blog/como-preparar-documentos-pdf-acessiveis-um-guia-pratico/index.html",
-        "blog/como-preparar-formularios-preenchiveis-um-guia-pratico/index.html",
-        "blog/como-preparar-manuais-tecnicos-em-pdf-um-guia-pratico/index.html",
-        "blog/como-preparar-portfolios-profissionais-em-pdf-um-guia-pratico/index.html",
-        "blog/como-preparar-relatorios-com-muitas-paginas-um-guia-pratico/index.html",
-        "blog/como-preparar-tabelas-em-documentos-digitais-um-guia-pratico/index.html"
-      ]
-    },
-    {
-      "text": "confira o material com o perfil de um destinatário real. teste se ele abre o que precisa e se arquivos vizinhos continuam acessíveis somente às pessoas previstas.",
-      "files": [
-        "blog/como-revisar-arquivos-compartilhados-na-nuvem-checklist-de-qualidade/index.html",
-        "blog/como-revisar-compartilhamento-de-pastas-checklist-de-qualidade/index.html",
-        "blog/como-revisar-documentos-antes-de-compartilhar-checklist-de-qualidade/index.html",
-        "blog/como-revisar-documentos-colaborativos-checklist-de-qualidade/index.html",
-        "blog/como-revisar-documentos-compartilhados-em-equipe-checklist-de-qualidade/index.html",
-        "blog/como-revisar-documentos-de-clientes-checklist-de-qualidade/index.html",
-        "blog/como-revisar-fluxos-de-aprovacao-de-arquivos-checklist-de-qualidade/index.html",
-        "blog/como-revisar-permissoes-de-arquivos-na-nuvem-checklist-de-qualidade/index.html",
-        "blog/como-revisar-revisoes-de-documentos-em-equipe-checklist-de-qualidade/index.html",
-        "blog/como-revisar-trabalho-com-documentos-compartilhados-checklist-de-qualidade/index.html"
+        "blog/como-revisar-ferramentas-de-organizacao-pessoal-checklist-de-qualidade/index.html",
+        "blog/como-revisar-ferramentas-de-produtividade-online-checklist-de-qualidade/index.html",
+        "blog/como-revisar-ferramentas-executadas-no-navegador-checklist-de-qualidade/index.html",
+        "blog/como-revisar-ferramentas-para-criadores-de-conteudo-checklist-de-qualidade/index.html",
+        "blog/como-revisar-ferramentas-para-pequenos-negocios-checklist-de-qualidade/index.html",
+        "blog/como-revisar-ferramentas-para-trabalho-remoto-checklist-de-qualidade/index.html",
+        "blog/como-revisar-ferramentas-para-uso-em-celular-checklist-de-qualidade/index.html",
+        "blog/como-revisar-privacidade-em-ferramentas-digitais-checklist-de-qualidade/index.html",
+        "blog/como-revisar-servicos-digitais-sem-cadastro-checklist-de-qualidade/index.html",
+        "blog/como-revisar-utilitarios-para-desenvolvedores-checklist-de-qualidade/index.html",
+        "blog/como-revisar-utilitarios-para-estudantes-checklist-de-qualidade/index.html"
       ]
     },
     {
@@ -25402,17 +25255,129 @@
       ]
     },
     {
-      "text": "examine uma página inicial, uma intermediária e a última. em documentos longos, confira também a transição entre páginas para localizar conteúdo cortado ou fora de ordem.",
+      "text": "compare as opções a partir de três tarefas concretas: consultar, sugerir uma alteração e recuperar uma versão. use o nível de acesso previsto para cada participante.",
       "files": [
-        "blog/como-revisar-arquivos-pdf-com-tabelas-checklist-de-qualidade/index.html",
-        "blog/como-revisar-curriculos-em-pdf-checklist-de-qualidade/index.html",
-        "blog/como-revisar-documentos-com-ordem-de-leitura-checklist-de-qualidade/index.html",
-        "blog/como-revisar-documentos-para-impressao-domestica-checklist-de-qualidade/index.html",
-        "blog/como-revisar-documentos-pdf-acessiveis-checklist-de-qualidade/index.html",
-        "blog/como-revisar-formularios-preenchiveis-checklist-de-qualidade/index.html",
-        "blog/como-revisar-manuais-tecnicos-em-pdf-checklist-de-qualidade/index.html",
-        "blog/como-revisar-portfolios-profissionais-em-pdf-checklist-de-qualidade/index.html",
-        "blog/como-revisar-tabelas-em-documentos-digitais-checklist-de-qualidade/index.html"
+        "blog/como-escolher-compartilhamento-de-pastas-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-documentos-antes-de-compartilhar-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-documentos-colaborativos-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-documentos-compartilhados-em-equipe-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-documentos-de-clientes-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-fluxos-de-aprovacao-de-arquivos-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-permissoes-de-arquivos-na-nuvem-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-revisoes-de-documentos-em-equipe-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-trabalho-com-documentos-compartilhados-criterios-para-escolher-a-melhor-solucao/index.html"
+      ]
+    },
+    {
+      "text": "compare dois formatos no aparelho ou suporte de destino. uma versão pode favorecer a leitura contínua e outra preservar melhor a posição exata de cada elemento.",
+      "files": [
+        "blog/como-escolher-curriculos-em-pdf-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-documentos-com-ordem-de-leitura-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-documentos-para-impressao-domestica-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-documentos-pdf-acessiveis-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-manuais-tecnicos-em-pdf-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-portfolios-profissionais-em-pdf-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-relatorios-com-muitas-paginas-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-tabelas-em-documentos-digitais-criterios-para-escolher-a-melhor-solucao/index.html"
+      ]
+    },
+    {
+      "text": "ao encontrar uma cópia inesperada, confirme quem ainda a usa antes de retirar o acesso. corrija o link no ponto em que a equipe começa a tarefa.",
+      "files": [
+        "blog/como-melhorar-compartilhamento-de-pastas-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-documentos-antes-de-compartilhar-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-documentos-colaborativos-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-documentos-compartilhados-em-equipe-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-documentos-de-clientes-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-fluxos-de-aprovacao-de-arquivos-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-permissoes-de-arquivos-na-nuvem-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-revisoes-de-documentos-em-equipe-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-trabalho-com-documentos-compartilhados-erros-comuns-e-como-evita-los/index.html"
+      ]
+    },
+    {
+      "text": "localize primeiro a diferença entre o documento editável e o que foi entregue. se o defeito surgir na exportação, ajuste as opções e gere uma nova cópia a partir da origem.",
+      "files": [
+        "blog/como-melhorar-curriculos-em-pdf-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-documentos-com-ordem-de-leitura-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-documentos-para-impressao-domestica-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-documentos-pdf-acessiveis-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-formularios-preenchiveis-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-manuais-tecnicos-em-pdf-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-portfolios-profissionais-em-pdf-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-relatorios-com-muitas-paginas-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-tabelas-em-documentos-digitais-erros-comuns-e-como-evita-los/index.html"
+      ]
+    },
+    {
+      "text": "agrupe os documentos conforme público e etapa de trabalho. indique onde a equipe deve comentar para que a próxima rodada parta de uma única versão.",
+      "files": [
+        "blog/como-organizar-compartilhamento-de-pastas-passo-a-passo/index.html",
+        "blog/como-organizar-documentos-antes-de-compartilhar-passo-a-passo/index.html",
+        "blog/como-organizar-documentos-colaborativos-passo-a-passo/index.html",
+        "blog/como-organizar-documentos-compartilhados-em-equipe-passo-a-passo/index.html",
+        "blog/como-organizar-documentos-de-clientes-passo-a-passo/index.html",
+        "blog/como-organizar-fluxos-de-aprovacao-de-arquivos-passo-a-passo/index.html",
+        "blog/como-organizar-permissoes-de-arquivos-na-nuvem-passo-a-passo/index.html",
+        "blog/como-organizar-revisoes-de-documentos-em-equipe-passo-a-passo/index.html",
+        "blog/como-organizar-trabalho-com-documentos-compartilhados-passo-a-passo/index.html"
+      ]
+    },
+    {
+      "text": "use estilos consistentes para títulos e guarde uma cópia editável. se a paginação mudar, você poderá corrigir a origem e exportar de novo sem remendar páginas soltas.",
+      "files": [
+        "blog/como-organizar-curriculos-em-pdf-passo-a-passo/index.html",
+        "blog/como-organizar-documentos-com-ordem-de-leitura-passo-a-passo/index.html",
+        "blog/como-organizar-documentos-para-impressao-domestica-passo-a-passo/index.html",
+        "blog/como-organizar-documentos-pdf-acessiveis-passo-a-passo/index.html",
+        "blog/como-organizar-formularios-preenchiveis-passo-a-passo/index.html",
+        "blog/como-organizar-manuais-tecnicos-em-pdf-passo-a-passo/index.html",
+        "blog/como-organizar-portfolios-profissionais-em-pdf-passo-a-passo/index.html",
+        "blog/como-organizar-relatorios-com-muitas-paginas-passo-a-passo/index.html",
+        "blog/como-organizar-tabelas-em-documentos-digitais-passo-a-passo/index.html"
+      ]
+    },
+    {
+      "text": "defina quem precisa trabalhar no material e quem apenas o consulta. prepare uma cópia de distribuição quando houver notas internas ou dados restritos.",
+      "files": [
+        "blog/como-preparar-compartilhamento-de-pastas-um-guia-pratico/index.html",
+        "blog/como-preparar-documentos-antes-de-compartilhar-um-guia-pratico/index.html",
+        "blog/como-preparar-documentos-colaborativos-um-guia-pratico/index.html",
+        "blog/como-preparar-documentos-compartilhados-em-equipe-um-guia-pratico/index.html",
+        "blog/como-preparar-documentos-de-clientes-um-guia-pratico/index.html",
+        "blog/como-preparar-fluxos-de-aprovacao-de-arquivos-um-guia-pratico/index.html",
+        "blog/como-preparar-permissoes-de-arquivos-na-nuvem-um-guia-pratico/index.html",
+        "blog/como-preparar-revisoes-de-documentos-em-equipe-um-guia-pratico/index.html",
+        "blog/como-preparar-trabalho-com-documentos-compartilhados-um-guia-pratico/index.html"
+      ]
+    },
+    {
+      "text": "monte uma página de prova que reúna os elementos mais exigentes, como títulos longos, itens pequenos e uma quebra de página. faça a primeira exportação a partir dessa amostra.",
+      "files": [
+        "blog/como-preparar-curriculos-em-pdf-um-guia-pratico/index.html",
+        "blog/como-preparar-documentos-com-ordem-de-leitura-um-guia-pratico/index.html",
+        "blog/como-preparar-documentos-para-impressao-domestica-um-guia-pratico/index.html",
+        "blog/como-preparar-documentos-pdf-acessiveis-um-guia-pratico/index.html",
+        "blog/como-preparar-formularios-preenchiveis-um-guia-pratico/index.html",
+        "blog/como-preparar-manuais-tecnicos-em-pdf-um-guia-pratico/index.html",
+        "blog/como-preparar-portfolios-profissionais-em-pdf-um-guia-pratico/index.html",
+        "blog/como-preparar-relatorios-com-muitas-paginas-um-guia-pratico/index.html",
+        "blog/como-preparar-tabelas-em-documentos-digitais-um-guia-pratico/index.html"
+      ]
+    },
+    {
+      "text": "confira o material com o perfil de um destinatário real. teste se ele abre o que precisa e se arquivos vizinhos continuam acessíveis somente às pessoas previstas.",
+      "files": [
+        "blog/como-revisar-compartilhamento-de-pastas-checklist-de-qualidade/index.html",
+        "blog/como-revisar-documentos-antes-de-compartilhar-checklist-de-qualidade/index.html",
+        "blog/como-revisar-documentos-colaborativos-checklist-de-qualidade/index.html",
+        "blog/como-revisar-documentos-compartilhados-em-equipe-checklist-de-qualidade/index.html",
+        "blog/como-revisar-documentos-de-clientes-checklist-de-qualidade/index.html",
+        "blog/como-revisar-fluxos-de-aprovacao-de-arquivos-checklist-de-qualidade/index.html",
+        "blog/como-revisar-permissoes-de-arquivos-na-nuvem-checklist-de-qualidade/index.html",
+        "blog/como-revisar-revisoes-de-documentos-em-equipe-checklist-de-qualidade/index.html",
+        "blog/como-revisar-trabalho-com-documentos-compartilhados-checklist-de-qualidade/index.html"
       ]
     },
     {
@@ -25827,6 +25792,19 @@
       ]
     },
     {
+      "text": "examine uma página inicial, uma intermediária e a última. em documentos longos, confira também a transição entre páginas para localizar conteúdo cortado ou fora de ordem.",
+      "files": [
+        "blog/como-revisar-curriculos-em-pdf-checklist-de-qualidade/index.html",
+        "blog/como-revisar-documentos-com-ordem-de-leitura-checklist-de-qualidade/index.html",
+        "blog/como-revisar-documentos-para-impressao-domestica-checklist-de-qualidade/index.html",
+        "blog/como-revisar-documentos-pdf-acessiveis-checklist-de-qualidade/index.html",
+        "blog/como-revisar-formularios-preenchiveis-checklist-de-qualidade/index.html",
+        "blog/como-revisar-manuais-tecnicos-em-pdf-checklist-de-qualidade/index.html",
+        "blog/como-revisar-portfolios-profissionais-em-pdf-checklist-de-qualidade/index.html",
+        "blog/como-revisar-tabelas-em-documentos-digitais-checklist-de-qualidade/index.html"
+      ]
+    },
+    {
       "text": "um qr code codifica dados em uma matriz lida por câmera ou aplicativo. a leitura depende do conteúdo, tamanho impresso, contraste, qualidade e distância. o código deve levar a um destino claro e confiável.",
       "files": [
         "blog/qr-code-cardapios/index.html",
@@ -26129,18 +26107,6 @@
       ]
     },
     {
-      "text": "identify the working copy, its owner and the intended readers. open it with a reader’s access level before sending a link to the whole group.",
-      "files": [
-        "en/blog/como-melhorar-arquivos-compartilhados-na-nuvem-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-compartilhamento-de-pastas-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-documentos-antes-de-compartilhar-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-documentos-colaborativos-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-documentos-compartilhados-em-equipe-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-documentos-de-clientes-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-fluxos-de-aprovacao-de-arquivos-erros-comuns-e-como-evita-los/index.html"
-      ]
-    },
-    {
       "text": "explora también las guías de recolección , los alimentos de domesticación y otros artículos de ark, gta, consolas y pc gamer .",
       "files": [
         "es/blog/ark-domar-ferox-element-mutacao/index.html",
@@ -26150,18 +26116,6 @@
         "es/blog/ark-domar-megalosaurus-noite/index.html",
         "es/blog/ark-domar-roll-rat-mel-abelha/index.html",
         "es/blog/ark-domar-sinomacrops-chitin-mochila/index.html"
-      ]
-    },
-    {
-      "text": "identifica la copia de trabajo, su responsable y el público previsto. ábrela con permisos de lector antes de enviar el enlace al grupo.",
-      "files": [
-        "es/blog/como-melhorar-arquivos-compartilhados-na-nuvem-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-compartilhamento-de-pastas-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-documentos-antes-de-compartilhar-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-documentos-colaborativos-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-documentos-compartilhados-em-equipe-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-documentos-de-clientes-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-fluxos-de-aprovacao-de-arquivos-erros-comuns-e-como-evita-los/index.html"
       ]
     },
     {
@@ -26231,14 +26185,14 @@
       ]
     },
     {
-      "text": "try a complete task with sample data. include downloading the result, reopening it and checking what the free plan allows after the trial period.",
+      "text": "identify the working copy, its owner and the intended readers. open it with a reader’s access level before sending a link to the whole group.",
       "files": [
-        "en/blog/como-melhorar-arquivos-enviados-a-conversores-online-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-ferramentas-de-produtividade-online-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-ferramentas-executadas-no-navegador-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-ferramentas-para-criadores-de-conteudo-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-ferramentas-para-pequenos-negocios-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-ferramentas-para-trabalho-remoto-erros-comuns-e-como-evita-los/index.html"
+        "en/blog/como-melhorar-compartilhamento-de-pastas-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-documentos-antes-de-compartilhar-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-documentos-colaborativos-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-documentos-compartilhados-em-equipe-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-documentos-de-clientes-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-fluxos-de-aprovacao-de-arquivos-erros-comuns-e-como-evita-los/index.html"
       ]
     },
     {
@@ -26253,14 +26207,14 @@
       ]
     },
     {
-      "text": "haz una tarea completa con datos de muestra. incluye descargar el resultado, volver a abrirlo y comprobar qué permite el plan tras el periodo de prueba.",
+      "text": "identifica la copia de trabajo, su responsable y el público previsto. ábrela con permisos de lector antes de enviar el enlace al grupo.",
       "files": [
-        "es/blog/como-melhorar-arquivos-enviados-a-conversores-online-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-ferramentas-de-produtividade-online-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-ferramentas-executadas-no-navegador-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-ferramentas-para-criadores-de-conteudo-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-ferramentas-para-pequenos-negocios-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-ferramentas-para-trabalho-remoto-erros-comuns-e-como-evita-los/index.html"
+        "es/blog/como-melhorar-compartilhamento-de-pastas-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-documentos-antes-de-compartilhar-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-documentos-colaborativos-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-documentos-compartilhados-em-equipe-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-documentos-de-clientes-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-fluxos-de-aprovacao-de-arquivos-erros-comuns-e-como-evita-los/index.html"
       ]
     },
     {
@@ -26364,13 +26318,13 @@
       ]
     },
     {
-      "text": "choose a page with the smallest text and one that crosses a page boundary. inspect both in the reader or on the paper your audience will use.",
+      "text": "try a complete task with sample data. include downloading the result, reopening it and checking what the free plan allows after the trial period.",
       "files": [
-        "en/blog/como-melhorar-arquivos-pdf-com-tabelas-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-curriculos-em-pdf-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-documentos-para-impressao-domestica-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-documentos-pdf-acessiveis-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-manuais-tecnicos-em-pdf-erros-comuns-e-como-evita-los/index.html"
+        "en/blog/como-melhorar-ferramentas-de-produtividade-online-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-ferramentas-executadas-no-navegador-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-ferramentas-para-criadores-de-conteudo-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-ferramentas-para-pequenos-negocios-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-ferramentas-para-trabalho-remoto-erros-comuns-e-como-evita-los/index.html"
       ]
     },
     {
@@ -26384,13 +26338,13 @@
       ]
     },
     {
-      "text": "elige una página con letra pequeña y otra con contenido que continúe en la siguiente. revisa ambas en el lector o soporte que usará tu público.",
+      "text": "haz una tarea completa con datos de muestra. incluye descargar el resultado, volver a abrirlo y comprobar qué permite el plan tras el periodo de prueba.",
       "files": [
-        "es/blog/como-melhorar-arquivos-pdf-com-tabelas-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-curriculos-em-pdf-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-documentos-para-impressao-domestica-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-documentos-pdf-acessiveis-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-manuais-tecnicos-em-pdf-erros-comuns-e-como-evita-los/index.html"
+        "es/blog/como-melhorar-ferramentas-de-produtividade-online-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-ferramentas-executadas-no-navegador-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-ferramentas-para-criadores-de-conteudo-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-ferramentas-para-pequenos-negocios-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-ferramentas-para-trabalho-remoto-erros-comuns-e-como-evita-los/index.html"
       ]
     },
     {
@@ -26423,30 +26377,12 @@
       ]
     },
     {
-      "text": "compare a saída no aplicativo em que o texto será usado. observe sinais, quebras e palavras próximas ao limite, pois esses detalhes podem mudar a interpretação.",
-      "files": [
-        "blog/como-escolher-contadores-de-palavras-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-formatadores-de-texto-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-textos-com-caracteres-especiais-criterios-para-escolher-a-melhor-solucao/index.html",
-        "blog/como-escolher-textos-copiados-de-pdfs-criterios-para-escolher-a-melhor-solucao/index.html"
-      ]
-    },
-    {
       "text": "se já informou uma credencial em uma página inesperada, entre no serviço pelo endereço conhecido e consulte as opções de proteção da conta.",
       "files": [
         "blog/como-melhorar-arquivos-recebidos-de-terceiros-erros-comuns-e-como-evita-los/index.html",
         "blog/como-melhorar-arquivos-recebidos-por-e-mail-erros-comuns-e-como-evita-los/index.html",
         "blog/como-melhorar-contas-usadas-em-computadores-publicos-erros-comuns-e-como-evita-los/index.html",
         "blog/como-melhorar-links-recebidos-em-mensagens-erros-comuns-e-como-evita-los/index.html"
-      ]
-    },
-    {
-      "text": "localize a primeira diferença em relação ao original. repita apenas a colagem ou a conversão responsável por ela, mantendo as outras etapas iguais.",
-      "files": [
-        "blog/como-melhorar-contadores-de-palavras-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-formatadores-de-texto-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-textos-com-caracteres-especiais-erros-comuns-e-como-evita-los/index.html",
-        "blog/como-melhorar-textos-copiados-de-pdfs-erros-comuns-e-como-evita-los/index.html"
       ]
     },
     {
@@ -26459,15 +26395,6 @@
       ]
     },
     {
-      "text": "separe as partes que obedecem a regras diferentes, como texto corrido, citações e blocos com espaçamento intencional. faça a limpeza em uma cópia.",
-      "files": [
-        "blog/como-organizar-contadores-de-palavras-passo-a-passo/index.html",
-        "blog/como-organizar-formatadores-de-texto-passo-a-passo/index.html",
-        "blog/como-organizar-textos-com-caracteres-especiais-passo-a-passo/index.html",
-        "blog/como-organizar-textos-copiados-de-pdfs-passo-a-passo/index.html"
-      ]
-    },
-    {
       "text": "se a mensagem pede urgência, procure a conversa anterior por conta própria. confirme o nome do arquivo esperado antes de abrir o anexo ou seguir o endereço recebido.",
       "files": [
         "blog/como-preparar-arquivos-recebidos-de-terceiros-um-guia-pratico/index.html",
@@ -26477,30 +26404,12 @@
       ]
     },
     {
-      "text": "monte uma amostra que inclua um nome acentuado, uma lista e uma quebra de parágrafo. preserve o original para comparar o que mudou.",
-      "files": [
-        "blog/como-preparar-contadores-de-palavras-um-guia-pratico/index.html",
-        "blog/como-preparar-formatadores-de-texto-um-guia-pratico/index.html",
-        "blog/como-preparar-textos-com-caracteres-especiais-um-guia-pratico/index.html",
-        "blog/como-preparar-textos-copiados-de-pdfs-um-guia-pratico/index.html"
-      ]
-    },
-    {
       "text": "faça a conferência pelo canal que você já usava antes de receber a mensagem. responder dentro da própria conversa pode levar a dúvida de volta à mesma pessoa que fez o pedido.",
       "files": [
         "blog/como-revisar-arquivos-recebidos-de-terceiros-checklist-de-qualidade/index.html",
         "blog/como-revisar-arquivos-recebidos-por-e-mail-checklist-de-qualidade/index.html",
         "blog/como-revisar-contas-usadas-em-computadores-publicos-checklist-de-qualidade/index.html",
         "blog/como-revisar-links-recebidos-em-mensagens-checklist-de-qualidade/index.html"
-      ]
-    },
-    {
-      "text": "cole o resultado em um editor simples e confira o começo, o fim e um trecho com sinais especiais. procure também espaços ou quebras que tenham desaparecido.",
-      "files": [
-        "blog/como-revisar-contadores-de-palavras-checklist-de-qualidade/index.html",
-        "blog/como-revisar-formatadores-de-texto-checklist-de-qualidade/index.html",
-        "blog/como-revisar-textos-com-caracteres-especiais-checklist-de-qualidade/index.html",
-        "blog/como-revisar-textos-copiados-de-pdfs-checklist-de-qualidade/index.html"
       ]
     },
     {
@@ -26576,6 +26485,15 @@
       ]
     },
     {
+      "text": "choose a page with the smallest text and one that crosses a page boundary. inspect both in the reader or on the paper your audience will use.",
+      "files": [
+        "en/blog/como-melhorar-curriculos-em-pdf-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-documentos-para-impressao-domestica-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-documentos-pdf-acessiveis-erros-comuns-e-como-evita-los/index.html",
+        "en/blog/como-melhorar-manuais-tecnicos-em-pdf-erros-comuns-e-como-evita-los/index.html"
+      ]
+    },
+    {
       "text": "use a copy for the first test. reopen the output and check what can still be read, recovered or shared outside the original application.",
       "files": [
         "en/blog/como-melhorar-dados-pessoais-em-pdfs-erros-comuns-e-como-evita-los/index.html",
@@ -26621,12 +26539,61 @@
       ]
     },
     {
+      "text": "elige una página con letra pequeña y otra con contenido que continúe en la siguiente. revisa ambas en el lector o soporte que usará tu público.",
+      "files": [
+        "es/blog/como-melhorar-curriculos-em-pdf-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-documentos-para-impressao-domestica-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-documentos-pdf-acessiveis-erros-comuns-e-como-evita-los/index.html",
+        "es/blog/como-melhorar-manuais-tecnicos-em-pdf-erros-comuns-e-como-evita-los/index.html"
+      ]
+    },
+    {
       "text": "haz la primera prueba sobre una copia. abre el resultado y comprueba qué puede leerse, recuperarse o compartirse fuera de la aplicación original.",
       "files": [
         "es/blog/como-melhorar-dados-pessoais-em-pdfs-erros-comuns-e-como-evita-los/index.html",
         "es/blog/como-melhorar-documentos-com-imagens-incorporadas-erros-comuns-e-como-evita-los/index.html",
         "es/blog/como-melhorar-documentos-digitalizados-erros-comuns-e-como-evita-los/index.html",
         "es/blog/como-melhorar-informacoes-em-capturas-de-tela-erros-comuns-e-como-evita-los/index.html"
+      ]
+    },
+    {
+      "text": "compare a saída no aplicativo em que o texto será usado. observe sinais, quebras e palavras próximas ao limite, pois esses detalhes podem mudar a interpretação.",
+      "files": [
+        "blog/como-escolher-formatadores-de-texto-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-textos-com-caracteres-especiais-criterios-para-escolher-a-melhor-solucao/index.html",
+        "blog/como-escolher-textos-copiados-de-pdfs-criterios-para-escolher-a-melhor-solucao/index.html"
+      ]
+    },
+    {
+      "text": "localize a primeira diferença em relação ao original. repita apenas a colagem ou a conversão responsável por ela, mantendo as outras etapas iguais.",
+      "files": [
+        "blog/como-melhorar-formatadores-de-texto-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-textos-com-caracteres-especiais-erros-comuns-e-como-evita-los/index.html",
+        "blog/como-melhorar-textos-copiados-de-pdfs-erros-comuns-e-como-evita-los/index.html"
+      ]
+    },
+    {
+      "text": "separe as partes que obedecem a regras diferentes, como texto corrido, citações e blocos com espaçamento intencional. faça a limpeza em uma cópia.",
+      "files": [
+        "blog/como-organizar-formatadores-de-texto-passo-a-passo/index.html",
+        "blog/como-organizar-textos-com-caracteres-especiais-passo-a-passo/index.html",
+        "blog/como-organizar-textos-copiados-de-pdfs-passo-a-passo/index.html"
+      ]
+    },
+    {
+      "text": "monte uma amostra que inclua um nome acentuado, uma lista e uma quebra de parágrafo. preserve o original para comparar o que mudou.",
+      "files": [
+        "blog/como-preparar-formatadores-de-texto-um-guia-pratico/index.html",
+        "blog/como-preparar-textos-com-caracteres-especiais-um-guia-pratico/index.html",
+        "blog/como-preparar-textos-copiados-de-pdfs-um-guia-pratico/index.html"
+      ]
+    },
+    {
+      "text": "cole o resultado em um editor simples e confira o começo, o fim e um trecho com sinais especiais. procure também espaços ou quebras que tenham desaparecido.",
+      "files": [
+        "blog/como-revisar-formatadores-de-texto-checklist-de-qualidade/index.html",
+        "blog/como-revisar-textos-com-caracteres-especiais-checklist-de-qualidade/index.html",
+        "blog/como-revisar-textos-copiados-de-pdfs-checklist-de-qualidade/index.html"
       ]
     },
     {
@@ -26834,13 +26801,6 @@
       ]
     },
     {
-      "text": "keep a copy containing punctuation, accented letters and line breaks. compare those details after pasting the result into the destination editor.",
-      "files": [
-        "en/blog/como-melhorar-contadores-de-palavras-erros-comuns-e-como-evita-los/index.html",
-        "en/blog/como-melhorar-formatadores-de-texto-erros-comuns-e-como-evita-los/index.html"
-      ]
-    },
-    {
       "text": "match the document to its owner, reference and intended recipient. keep the original so that discrepancies can be checked against the issued file.",
       "files": [
         "en/blog/como-melhorar-documentos-com-assinaturas-digitais-erros-comuns-e-como-evita-los/index.html",
@@ -26880,13 +26840,6 @@
       "files": [
         "es/blog/ark-domar-karkinos-catapult-cannon-aberration/index.html",
         "es/blog/ark-domar-moschops-passivo-recursos/index.html"
-      ]
-    },
-    {
-      "text": "conserva una copia con signos, letras acentuadas y saltos de línea. compara esos detalles tras pegar el resultado en el editor de destino.",
-      "files": [
-        "es/blog/como-melhorar-contadores-de-palavras-erros-comuns-e-como-evita-los/index.html",
-        "es/blog/como-melhorar-formatadores-de-texto-erros-comuns-e-como-evita-los/index.html"
       ]
     },
     {
