@@ -1,23 +1,23 @@
 {
   "summary": {
-    "articlePagesScanned": 1662,
+    "articlePagesScanned": 1663,
     "issueCounts": {
-      "thin-content-review": 1109,
-      "description-length": 165,
-      "article-content-missing": 108,
-      "no-images-review": 281,
-      "no-internal-blog-links": 108,
-      "missing-description": 20,
-      "canonical-mismatch": 20,
+      "thin-content-review": 1105,
+      "description-length": 162,
+      "article-content-missing": 124,
+      "no-images-review": 293,
+      "no-internal-blog-links": 124,
+      "missing-description": 36,
+      "canonical-mismatch": 36,
       "duplicate-title": 1,
       "duplicate-description": 39,
       "duplicate-body": 1
     },
-    "noindexPages": 415,
+    "noindexPages": 427,
     "pagesMissingFromSitemap": 0,
-    "noindexPagesCorrectlyExcludedFromSitemap": 415,
-    "pagesWithImages": 1247,
-    "pagesBelow250Words": 1109,
+    "noindexPagesCorrectlyExcludedFromSitemap": 427,
+    "pagesWithImages": 1236,
+    "pagesBelow250Words": 1105,
     "duplicateTitleGroups": 1,
     "duplicateDescriptionGroups": 39,
     "duplicateBodyGroups": 1
@@ -679,15 +679,6 @@
     },
     {
       "type": "no-images-review",
-      "url": "/blog/como-escolher-arquivos-javascript-no-navegador-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-arquivos-javascript-no-navegador-criterios-para-escolher-a-melhor-solucao/",
-      "words": 147
-    },
-    {
-      "type": "no-images-review",
       "url": "/blog/como-escolher-arquivos-para-transferencia-entre-dispositivos-criterios-para-escolher-a-melhor-solucao/"
     },
     {
@@ -748,15 +739,6 @@
       "type": "thin-content-review",
       "url": "/blog/como-escolher-bibliotecas-de-midia-criterios-para-escolher-a-melhor-solucao/",
       "words": 149
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-campos-de-formulario-identificados-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-campos-de-formulario-identificados-criterios-para-escolher-a-melhor-solucao/",
-      "words": 157
     },
     {
       "type": "no-images-review",
@@ -839,15 +821,6 @@
       "type": "thin-content-review",
       "url": "/blog/como-escolher-contas-usadas-em-computadores-publicos-criterios-para-escolher-a-melhor-solucao/",
       "words": 149
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-conteudo-de-newsletters-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-conteudo-de-newsletters-criterios-para-escolher-a-melhor-solucao/",
-      "words": 152
     },
     {
       "type": "no-images-review",
@@ -1929,20 +1902,6 @@
       "words": 150
     },
     {
-      "type": "description-length",
-      "url": "/blog/como-escolher-qr-codes-em-campanhas-promocionais-criterios-para-escolher-a-melhor-solucao/",
-      "length": 65
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-qr-codes-em-campanhas-promocionais-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-qr-codes-em-campanhas-promocionais-criterios-para-escolher-a-melhor-solucao/",
-      "words": 157
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/como-escolher-qr-codes-em-cartoes-de-visita-criterios-para-escolher-a-melhor-solucao/"
     },
@@ -2618,9 +2577,30 @@
       "url": "/blog/como-melhorar-arquivos-estaticos-de-um-site-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-arquivos-javascript-no-navegador-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-arquivos-javascript-no-navegador-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-javascript-no-navegador-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-arquivos-javascript-no-navegador-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-arquivos-javascript-no-navegador-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-arquivos-javascript-no-navegador-erros-comuns-e-como-evita-los/",
-      "words": 141
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-arquivos-javascript-no-navegador-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -2675,9 +2655,30 @@
       "words": 140
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-campos-de-formulario-identificados-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-campos-de-formulario-identificados-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-campos-de-formulario-identificados-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-campos-de-formulario-identificados-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-campos-de-formulario-identificados-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-campos-de-formulario-identificados-erros-comuns-e-como-evita-los/",
-      "words": 153
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-campos-de-formulario-identificados-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -2794,9 +2795,30 @@
       "url": "/blog/como-melhorar-conteudo-com-espacos-duplicados-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-conteudo-de-newsletters-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-conteudo-de-newsletters-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-de-newsletters-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-conteudo-de-newsletters-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-conteudo-de-newsletters-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-conteudo-de-newsletters-erros-comuns-e-como-evita-los/",
-      "words": 144
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-conteudo-de-newsletters-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -3588,14 +3610,30 @@
       "url": "/blog/como-melhorar-qr-codes-em-apresentacoes-erros-comuns-e-como-evita-los/"
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-qr-codes-em-campanhas-promocionais-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-melhorar-qr-codes-em-campanhas-promocionais-erros-comuns-e-como-evita-los/",
-      "length": 68
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-em-campanhas-promocionais-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-qr-codes-em-campanhas-promocionais-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-qr-codes-em-campanhas-promocionais-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-qr-codes-em-campanhas-promocionais-erros-comuns-e-como-evita-los/",
-      "words": 152
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-qr-codes-em-campanhas-promocionais-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "article-content-missing",
@@ -4112,9 +4150,30 @@
       "url": "/blog/como-organizar-arquivos-estaticos-de-um-site-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-arquivos-javascript-no-navegador-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-arquivos-javascript-no-navegador-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-javascript-no-navegador-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-arquivos-javascript-no-navegador-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-arquivos-javascript-no-navegador-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-arquivos-javascript-no-navegador-passo-a-passo/",
-      "words": 141
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-arquivos-javascript-no-navegador-passo-a-passo/"
     },
     {
       "type": "description-length",
@@ -4174,9 +4233,30 @@
       "words": 143
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-campos-de-formulario-identificados-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-campos-de-formulario-identificados-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-campos-de-formulario-identificados-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-campos-de-formulario-identificados-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-campos-de-formulario-identificados-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-campos-de-formulario-identificados-passo-a-passo/",
-      "words": 152
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-campos-de-formulario-identificados-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -4293,9 +4373,30 @@
       "url": "/blog/como-organizar-conteudo-com-espacos-duplicados-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-conteudo-de-newsletters-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-conteudo-de-newsletters-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-de-newsletters-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-conteudo-de-newsletters-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-conteudo-de-newsletters-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-conteudo-de-newsletters-passo-a-passo/",
-      "words": 144
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-conteudo-de-newsletters-passo-a-passo/"
     },
     {
       "type": "description-length",
@@ -5072,9 +5173,30 @@
       "url": "/blog/como-organizar-qr-codes-em-apresentacoes-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-qr-codes-em-campanhas-promocionais-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-qr-codes-em-campanhas-promocionais-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-em-campanhas-promocionais-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-qr-codes-em-campanhas-promocionais-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-qr-codes-em-campanhas-promocionais-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-qr-codes-em-campanhas-promocionais-passo-a-passo/",
-      "words": 149
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-qr-codes-em-campanhas-promocionais-passo-a-passo/"
     },
     {
       "type": "article-content-missing",
@@ -5601,9 +5723,30 @@
       "url": "/blog/como-preparar-arquivos-estaticos-de-um-site-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-arquivos-javascript-no-navegador-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-arquivos-javascript-no-navegador-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-javascript-no-navegador-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-arquivos-javascript-no-navegador-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-arquivos-javascript-no-navegador-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-arquivos-javascript-no-navegador-um-guia-pratico/",
-      "words": 135
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-arquivos-javascript-no-navegador-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -5658,9 +5801,30 @@
       "words": 135
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-campos-de-formulario-identificados-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-campos-de-formulario-identificados-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-campos-de-formulario-identificados-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-campos-de-formulario-identificados-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-campos-de-formulario-identificados-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-campos-de-formulario-identificados-um-guia-pratico/",
-      "words": 141
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-campos-de-formulario-identificados-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -5772,9 +5936,30 @@
       "url": "/blog/como-preparar-conteudo-com-espacos-duplicados-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-conteudo-de-newsletters-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-conteudo-de-newsletters-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-de-newsletters-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-conteudo-de-newsletters-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-conteudo-de-newsletters-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-conteudo-de-newsletters-um-guia-pratico/",
-      "words": 132
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-conteudo-de-newsletters-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -6546,9 +6731,30 @@
       "url": "/blog/como-preparar-qr-codes-em-apresentacoes-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-qr-codes-em-campanhas-promocionais-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-qr-codes-em-campanhas-promocionais-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-em-campanhas-promocionais-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-qr-codes-em-campanhas-promocionais-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-qr-codes-em-campanhas-promocionais-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-qr-codes-em-campanhas-promocionais-um-guia-pratico/",
-      "words": 143
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-qr-codes-em-campanhas-promocionais-um-guia-pratico/"
     },
     {
       "type": "article-content-missing",
@@ -7065,9 +7271,30 @@
       "url": "/blog/como-revisar-arquivos-estaticos-de-um-site-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-arquivos-javascript-no-navegador-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-arquivos-javascript-no-navegador-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-javascript-no-navegador-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-arquivos-javascript-no-navegador-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-arquivos-javascript-no-navegador-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-arquivos-javascript-no-navegador-checklist-de-qualidade/",
-      "words": 147
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-arquivos-javascript-no-navegador-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -7122,14 +7349,30 @@
       "words": 143
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-revisar-campos-de-formulario-identificados-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-revisar-campos-de-formulario-identificados-checklist-de-qualidade/",
-      "length": 69
+      "canonical": "https://antrolab.com.br/blog/como-escolher-campos-de-formulario-identificados-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-campos-de-formulario-identificados-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-campos-de-formulario-identificados-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-campos-de-formulario-identificados-checklist-de-qualidade/",
-      "words": 152
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-campos-de-formulario-identificados-checklist-de-qualidade/"
     },
     {
       "type": "description-length",
@@ -7261,9 +7504,30 @@
       "url": "/blog/como-revisar-conteudo-com-espacos-duplicados-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-conteudo-de-newsletters-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-conteudo-de-newsletters-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-de-newsletters-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-conteudo-de-newsletters-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-conteudo-de-newsletters-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-conteudo-de-newsletters-checklist-de-qualidade/",
-      "words": 145
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-conteudo-de-newsletters-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -8060,9 +8324,30 @@
       "url": "/blog/como-revisar-qr-codes-em-apresentacoes-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-qr-codes-em-campanhas-promocionais-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-qr-codes-em-campanhas-promocionais-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-em-campanhas-promocionais-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-qr-codes-em-campanhas-promocionais-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-qr-codes-em-campanhas-promocionais-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-qr-codes-em-campanhas-promocionais-checklist-de-qualidade/",
-      "words": 144
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-qr-codes-em-campanhas-promocionais-checklist-de-qualidade/"
     },
     {
       "type": "article-content-missing",
@@ -8576,10 +8861,13 @@
         "/blog/como-melhorar-arquivos-digitais-para-impressao-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-duplicados-com-dados-sensiveis-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-estaticos-de-um-site-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-arquivos-javascript-no-navegador-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-pdf-acessiveis-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-campos-de-formulario-identificados-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-checklists-de-publicacao-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-compressores-de-arquivos-online-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-conteudo-com-espacos-duplicados-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-conteudo-de-newsletters-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-contraste-de-cores-em-interfaces-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-conversores-de-formatos-digitais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-descricoes-de-produtos-erros-comuns-e-como-evita-los/",
@@ -8590,6 +8878,7 @@
         "/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-ambientes-de-trabalho-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-apresentacoes-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-qr-codes-em-campanhas-promocionais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-cardapios-erros-comuns-e-como-evita-los/",
         "/blog/como-organizar-anexos-de-remetentes-desconhecidos-passo-a-passo/",
         "/blog/como-organizar-anexos-para-envio-passo-a-passo/",
@@ -8603,10 +8892,13 @@
         "/blog/como-organizar-arquivos-digitais-para-impressao-passo-a-passo/",
         "/blog/como-organizar-arquivos-duplicados-com-dados-sensiveis-passo-a-passo/",
         "/blog/como-organizar-arquivos-estaticos-de-um-site-passo-a-passo/",
+        "/blog/como-organizar-arquivos-javascript-no-navegador-passo-a-passo/",
         "/blog/como-organizar-arquivos-pdf-acessiveis-passo-a-passo/",
+        "/blog/como-organizar-campos-de-formulario-identificados-passo-a-passo/",
         "/blog/como-organizar-checklists-de-publicacao-passo-a-passo/",
         "/blog/como-organizar-compressores-de-arquivos-online-passo-a-passo/",
         "/blog/como-organizar-conteudo-com-espacos-duplicados-passo-a-passo/",
+        "/blog/como-organizar-conteudo-de-newsletters-passo-a-passo/",
         "/blog/como-organizar-contraste-de-cores-em-interfaces-passo-a-passo/",
         "/blog/como-organizar-conversores-de-formatos-digitais-passo-a-passo/",
         "/blog/como-organizar-descricoes-de-produtos-passo-a-passo/",
@@ -8617,6 +8909,7 @@
         "/blog/como-organizar-organizacao-de-projetos-pessoais-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-ambientes-de-trabalho-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-apresentacoes-passo-a-passo/",
+        "/blog/como-organizar-qr-codes-em-campanhas-promocionais-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-cardapios-passo-a-passo/",
         "/blog/como-preparar-anexos-de-remetentes-desconhecidos-um-guia-pratico/",
         "/blog/como-preparar-anexos-para-envio-um-guia-pratico/",
@@ -8630,10 +8923,13 @@
         "/blog/como-preparar-arquivos-digitais-para-impressao-um-guia-pratico/",
         "/blog/como-preparar-arquivos-duplicados-com-dados-sensiveis-um-guia-pratico/",
         "/blog/como-preparar-arquivos-estaticos-de-um-site-um-guia-pratico/",
+        "/blog/como-preparar-arquivos-javascript-no-navegador-um-guia-pratico/",
         "/blog/como-preparar-arquivos-pdf-acessiveis-um-guia-pratico/",
+        "/blog/como-preparar-campos-de-formulario-identificados-um-guia-pratico/",
         "/blog/como-preparar-checklists-de-publicacao-um-guia-pratico/",
         "/blog/como-preparar-compressores-de-arquivos-online-um-guia-pratico/",
         "/blog/como-preparar-conteudo-com-espacos-duplicados-um-guia-pratico/",
+        "/blog/como-preparar-conteudo-de-newsletters-um-guia-pratico/",
         "/blog/como-preparar-contraste-de-cores-em-interfaces-um-guia-pratico/",
         "/blog/como-preparar-conversores-de-formatos-digitais-um-guia-pratico/",
         "/blog/como-preparar-descricoes-de-produtos-um-guia-pratico/",
@@ -8644,6 +8940,7 @@
         "/blog/como-preparar-organizacao-de-projetos-pessoais-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-ambientes-de-trabalho-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-apresentacoes-um-guia-pratico/",
+        "/blog/como-preparar-qr-codes-em-campanhas-promocionais-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-cardapios-um-guia-pratico/",
         "/blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/",
         "/blog/como-revisar-anexos-para-envio-checklist-de-qualidade/",
@@ -8657,10 +8954,13 @@
         "/blog/como-revisar-arquivos-digitais-para-impressao-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-duplicados-com-dados-sensiveis-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-estaticos-de-um-site-checklist-de-qualidade/",
+        "/blog/como-revisar-arquivos-javascript-no-navegador-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-pdf-acessiveis-checklist-de-qualidade/",
+        "/blog/como-revisar-campos-de-formulario-identificados-checklist-de-qualidade/",
         "/blog/como-revisar-checklists-de-publicacao-checklist-de-qualidade/",
         "/blog/como-revisar-compressores-de-arquivos-online-checklist-de-qualidade/",
         "/blog/como-revisar-conteudo-com-espacos-duplicados-checklist-de-qualidade/",
+        "/blog/como-revisar-conteudo-de-newsletters-checklist-de-qualidade/",
         "/blog/como-revisar-contraste-de-cores-em-interfaces-checklist-de-qualidade/",
         "/blog/como-revisar-conversores-de-formatos-digitais-checklist-de-qualidade/",
         "/blog/como-revisar-descricoes-de-produtos-checklist-de-qualidade/",
@@ -8671,6 +8971,7 @@
         "/blog/como-revisar-organizacao-de-projetos-pessoais-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-ambientes-de-trabalho-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-apresentacoes-checklist-de-qualidade/",
+        "/blog/como-revisar-qr-codes-em-campanhas-promocionais-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-cardapios-checklist-de-qualidade/"
       ]
     },
@@ -8742,18 +9043,6 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-escolher-arquivos-javascript-no-navegador-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-arquivos-temporarios-do-navegador-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-componentes-reutilizaveis-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-conteudo-para-paginas-rapidas-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-folhas-de-estilo-css-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-fontes-web-em-projetos-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-imagens-acima-da-dobra-criterios-para-escolher-a-melhor-solucao/"
-      ]
-    },
-    {
-      "type": "duplicate-description",
-      "urls": [
         "/blog/como-escolher-arquivos-para-transferencia-entre-dispositivos-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-conversores-de-midia-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-servicos-de-compartilhamento-de-arquivos-criterios-para-escolher-a-melhor-solucao/"
@@ -8770,15 +9059,12 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-escolher-campos-de-formulario-identificados-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-conteudo-para-baixa-visao-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-conteudo-que-nao-depende-so-de-cor-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-formularios-acessiveis-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-formularios-com-limite-de-caracteres-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-mensagens-de-erro-em-formularios-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-navegacao-por-teclado-em-sites-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-textos-alternativos-em-imagens-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-titulos-e-hierarquia-de-paginas-criterios-para-escolher-a-melhor-solucao/"
+        "/blog/como-escolher-arquivos-temporarios-do-navegador-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-componentes-reutilizaveis-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-conteudo-para-paginas-rapidas-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-folhas-de-estilo-css-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-fontes-web-em-projetos-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-imagens-acima-da-dobra-criterios-para-escolher-a-melhor-solucao/"
       ]
     },
     {
@@ -8813,11 +9099,23 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-escolher-conteudo-de-newsletters-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-conteudo-multilingue-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-imagens-para-campanhas-de-e-mail-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-legendas-para-redes-sociais-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-links-internos-de-um-portal-criterios-para-escolher-a-melhor-solucao/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
+        "/blog/como-escolher-conteudo-para-baixa-visao-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-conteudo-que-nao-depende-so-de-cor-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-formularios-acessiveis-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-formularios-com-limite-de-caracteres-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-mensagens-de-erro-em-formularios-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-navegacao-por-teclado-em-sites-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-textos-alternativos-em-imagens-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-titulos-e-hierarquia-de-paginas-criterios-para-escolher-a-melhor-solucao/"
       ]
     },
     {
@@ -9080,10 +9378,13 @@
         "/blog/como-melhorar-arquivos-digitais-para-impressao-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-duplicados-com-dados-sensiveis-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-estaticos-de-um-site-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-arquivos-javascript-no-navegador-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-pdf-acessiveis-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-campos-de-formulario-identificados-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-checklists-de-publicacao-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-compressores-de-arquivos-online-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-conteudo-com-espacos-duplicados-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-conteudo-de-newsletters-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-contraste-de-cores-em-interfaces-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-conversores-de-formatos-digitais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-descricoes-de-produtos-erros-comuns-e-como-evita-los/",
@@ -9094,6 +9395,7 @@
         "/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-ambientes-de-trabalho-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-apresentacoes-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-qr-codes-em-campanhas-promocionais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-cardapios-erros-comuns-e-como-evita-los/",
         "/blog/como-organizar-anexos-de-remetentes-desconhecidos-passo-a-passo/",
         "/blog/como-organizar-anexos-para-envio-passo-a-passo/",
@@ -9107,10 +9409,13 @@
         "/blog/como-organizar-arquivos-digitais-para-impressao-passo-a-passo/",
         "/blog/como-organizar-arquivos-duplicados-com-dados-sensiveis-passo-a-passo/",
         "/blog/como-organizar-arquivos-estaticos-de-um-site-passo-a-passo/",
+        "/blog/como-organizar-arquivos-javascript-no-navegador-passo-a-passo/",
         "/blog/como-organizar-arquivos-pdf-acessiveis-passo-a-passo/",
+        "/blog/como-organizar-campos-de-formulario-identificados-passo-a-passo/",
         "/blog/como-organizar-checklists-de-publicacao-passo-a-passo/",
         "/blog/como-organizar-compressores-de-arquivos-online-passo-a-passo/",
         "/blog/como-organizar-conteudo-com-espacos-duplicados-passo-a-passo/",
+        "/blog/como-organizar-conteudo-de-newsletters-passo-a-passo/",
         "/blog/como-organizar-contraste-de-cores-em-interfaces-passo-a-passo/",
         "/blog/como-organizar-conversores-de-formatos-digitais-passo-a-passo/",
         "/blog/como-organizar-descricoes-de-produtos-passo-a-passo/",
@@ -9121,6 +9426,7 @@
         "/blog/como-organizar-organizacao-de-projetos-pessoais-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-ambientes-de-trabalho-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-apresentacoes-passo-a-passo/",
+        "/blog/como-organizar-qr-codes-em-campanhas-promocionais-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-cardapios-passo-a-passo/",
         "/blog/como-preparar-anexos-de-remetentes-desconhecidos-um-guia-pratico/",
         "/blog/como-preparar-anexos-para-envio-um-guia-pratico/",
@@ -9134,10 +9440,13 @@
         "/blog/como-preparar-arquivos-digitais-para-impressao-um-guia-pratico/",
         "/blog/como-preparar-arquivos-duplicados-com-dados-sensiveis-um-guia-pratico/",
         "/blog/como-preparar-arquivos-estaticos-de-um-site-um-guia-pratico/",
+        "/blog/como-preparar-arquivos-javascript-no-navegador-um-guia-pratico/",
         "/blog/como-preparar-arquivos-pdf-acessiveis-um-guia-pratico/",
+        "/blog/como-preparar-campos-de-formulario-identificados-um-guia-pratico/",
         "/blog/como-preparar-checklists-de-publicacao-um-guia-pratico/",
         "/blog/como-preparar-compressores-de-arquivos-online-um-guia-pratico/",
         "/blog/como-preparar-conteudo-com-espacos-duplicados-um-guia-pratico/",
+        "/blog/como-preparar-conteudo-de-newsletters-um-guia-pratico/",
         "/blog/como-preparar-contraste-de-cores-em-interfaces-um-guia-pratico/",
         "/blog/como-preparar-conversores-de-formatos-digitais-um-guia-pratico/",
         "/blog/como-preparar-descricoes-de-produtos-um-guia-pratico/",
@@ -9148,6 +9457,7 @@
         "/blog/como-preparar-organizacao-de-projetos-pessoais-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-ambientes-de-trabalho-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-apresentacoes-um-guia-pratico/",
+        "/blog/como-preparar-qr-codes-em-campanhas-promocionais-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-cardapios-um-guia-pratico/",
         "/blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/",
         "/blog/como-revisar-anexos-para-envio-checklist-de-qualidade/",
@@ -9161,10 +9471,13 @@
         "/blog/como-revisar-arquivos-digitais-para-impressao-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-duplicados-com-dados-sensiveis-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-estaticos-de-um-site-checklist-de-qualidade/",
+        "/blog/como-revisar-arquivos-javascript-no-navegador-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-pdf-acessiveis-checklist-de-qualidade/",
+        "/blog/como-revisar-campos-de-formulario-identificados-checklist-de-qualidade/",
         "/blog/como-revisar-checklists-de-publicacao-checklist-de-qualidade/",
         "/blog/como-revisar-compressores-de-arquivos-online-checklist-de-qualidade/",
         "/blog/como-revisar-conteudo-com-espacos-duplicados-checklist-de-qualidade/",
+        "/blog/como-revisar-conteudo-de-newsletters-checklist-de-qualidade/",
         "/blog/como-revisar-contraste-de-cores-em-interfaces-checklist-de-qualidade/",
         "/blog/como-revisar-conversores-de-formatos-digitais-checklist-de-qualidade/",
         "/blog/como-revisar-descricoes-de-produtos-checklist-de-qualidade/",
@@ -9175,6 +9488,7 @@
         "/blog/como-revisar-organizacao-de-projetos-pessoais-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-ambientes-de-trabalho-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-apresentacoes-checklist-de-qualidade/",
+        "/blog/como-revisar-qr-codes-em-campanhas-promocionais-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-cardapios-checklist-de-qualidade/"
       ]
     }
@@ -13277,18 +13591,18 @@
     },
     {
       "url": "/blog/como-escolher-arquivos-javascript-no-navegador-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher arquivos JavaScript no navegador: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher arquivos JavaScript no navegador: critérios para escolher a melhor solução",
-      "description": "Experimente as opções na mesma tela, com os mesmos dados. Observe tanto a primeira visita quanto o retorno, quando parte dos recursos já pode estar em...",
+      "title": "JavaScript no navegador: defer, async, module e cache | AntroLab",
+      "h1": "JavaScript no navegador: defer, async, module e cache",
+      "description": "Entenda como arquivos JavaScript carregam no navegador, quando usar defer, async ou module, e como cuidar de cache, desempenho, erros e segurança.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-javascript-no-navegador-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 147,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1357,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "9512bdd9"
+      "inSitemap": true,
+      "bodyFingerprint": "d27357c9"
     },
     {
       "url": "/blog/como-escolher-arquivos-para-transferencia-entre-dispositivos-criterios-para-escolher-a-melhor-solucao/",
@@ -13412,18 +13726,18 @@
     },
     {
       "url": "/blog/como-escolher-campos-de-formulario-identificados-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher campos de formulário identificados: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher campos de formulário identificados: critérios para escolher a melhor solução",
-      "description": "Compare duas versões executando a tarefa com teclado, texto ampliado ou outra forma de acesso relevante para o público. Observe onde se perde o contexto....",
+      "title": "Campos de formulário acessíveis: label, erro e autocomplete | AntroLab",
+      "h1": "Campos de formulário acessíveis: label, erro e autocomplete",
+      "description": "Aprenda a identificar campos de formulário com label associado, autocomplete, instruções claras, erros acessíveis e teste com teclado e leitor de tela.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-campos-de-formulario-identificados-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 157,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1401,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "94f03426"
+      "inSitemap": true,
+      "bodyFingerprint": "e2a53d6c"
     },
     {
       "url": "/blog/como-escolher-certificados-digitais-criterios-para-escolher-a-melhor-solucao/",
@@ -13592,18 +13906,18 @@
     },
     {
       "url": "/blog/como-escolher-conteudo-de-newsletters-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher conteúdo de newsletters: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher conteúdo de newsletters: critérios para escolher a melhor solução",
-      "description": "Compare as opções no próprio canal de leitura. Observe se o público entende a mensagem com imagens bloqueadas, em tela pequena ou sem o contexto da página...",
+      "title": "Conteúdo de newsletter: como escolher pauta que abre | AntroLab",
+      "h1": "Conteúdo de newsletter: como escolher pauta que abre",
+      "description": "Escolha pauta de newsletter que as pessoas abrem: promessa clara, formatos, calendário mensal, checklist de envio e cuidados de LGPD com consentimento.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-de-newsletters-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 152,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1524,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 12,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "2905dbd0"
+      "inSitemap": true,
+      "bodyFingerprint": "10c6886d"
     },
     {
       "url": "/blog/como-escolher-conteudo-multilingue-criterios-para-escolher-a-melhor-solucao/",
@@ -15347,18 +15661,18 @@
     },
     {
       "url": "/blog/como-escolher-qr-codes-em-campanhas-promocionais-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher QR Codes em campanhas promocionais: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher QR Codes em campanhas promocionais: critérios para escolher a melhor solução",
-      "description": "Use um destino que a equipe consiga atualizar durante a campanha.",
+      "title": "QR Code em campanha promocional: como fazer ler e medir | AntroLab",
+      "h1": "QR Code em campanha promocional: como fazer ler e medir",
+      "description": "QR Code em campanha promocional que lê de primeira e mede resultado: destino curto, tamanho, contraste, teste, UTM, privacidade e proteção contra golpes.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-em-campanhas-promocionais-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 157,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1598,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "2a544b38"
+      "inSitemap": true,
+      "bodyFingerprint": "33eade90"
     },
     {
       "url": "/blog/como-escolher-qr-codes-em-cardapios-criterios-para-escolher-a-melhor-solucao/",
@@ -16367,18 +16681,18 @@
     },
     {
       "url": "/blog/como-melhorar-arquivos-javascript-no-navegador-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar arquivos JavaScript no navegador: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar arquivos JavaScript no navegador: erros comuns e como evitá-los",
-      "description": "Um botão pode aparecer antes de seu código estar pronto para responder.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-arquivos-javascript-no-navegador-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 141,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-javascript-no-navegador-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "4e8665c4"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-arquivos-para-transferencia-entre-dispositivos-erros-comuns-e-como-evita-los/",
@@ -16502,18 +16816,18 @@
     },
     {
       "url": "/blog/como-melhorar-campos-de-formulario-identificados-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar campos de formulário identificados: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar campos de formulário identificados: erros comuns e como evitá-los",
-      "description": "Uma dica dentro do campo desaparece assim que a pessoa começa a digitar.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-campos-de-formulario-identificados-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 153,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-campos-de-formulario-identificados-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "7deecd77"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-certificados-digitais-erros-comuns-e-como-evita-los/",
@@ -16682,18 +16996,18 @@
     },
     {
       "url": "/blog/como-melhorar-conteudo-de-newsletters-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar conteúdo de newsletters: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar conteúdo de newsletters: erros comuns e como evitá-los",
-      "description": "Uma chamada como saiba mais perde o contexto quando há cinco links iguais.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-conteudo-de-newsletters-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 144,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-de-newsletters-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "fb5c529e"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-conteudo-multilingue-erros-comuns-e-como-evita-los/",
@@ -18437,18 +18751,18 @@
     },
     {
       "url": "/blog/como-melhorar-qr-codes-em-campanhas-promocionais-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar QR Codes em campanhas promocionais: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar QR Codes em campanhas promocionais: erros comuns e como evitá-los",
-      "description": "Um código impresso pode continuar em circulação após o encerramento.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-qr-codes-em-campanhas-promocionais-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 152,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-em-campanhas-promocionais-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "bd53bae"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-qr-codes-em-cardapios-erros-comuns-e-como-evita-los/",
@@ -19382,18 +19696,18 @@
     },
     {
       "url": "/blog/como-organizar-arquivos-javascript-no-navegador-passo-a-passo/",
-      "title": "Como organizar arquivos JavaScript no navegador: passo a passo | AntroLab",
-      "h1": "Como organizar arquivos JavaScript no navegador: passo a passo",
-      "description": "Separe scripts de cada página dos componentes compartilhados. Separe o que todas as páginas usam do que pertence a uma tela específica.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-arquivos-javascript-no-navegador-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 141,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-javascript-no-navegador-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "cd97f610"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-arquivos-para-transferencia-entre-dispositivos-passo-a-passo/",
@@ -19517,18 +19831,18 @@
     },
     {
       "url": "/blog/como-organizar-campos-de-formulario-identificados-passo-a-passo/",
-      "title": "Como organizar campos de formulário identificados: passo a passo | AntroLab",
-      "h1": "Como organizar campos de formulário identificados: passo a passo",
-      "description": "Agrupe endereço, contato e pagamento em conjuntos identificados. Mantenha a mesma ação com o mesmo nome ao longo do percurso.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-campos-de-formulario-identificados-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 152,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-campos-de-formulario-identificados-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "b7b99512"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-certificados-digitais-passo-a-passo/",
@@ -19697,18 +20011,18 @@
     },
     {
       "url": "/blog/como-organizar-conteudo-de-newsletters-passo-a-passo/",
-      "title": "Como organizar conteúdo de newsletters: passo a passo | AntroLab",
-      "h1": "Como organizar conteúdo de newsletters: passo a passo",
-      "description": "Ordene os assuntos por prioridade e inclua um texto de prévia. Mantenha uma relação entre o conteúdo, o público e a versão publicada.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-conteudo-de-newsletters-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 144,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-de-newsletters-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "374cf1dc"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-conteudo-multilingue-passo-a-passo/",
@@ -21452,18 +21766,18 @@
     },
     {
       "url": "/blog/como-organizar-qr-codes-em-campanhas-promocionais-passo-a-passo/",
-      "title": "Como organizar QR Codes em campanhas promocionais: passo a passo | AntroLab",
-      "h1": "Como organizar QR Codes em campanhas promocionais: passo a passo",
-      "description": "Identifique cada código por canal e peça de divulgação. Registre o destino, o local de distribuição e quem pode atualizar a informação.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-qr-codes-em-campanhas-promocionais-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 149,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-em-campanhas-promocionais-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "2aa88143"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-qr-codes-em-cardapios-passo-a-passo/",
@@ -22382,18 +22696,18 @@
     },
     {
       "url": "/blog/como-preparar-arquivos-javascript-no-navegador-um-guia-pratico/",
-      "title": "Como preparar arquivos JavaScript no navegador: um guia prático | AntroLab",
-      "h1": "Como preparar arquivos JavaScript no navegador: um guia prático",
-      "description": "Identifique quais funções da página dependem de JavaScript. Escolha uma página de entrada e uma página interna para o teste.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-arquivos-javascript-no-navegador-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 135,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-javascript-no-navegador-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "9db5518e"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-arquivos-para-transferencia-entre-dispositivos-um-guia-pratico/",
@@ -22517,18 +22831,18 @@
     },
     {
       "url": "/blog/como-preparar-campos-de-formulario-identificados-um-guia-pratico/",
-      "title": "Como preparar campos de formulário identificados: um guia prático | AntroLab",
-      "h1": "Como preparar campos de formulário identificados: um guia prático",
-      "description": "Escreva um rótulo visível para cada campo. Escolha uma tarefa completa, por exemplo localizar uma instrução e acionar seu controle.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-campos-de-formulario-identificados-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 141,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-campos-de-formulario-identificados-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "b9ea0a59"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-certificados-digitais-um-guia-pratico/",
@@ -22697,18 +23011,18 @@
     },
     {
       "url": "/blog/como-preparar-conteudo-de-newsletters-um-guia-pratico/",
-      "title": "Como preparar conteúdo de newsletters: um guia prático | AntroLab",
-      "h1": "Como preparar conteúdo de newsletters: um guia prático",
-      "description": "Defina uma ação principal para a edição. Escolha uma mensagem principal e prepare uma prévia com os dados reais de publicação.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-conteudo-de-newsletters-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 132,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-de-newsletters-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "b9dc02ac"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-conteudo-multilingue-um-guia-pratico/",
@@ -24452,18 +24766,18 @@
     },
     {
       "url": "/blog/como-preparar-qr-codes-em-campanhas-promocionais-um-guia-pratico/",
-      "title": "Como preparar QR Codes em campanhas promocionais: um guia prático | AntroLab",
-      "h1": "Como preparar QR Codes em campanhas promocionais: um guia prático",
-      "description": "Prepare o destino antes de distribuir o código ou link. Percorra a ação até o fim com as mesmas permissões de quem vai receber o material. Separe a oferta...",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-qr-codes-em-campanhas-promocionais-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 143,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-em-campanhas-promocionais-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "c1276c87"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-qr-codes-em-cardapios-um-guia-pratico/",
@@ -25427,18 +25741,18 @@
     },
     {
       "url": "/blog/como-revisar-arquivos-javascript-no-navegador-checklist-de-qualidade/",
-      "title": "Como revisar arquivos JavaScript no navegador: checklist de qualidade | AntroLab",
-      "h1": "Como revisar arquivos JavaScript no navegador: checklist de qualidade",
-      "description": "Teste a primeira interação enquanto a página ainda carrega. Faça uma visita com o cache vazio e percorra a primeira ação disponível.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-arquivos-javascript-no-navegador-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 147,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-javascript-no-navegador-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "ffd13795"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-arquivos-para-transferencia-entre-dispositivos-checklist-de-qualidade/",
@@ -25562,18 +25876,18 @@
     },
     {
       "url": "/blog/como-revisar-campos-de-formulario-identificados-checklist-de-qualidade/",
-      "title": "Como revisar campos de formulário identificados: checklist de qualidade | AntroLab",
-      "h1": "Como revisar campos de formulário identificados: checklist de qualidade",
-      "description": "Clique no rótulo e confira se o foco vai para o campo correspondente.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-campos-de-formulario-identificados-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 152,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-campos-de-formulario-identificados-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "8315972a"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-certificados-digitais-checklist-de-qualidade/",
@@ -25742,18 +26056,18 @@
     },
     {
       "url": "/blog/como-revisar-conteudo-de-newsletters-checklist-de-qualidade/",
-      "title": "Como revisar conteúdo de newsletters: checklist de qualidade | AntroLab",
-      "h1": "Como revisar conteúdo de newsletters: checklist de qualidade",
-      "description": "Envie uma prova e leia a primeira tela no celular. Siga uma chamada até o destino e confira se a promessa do texto corresponde ao que se encontra lá.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-conteudo-de-newsletters-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 145,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-de-newsletters-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "f284dfd4"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-conteudo-multilingue-checklist-de-qualidade/",
@@ -27497,18 +27811,18 @@
     },
     {
       "url": "/blog/como-revisar-qr-codes-em-campanhas-promocionais-checklist-de-qualidade/",
-      "title": "Como revisar QR Codes em campanhas promocionais: checklist de qualidade | AntroLab",
-      "h1": "Como revisar QR Codes em campanhas promocionais: checklist de qualidade",
-      "description": "Teste o fluxo até resgatar a oferta e confira a validade. Teste a peça pronta em vez de testar só a imagem ou o endereço copiado.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-qr-codes-em-campanhas-promocionais-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 144,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-em-campanhas-promocionais-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "a61e2839"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-qr-codes-em-cardapios-checklist-de-qualidade/",
@@ -32999,6 +33313,21 @@
       "brokenInternalLinks": [],
       "inSitemap": true,
       "bodyFingerprint": "964e227d"
+    },
+    {
+      "url": "/blog/salario-minimo-2027-valor-1743-o-que-muda/",
+      "title": "Salário mínimo 2027 de R$ 1.743: o que muda no bolso | AntroLab",
+      "h1": "Salário mínimo 2027 de R$ 1.743: o que muda no bolso",
+      "description": "Salário mínimo de 2027 será R$ 1.743 a partir de 1º de janeiro, pelo Decreto 13.219. Veja valor por dia e hora, impactos e o que conferir em janeiro.",
+      "canonical": "https://antrolab.com.br/blog/salario-minimo-2027-valor-1743-o-que-muda/",
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1414,
+      "images": 1,
+      "missingAlt": 0,
+      "internalBlogLinks": 6,
+      "brokenInternalLinks": [],
+      "inSitemap": true,
+      "bodyFingerprint": "38a33673"
     },
     {
       "url": "/blog/sanitarium-enhanced-ja-disponivel-pc-consoles/",
