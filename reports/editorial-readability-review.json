@@ -1,6 +1,6 @@
 {
   "scanned": 2587,
-  "changed": 161,
+  "changed": 158,
   "articles": [
     {
       "file": "blog/007-first-light-guia-jogo-james-bond/index.html",
@@ -2971,15 +2971,12 @@
     },
     {
       "file": "blog/como-escolher-componentes-reutilizaveis-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher componentes reutilizáveis: critérios para escolher a melhor solução",
-      "words": 155,
+      "title": "Componentes reutilizáveis: quando criar e como manter",
+      "words": 1406,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-compressores-de-arquivos-online-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3004,15 +3001,12 @@
     },
     {
       "file": "blog/como-escolher-comunicacao-entre-equipes-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher comunicação entre equipes: critérios para escolher a melhor solução",
-      "words": 152,
+      "title": "Comunicação entre equipes: como escolher a melhor ferramenta",
+      "words": 1358,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-contadores-de-palavras-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3055,27 +3049,21 @@
     },
     {
       "file": "blog/como-escolher-conteudo-multilingue-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher conteúdo multilíngue: critérios para escolher a melhor solução",
-      "words": 153,
+      "title": "Conteúdo multilíngue em site: hreflang, lang e revisão",
+      "words": 1304,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-conteudo-para-baixa-visao-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher conteúdo para baixa visão: critérios para escolher a melhor solução",
-      "words": 153,
+      "title": "Conteúdo para baixa visão: critérios WCAG que importam",
+      "words": 1447,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-conteudo-para-dispositivos-moveis-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -4437,15 +4425,12 @@
     },
     {
       "file": "blog/como-escolher-qr-codes-em-cartoes-de-visita-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher QR Codes em cartões de visita: critérios para escolher a melhor solução",
-      "words": 154,
+      "title": "QR Code em cartão de visita: vCard ou link dinâmico?",
+      "words": 1256,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-qr-codes-em-convites-digitais-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -5243,15 +5228,7 @@
     },
     {
       "file": "blog/como-melhorar-componentes-reutilizaveis-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar componentes reutilizáveis: erros comuns e como evitá-los",
-      "words": 149,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-compressores-de-arquivos-online-erros-comuns-e-como-evita-los/index.html",
@@ -5271,15 +5248,7 @@
     },
     {
       "file": "blog/como-melhorar-comunicacao-entre-equipes-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar comunicação entre equipes: erros comuns e como evitá-los",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-contadores-de-palavras-erros-comuns-e-como-evita-los/index.html",
@@ -5307,27 +5276,11 @@
     },
     {
       "file": "blog/como-melhorar-conteudo-multilingue-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar conteúdo multilíngue: erros comuns e como evitá-los",
-      "words": 145,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-conteudo-para-baixa-visao-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar conteúdo para baixa visão: erros comuns e como evitá-los",
-      "words": 149,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-conteudo-para-dispositivos-moveis-erros-comuns-e-como-evita-los/index.html",
@@ -6614,15 +6567,7 @@
     },
     {
       "file": "blog/como-melhorar-qr-codes-em-cartoes-de-visita-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar QR Codes em cartões de visita: erros comuns e como evitá-los",
-      "words": 149,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-qr-codes-em-convites-digitais-erros-comuns-e-como-evita-los/index.html",
@@ -7360,15 +7305,7 @@
     },
     {
       "file": "blog/como-organizar-componentes-reutilizaveis-passo-a-passo/index.html",
-      "title": "Como organizar componentes reutilizáveis: passo a passo",
-      "words": 141,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-compressores-de-arquivos-online-passo-a-passo/index.html",
@@ -7388,15 +7325,7 @@
     },
     {
       "file": "blog/como-organizar-comunicacao-entre-equipes-passo-a-passo/index.html",
-      "title": "Como organizar comunicação entre equipes: passo a passo",
-      "words": 144,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-contadores-de-palavras-passo-a-passo/index.html",
@@ -7424,27 +7353,11 @@
     },
     {
       "file": "blog/como-organizar-conteudo-multilingue-passo-a-passo/index.html",
-      "title": "Como organizar conteúdo multilíngue: passo a passo",
-      "words": 142,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-conteudo-para-baixa-visao-passo-a-passo/index.html",
-      "title": "Como organizar conteúdo para baixa visão: passo a passo",
-      "words": 145,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-conteudo-para-dispositivos-moveis-passo-a-passo/index.html",
@@ -8731,15 +8644,7 @@
     },
     {
       "file": "blog/como-organizar-qr-codes-em-cartoes-de-visita-passo-a-passo/index.html",
-      "title": "Como organizar QR Codes em cartões de visita: passo a passo",
-      "words": 148,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-qr-codes-em-convites-digitais-passo-a-passo/index.html",
@@ -9466,15 +9371,7 @@
     },
     {
       "file": "blog/como-preparar-componentes-reutilizaveis-um-guia-pratico/index.html",
-      "title": "Como preparar componentes reutilizáveis: um guia prático",
-      "words": 135,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-compressores-de-arquivos-online-um-guia-pratico/index.html",
@@ -9494,15 +9391,7 @@
     },
     {
       "file": "blog/como-preparar-comunicacao-entre-equipes-um-guia-pratico/index.html",
-      "title": "Como preparar comunicação entre equipes: um guia prático",
-      "words": 136,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-contadores-de-palavras-um-guia-pratico/index.html",
@@ -9530,27 +9419,11 @@
     },
     {
       "file": "blog/como-preparar-conteudo-multilingue-um-guia-pratico/index.html",
-      "title": "Como preparar conteúdo multilíngue: um guia prático",
-      "words": 132,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-conteudo-para-baixa-visao-um-guia-pratico/index.html",
-      "title": "Como preparar conteúdo para baixa visão: um guia prático",
-      "words": 134,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-conteudo-para-dispositivos-moveis-um-guia-pratico/index.html",
@@ -10837,15 +10710,7 @@
     },
     {
       "file": "blog/como-preparar-qr-codes-em-cartoes-de-visita-um-guia-pratico/index.html",
-      "title": "Como preparar QR Codes em cartões de visita: um guia prático",
-      "words": 142,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-qr-codes-em-convites-digitais-um-guia-pratico/index.html",
@@ -11605,15 +11470,7 @@
     },
     {
       "file": "blog/como-revisar-componentes-reutilizaveis-checklist-de-qualidade/index.html",
-      "title": "Como revisar componentes reutilizáveis: checklist de qualidade",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-compressores-de-arquivos-online-checklist-de-qualidade/index.html",
@@ -11633,15 +11490,7 @@
     },
     {
       "file": "blog/como-revisar-comunicacao-entre-equipes-checklist-de-qualidade/index.html",
-      "title": "Como revisar comunicação entre equipes: checklist de qualidade",
-      "words": 151,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-contadores-de-palavras-checklist-de-qualidade/index.html",
@@ -11669,27 +11518,11 @@
     },
     {
       "file": "blog/como-revisar-conteudo-multilingue-checklist-de-qualidade/index.html",
-      "title": "Como revisar conteúdo multilíngue: checklist de qualidade",
-      "words": 144,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-conteudo-para-baixa-visao-checklist-de-qualidade/index.html",
-      "title": "Como revisar conteúdo para baixa visão: checklist de qualidade",
-      "words": 150,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-conteudo-para-dispositivos-moveis-checklist-de-qualidade/index.html",
@@ -12976,15 +12809,7 @@
     },
     {
       "file": "blog/como-revisar-qr-codes-em-cartoes-de-visita-checklist-de-qualidade/index.html",
-      "title": "Como revisar QR Codes em cartões de visita: checklist de qualidade",
-      "words": 145,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-qr-codes-em-convites-digitais-checklist-de-qualidade/index.html",
@@ -18759,15 +18584,7 @@
     },
     {
       "file": "en/blog/como-melhorar-componentes-reutilizaveis-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve reusable components: common mistakes and how to avoid them",
-      "words": 132,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-compressores-de-arquivos-online-erros-comuns-e-como-evita-los/index.html",
@@ -18787,15 +18604,7 @@
     },
     {
       "file": "en/blog/como-melhorar-comunicacao-entre-equipes-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve communication between teams: common mistakes and how to avoid them",
-      "words": 115,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-contadores-de-palavras-erros-comuns-e-como-evita-los/index.html",
@@ -18823,27 +18632,11 @@
     },
     {
       "file": "en/blog/como-melhorar-conteudo-multilingue-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve multilingual content: common mistakes and how to avoid them",
-      "words": 118,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-conteudo-para-baixa-visao-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve content for low vision: common mistakes and how to avoid them",
-      "words": 129,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-conteudo-para-dispositivos-moveis-erros-comuns-e-como-evita-los/index.html",
@@ -21903,15 +21696,7 @@
     },
     {
       "file": "es/blog/como-melhorar-componentes-reutilizaveis-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar componentes reutilizables: errores comunes y cómo evitarlos",
-      "words": 123,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-compressores-de-arquivos-online-erros-comuns-e-como-evita-los/index.html",
@@ -21931,15 +21716,7 @@
     },
     {
       "file": "es/blog/como-melhorar-comunicacao-entre-equipes-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar la comunicación entre equipos: errores comunes y cómo evitarlos",
-      "words": 116,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-contadores-de-palavras-erros-comuns-e-como-evita-los/index.html",
@@ -21967,27 +21744,11 @@
     },
     {
       "file": "es/blog/como-melhorar-conteudo-multilingue-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar contenido multilingüe: errores comunes y cómo evitarlos",
-      "words": 116,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-conteudo-para-baixa-visao-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar contenido para baja visión: errores comunes y cómo evitarlos",
-      "words": 121,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-conteudo-para-dispositivos-moveis-erros-comuns-e-como-evita-los/index.html",
@@ -25146,15 +24907,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-componentes-reutilizaveis-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进可复用组件：常见错误及避免方法",
-      "words": 20,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-compressores-de-arquivos-online-erros-comuns-e-como-evita-los/index.html",
@@ -25174,15 +24927,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-comunicacao-entre-equipes-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进团队间沟通：常见错误及避免方法",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-contadores-de-palavras-erros-comuns-e-como-evita-los/index.html",
@@ -25210,27 +24955,11 @@
     },
     {
       "file": "zh/blog/como-melhorar-conteudo-multilingue-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进多语言内容：常见错误及避免方法",
-      "words": 21,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-conteudo-para-baixa-visao-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进针对低视力的内容：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-conteudo-para-dispositivos-moveis-erros-comuns-e-como-evita-los/index.html",
