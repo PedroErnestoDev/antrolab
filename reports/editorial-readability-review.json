@@ -1,6 +1,6 @@
 {
   "scanned": 2586,
-  "changed": 170,
+  "changed": 166,
   "articles": [
     {
       "file": "blog/007-first-light-guia-jogo-james-bond/index.html",
@@ -2733,15 +2733,12 @@
     },
     {
       "file": "blog/como-escolher-arquivos-antigos-sem-identificacao-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher arquivos antigos sem identificação: critérios para escolher a melhor solução",
-      "words": 150,
+      "title": "Arquivos antigos sem identificação: como identificar sem risco",
+      "words": 1575,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/como-escolher-arquivos-baixados-da-internet-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -2797,15 +2794,12 @@
     },
     {
       "file": "blog/como-escolher-arquivos-duplicados-com-dados-sensiveis-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher arquivos duplicados com dados sensíveis: critérios para escolher a melhor solução",
-      "words": 152,
+      "title": "Arquivos duplicados sensíveis: apague cópias com segurança",
+      "words": 1609,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-arquivos-enviados-a-conversores-online-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -2957,15 +2951,12 @@
     },
     {
       "file": "blog/como-escolher-checklists-de-publicacao-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher checklists de publicação: critérios para escolher a melhor solução",
-      "words": 142,
+      "title": "Checklist de publicação: o que conferir antes de postar",
+      "words": 1536,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-colecoes-de-fotografias-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3005,15 +2996,12 @@
     },
     {
       "file": "blog/como-escolher-compressores-de-arquivos-online-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher compressores de arquivos online: critérios para escolher a melhor solução",
-      "words": 147,
+      "title": "Compressor de arquivos online: como escolher com segurança",
+      "words": 1581,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/como-escolher-comprovantes-digitais-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3696,15 +3684,12 @@
     },
     {
       "file": "blog/como-escolher-fotografias-de-eventos-para-compartilhar-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher fotografias de eventos para compartilhar: critérios para escolher a melhor solução",
-      "words": 153,
+      "title": "Fotos de eventos: como escolher e compartilhar sem expor",
+      "words": 1574,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-fotografias-de-imoveis-para-anuncios-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -5112,14 +5097,7 @@
     },
     {
       "file": "blog/como-melhorar-arquivos-antigos-sem-identificacao-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar arquivos antigos sem identificação: erros comuns e como evitá-los",
-      "words": 304,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/index.html",
@@ -5156,15 +5134,7 @@
     },
     {
       "file": "blog/como-melhorar-arquivos-duplicados-com-dados-sensiveis-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar arquivos duplicados com dados sensíveis: erros comuns e como evitá-los",
-      "words": 147,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-arquivos-enviados-a-conversores-online-erros-comuns-e-como-evita-los/index.html",
@@ -5306,16 +5276,7 @@
     },
     {
       "file": "blog/como-melhorar-checklists-de-publicacao-erros-comuns-e-como-evita-los/index.html",
-      "title": "5 erros no checklist de publicação e como corrigi-los",
-      "words": 233,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference",
-        "no-structured-example"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-colecoes-de-fotografias-erros-comuns-e-como-evita-los/index.html",
@@ -5355,15 +5316,7 @@
     },
     {
       "file": "blog/como-melhorar-compressores-de-arquivos-online-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar compressores de arquivos online: erros comuns e como evitá-los",
-      "words": 142,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-comprovantes-digitais-erros-comuns-e-como-evita-los/index.html",
@@ -6012,15 +5965,7 @@
     },
     {
       "file": "blog/como-melhorar-fotografias-de-eventos-para-compartilhar-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar fotografias de eventos para compartilhar: erros comuns e como evitá-los",
-      "words": 147,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-fotografias-de-imoveis-para-anuncios-erros-comuns-e-como-evita-los/index.html",
@@ -7337,15 +7282,7 @@
     },
     {
       "file": "blog/como-organizar-arquivos-antigos-sem-identificacao-passo-a-passo/index.html",
-      "title": "Como organizar arquivos antigos sem identificação: passo a passo",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-arquivos-baixados-da-internet-passo-a-passo/index.html",
@@ -7384,15 +7321,7 @@
     },
     {
       "file": "blog/como-organizar-arquivos-duplicados-com-dados-sensiveis-passo-a-passo/index.html",
-      "title": "Como organizar arquivos duplicados com dados sensíveis: passo a passo",
-      "words": 148,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-arquivos-enviados-a-conversores-online-passo-a-passo/index.html",
@@ -7534,15 +7463,7 @@
     },
     {
       "file": "blog/como-organizar-checklists-de-publicacao-passo-a-passo/index.html",
-      "title": "Como organizar checklists de publicação: passo a passo",
-      "words": 134,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-colecoes-de-fotografias-passo-a-passo/index.html",
@@ -7582,15 +7503,7 @@
     },
     {
       "file": "blog/como-organizar-compressores-de-arquivos-online-passo-a-passo/index.html",
-      "title": "Como organizar compressores de arquivos online: passo a passo",
-      "words": 141,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-comprovantes-digitais-passo-a-passo/index.html",
@@ -8239,15 +8152,7 @@
     },
     {
       "file": "blog/como-organizar-fotografias-de-eventos-para-compartilhar-passo-a-passo/index.html",
-      "title": "Como organizar fotografias de eventos para compartilhar: passo a passo",
-      "words": 149,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-fotografias-de-imoveis-para-anuncios-passo-a-passo/index.html",
@@ -9553,15 +9458,7 @@
     },
     {
       "file": "blog/como-preparar-arquivos-antigos-sem-identificacao-um-guia-pratico/index.html",
-      "title": "Como preparar arquivos antigos sem identificação: um guia prático",
-      "words": 138,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-arquivos-baixados-da-internet-um-guia-pratico/index.html",
@@ -9600,15 +9497,7 @@
     },
     {
       "file": "blog/como-preparar-arquivos-duplicados-com-dados-sensiveis-um-guia-pratico/index.html",
-      "title": "Como preparar arquivos duplicados com dados sensíveis: um guia prático",
-      "words": 138,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-arquivos-enviados-a-conversores-online-um-guia-pratico/index.html",
@@ -9750,16 +9639,7 @@
     },
     {
       "file": "blog/como-preparar-checklists-de-publicacao-um-guia-pratico/index.html",
-      "title": "Checklist de publicação para blog com 12 itens para marcar",
-      "words": 267,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference",
-        "no-structured-example"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-colecoes-de-fotografias-um-guia-pratico/index.html",
@@ -9799,15 +9679,7 @@
     },
     {
       "file": "blog/como-preparar-compressores-de-arquivos-online-um-guia-pratico/index.html",
-      "title": "Como preparar compressores de arquivos online: um guia prático",
-      "words": 137,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-comprovantes-digitais-um-guia-pratico/index.html",
@@ -10456,15 +10328,7 @@
     },
     {
       "file": "blog/como-preparar-fotografias-de-eventos-para-compartilhar-um-guia-pratico/index.html",
-      "title": "Como preparar fotografias de eventos para compartilhar: um guia prático",
-      "words": 142,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-fotografias-de-imoveis-para-anuncios-um-guia-pratico/index.html",
@@ -11803,15 +11667,7 @@
     },
     {
       "file": "blog/como-revisar-arquivos-antigos-sem-identificacao-checklist-de-qualidade/index.html",
-      "title": "Como revisar arquivos antigos sem identificação: checklist de qualidade",
-      "words": 144,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-arquivos-baixados-da-internet-checklist-de-qualidade/index.html",
@@ -11850,15 +11706,7 @@
     },
     {
       "file": "blog/como-revisar-arquivos-duplicados-com-dados-sensiveis-checklist-de-qualidade/index.html",
-      "title": "Como revisar arquivos duplicados com dados sensíveis: checklist de qualidade",
-      "words": 150,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-arquivos-enviados-a-conversores-online-checklist-de-qualidade/index.html",
@@ -12000,15 +11848,7 @@
     },
     {
       "file": "blog/como-revisar-checklists-de-publicacao-checklist-de-qualidade/index.html",
-      "title": "Como revisar checklists de publicação: checklist de qualidade",
-      "words": 136,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-colecoes-de-fotografias-checklist-de-qualidade/index.html",
@@ -12048,15 +11888,7 @@
     },
     {
       "file": "blog/como-revisar-compressores-de-arquivos-online-checklist-de-qualidade/index.html",
-      "title": "Como revisar compressores de arquivos online: checklist de qualidade",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-comprovantes-digitais-checklist-de-qualidade/index.html",
@@ -12705,15 +12537,7 @@
     },
     {
       "file": "blog/como-revisar-fotografias-de-eventos-para-compartilhar-checklist-de-qualidade/index.html",
-      "title": "Como revisar fotografias de eventos para compartilhar: checklist de qualidade",
-      "words": 144,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-fotografias-de-imoveis-para-anuncios-checklist-de-qualidade/index.html",
@@ -19058,15 +18882,7 @@
     },
     {
       "file": "en/blog/como-melhorar-arquivos-antigos-sem-identificacao-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve old files without identification: common mistakes and how to avoid them",
-      "words": 119,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/index.html",
@@ -19105,15 +18921,7 @@
     },
     {
       "file": "en/blog/como-melhorar-arquivos-duplicados-com-dados-sensiveis-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve duplicate files with sensitive data: common mistakes and how to avoid them",
-      "words": 119,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-arquivos-enviados-a-conversores-online-erros-comuns-e-como-evita-los/index.html",
@@ -19255,15 +19063,7 @@
     },
     {
       "file": "en/blog/como-melhorar-checklists-de-publicacao-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve publishing checklists: common mistakes and how to avoid them",
-      "words": 120,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-colecoes-de-fotografias-erros-comuns-e-como-evita-los/index.html",
@@ -19303,15 +19103,7 @@
     },
     {
       "file": "en/blog/como-melhorar-compressores-de-arquivos-online-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve online file compressors: common mistakes and how to avoid them",
-      "words": 116,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-comprovantes-digitais-erros-comuns-e-como-evita-los/index.html",
@@ -19960,15 +19752,7 @@
     },
     {
       "file": "en/blog/como-melhorar-fotografias-de-eventos-para-compartilhar-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve event photographs for sharing: common mistakes and how to avoid them",
-      "words": 123,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-fotografias-de-imoveis-para-anuncios-erros-comuns-e-como-evita-los/index.html",
@@ -22304,15 +22088,7 @@
     },
     {
       "file": "es/blog/como-melhorar-arquivos-antigos-sem-identificacao-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar archivos antiguos sin identificación: errores comunes y cómo evitarlos",
-      "words": 108,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/index.html",
@@ -22351,15 +22127,7 @@
     },
     {
       "file": "es/blog/como-melhorar-arquivos-duplicados-com-dados-sensiveis-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar archivos duplicados con datos sensibles: errores comunes y cómo evitarlos",
-      "words": 111,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-arquivos-enviados-a-conversores-online-erros-comuns-e-como-evita-los/index.html",
@@ -22501,15 +22269,7 @@
     },
     {
       "file": "es/blog/como-melhorar-checklists-de-publicacao-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar listas de verificación de publicación: errores comunes y cómo evitarlos",
-      "words": 118,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-colecoes-de-fotografias-erros-comuns-e-como-evita-los/index.html",
@@ -22549,15 +22309,7 @@
     },
     {
       "file": "es/blog/como-melhorar-compressores-de-arquivos-online-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar compresores de archivos en línea: errores comunes y cómo evitarlos",
-      "words": 114,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-comprovantes-digitais-erros-comuns-e-como-evita-los/index.html",
@@ -23206,15 +22958,7 @@
     },
     {
       "file": "es/blog/como-melhorar-fotografias-de-eventos-para-compartilhar-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar fotografías de eventos para compartir: errores comunes y cómo evitarlos",
-      "words": 117,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-fotografias-de-imoveis-para-anuncios-erros-comuns-e-como-evita-los/index.html",
@@ -25649,15 +25393,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-arquivos-antigos-sem-identificacao-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进没有标识的旧文件：常见错误及如何避免",
-      "words": 20,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/index.html",
@@ -25696,15 +25432,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-arquivos-duplicados-com-dados-sensiveis-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进包含敏感数据的重复文件：常见错误及避免方法",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-arquivos-enviados-a-conversores-online-erros-comuns-e-como-evita-los/index.html",
@@ -25846,15 +25574,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-checklists-de-publicacao-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进发布检查清单：常见错误及避免方法",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-colecoes-de-fotografias-erros-comuns-e-como-evita-los/index.html",
@@ -25894,15 +25614,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-compressores-de-arquivos-online-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进在线文件压缩工具：常见错误及避免方法",
-      "words": 21,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-comprovantes-digitais-erros-comuns-e-como-evita-los/index.html",
@@ -26551,15 +26263,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-fotografias-de-eventos-para-compartilhar-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进用于分享的活动照片：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-fotografias-de-imoveis-para-anuncios-erros-comuns-e-como-evita-los/index.html",

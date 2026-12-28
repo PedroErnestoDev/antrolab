@@ -1,16 +1,11 @@
 {
-  "generatedAt": "2026-12-27T10:31:33.065Z",
+  "generatedAt": "2026-12-28T11:37:45.410Z",
   "rule": "Slug termina em -criterios-para-escolher-a-melhor-solucao, exceto artigos consolidados reescritos com marcador ANTROLAB-CONSOLIDADO e 800+ palavras visiveis",
-  "quarantinedCount": 179,
+  "quarantinedCount": 174,
   "pages": [
     {
       "slug": "como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-arquivos-antigos-sem-identificacao-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-arquivos-antigos-sem-identificacao-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
@@ -21,11 +16,6 @@
     {
       "slug": "como-escolher-arquivos-de-trabalho-remoto-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-arquivos-de-trabalho-remoto-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-arquivos-duplicados-com-dados-sensiveis-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-arquivos-duplicados-com-dados-sensiveis-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
@@ -84,11 +74,6 @@
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
-      "slug": "como-escolher-checklists-de-publicacao-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-checklists-de-publicacao-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
       "slug": "como-escolher-colecoes-de-fotografias-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-colecoes-de-fotografias-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
@@ -101,11 +86,6 @@
     {
       "slug": "como-escolher-componentes-reutilizaveis-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-componentes-reutilizaveis-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-compressores-de-arquivos-online-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-compressores-de-arquivos-online-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
@@ -366,11 +346,6 @@
     {
       "slug": "como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-fotografias-de-eventos-para-compartilhar-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-fotografias-de-eventos-para-compartilhar-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {

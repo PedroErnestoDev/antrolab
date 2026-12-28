@@ -2,20 +2,22 @@
   "summary": {
     "articlePagesScanned": 1662,
     "issueCounts": {
-      "thin-content-review": 1112,
-      "description-length": 169,
-      "article-content-missing": 88,
-      "no-images-review": 266,
-      "no-internal-blog-links": 88,
+      "thin-content-review": 1109,
+      "description-length": 165,
+      "article-content-missing": 108,
+      "no-images-review": 281,
+      "no-internal-blog-links": 108,
+      "missing-description": 20,
+      "canonical-mismatch": 20,
       "duplicate-title": 1,
       "duplicate-description": 39,
       "duplicate-body": 1
     },
-    "noindexPages": 400,
+    "noindexPages": 415,
     "pagesMissingFromSitemap": 0,
-    "noindexPagesCorrectlyExcludedFromSitemap": 400,
-    "pagesWithImages": 1262,
-    "pagesBelow250Words": 1112,
+    "noindexPagesCorrectlyExcludedFromSitemap": 415,
+    "pagesWithImages": 1247,
+    "pagesBelow250Words": 1109,
     "duplicateTitleGroups": 1,
     "duplicateDescriptionGroups": 39,
     "duplicateBodyGroups": 1
@@ -649,20 +651,6 @@
       "url": "/blog/como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao/"
     },
     {
-      "type": "description-length",
-      "url": "/blog/como-escolher-arquivos-antigos-sem-identificacao-criterios-para-escolher-a-melhor-solucao/",
-      "length": 66
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-arquivos-antigos-sem-identificacao-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-arquivos-antigos-sem-identificacao-criterios-para-escolher-a-melhor-solucao/",
-      "words": 150
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/como-escolher-arquivos-compartilhados-na-nuvem-criterios-para-escolher-a-melhor-solucao/"
     },
@@ -679,15 +667,6 @@
       "type": "thin-content-review",
       "url": "/blog/como-escolher-arquivos-de-trabalho-remoto-criterios-para-escolher-a-melhor-solucao/",
       "words": 153
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-arquivos-duplicados-com-dados-sensiveis-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-arquivos-duplicados-com-dados-sensiveis-criterios-para-escolher-a-melhor-solucao/",
-      "words": 152
     },
     {
       "type": "no-images-review",
@@ -790,15 +769,6 @@
     },
     {
       "type": "no-images-review",
-      "url": "/blog/como-escolher-checklists-de-publicacao-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-checklists-de-publicacao-criterios-para-escolher-a-melhor-solucao/",
-      "words": 142
-    },
-    {
-      "type": "no-images-review",
       "url": "/blog/como-escolher-colecoes-de-fotografias-criterios-para-escolher-a-melhor-solucao/"
     },
     {
@@ -823,20 +793,6 @@
       "type": "thin-content-review",
       "url": "/blog/como-escolher-componentes-reutilizaveis-criterios-para-escolher-a-melhor-solucao/",
       "words": 155
-    },
-    {
-      "type": "description-length",
-      "url": "/blog/como-escolher-compressores-de-arquivos-online-criterios-para-escolher-a-melhor-solucao/",
-      "length": 68
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-compressores-de-arquivos-online-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-compressores-de-arquivos-online-criterios-para-escolher-a-melhor-solucao/",
-      "words": 147
     },
     {
       "type": "description-length",
@@ -1370,15 +1326,6 @@
       "type": "thin-content-review",
       "url": "/blog/como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao/",
       "words": 149
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-fotografias-de-eventos-para-compartilhar-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-fotografias-de-eventos-para-compartilhar-criterios-para-escolher-a-melhor-solucao/",
-      "words": 153
     },
     {
       "type": "no-images-review",
@@ -2541,6 +2488,32 @@
       "url": "/blog/como-melhorar-arquivamento-de-materiais-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-arquivos-antigos-sem-identificacao-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-arquivos-antigos-sem-identificacao-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-antigos-sem-identificacao-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-arquivos-antigos-sem-identificacao-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-arquivos-antigos-sem-identificacao-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "thin-content-review",
+      "url": "/blog/como-melhorar-arquivos-antigos-sem-identificacao-erros-comuns-e-como-evita-los/",
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-arquivos-antigos-sem-identificacao-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "article-content-missing",
       "url": "/blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/"
     },
@@ -2597,9 +2570,30 @@
       "url": "/blog/como-melhorar-arquivos-digitais-para-impressao-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-arquivos-duplicados-com-dados-sensiveis-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-arquivos-duplicados-com-dados-sensiveis-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-duplicados-com-dados-sensiveis-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-arquivos-duplicados-com-dados-sensiveis-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-arquivos-duplicados-com-dados-sensiveis-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-arquivos-duplicados-com-dados-sensiveis-erros-comuns-e-como-evita-los/",
-      "words": 147
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-arquivos-duplicados-com-dados-sensiveis-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -2691,9 +2685,30 @@
       "words": 137
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-checklists-de-publicacao-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-checklists-de-publicacao-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-checklists-de-publicacao-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-checklists-de-publicacao-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-checklists-de-publicacao-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-checklists-de-publicacao-erros-comuns-e-como-evita-los/",
-      "words": 233
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-checklists-de-publicacao-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -2716,9 +2731,30 @@
       "words": 149
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-compressores-de-arquivos-online-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-compressores-de-arquivos-online-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-compressores-de-arquivos-online-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-compressores-de-arquivos-online-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-compressores-de-arquivos-online-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-compressores-de-arquivos-online-erros-comuns-e-como-evita-los/",
-      "words": 142
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-compressores-de-arquivos-online-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -3108,14 +3144,30 @@
       "url": "/blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/"
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-fotografias-de-eventos-para-compartilhar-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-melhorar-fotografias-de-eventos-para-compartilhar-erros-comuns-e-como-evita-los/",
-      "length": 66
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fotografias-de-eventos-para-compartilhar-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-fotografias-de-eventos-para-compartilhar-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-fotografias-de-eventos-para-compartilhar-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-fotografias-de-eventos-para-compartilhar-erros-comuns-e-como-evita-los/",
-      "words": 147
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-fotografias-de-eventos-para-compartilhar-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -3925,9 +3977,30 @@
       "url": "/blog/como-organizar-arquivamento-de-materiais-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-arquivos-antigos-sem-identificacao-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-arquivos-antigos-sem-identificacao-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-antigos-sem-identificacao-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-arquivos-antigos-sem-identificacao-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-arquivos-antigos-sem-identificacao-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-arquivos-antigos-sem-identificacao-passo-a-passo/",
-      "words": 146
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-arquivos-antigos-sem-identificacao-passo-a-passo/"
     },
     {
       "type": "article-content-missing",
@@ -3991,9 +4064,30 @@
       "url": "/blog/como-organizar-arquivos-digitais-para-impressao-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-arquivos-duplicados-com-dados-sensiveis-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-arquivos-duplicados-com-dados-sensiveis-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-duplicados-com-dados-sensiveis-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-arquivos-duplicados-com-dados-sensiveis-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-arquivos-duplicados-com-dados-sensiveis-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-arquivos-duplicados-com-dados-sensiveis-passo-a-passo/",
-      "words": 148
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-arquivos-duplicados-com-dados-sensiveis-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -4090,9 +4184,30 @@
       "words": 136
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-checklists-de-publicacao-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-checklists-de-publicacao-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-checklists-de-publicacao-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-checklists-de-publicacao-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-checklists-de-publicacao-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-checklists-de-publicacao-passo-a-passo/",
-      "words": 134
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-checklists-de-publicacao-passo-a-passo/"
     },
     {
       "type": "description-length",
@@ -4115,9 +4230,30 @@
       "words": 141
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-compressores-de-arquivos-online-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-compressores-de-arquivos-online-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-compressores-de-arquivos-online-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-compressores-de-arquivos-online-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-compressores-de-arquivos-online-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-compressores-de-arquivos-online-passo-a-passo/",
-      "words": 141
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-compressores-de-arquivos-online-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -4512,9 +4648,30 @@
       "url": "/blog/como-organizar-fotografias-antigas-digitalizadas-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-fotografias-de-eventos-para-compartilhar-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-fotografias-de-eventos-para-compartilhar-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fotografias-de-eventos-para-compartilhar-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-fotografias-de-eventos-para-compartilhar-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-fotografias-de-eventos-para-compartilhar-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-fotografias-de-eventos-para-compartilhar-passo-a-passo/",
-      "words": 149
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-fotografias-de-eventos-para-compartilhar-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -5304,9 +5461,30 @@
       "url": "/blog/como-preparar-arquivamento-de-materiais-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-arquivos-antigos-sem-identificacao-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-arquivos-antigos-sem-identificacao-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-antigos-sem-identificacao-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-arquivos-antigos-sem-identificacao-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-arquivos-antigos-sem-identificacao-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-arquivos-antigos-sem-identificacao-um-guia-pratico/",
-      "words": 138
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-arquivos-antigos-sem-identificacao-um-guia-pratico/"
     },
     {
       "type": "article-content-missing",
@@ -5370,9 +5548,30 @@
       "url": "/blog/como-preparar-arquivos-digitais-para-impressao-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-arquivos-duplicados-com-dados-sensiveis-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-arquivos-duplicados-com-dados-sensiveis-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-duplicados-com-dados-sensiveis-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-arquivos-duplicados-com-dados-sensiveis-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-arquivos-duplicados-com-dados-sensiveis-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-arquivos-duplicados-com-dados-sensiveis-um-guia-pratico/",
-      "words": 138
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-arquivos-duplicados-com-dados-sensiveis-um-guia-pratico/"
     },
     {
       "type": "description-length",
@@ -5469,6 +5668,32 @@
       "words": 125
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-checklists-de-publicacao-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-checklists-de-publicacao-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-checklists-de-publicacao-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-checklists-de-publicacao-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-checklists-de-publicacao-um-guia-pratico/"
+    },
+    {
+      "type": "thin-content-review",
+      "url": "/blog/como-preparar-checklists-de-publicacao-um-guia-pratico/",
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-checklists-de-publicacao-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-colecoes-de-fotografias-um-guia-pratico/",
       "words": 137
@@ -5484,14 +5709,30 @@
       "words": 135
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-preparar-compressores-de-arquivos-online-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-preparar-compressores-de-arquivos-online-um-guia-pratico/",
-      "length": 65
+      "canonical": "https://antrolab.com.br/blog/como-escolher-compressores-de-arquivos-online-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-compressores-de-arquivos-online-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-compressores-de-arquivos-online-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-compressores-de-arquivos-online-um-guia-pratico/",
-      "words": 137
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-compressores-de-arquivos-online-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -5876,9 +6117,30 @@
       "url": "/blog/como-preparar-fotografias-antigas-digitalizadas-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-fotografias-de-eventos-para-compartilhar-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-fotografias-de-eventos-para-compartilhar-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fotografias-de-eventos-para-compartilhar-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-fotografias-de-eventos-para-compartilhar-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-fotografias-de-eventos-para-compartilhar-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-fotografias-de-eventos-para-compartilhar-um-guia-pratico/",
-      "words": 142
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-fotografias-de-eventos-para-compartilhar-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -6668,9 +6930,30 @@
       "url": "/blog/como-revisar-arquivamento-de-materiais-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-arquivos-antigos-sem-identificacao-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-arquivos-antigos-sem-identificacao-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-antigos-sem-identificacao-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-arquivos-antigos-sem-identificacao-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-arquivos-antigos-sem-identificacao-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-arquivos-antigos-sem-identificacao-checklist-de-qualidade/",
-      "words": 144
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-arquivos-antigos-sem-identificacao-checklist-de-qualidade/"
     },
     {
       "type": "article-content-missing",
@@ -6734,9 +7017,30 @@
       "url": "/blog/como-revisar-arquivos-digitais-para-impressao-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-arquivos-duplicados-com-dados-sensiveis-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-arquivos-duplicados-com-dados-sensiveis-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-duplicados-com-dados-sensiveis-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-arquivos-duplicados-com-dados-sensiveis-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-arquivos-duplicados-com-dados-sensiveis-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-arquivos-duplicados-com-dados-sensiveis-checklist-de-qualidade/",
-      "words": 150
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-arquivos-duplicados-com-dados-sensiveis-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -6838,9 +7142,30 @@
       "words": 133
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-checklists-de-publicacao-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-checklists-de-publicacao-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-checklists-de-publicacao-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-checklists-de-publicacao-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-checklists-de-publicacao-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-checklists-de-publicacao-checklist-de-qualidade/",
-      "words": 136
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-checklists-de-publicacao-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -6858,9 +7183,30 @@
       "words": 146
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-compressores-de-arquivos-online-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-compressores-de-arquivos-online-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-compressores-de-arquivos-online-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-compressores-de-arquivos-online-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-compressores-de-arquivos-online-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-compressores-de-arquivos-online-checklist-de-qualidade/",
-      "words": 146
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-compressores-de-arquivos-online-checklist-de-qualidade/"
     },
     {
       "type": "description-length",
@@ -7265,9 +7611,30 @@
       "url": "/blog/como-revisar-fotografias-antigas-digitalizadas-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-fotografias-de-eventos-para-compartilhar-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-fotografias-de-eventos-para-compartilhar-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fotografias-de-eventos-para-compartilhar-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-fotografias-de-eventos-para-compartilhar-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-fotografias-de-eventos-para-compartilhar-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-fotografias-de-eventos-para-compartilhar-checklist-de-qualidade/",
-      "words": 144
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-fotografias-de-eventos-para-compartilhar-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -8203,17 +8570,22 @@
         "/blog/como-melhorar-apostilas-para-leitura-em-celular-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-apresentacoes-exportadas-em-pdf-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivamento-de-materiais-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-arquivos-antigos-sem-identificacao-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-compactados-zip-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-digitais-para-impressao-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-arquivos-duplicados-com-dados-sensiveis-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-estaticos-de-um-site-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-pdf-acessiveis-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-checklists-de-publicacao-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-compressores-de-arquivos-online-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-conteudo-com-espacos-duplicados-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-contraste-de-cores-em-interfaces-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-conversores-de-formatos-digitais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-descricoes-de-produtos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-fotografias-de-eventos-para-compartilhar-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-de-produtos-para-lojas-virtuais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-ambientes-de-trabalho-erros-comuns-e-como-evita-los/",
@@ -8225,17 +8597,22 @@
         "/blog/como-organizar-apostilas-para-leitura-em-celular-passo-a-passo/",
         "/blog/como-organizar-apresentacoes-exportadas-em-pdf-passo-a-passo/",
         "/blog/como-organizar-arquivamento-de-materiais-passo-a-passo/",
+        "/blog/como-organizar-arquivos-antigos-sem-identificacao-passo-a-passo/",
         "/blog/como-organizar-arquivos-baixados-da-internet-passo-a-passo/",
         "/blog/como-organizar-arquivos-compactados-zip-passo-a-passo/",
         "/blog/como-organizar-arquivos-digitais-para-impressao-passo-a-passo/",
+        "/blog/como-organizar-arquivos-duplicados-com-dados-sensiveis-passo-a-passo/",
         "/blog/como-organizar-arquivos-estaticos-de-um-site-passo-a-passo/",
         "/blog/como-organizar-arquivos-pdf-acessiveis-passo-a-passo/",
+        "/blog/como-organizar-checklists-de-publicacao-passo-a-passo/",
+        "/blog/como-organizar-compressores-de-arquivos-online-passo-a-passo/",
         "/blog/como-organizar-conteudo-com-espacos-duplicados-passo-a-passo/",
         "/blog/como-organizar-contraste-de-cores-em-interfaces-passo-a-passo/",
         "/blog/como-organizar-conversores-de-formatos-digitais-passo-a-passo/",
         "/blog/como-organizar-descricoes-de-produtos-passo-a-passo/",
         "/blog/como-organizar-estrutura-semantica-de-artigos-passo-a-passo/",
         "/blog/como-organizar-fotografias-antigas-digitalizadas-passo-a-passo/",
+        "/blog/como-organizar-fotografias-de-eventos-para-compartilhar-passo-a-passo/",
         "/blog/como-organizar-fotografias-de-produtos-para-lojas-virtuais-passo-a-passo/",
         "/blog/como-organizar-organizacao-de-projetos-pessoais-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-ambientes-de-trabalho-passo-a-passo/",
@@ -8247,17 +8624,22 @@
         "/blog/como-preparar-apostilas-para-leitura-em-celular-um-guia-pratico/",
         "/blog/como-preparar-apresentacoes-exportadas-em-pdf-um-guia-pratico/",
         "/blog/como-preparar-arquivamento-de-materiais-um-guia-pratico/",
+        "/blog/como-preparar-arquivos-antigos-sem-identificacao-um-guia-pratico/",
         "/blog/como-preparar-arquivos-baixados-da-internet-um-guia-pratico/",
         "/blog/como-preparar-arquivos-compactados-zip-um-guia-pratico/",
         "/blog/como-preparar-arquivos-digitais-para-impressao-um-guia-pratico/",
+        "/blog/como-preparar-arquivos-duplicados-com-dados-sensiveis-um-guia-pratico/",
         "/blog/como-preparar-arquivos-estaticos-de-um-site-um-guia-pratico/",
         "/blog/como-preparar-arquivos-pdf-acessiveis-um-guia-pratico/",
+        "/blog/como-preparar-checklists-de-publicacao-um-guia-pratico/",
+        "/blog/como-preparar-compressores-de-arquivos-online-um-guia-pratico/",
         "/blog/como-preparar-conteudo-com-espacos-duplicados-um-guia-pratico/",
         "/blog/como-preparar-contraste-de-cores-em-interfaces-um-guia-pratico/",
         "/blog/como-preparar-conversores-de-formatos-digitais-um-guia-pratico/",
         "/blog/como-preparar-descricoes-de-produtos-um-guia-pratico/",
         "/blog/como-preparar-estrutura-semantica-de-artigos-um-guia-pratico/",
         "/blog/como-preparar-fotografias-antigas-digitalizadas-um-guia-pratico/",
+        "/blog/como-preparar-fotografias-de-eventos-para-compartilhar-um-guia-pratico/",
         "/blog/como-preparar-fotografias-de-produtos-para-lojas-virtuais-um-guia-pratico/",
         "/blog/como-preparar-organizacao-de-projetos-pessoais-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-ambientes-de-trabalho-um-guia-pratico/",
@@ -8269,17 +8651,22 @@
         "/blog/como-revisar-apostilas-para-leitura-em-celular-checklist-de-qualidade/",
         "/blog/como-revisar-apresentacoes-exportadas-em-pdf-checklist-de-qualidade/",
         "/blog/como-revisar-arquivamento-de-materiais-checklist-de-qualidade/",
+        "/blog/como-revisar-arquivos-antigos-sem-identificacao-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-baixados-da-internet-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-compactados-zip-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-digitais-para-impressao-checklist-de-qualidade/",
+        "/blog/como-revisar-arquivos-duplicados-com-dados-sensiveis-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-estaticos-de-um-site-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-pdf-acessiveis-checklist-de-qualidade/",
+        "/blog/como-revisar-checklists-de-publicacao-checklist-de-qualidade/",
+        "/blog/como-revisar-compressores-de-arquivos-online-checklist-de-qualidade/",
         "/blog/como-revisar-conteudo-com-espacos-duplicados-checklist-de-qualidade/",
         "/blog/como-revisar-contraste-de-cores-em-interfaces-checklist-de-qualidade/",
         "/blog/como-revisar-conversores-de-formatos-digitais-checklist-de-qualidade/",
         "/blog/como-revisar-descricoes-de-produtos-checklist-de-qualidade/",
         "/blog/como-revisar-estrutura-semantica-de-artigos-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-antigas-digitalizadas-checklist-de-qualidade/",
+        "/blog/como-revisar-fotografias-de-eventos-para-compartilhar-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-de-produtos-para-lojas-virtuais-checklist-de-qualidade/",
         "/blog/como-revisar-organizacao-de-projetos-pessoais-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-ambientes-de-trabalho-checklist-de-qualidade/",
@@ -8318,7 +8705,6 @@
       "type": "duplicate-description",
       "urls": [
         "/blog/como-escolher-arquivos-compartilhados-na-nuvem-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-arquivos-duplicados-com-dados-sensiveis-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-compartilhamento-de-pastas-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-documentos-antes-de-compartilhar-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-documentos-compartilhados-em-equipe-criterios-para-escolher-a-melhor-solucao/",
@@ -8407,7 +8793,6 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-escolher-checklists-de-publicacao-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-comunicacao-entre-equipes-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-curriculos-e-cartas-de-apresentacao-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-estrutura-de-artigos-longos-criterios-para-escolher-a-melhor-solucao/",
@@ -8461,7 +8846,6 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-escolher-fotografias-de-eventos-para-compartilhar-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-fotografias-de-imoveis-para-anuncios-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-fotos-de-perfil-profissional-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-fotos-para-anuncios-classificados-criterios-para-escolher-a-melhor-solucao/",
@@ -8690,17 +9074,22 @@
         "/blog/como-melhorar-apostilas-para-leitura-em-celular-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-apresentacoes-exportadas-em-pdf-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivamento-de-materiais-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-arquivos-antigos-sem-identificacao-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-compactados-zip-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-digitais-para-impressao-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-arquivos-duplicados-com-dados-sensiveis-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-estaticos-de-um-site-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-pdf-acessiveis-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-checklists-de-publicacao-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-compressores-de-arquivos-online-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-conteudo-com-espacos-duplicados-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-contraste-de-cores-em-interfaces-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-conversores-de-formatos-digitais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-descricoes-de-produtos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-fotografias-de-eventos-para-compartilhar-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-de-produtos-para-lojas-virtuais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-ambientes-de-trabalho-erros-comuns-e-como-evita-los/",
@@ -8712,17 +9101,22 @@
         "/blog/como-organizar-apostilas-para-leitura-em-celular-passo-a-passo/",
         "/blog/como-organizar-apresentacoes-exportadas-em-pdf-passo-a-passo/",
         "/blog/como-organizar-arquivamento-de-materiais-passo-a-passo/",
+        "/blog/como-organizar-arquivos-antigos-sem-identificacao-passo-a-passo/",
         "/blog/como-organizar-arquivos-baixados-da-internet-passo-a-passo/",
         "/blog/como-organizar-arquivos-compactados-zip-passo-a-passo/",
         "/blog/como-organizar-arquivos-digitais-para-impressao-passo-a-passo/",
+        "/blog/como-organizar-arquivos-duplicados-com-dados-sensiveis-passo-a-passo/",
         "/blog/como-organizar-arquivos-estaticos-de-um-site-passo-a-passo/",
         "/blog/como-organizar-arquivos-pdf-acessiveis-passo-a-passo/",
+        "/blog/como-organizar-checklists-de-publicacao-passo-a-passo/",
+        "/blog/como-organizar-compressores-de-arquivos-online-passo-a-passo/",
         "/blog/como-organizar-conteudo-com-espacos-duplicados-passo-a-passo/",
         "/blog/como-organizar-contraste-de-cores-em-interfaces-passo-a-passo/",
         "/blog/como-organizar-conversores-de-formatos-digitais-passo-a-passo/",
         "/blog/como-organizar-descricoes-de-produtos-passo-a-passo/",
         "/blog/como-organizar-estrutura-semantica-de-artigos-passo-a-passo/",
         "/blog/como-organizar-fotografias-antigas-digitalizadas-passo-a-passo/",
+        "/blog/como-organizar-fotografias-de-eventos-para-compartilhar-passo-a-passo/",
         "/blog/como-organizar-fotografias-de-produtos-para-lojas-virtuais-passo-a-passo/",
         "/blog/como-organizar-organizacao-de-projetos-pessoais-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-ambientes-de-trabalho-passo-a-passo/",
@@ -8734,17 +9128,22 @@
         "/blog/como-preparar-apostilas-para-leitura-em-celular-um-guia-pratico/",
         "/blog/como-preparar-apresentacoes-exportadas-em-pdf-um-guia-pratico/",
         "/blog/como-preparar-arquivamento-de-materiais-um-guia-pratico/",
+        "/blog/como-preparar-arquivos-antigos-sem-identificacao-um-guia-pratico/",
         "/blog/como-preparar-arquivos-baixados-da-internet-um-guia-pratico/",
         "/blog/como-preparar-arquivos-compactados-zip-um-guia-pratico/",
         "/blog/como-preparar-arquivos-digitais-para-impressao-um-guia-pratico/",
+        "/blog/como-preparar-arquivos-duplicados-com-dados-sensiveis-um-guia-pratico/",
         "/blog/como-preparar-arquivos-estaticos-de-um-site-um-guia-pratico/",
         "/blog/como-preparar-arquivos-pdf-acessiveis-um-guia-pratico/",
+        "/blog/como-preparar-checklists-de-publicacao-um-guia-pratico/",
+        "/blog/como-preparar-compressores-de-arquivos-online-um-guia-pratico/",
         "/blog/como-preparar-conteudo-com-espacos-duplicados-um-guia-pratico/",
         "/blog/como-preparar-contraste-de-cores-em-interfaces-um-guia-pratico/",
         "/blog/como-preparar-conversores-de-formatos-digitais-um-guia-pratico/",
         "/blog/como-preparar-descricoes-de-produtos-um-guia-pratico/",
         "/blog/como-preparar-estrutura-semantica-de-artigos-um-guia-pratico/",
         "/blog/como-preparar-fotografias-antigas-digitalizadas-um-guia-pratico/",
+        "/blog/como-preparar-fotografias-de-eventos-para-compartilhar-um-guia-pratico/",
         "/blog/como-preparar-fotografias-de-produtos-para-lojas-virtuais-um-guia-pratico/",
         "/blog/como-preparar-organizacao-de-projetos-pessoais-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-ambientes-de-trabalho-um-guia-pratico/",
@@ -8756,17 +9155,22 @@
         "/blog/como-revisar-apostilas-para-leitura-em-celular-checklist-de-qualidade/",
         "/blog/como-revisar-apresentacoes-exportadas-em-pdf-checklist-de-qualidade/",
         "/blog/como-revisar-arquivamento-de-materiais-checklist-de-qualidade/",
+        "/blog/como-revisar-arquivos-antigos-sem-identificacao-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-baixados-da-internet-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-compactados-zip-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-digitais-para-impressao-checklist-de-qualidade/",
+        "/blog/como-revisar-arquivos-duplicados-com-dados-sensiveis-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-estaticos-de-um-site-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-pdf-acessiveis-checklist-de-qualidade/",
+        "/blog/como-revisar-checklists-de-publicacao-checklist-de-qualidade/",
+        "/blog/como-revisar-compressores-de-arquivos-online-checklist-de-qualidade/",
         "/blog/como-revisar-conteudo-com-espacos-duplicados-checklist-de-qualidade/",
         "/blog/como-revisar-contraste-de-cores-em-interfaces-checklist-de-qualidade/",
         "/blog/como-revisar-conversores-de-formatos-digitais-checklist-de-qualidade/",
         "/blog/como-revisar-descricoes-de-produtos-checklist-de-qualidade/",
         "/blog/como-revisar-estrutura-semantica-de-artigos-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-antigas-digitalizadas-checklist-de-qualidade/",
+        "/blog/como-revisar-fotografias-de-eventos-para-compartilhar-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-de-produtos-para-lojas-virtuais-checklist-de-qualidade/",
         "/blog/como-revisar-organizacao-de-projetos-pessoais-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-ambientes-de-trabalho-checklist-de-qualidade/",
@@ -12738,18 +13142,18 @@
     },
     {
       "url": "/blog/como-escolher-arquivos-antigos-sem-identificacao-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher arquivos antigos sem identificação: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher arquivos antigos sem identificação: critérios para escolher a melhor solução",
-      "description": "Use o aplicativo de origem quando conseguir identificar o formato.",
+      "title": "Arquivos antigos sem identificação: como identificar sem risco | AntroLab",
+      "h1": "Arquivos antigos sem identificação: como identificar sem risco",
+      "description": "Identifique arquivo antigo sem nome ou extensão sem abrir direto: cópia, antivírus, assinatura, metadados e critérios para converter ou descartar.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-antigos-sem-identificacao-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 150,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1575,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 7,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "d9e91022"
+      "inSitemap": true,
+      "bodyFingerprint": "e8c32892"
     },
     {
       "url": "/blog/como-escolher-arquivos-baixados-da-internet-criterios-para-escolher-a-melhor-solucao/",
@@ -12828,18 +13232,18 @@
     },
     {
       "url": "/blog/como-escolher-arquivos-duplicados-com-dados-sensiveis-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher arquivos duplicados com dados sensíveis: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher arquivos duplicados com dados sensíveis: critérios para escolher a melhor solução",
-      "description": "Compare as opções a partir de três tarefas concretas: consultar, sugerir uma alteração e recuperar uma versão. Use o nível de acesso previsto para cada...",
+      "title": "Arquivos duplicados sensíveis: apague cópias com segurança | AntroLab",
+      "h1": "Arquivos duplicados sensíveis: apague cópias com segurança",
+      "description": "Encontre duplicados de documentos, extratos e fotos de RG, preserve o original certo e apague cópias sem enviar dados a sites desconhecidos.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-duplicados-com-dados-sensiveis-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 152,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1609,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "a555c998"
+      "inSitemap": true,
+      "bodyFingerprint": "e3efdccf"
     },
     {
       "url": "/blog/como-escolher-arquivos-enviados-a-conversores-online-criterios-para-escolher-a-melhor-solucao/",
@@ -13038,18 +13442,18 @@
     },
     {
       "url": "/blog/como-escolher-checklists-de-publicacao-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher checklists de publicação: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher checklists de publicação: critérios para escolher a melhor solução",
-      "description": "Compare duas redações dando a um leitor a mesma tarefa. Veja em qual versão ele encontra a resposta e consegue explicar o passo seguinte com menos...",
+      "title": "Checklist de publicação: o que conferir antes de postar | AntroLab",
+      "h1": "Checklist de publicação: o que conferir antes de postar",
+      "description": "Monte um checklist de publicação para blog, redes e loja: título, fatos, links, imagem, acessibilidade e teste no celular antes de apertar publicar.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-checklists-de-publicacao-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 142,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1536,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 9,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "c32b367e"
+      "inSitemap": true,
+      "bodyFingerprint": "c24fea36"
     },
     {
       "url": "/blog/como-escolher-colecoes-de-fotografias-criterios-para-escolher-a-melhor-solucao/",
@@ -13098,18 +13502,18 @@
     },
     {
       "url": "/blog/como-escolher-compressores-de-arquivos-online-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher compressores de arquivos online: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher compressores de arquivos online: critérios para escolher a melhor solução",
-      "description": "Compare tamanho final e qualidade quando houver perda de informação.",
+      "title": "Compressor de arquivos online: como escolher com segurança | AntroLab",
+      "h1": "Compressor de arquivos online: como escolher com segurança",
+      "description": "Compare compressor online e offline por privacidade, formato, limite e segurança, e aprenda quando ZIP basta e quando não enviar arquivo ao servidor.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-compressores-de-arquivos-online-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 147,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1581,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 8,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "f7f7bc29"
+      "inSitemap": true,
+      "bodyFingerprint": "ffd3508"
     },
     {
       "url": "/blog/como-escolher-comprovantes-digitais-criterios-para-escolher-a-melhor-solucao/",
@@ -13983,18 +14387,18 @@
     },
     {
       "url": "/blog/como-escolher-fotografias-de-eventos-para-compartilhar-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher fotografias de eventos para compartilhar: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher fotografias de eventos para compartilhar: critérios para escolher a melhor solução",
-      "description": "Compare os candidatos lado a lado no tamanho de publicação. Verifique se o detalhe que motivou a escolha da foto sobrevive ao corte e à redução. Considere...",
+      "title": "Fotos de eventos: como escolher e compartilhar sem expor | AntroLab",
+      "h1": "Fotos de eventos: como escolher e compartilhar sem expor",
+      "description": "Aprenda a selecionar, organizar e compartilhar fotos de festa, formatura e empresa com consentimento, sem localização e sem perder qualidade.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-fotografias-de-eventos-para-compartilhar-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 153,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1574,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "31df5d6f"
+      "inSitemap": true,
+      "bodyFingerprint": "e642f437"
     },
     {
       "url": "/blog/como-escolher-fotografias-de-imoveis-para-anuncios-criterios-para-escolher-a-melhor-solucao/",
@@ -15828,18 +16232,18 @@
     },
     {
       "url": "/blog/como-melhorar-arquivos-antigos-sem-identificacao-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar arquivos antigos sem identificação: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar arquivos antigos sem identificação: erros comuns e como evitá-los",
-      "description": "Trocar a extensão muda o nome e pode dificultar descobrir o formato real.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-arquivos-antigos-sem-identificacao-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 304,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-antigos-sem-identificacao-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "35ccb9df"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-arquivos-baixados-da-internet-erros-comuns-e-como-evita-los/",
@@ -15918,18 +16322,18 @@
     },
     {
       "url": "/blog/como-melhorar-arquivos-duplicados-com-dados-sensiveis-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar arquivos duplicados com dados sensíveis: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar arquivos duplicados com dados sensíveis: erros comuns e como evitá-los",
-      "description": "Excluir o arquivo em uma pasta sincronizada pode removê-lo dos outros dispositivos.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-arquivos-duplicados-com-dados-sensiveis-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 147,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-duplicados-com-dados-sensiveis-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "19c18c7"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-arquivos-enviados-a-conversores-online-erros-comuns-e-como-evita-los/",
@@ -16128,18 +16532,18 @@
     },
     {
       "url": "/blog/como-melhorar-checklists-de-publicacao-erros-comuns-e-como-evita-los/",
-      "title": "5 erros no checklist de publicação e como corrigi-los | AntroLab",
-      "h1": "5 erros no checklist de publicação e como corrigi-los",
-      "description": "Se um erro chegou ao leitor mesmo com todas as caixas marcadas, procure a etapa em que a equipe conferiu uma versão diferente ou aceitou um resultado ambíguo.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-checklists-de-publicacao-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 233,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-checklists-de-publicacao-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 1,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "b71a153"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-colecoes-de-fotografias-erros-comuns-e-como-evita-los/",
@@ -16188,18 +16592,18 @@
     },
     {
       "url": "/blog/como-melhorar-compressores-de-arquivos-online-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar compressores de arquivos online: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar compressores de arquivos online: erros comuns e como evitá-los",
-      "description": "Um JPEG ou ZIP já comprimido pode diminuir muito pouco em uma nova compactação.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-compressores-de-arquivos-online-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 142,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-compressores-de-arquivos-online-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "fab9ec7d"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-comprovantes-digitais-erros-comuns-e-como-evita-los/",
@@ -17073,18 +17477,18 @@
     },
     {
       "url": "/blog/como-melhorar-fotografias-de-eventos-para-compartilhar-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar fotografias de eventos para compartilhar: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar fotografias de eventos para compartilhar: erros comuns e como evitá-los",
-      "description": "Compartilhar a pasta principal pode expor imagens fora da seleção.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-fotografias-de-eventos-para-compartilhar-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 147,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fotografias-de-eventos-para-compartilhar-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "9751804a"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-fotografias-de-imoveis-para-anuncios-erros-comuns-e-como-evita-los/",
@@ -18843,18 +19247,18 @@
     },
     {
       "url": "/blog/como-organizar-arquivos-antigos-sem-identificacao-passo-a-passo/",
-      "title": "Como organizar arquivos antigos sem identificação: passo a passo | AntroLab",
-      "h1": "Como organizar arquivos antigos sem identificação: passo a passo",
-      "description": "Registre a pasta de origem e a data antes de renomear. Use uma referência estável, como projeto, data ou assunto.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-arquivos-antigos-sem-identificacao-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 146,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-antigos-sem-identificacao-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "99ec4a12"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-arquivos-baixados-da-internet-passo-a-passo/",
@@ -18933,18 +19337,18 @@
     },
     {
       "url": "/blog/como-organizar-arquivos-duplicados-com-dados-sensiveis-passo-a-passo/",
-      "title": "Como organizar arquivos duplicados com dados sensíveis: passo a passo | AntroLab",
-      "h1": "Como organizar arquivos duplicados com dados sensíveis: passo a passo",
-      "description": "Registre a versão de referência antes de decidir o destino das demais.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-arquivos-duplicados-com-dados-sensiveis-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 148,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-duplicados-com-dados-sensiveis-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "a2df458d"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-arquivos-enviados-a-conversores-online-passo-a-passo/",
@@ -19143,18 +19547,18 @@
     },
     {
       "url": "/blog/como-organizar-checklists-de-publicacao-passo-a-passo/",
-      "title": "Como organizar checklists de publicação: passo a passo | AntroLab",
-      "h1": "Como organizar checklists de publicação: passo a passo",
-      "description": "Agrupe conferências de texto, links, imagens e publicação. Separe o contexto da ação esperada.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-checklists-de-publicacao-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 134,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-checklists-de-publicacao-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "408d7e92"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-colecoes-de-fotografias-passo-a-passo/",
@@ -19203,18 +19607,18 @@
     },
     {
       "url": "/blog/como-organizar-compressores-de-arquivos-online-passo-a-passo/",
-      "title": "Como organizar compressores de arquivos online: passo a passo | AntroLab",
-      "h1": "Como organizar compressores de arquivos online: passo a passo",
-      "description": "Guarde a entrada e a saída com nomes distintos. Separe entrada e saída em duas pastas.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-compressores-de-arquivos-online-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 141,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-compressores-de-arquivos-online-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "29858fd2"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-comprovantes-digitais-passo-a-passo/",
@@ -20088,18 +20492,18 @@
     },
     {
       "url": "/blog/como-organizar-fotografias-de-eventos-para-compartilhar-passo-a-passo/",
-      "title": "Como organizar fotografias de eventos para compartilhar: passo a passo | AntroLab",
-      "h1": "Como organizar fotografias de eventos para compartilhar: passo a passo",
-      "description": "Separe a seleção pública do acervo integral. Identifique o original e derive dele as versões de uso.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-fotografias-de-eventos-para-compartilhar-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 149,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fotografias-de-eventos-para-compartilhar-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "b89a33ef"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-fotografias-de-imoveis-para-anuncios-passo-a-passo/",
@@ -21843,18 +22247,18 @@
     },
     {
       "url": "/blog/como-preparar-arquivos-antigos-sem-identificacao-um-guia-pratico/",
-      "title": "Como preparar arquivos antigos sem identificação: um guia prático | AntroLab",
-      "h1": "Como preparar arquivos antigos sem identificação: um guia prático",
-      "description": "Faça uma cópia antes de investigar um arquivo sem identificação. Escolha um conjunto pequeno que represente o acervo.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-arquivos-antigos-sem-identificacao-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 138,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-antigos-sem-identificacao-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "f3d9809f"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-arquivos-baixados-da-internet-um-guia-pratico/",
@@ -21933,18 +22337,18 @@
     },
     {
       "url": "/blog/como-preparar-arquivos-duplicados-com-dados-sensiveis-um-guia-pratico/",
-      "title": "Como preparar arquivos duplicados com dados sensíveis: um guia prático | AntroLab",
-      "h1": "Como preparar arquivos duplicados com dados sensíveis: um guia prático",
-      "description": "Identifique onde as cópias estão e quem consegue abri-las. Defina quem precisa trabalhar no material e quem apenas o consulta.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-arquivos-duplicados-com-dados-sensiveis-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 138,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-duplicados-com-dados-sensiveis-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "dd482635"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-arquivos-enviados-a-conversores-online-um-guia-pratico/",
@@ -22143,18 +22547,18 @@
     },
     {
       "url": "/blog/como-preparar-checklists-de-publicacao-um-guia-pratico/",
-      "title": "Checklist de publicação para blog com 12 itens para marcar | AntroLab",
-      "h1": "Checklist de publicação para blog com 12 itens para marcar",
-      "description": "Use os oito primeiros itens na prévia. Depois de publicar, abra a página como visitante e marque os quatro últimos.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-checklists-de-publicacao-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 267,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-checklists-de-publicacao-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 2,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "569d6e24"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-colecoes-de-fotografias-um-guia-pratico/",
@@ -22203,18 +22607,18 @@
     },
     {
       "url": "/blog/como-preparar-compressores-de-arquivos-online-um-guia-pratico/",
-      "title": "Como preparar compressores de arquivos online: um guia prático | AntroLab",
-      "h1": "Como preparar compressores de arquivos online: um guia prático",
-      "description": "Faça uma cópia de um arquivo representativo para medir a redução.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-compressores-de-arquivos-online-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 137,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-compressores-de-arquivos-online-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "b83b3dbb"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-comprovantes-digitais-um-guia-pratico/",
@@ -23088,18 +23492,18 @@
     },
     {
       "url": "/blog/como-preparar-fotografias-de-eventos-para-compartilhar-um-guia-pratico/",
-      "title": "Como preparar fotografias de eventos para compartilhar: um guia prático | AntroLab",
-      "h1": "Como preparar fotografias de eventos para compartilhar: um guia prático",
-      "description": "Defina quem poderá receber as fotos do evento. Prepare uma prova com o enquadramento e o tamanho de destino.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-fotografias-de-eventos-para-compartilhar-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 142,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fotografias-de-eventos-para-compartilhar-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "256b83f4"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-fotografias-de-imoveis-para-anuncios-um-guia-pratico/",
@@ -24888,18 +25292,18 @@
     },
     {
       "url": "/blog/como-revisar-arquivos-antigos-sem-identificacao-checklist-de-qualidade/",
-      "title": "Como revisar arquivos antigos sem identificação: checklist de qualidade | AntroLab",
-      "h1": "Como revisar arquivos antigos sem identificação: checklist de qualidade",
-      "description": "Compare o conteúdo com os documentos vizinhos na pasta original. Peça a outra pessoa que encontre uma entrega sem indicar a pasta exata.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-arquivos-antigos-sem-identificacao-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 144,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-antigos-sem-identificacao-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "3c00d31b"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-arquivos-baixados-da-internet-checklist-de-qualidade/",
@@ -24978,18 +25382,18 @@
     },
     {
       "url": "/blog/como-revisar-arquivos-duplicados-com-dados-sensiveis-checklist-de-qualidade/",
-      "title": "Como revisar arquivos duplicados com dados sensíveis: checklist de qualidade | AntroLab",
-      "h1": "Como revisar arquivos duplicados com dados sensíveis: checklist de qualidade",
-      "description": "Confirme se outra equipe ainda depende da cópia marcada como duplicada.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-arquivos-duplicados-com-dados-sensiveis-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 150,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-duplicados-com-dados-sensiveis-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "e0f5ebdc"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-arquivos-enviados-a-conversores-online-checklist-de-qualidade/",
@@ -25188,18 +25592,18 @@
     },
     {
       "url": "/blog/como-revisar-checklists-de-publicacao-checklist-de-qualidade/",
-      "title": "Como revisar checklists de publicação: checklist de qualidade | AntroLab",
-      "h1": "Como revisar checklists de publicação: checklist de qualidade",
-      "description": "Abra a página publicada e percorra os links principais. Leia o resultado como alguém que chega sem o histórico da equipe.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-checklists-de-publicacao-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 136,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-checklists-de-publicacao-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "394451ab"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-colecoes-de-fotografias-checklist-de-qualidade/",
@@ -25248,18 +25652,18 @@
     },
     {
       "url": "/blog/como-revisar-compressores-de-arquivos-online-checklist-de-qualidade/",
-      "title": "Como revisar compressores de arquivos online: checklist de qualidade | AntroLab",
-      "h1": "Como revisar compressores de arquivos online: checklist de qualidade",
-      "description": "Abra o arquivo compactado no aplicativo de destino. Reproduza o caminho de quem recebe o material, desde abrir o link ou anexo até usar seu conteúdo.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-compressores-de-arquivos-online-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 146,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-compressores-de-arquivos-online-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "927ccf78"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-comprovantes-digitais-checklist-de-qualidade/",
@@ -26133,18 +26537,18 @@
     },
     {
       "url": "/blog/como-revisar-fotografias-de-eventos-para-compartilhar-checklist-de-qualidade/",
-      "title": "Como revisar fotografias de eventos para compartilhar: checklist de qualidade | AntroLab",
-      "h1": "Como revisar fotografias de eventos para compartilhar: checklist de qualidade",
-      "description": "Confira pessoas ao fundo e informações visíveis nos crachás. Examine primeiro a imagem inteira e depois amplie as regiões importantes.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-fotografias-de-eventos-para-compartilhar-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 144,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fotografias-de-eventos-para-compartilhar-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "2f8b53c5"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-fotografias-de-imoveis-para-anuncios-checklist-de-qualidade/",
