@@ -1,6 +1,6 @@
 {
   "scanned": 2587,
-  "changed": 158,
+  "changed": 153,
   "articles": [
     {
       "file": "blog/007-first-light-guia-jogo-james-bond/index.html",
@@ -3058,27 +3058,21 @@
     },
     {
       "file": "blog/como-escolher-conteudo-para-dispositivos-moveis-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher conteúdo para dispositivos móveis: critérios para escolher a melhor solução",
-      "words": 154,
+      "title": "Conteúdo para dispositivos móveis: guia responsivo",
+      "words": 1402,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/como-escolher-conteudo-para-navegacao-por-teclado-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher conteúdo para navegação por teclado: critérios para escolher a melhor solução",
-      "words": 149,
+      "title": "Navegação por teclado: foco visível e ordem lógica",
+      "words": 1313,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/como-escolher-conteudo-para-paginas-rapidas-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3139,15 +3133,12 @@
     },
     {
       "file": "blog/como-escolher-controle-de-versoes-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher controle de versões: critérios para escolher a melhor solução",
-      "words": 146,
+      "title": "Controle de versões: como escolher sem complicar",
+      "words": 1378,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-conversores-de-formatos-digitais-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3195,15 +3186,12 @@
     },
     {
       "file": "blog/como-escolher-curriculos-e-cartas-de-apresentacao-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher currículos e cartas de apresentação: critérios para escolher a melhor solução",
-      "words": 148,
+      "title": "Currículo e carta de apresentação: como fazer bem",
+      "words": 1393,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-curriculos-em-pdf-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -4419,15 +4407,12 @@
     },
     {
       "file": "blog/como-escolher-qr-codes-em-convites-digitais-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher QR Codes em convites digitais: critérios para escolher a melhor solução",
-      "words": 155,
+      "title": "QR Code em convite digital: como usar sem falhar",
+      "words": 1365,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-qr-codes-em-embalagens-de-produtos-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -5245,27 +5230,11 @@
     },
     {
       "file": "blog/como-melhorar-conteudo-para-dispositivos-moveis-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar conteúdo para dispositivos móveis: erros comuns e como evitá-los",
-      "words": 148,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-conteudo-para-navegacao-por-teclado-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar conteúdo para navegação por teclado: erros comuns e como evitá-los",
-      "words": 145,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-conteudo-para-paginas-rapidas-erros-comuns-e-como-evita-los/index.html",
@@ -5321,15 +5290,7 @@
     },
     {
       "file": "blog/como-melhorar-controle-de-versoes-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar controle de versões: erros comuns e como evitá-los",
-      "words": 137,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-conversores-de-formatos-digitais-erros-comuns-e-como-evita-los/index.html",
@@ -5365,15 +5326,7 @@
     },
     {
       "file": "blog/como-melhorar-curriculos-e-cartas-de-apresentacao-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar currículos e cartas de apresentação: erros comuns e como evitá-los",
-      "words": 142,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-curriculos-em-pdf-erros-comuns-e-como-evita-los/index.html",
@@ -6516,15 +6469,7 @@
     },
     {
       "file": "blog/como-melhorar-qr-codes-em-convites-digitais-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar QR Codes em convites digitais: erros comuns e como evitá-los",
-      "words": 150,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-qr-codes-em-embalagens-de-produtos-erros-comuns-e-como-evita-los/index.html",
@@ -7282,27 +7227,11 @@
     },
     {
       "file": "blog/como-organizar-conteudo-para-dispositivos-moveis-passo-a-passo/index.html",
-      "title": "Como organizar conteúdo para dispositivos móveis: passo a passo",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-conteudo-para-navegacao-por-teclado-passo-a-passo/index.html",
-      "title": "Como organizar conteúdo para navegação por teclado: passo a passo",
-      "words": 145,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-conteudo-para-paginas-rapidas-passo-a-passo/index.html",
@@ -7358,15 +7287,7 @@
     },
     {
       "file": "blog/como-organizar-controle-de-versoes-passo-a-passo/index.html",
-      "title": "Como organizar controle de versões: passo a passo",
-      "words": 141,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-conversores-de-formatos-digitais-passo-a-passo/index.html",
@@ -7402,15 +7323,7 @@
     },
     {
       "file": "blog/como-organizar-curriculos-e-cartas-de-apresentacao-passo-a-passo/index.html",
-      "title": "Como organizar currículos e cartas de apresentação: passo a passo",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-curriculos-em-pdf-passo-a-passo/index.html",
@@ -8553,15 +8466,7 @@
     },
     {
       "file": "blog/como-organizar-qr-codes-em-convites-digitais-passo-a-passo/index.html",
-      "title": "Como organizar QR Codes em convites digitais: passo a passo",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-qr-codes-em-embalagens-de-produtos-passo-a-passo/index.html",
@@ -9308,27 +9213,11 @@
     },
     {
       "file": "blog/como-preparar-conteudo-para-dispositivos-moveis-um-guia-pratico/index.html",
-      "title": "Como preparar conteúdo para dispositivos móveis: um guia prático",
-      "words": 140,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-conteudo-para-navegacao-por-teclado-um-guia-pratico/index.html",
-      "title": "Como preparar conteúdo para navegação por teclado: um guia prático",
-      "words": 134,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-conteudo-para-paginas-rapidas-um-guia-pratico/index.html",
@@ -9384,15 +9273,7 @@
     },
     {
       "file": "blog/como-preparar-controle-de-versoes-um-guia-pratico/index.html",
-      "title": "Como preparar controle de versões: um guia prático",
-      "words": 133,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-conversores-de-formatos-digitais-um-guia-pratico/index.html",
@@ -9428,15 +9309,7 @@
     },
     {
       "file": "blog/como-preparar-curriculos-e-cartas-de-apresentacao-um-guia-pratico/index.html",
-      "title": "Como preparar currículos e cartas de apresentação: um guia prático",
-      "words": 138,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-curriculos-em-pdf-um-guia-pratico/index.html",
@@ -10579,15 +10452,7 @@
     },
     {
       "file": "blog/como-preparar-qr-codes-em-convites-digitais-um-guia-pratico/index.html",
-      "title": "Como preparar QR Codes em convites digitais: um guia prático",
-      "words": 140,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-qr-codes-em-embalagens-de-produtos-um-guia-pratico/index.html",
@@ -11367,27 +11232,11 @@
     },
     {
       "file": "blog/como-revisar-conteudo-para-dispositivos-moveis-checklist-de-qualidade/index.html",
-      "title": "Como revisar conteúdo para dispositivos móveis: checklist de qualidade",
-      "words": 148,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-conteudo-para-navegacao-por-teclado-checklist-de-qualidade/index.html",
-      "title": "Como revisar conteúdo para navegação por teclado: checklist de qualidade",
-      "words": 149,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-conteudo-para-paginas-rapidas-checklist-de-qualidade/index.html",
@@ -11443,15 +11292,7 @@
     },
     {
       "file": "blog/como-revisar-controle-de-versoes-checklist-de-qualidade/index.html",
-      "title": "Como revisar controle de versões: checklist de qualidade",
-      "words": 139,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-conversores-de-formatos-digitais-checklist-de-qualidade/index.html",
@@ -11487,15 +11328,7 @@
     },
     {
       "file": "blog/como-revisar-curriculos-e-cartas-de-apresentacao-checklist-de-qualidade/index.html",
-      "title": "Como revisar currículos e cartas de apresentação: checklist de qualidade",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-curriculos-em-pdf-checklist-de-qualidade/index.html",
@@ -12638,15 +12471,7 @@
     },
     {
       "file": "blog/como-revisar-qr-codes-em-convites-digitais-checklist-de-qualidade/index.html",
-      "title": "Como revisar QR Codes em convites digitais: checklist de qualidade",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-qr-codes-em-embalagens-de-produtos-checklist-de-qualidade/index.html",
@@ -18441,27 +18266,11 @@
     },
     {
       "file": "en/blog/como-melhorar-conteudo-para-dispositivos-moveis-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve content for mobile devices: common mistakes and how to avoid them",
-      "words": 128,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-conteudo-para-navegacao-por-teclado-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve content for keyboard navigation: common mistakes and how to avoid them",
-      "words": 120,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-conteudo-para-paginas-rapidas-erros-comuns-e-como-evita-los/index.html",
@@ -18517,15 +18326,7 @@
     },
     {
       "file": "en/blog/como-melhorar-controle-de-versoes-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve version control: common mistakes and how to avoid them",
-      "words": 92,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-conversores-de-formatos-digitais-erros-comuns-e-como-evita-los/index.html",
@@ -18561,15 +18362,7 @@
     },
     {
       "file": "en/blog/como-melhorar-curriculos-e-cartas-de-apresentacao-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve résumés and cover letters: common mistakes and how to avoid them",
-      "words": 116,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-curriculos-em-pdf-erros-comuns-e-como-evita-los/index.html",
@@ -21513,27 +21306,11 @@
     },
     {
       "file": "es/blog/como-melhorar-conteudo-para-dispositivos-moveis-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar contenido para dispositivos móviles: errores comunes y cómo evitarlos",
-      "words": 117,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-conteudo-para-navegacao-por-teclado-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar contenido para navegación por teclado: errores comunes y cómo evitarlos",
-      "words": 114,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-conteudo-para-paginas-rapidas-erros-comuns-e-como-evita-los/index.html",
@@ -21589,15 +21366,7 @@
     },
     {
       "file": "es/blog/como-melhorar-controle-de-versoes-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar el control de versiones: errores comunes y cómo evitarlos",
-      "words": 89,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-conversores-de-formatos-digitais-erros-comuns-e-como-evita-los/index.html",
@@ -21633,15 +21402,7 @@
     },
     {
       "file": "es/blog/como-melhorar-curriculos-e-cartas-de-apresentacao-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar currículums y cartas de presentación: errores comunes y cómo evitarlos",
-      "words": 114,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-curriculos-em-pdf-erros-comuns-e-como-evita-los/index.html",
@@ -24684,27 +24445,11 @@
     },
     {
       "file": "zh/blog/como-melhorar-conteudo-para-dispositivos-moveis-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进面向移动设备的内容：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-conteudo-para-navegacao-por-teclado-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进面向键盘导航的内容：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-conteudo-para-paginas-rapidas-erros-comuns-e-como-evita-los/index.html",
@@ -24760,15 +24505,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-controle-de-versoes-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进版本控制：常见错误及如何避免",
-      "words": 17,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-conversores-de-formatos-digitais-erros-comuns-e-como-evita-los/index.html",
@@ -24804,15 +24541,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-curriculos-e-cartas-de-apresentacao-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进简历和求职信：常见错误及如何避免",
-      "words": 19,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-curriculos-em-pdf-erros-comuns-e-como-evita-los/index.html",

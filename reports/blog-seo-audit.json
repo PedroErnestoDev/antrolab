@@ -2,22 +2,22 @@
   "summary": {
     "articlePagesScanned": 1663,
     "issueCounts": {
-      "thin-content-review": 1091,
-      "description-length": 157,
-      "article-content-missing": 184,
-      "no-images-review": 338,
-      "no-internal-blog-links": 184,
-      "missing-description": 96,
-      "canonical-mismatch": 96,
+      "thin-content-review": 1086,
+      "description-length": 152,
+      "article-content-missing": 204,
+      "no-images-review": 353,
+      "no-internal-blog-links": 204,
+      "missing-description": 116,
+      "canonical-mismatch": 116,
       "duplicate-title": 1,
       "duplicate-description": 39,
       "duplicate-body": 1
     },
-    "noindexPages": 472,
+    "noindexPages": 487,
     "pagesMissingFromSitemap": 0,
-    "noindexPagesCorrectlyExcludedFromSitemap": 472,
-    "pagesWithImages": 1191,
-    "pagesBelow250Words": 1091,
+    "noindexPagesCorrectlyExcludedFromSitemap": 487,
+    "pagesWithImages": 1176,
+    "pagesBelow250Words": 1086,
     "duplicateTitleGroups": 1,
     "duplicateDescriptionGroups": 39,
     "duplicateBodyGroups": 1
@@ -737,34 +737,6 @@
       "words": 149
     },
     {
-      "type": "description-length",
-      "url": "/blog/como-escolher-conteudo-para-dispositivos-moveis-criterios-para-escolher-a-melhor-solucao/",
-      "length": 69
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-conteudo-para-dispositivos-moveis-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-conteudo-para-dispositivos-moveis-criterios-para-escolher-a-melhor-solucao/",
-      "words": 154
-    },
-    {
-      "type": "description-length",
-      "url": "/blog/como-escolher-conteudo-para-navegacao-por-teclado-criterios-para-escolher-a-melhor-solucao/",
-      "length": 67
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-conteudo-para-navegacao-por-teclado-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-conteudo-para-navegacao-por-teclado-criterios-para-escolher-a-melhor-solucao/",
-      "words": 149
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/como-escolher-conteudo-para-paginas-rapidas-criterios-para-escolher-a-melhor-solucao/"
     },
@@ -806,15 +778,6 @@
       "words": 141
     },
     {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-controle-de-versoes-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-controle-de-versoes-criterios-para-escolher-a-melhor-solucao/",
-      "words": 146
-    },
-    {
       "type": "description-length",
       "url": "/blog/como-escolher-copias-de-seguranca-criptografadas-criterios-para-escolher-a-melhor-solucao/",
       "length": 67
@@ -836,15 +799,6 @@
       "type": "thin-content-review",
       "url": "/blog/como-escolher-copias-de-seguranca-pessoais-criterios-para-escolher-a-melhor-solucao/",
       "words": 145
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-curriculos-e-cartas-de-apresentacao-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-curriculos-e-cartas-de-apresentacao-criterios-para-escolher-a-melhor-solucao/",
-      "words": 148
     },
     {
       "type": "no-images-review",
@@ -1769,15 +1723,6 @@
       "type": "thin-content-review",
       "url": "/blog/como-escolher-propostas-comerciais-criterios-para-escolher-a-melhor-solucao/",
       "words": 150
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-qr-codes-em-convites-digitais-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-qr-codes-em-convites-digitais-criterios-para-escolher-a-melhor-solucao/",
-      "words": 155
     },
     {
       "type": "no-images-review",
@@ -2927,14 +2872,56 @@
       "url": "/blog/como-melhorar-conteudo-para-baixa-visao-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-conteudo-para-dispositivos-moveis-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-conteudo-para-dispositivos-moveis-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-para-dispositivos-moveis-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-conteudo-para-dispositivos-moveis-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-conteudo-para-dispositivos-moveis-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-conteudo-para-dispositivos-moveis-erros-comuns-e-como-evita-los/",
-      "words": 148
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-conteudo-para-dispositivos-moveis-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-conteudo-para-navegacao-por-teclado-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-conteudo-para-navegacao-por-teclado-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-para-navegacao-por-teclado-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-conteudo-para-navegacao-por-teclado-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-conteudo-para-navegacao-por-teclado-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-conteudo-para-navegacao-por-teclado-erros-comuns-e-como-evita-los/",
-      "words": 145
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-conteudo-para-navegacao-por-teclado-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "description-length",
@@ -2979,14 +2966,30 @@
       "words": 131
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-controle-de-versoes-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-melhorar-controle-de-versoes-erros-comuns-e-como-evita-los/",
-      "length": 69
+      "canonical": "https://antrolab.com.br/blog/como-escolher-controle-de-versoes-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-controle-de-versoes-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-controle-de-versoes-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-controle-de-versoes-erros-comuns-e-como-evita-los/",
-      "words": 137
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-controle-de-versoes-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "article-content-missing",
@@ -3047,9 +3050,30 @@
       "words": 142
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-curriculos-e-cartas-de-apresentacao-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-curriculos-e-cartas-de-apresentacao-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-curriculos-e-cartas-de-apresentacao-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-curriculos-e-cartas-de-apresentacao-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-curriculos-e-cartas-de-apresentacao-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-curriculos-e-cartas-de-apresentacao-erros-comuns-e-como-evita-los/",
-      "words": 142
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-curriculos-e-cartas-de-apresentacao-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -3838,9 +3862,30 @@
       "url": "/blog/como-melhorar-qr-codes-em-cartoes-de-visita-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-qr-codes-em-convites-digitais-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-qr-codes-em-convites-digitais-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-em-convites-digitais-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-qr-codes-em-convites-digitais-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-qr-codes-em-convites-digitais-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-qr-codes-em-convites-digitais-erros-comuns-e-como-evita-los/",
-      "words": 150
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-qr-codes-em-convites-digitais-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -4820,14 +4865,56 @@
       "url": "/blog/como-organizar-conteudo-para-baixa-visao-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-conteudo-para-dispositivos-moveis-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-conteudo-para-dispositivos-moveis-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-para-dispositivos-moveis-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-conteudo-para-dispositivos-moveis-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-conteudo-para-dispositivos-moveis-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-conteudo-para-dispositivos-moveis-passo-a-passo/",
-      "words": 146
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-conteudo-para-dispositivos-moveis-passo-a-passo/"
+    },
+    {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-conteudo-para-navegacao-por-teclado-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-conteudo-para-navegacao-por-teclado-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-para-navegacao-por-teclado-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-conteudo-para-navegacao-por-teclado-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-conteudo-para-navegacao-por-teclado-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-conteudo-para-navegacao-por-teclado-passo-a-passo/",
-      "words": 145
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-conteudo-para-navegacao-por-teclado-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -4867,14 +4954,30 @@
       "words": 138
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-organizar-controle-de-versoes-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-organizar-controle-de-versoes-passo-a-passo/",
-      "length": 68
+      "canonical": "https://antrolab.com.br/blog/como-escolher-controle-de-versoes-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-controle-de-versoes-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-controle-de-versoes-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-controle-de-versoes-passo-a-passo/",
-      "words": 141
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-controle-de-versoes-passo-a-passo/"
     },
     {
       "type": "article-content-missing",
@@ -4930,9 +5033,30 @@
       "words": 142
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-curriculos-e-cartas-de-apresentacao-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-curriculos-e-cartas-de-apresentacao-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-curriculos-e-cartas-de-apresentacao-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-curriculos-e-cartas-de-apresentacao-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-curriculos-e-cartas-de-apresentacao-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-curriculos-e-cartas-de-apresentacao-passo-a-passo/",
-      "words": 146
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-curriculos-e-cartas-de-apresentacao-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -5706,9 +5830,30 @@
       "url": "/blog/como-organizar-qr-codes-em-cartoes-de-visita-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-qr-codes-em-convites-digitais-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-qr-codes-em-convites-digitais-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-em-convites-digitais-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-qr-codes-em-convites-digitais-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-qr-codes-em-convites-digitais-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-qr-codes-em-convites-digitais-passo-a-passo/",
-      "words": 146
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-qr-codes-em-convites-digitais-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -6683,14 +6828,56 @@
       "url": "/blog/como-preparar-conteudo-para-baixa-visao-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-conteudo-para-dispositivos-moveis-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-conteudo-para-dispositivos-moveis-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-para-dispositivos-moveis-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-conteudo-para-dispositivos-moveis-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-conteudo-para-dispositivos-moveis-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-conteudo-para-dispositivos-moveis-um-guia-pratico/",
-      "words": 140
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-conteudo-para-dispositivos-moveis-um-guia-pratico/"
+    },
+    {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-conteudo-para-navegacao-por-teclado-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-conteudo-para-navegacao-por-teclado-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-para-navegacao-por-teclado-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-conteudo-para-navegacao-por-teclado-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-conteudo-para-navegacao-por-teclado-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-conteudo-para-navegacao-por-teclado-um-guia-pratico/",
-      "words": 134
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-conteudo-para-navegacao-por-teclado-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -6730,9 +6917,30 @@
       "words": 128
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-controle-de-versoes-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-controle-de-versoes-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-controle-de-versoes-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-controle-de-versoes-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-controle-de-versoes-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-controle-de-versoes-um-guia-pratico/",
-      "words": 133
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-controle-de-versoes-um-guia-pratico/"
     },
     {
       "type": "article-content-missing",
@@ -6793,9 +7001,30 @@
       "words": 130
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-curriculos-e-cartas-de-apresentacao-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-curriculos-e-cartas-de-apresentacao-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-curriculos-e-cartas-de-apresentacao-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-curriculos-e-cartas-de-apresentacao-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-curriculos-e-cartas-de-apresentacao-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-curriculos-e-cartas-de-apresentacao-um-guia-pratico/",
-      "words": 138
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-curriculos-e-cartas-de-apresentacao-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -7574,9 +7803,30 @@
       "url": "/blog/como-preparar-qr-codes-em-cartoes-de-visita-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-qr-codes-em-convites-digitais-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-qr-codes-em-convites-digitais-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-em-convites-digitais-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-qr-codes-em-convites-digitais-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-qr-codes-em-convites-digitais-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-qr-codes-em-convites-digitais-um-guia-pratico/",
-      "words": 140
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-qr-codes-em-convites-digitais-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -8561,14 +8811,56 @@
       "url": "/blog/como-revisar-conteudo-para-baixa-visao-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-conteudo-para-dispositivos-moveis-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-conteudo-para-dispositivos-moveis-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-para-dispositivos-moveis-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-conteudo-para-dispositivos-moveis-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-conteudo-para-dispositivos-moveis-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-conteudo-para-dispositivos-moveis-checklist-de-qualidade/",
-      "words": 148
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-conteudo-para-dispositivos-moveis-checklist-de-qualidade/"
+    },
+    {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-conteudo-para-navegacao-por-teclado-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-conteudo-para-navegacao-por-teclado-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-para-navegacao-por-teclado-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-conteudo-para-navegacao-por-teclado-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-conteudo-para-navegacao-por-teclado-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-conteudo-para-navegacao-por-teclado-checklist-de-qualidade/",
-      "words": 149
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-conteudo-para-navegacao-por-teclado-checklist-de-qualidade/"
     },
     {
       "type": "description-length",
@@ -8618,9 +8910,30 @@
       "words": 130
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-controle-de-versoes-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-controle-de-versoes-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-controle-de-versoes-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-controle-de-versoes-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-controle-de-versoes-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-controle-de-versoes-checklist-de-qualidade/",
-      "words": 139
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-controle-de-versoes-checklist-de-qualidade/"
     },
     {
       "type": "article-content-missing",
@@ -8676,9 +8989,30 @@
       "words": 142
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-curriculos-e-cartas-de-apresentacao-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-curriculos-e-cartas-de-apresentacao-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-curriculos-e-cartas-de-apresentacao-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-curriculos-e-cartas-de-apresentacao-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-curriculos-e-cartas-de-apresentacao-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-curriculos-e-cartas-de-apresentacao-checklist-de-qualidade/",
-      "words": 146
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-curriculos-e-cartas-de-apresentacao-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -9477,14 +9811,30 @@
       "url": "/blog/como-revisar-qr-codes-em-cartoes-de-visita-checklist-de-qualidade/"
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-revisar-qr-codes-em-convites-digitais-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-revisar-qr-codes-em-convites-digitais-checklist-de-qualidade/",
-      "length": 66
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-em-convites-digitais-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-qr-codes-em-convites-digitais-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-qr-codes-em-convites-digitais-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-qr-codes-em-convites-digitais-checklist-de-qualidade/",
-      "words": 146
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-qr-codes-em-convites-digitais-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -9984,9 +10334,13 @@
         "/blog/como-melhorar-conteudo-de-newsletters-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-conteudo-multilingue-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-conteudo-para-baixa-visao-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-conteudo-para-dispositivos-moveis-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-conteudo-para-navegacao-por-teclado-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-contraste-de-cores-em-interfaces-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-controle-de-versoes-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-conversores-de-formatos-digitais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-conversores-de-midia-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-curriculos-e-cartas-de-apresentacao-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-descricoes-de-produtos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/",
@@ -10000,6 +10354,7 @@
         "/blog/como-melhorar-qr-codes-em-campanhas-promocionais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-cardapios-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-cartoes-de-visita-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-qr-codes-em-convites-digitais-erros-comuns-e-como-evita-los/",
         "/blog/como-organizar-anexos-de-remetentes-desconhecidos-passo-a-passo/",
         "/blog/como-organizar-anexos-para-envio-passo-a-passo/",
         "/blog/como-organizar-aplicativos-web-gratuitos-passo-a-passo/",
@@ -10030,9 +10385,13 @@
         "/blog/como-organizar-conteudo-de-newsletters-passo-a-passo/",
         "/blog/como-organizar-conteudo-multilingue-passo-a-passo/",
         "/blog/como-organizar-conteudo-para-baixa-visao-passo-a-passo/",
+        "/blog/como-organizar-conteudo-para-dispositivos-moveis-passo-a-passo/",
+        "/blog/como-organizar-conteudo-para-navegacao-por-teclado-passo-a-passo/",
         "/blog/como-organizar-contraste-de-cores-em-interfaces-passo-a-passo/",
+        "/blog/como-organizar-controle-de-versoes-passo-a-passo/",
         "/blog/como-organizar-conversores-de-formatos-digitais-passo-a-passo/",
         "/blog/como-organizar-conversores-de-midia-passo-a-passo/",
+        "/blog/como-organizar-curriculos-e-cartas-de-apresentacao-passo-a-passo/",
         "/blog/como-organizar-descricoes-de-produtos-passo-a-passo/",
         "/blog/como-organizar-estrutura-semantica-de-artigos-passo-a-passo/",
         "/blog/como-organizar-fotografias-antigas-digitalizadas-passo-a-passo/",
@@ -10046,6 +10405,7 @@
         "/blog/como-organizar-qr-codes-em-campanhas-promocionais-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-cardapios-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-cartoes-de-visita-passo-a-passo/",
+        "/blog/como-organizar-qr-codes-em-convites-digitais-passo-a-passo/",
         "/blog/como-preparar-anexos-de-remetentes-desconhecidos-um-guia-pratico/",
         "/blog/como-preparar-anexos-para-envio-um-guia-pratico/",
         "/blog/como-preparar-aplicativos-web-gratuitos-um-guia-pratico/",
@@ -10076,9 +10436,13 @@
         "/blog/como-preparar-conteudo-de-newsletters-um-guia-pratico/",
         "/blog/como-preparar-conteudo-multilingue-um-guia-pratico/",
         "/blog/como-preparar-conteudo-para-baixa-visao-um-guia-pratico/",
+        "/blog/como-preparar-conteudo-para-dispositivos-moveis-um-guia-pratico/",
+        "/blog/como-preparar-conteudo-para-navegacao-por-teclado-um-guia-pratico/",
         "/blog/como-preparar-contraste-de-cores-em-interfaces-um-guia-pratico/",
+        "/blog/como-preparar-controle-de-versoes-um-guia-pratico/",
         "/blog/como-preparar-conversores-de-formatos-digitais-um-guia-pratico/",
         "/blog/como-preparar-conversores-de-midia-um-guia-pratico/",
+        "/blog/como-preparar-curriculos-e-cartas-de-apresentacao-um-guia-pratico/",
         "/blog/como-preparar-descricoes-de-produtos-um-guia-pratico/",
         "/blog/como-preparar-estrutura-semantica-de-artigos-um-guia-pratico/",
         "/blog/como-preparar-fotografias-antigas-digitalizadas-um-guia-pratico/",
@@ -10092,6 +10456,7 @@
         "/blog/como-preparar-qr-codes-em-campanhas-promocionais-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-cardapios-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-cartoes-de-visita-um-guia-pratico/",
+        "/blog/como-preparar-qr-codes-em-convites-digitais-um-guia-pratico/",
         "/blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/",
         "/blog/como-revisar-anexos-para-envio-checklist-de-qualidade/",
         "/blog/como-revisar-aplicativos-web-gratuitos-checklist-de-qualidade/",
@@ -10122,9 +10487,13 @@
         "/blog/como-revisar-conteudo-de-newsletters-checklist-de-qualidade/",
         "/blog/como-revisar-conteudo-multilingue-checklist-de-qualidade/",
         "/blog/como-revisar-conteudo-para-baixa-visao-checklist-de-qualidade/",
+        "/blog/como-revisar-conteudo-para-dispositivos-moveis-checklist-de-qualidade/",
+        "/blog/como-revisar-conteudo-para-navegacao-por-teclado-checklist-de-qualidade/",
         "/blog/como-revisar-contraste-de-cores-em-interfaces-checklist-de-qualidade/",
+        "/blog/como-revisar-controle-de-versoes-checklist-de-qualidade/",
         "/blog/como-revisar-conversores-de-formatos-digitais-checklist-de-qualidade/",
         "/blog/como-revisar-conversores-de-midia-checklist-de-qualidade/",
+        "/blog/como-revisar-curriculos-e-cartas-de-apresentacao-checklist-de-qualidade/",
         "/blog/como-revisar-descricoes-de-produtos-checklist-de-qualidade/",
         "/blog/como-revisar-estrutura-semantica-de-artigos-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-antigas-digitalizadas-checklist-de-qualidade/",
@@ -10137,7 +10506,8 @@
         "/blog/como-revisar-qr-codes-em-apresentacoes-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-campanhas-promocionais-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-cardapios-checklist-de-qualidade/",
-        "/blog/como-revisar-qr-codes-em-cartoes-de-visita-checklist-de-qualidade/"
+        "/blog/como-revisar-qr-codes-em-cartoes-de-visita-checklist-de-qualidade/",
+        "/blog/como-revisar-qr-codes-em-convites-digitais-checklist-de-qualidade/"
       ]
     },
     {
@@ -10187,7 +10557,6 @@
         "/blog/como-escolher-arquivos-temporarios-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-bibliotecas-de-midia-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-colecoes-de-fotografias-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-controle-de-versoes-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-documentos-de-uso-recorrente-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-nomes-de-arquivos-em-equipes-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-pastas-de-referencia-criterios-para-escolher-a-melhor-solucao/"
@@ -10244,7 +10613,13 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-escolher-curriculos-e-cartas-de-apresentacao-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-documentos-para-impressao-domestica-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-manuais-tecnicos-em-pdf-criterios-para-escolher-a-melhor-solucao/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
         "/blog/como-escolher-estrutura-de-artigos-longos-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-mensagens-profissionais-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-padronizacao-de-processos-criterios-para-escolher-a-melhor-solucao/",
@@ -10258,13 +10633,6 @@
         "/blog/como-escolher-textos-para-documentacao-tecnica-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-textos-para-publicacao-online-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-transcricoes-de-reunioes-criterios-para-escolher-a-melhor-solucao/"
-      ]
-    },
-    {
-      "type": "duplicate-description",
-      "urls": [
-        "/blog/como-escolher-documentos-para-impressao-domestica-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-manuais-tecnicos-em-pdf-criterios-para-escolher-a-melhor-solucao/"
       ]
     },
     {
@@ -10303,7 +10671,6 @@
       "urls": [
         "/blog/como-escolher-geradores-de-qr-code-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-links-encurtados-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-qr-codes-em-convites-digitais-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-qr-codes-em-embalagens-de-produtos-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-qr-codes-em-vitrines-comerciais-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-qr-codes-para-avaliacoes-de-clientes-criterios-para-escolher-a-melhor-solucao/",
@@ -10550,9 +10917,13 @@
         "/blog/como-melhorar-conteudo-de-newsletters-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-conteudo-multilingue-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-conteudo-para-baixa-visao-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-conteudo-para-dispositivos-moveis-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-conteudo-para-navegacao-por-teclado-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-contraste-de-cores-em-interfaces-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-controle-de-versoes-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-conversores-de-formatos-digitais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-conversores-de-midia-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-curriculos-e-cartas-de-apresentacao-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-descricoes-de-produtos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/",
@@ -10566,6 +10937,7 @@
         "/blog/como-melhorar-qr-codes-em-campanhas-promocionais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-cardapios-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-cartoes-de-visita-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-qr-codes-em-convites-digitais-erros-comuns-e-como-evita-los/",
         "/blog/como-organizar-anexos-de-remetentes-desconhecidos-passo-a-passo/",
         "/blog/como-organizar-anexos-para-envio-passo-a-passo/",
         "/blog/como-organizar-aplicativos-web-gratuitos-passo-a-passo/",
@@ -10596,9 +10968,13 @@
         "/blog/como-organizar-conteudo-de-newsletters-passo-a-passo/",
         "/blog/como-organizar-conteudo-multilingue-passo-a-passo/",
         "/blog/como-organizar-conteudo-para-baixa-visao-passo-a-passo/",
+        "/blog/como-organizar-conteudo-para-dispositivos-moveis-passo-a-passo/",
+        "/blog/como-organizar-conteudo-para-navegacao-por-teclado-passo-a-passo/",
         "/blog/como-organizar-contraste-de-cores-em-interfaces-passo-a-passo/",
+        "/blog/como-organizar-controle-de-versoes-passo-a-passo/",
         "/blog/como-organizar-conversores-de-formatos-digitais-passo-a-passo/",
         "/blog/como-organizar-conversores-de-midia-passo-a-passo/",
+        "/blog/como-organizar-curriculos-e-cartas-de-apresentacao-passo-a-passo/",
         "/blog/como-organizar-descricoes-de-produtos-passo-a-passo/",
         "/blog/como-organizar-estrutura-semantica-de-artigos-passo-a-passo/",
         "/blog/como-organizar-fotografias-antigas-digitalizadas-passo-a-passo/",
@@ -10612,6 +10988,7 @@
         "/blog/como-organizar-qr-codes-em-campanhas-promocionais-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-cardapios-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-cartoes-de-visita-passo-a-passo/",
+        "/blog/como-organizar-qr-codes-em-convites-digitais-passo-a-passo/",
         "/blog/como-preparar-anexos-de-remetentes-desconhecidos-um-guia-pratico/",
         "/blog/como-preparar-anexos-para-envio-um-guia-pratico/",
         "/blog/como-preparar-aplicativos-web-gratuitos-um-guia-pratico/",
@@ -10642,9 +11019,13 @@
         "/blog/como-preparar-conteudo-de-newsletters-um-guia-pratico/",
         "/blog/como-preparar-conteudo-multilingue-um-guia-pratico/",
         "/blog/como-preparar-conteudo-para-baixa-visao-um-guia-pratico/",
+        "/blog/como-preparar-conteudo-para-dispositivos-moveis-um-guia-pratico/",
+        "/blog/como-preparar-conteudo-para-navegacao-por-teclado-um-guia-pratico/",
         "/blog/como-preparar-contraste-de-cores-em-interfaces-um-guia-pratico/",
+        "/blog/como-preparar-controle-de-versoes-um-guia-pratico/",
         "/blog/como-preparar-conversores-de-formatos-digitais-um-guia-pratico/",
         "/blog/como-preparar-conversores-de-midia-um-guia-pratico/",
+        "/blog/como-preparar-curriculos-e-cartas-de-apresentacao-um-guia-pratico/",
         "/blog/como-preparar-descricoes-de-produtos-um-guia-pratico/",
         "/blog/como-preparar-estrutura-semantica-de-artigos-um-guia-pratico/",
         "/blog/como-preparar-fotografias-antigas-digitalizadas-um-guia-pratico/",
@@ -10658,6 +11039,7 @@
         "/blog/como-preparar-qr-codes-em-campanhas-promocionais-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-cardapios-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-cartoes-de-visita-um-guia-pratico/",
+        "/blog/como-preparar-qr-codes-em-convites-digitais-um-guia-pratico/",
         "/blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/",
         "/blog/como-revisar-anexos-para-envio-checklist-de-qualidade/",
         "/blog/como-revisar-aplicativos-web-gratuitos-checklist-de-qualidade/",
@@ -10688,9 +11070,13 @@
         "/blog/como-revisar-conteudo-de-newsletters-checklist-de-qualidade/",
         "/blog/como-revisar-conteudo-multilingue-checklist-de-qualidade/",
         "/blog/como-revisar-conteudo-para-baixa-visao-checklist-de-qualidade/",
+        "/blog/como-revisar-conteudo-para-dispositivos-moveis-checklist-de-qualidade/",
+        "/blog/como-revisar-conteudo-para-navegacao-por-teclado-checklist-de-qualidade/",
         "/blog/como-revisar-contraste-de-cores-em-interfaces-checklist-de-qualidade/",
+        "/blog/como-revisar-controle-de-versoes-checklist-de-qualidade/",
         "/blog/como-revisar-conversores-de-formatos-digitais-checklist-de-qualidade/",
         "/blog/como-revisar-conversores-de-midia-checklist-de-qualidade/",
+        "/blog/como-revisar-curriculos-e-cartas-de-apresentacao-checklist-de-qualidade/",
         "/blog/como-revisar-descricoes-de-produtos-checklist-de-qualidade/",
         "/blog/como-revisar-estrutura-semantica-de-artigos-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-antigas-digitalizadas-checklist-de-qualidade/",
@@ -10703,7 +11089,8 @@
         "/blog/como-revisar-qr-codes-em-apresentacoes-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-campanhas-promocionais-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-cardapios-checklist-de-qualidade/",
-        "/blog/como-revisar-qr-codes-em-cartoes-de-visita-checklist-de-qualidade/"
+        "/blog/como-revisar-qr-codes-em-cartoes-de-visita-checklist-de-qualidade/",
+        "/blog/como-revisar-qr-codes-em-convites-digitais-checklist-de-qualidade/"
       ]
     }
   ],
@@ -15165,33 +15552,33 @@
     },
     {
       "url": "/blog/como-escolher-conteudo-para-dispositivos-moveis-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher conteúdo para dispositivos móveis: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher conteúdo para dispositivos móveis: critérios para escolher a melhor solução",
-      "description": "Prefira uma coluna quando colunas paralelas exigirem rolagem lateral.",
+      "title": "Conteúdo para dispositivos móveis: guia responsivo | AntroLab",
+      "h1": "Conteúdo para dispositivos móveis: guia responsivo",
+      "description": "Aprenda a adaptar conteúdo para dispositivos móveis com viewport, layout fluido, imagens flexíveis, toque confortável e testes em telas estreitas reais.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-para-dispositivos-moveis-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 154,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1402,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "f8e7f2a0"
+      "inSitemap": true,
+      "bodyFingerprint": "3fa3f187"
     },
     {
       "url": "/blog/como-escolher-conteudo-para-navegacao-por-teclado-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher conteúdo para navegação por teclado: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher conteúdo para navegação por teclado: critérios para escolher a melhor solução",
-      "description": "Prefira controles nativos quando oferecerem a interação necessária.",
+      "title": "Navegação por teclado: foco visível e ordem lógica | AntroLab",
+      "h1": "Navegação por teclado: foco visível e ordem lógica",
+      "description": "Aprenda a testar e corrigir a navegação por teclado com foco visível, ordem lógica, skip link, modais acessíveis e critérios WCAG 2.1.1, 2.4.3 e 2.4.7.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-para-navegacao-por-teclado-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 149,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1313,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "3ca076b0"
+      "inSitemap": true,
+      "bodyFingerprint": "66e3c792"
     },
     {
       "url": "/blog/como-escolher-conteudo-para-paginas-rapidas-criterios-para-escolher-a-melhor-solucao/",
@@ -15270,18 +15657,18 @@
     },
     {
       "url": "/blog/como-escolher-controle-de-versoes-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher controle de versões: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher controle de versões: critérios para escolher a melhor solução",
-      "description": "Teste a estrutura com duas buscas reais. Cronometre quanto demora para localizar o item certo e confira se o nome é suficiente para distingui-lo de uma...",
+      "title": "Controle de versões: como escolher sem complicar | AntroLab",
+      "h1": "Controle de versões: como escolher sem complicar",
+      "description": "Entenda o que é controle de versões, compare Git e alternativas simples, siga um passo a passo seguro e evite perder histórico, arquivos e tempo no trabalho.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-controle-de-versoes-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 146,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1378,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "480ce5d4"
+      "inSitemap": true,
+      "bodyFingerprint": "97496cf8"
     },
     {
       "url": "/blog/como-escolher-conversores-de-formatos-digitais-criterios-para-escolher-a-melhor-solucao/",
@@ -15345,18 +15732,18 @@
     },
     {
       "url": "/blog/como-escolher-curriculos-e-cartas-de-apresentacao-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher currículos e cartas de apresentação: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher currículos e cartas de apresentação: critérios para escolher a melhor solução",
-      "description": "Compare duas redações dando a um leitor a mesma tarefa. Veja em qual versão ele encontra a resposta e consegue explicar o passo seguinte com menos...",
+      "title": "Currículo e carta de apresentação: como fazer bem | AntroLab",
+      "h1": "Currículo e carta de apresentação: como fazer bem",
+      "description": "Entenda a diferença entre currículo e carta de apresentação, o que colocar em cada um, como adaptar à vaga e o que revisar antes de enviar a candidatura.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-curriculos-e-cartas-de-apresentacao-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 148,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1393,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "8a74dff"
+      "inSitemap": true,
+      "bodyFingerprint": "653de58b"
     },
     {
       "url": "/blog/como-escolher-curriculos-em-pdf-criterios-para-escolher-a-melhor-solucao/",
@@ -16920,18 +17307,18 @@
     },
     {
       "url": "/blog/como-escolher-qr-codes-em-convites-digitais-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher QR Codes em convites digitais: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher QR Codes em convites digitais: critérios para escolher a melhor solução",
-      "description": "Compare a facilidade de acesso hoje e o custo de corrigir o destino depois da distribuição. Uma peça impressa é mais trabalhosa de substituir que uma...",
+      "title": "QR Code em convite digital: como usar sem falhar | AntroLab",
+      "h1": "QR Code em convite digital: como usar sem falhar",
+      "description": "Aprenda a usar QR Code em convite digital ou impresso: destino certo, tamanho, margem, contraste, teste e alternativa para quem não escaneia.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-em-convites-digitais-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 155,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1365,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "ad93a52f"
+      "inSitemap": true,
+      "bodyFingerprint": "a2c41a9c"
     },
     {
       "url": "/blog/como-escolher-qr-codes-em-embalagens-de-produtos-criterios-para-escolher-a-melhor-solucao/",
@@ -18255,33 +18642,33 @@
     },
     {
       "url": "/blog/como-melhorar-conteudo-para-dispositivos-moveis-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar conteúdo para dispositivos móveis: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar conteúdo para dispositivos móveis: erros comuns e como evitá-los",
-      "description": "Uma janela fixa pode cobrir o botão de envio quando o teclado aparece.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-conteudo-para-dispositivos-moveis-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 148,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-para-dispositivos-moveis-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "2978b3b1"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-conteudo-para-navegacao-por-teclado-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar conteúdo para navegação por teclado: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar conteúdo para navegação por teclado: erros comuns e como evitá-los",
-      "description": "Um painel que abre pelo teclado também precisa permitir que a pessoa saia dele.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-conteudo-para-navegacao-por-teclado-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 145,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-para-navegacao-por-teclado-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "50c382a7"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-conteudo-para-paginas-rapidas-erros-comuns-e-como-evita-los/",
@@ -18360,18 +18747,18 @@
     },
     {
       "url": "/blog/como-melhorar-controle-de-versoes-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar controle de versões: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar controle de versões: erros comuns e como evitá-los",
-      "description": "Nomes como final2 e final_novo não mostram qual revisão foi aprovada.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-controle-de-versoes-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 137,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-controle-de-versoes-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "5165160e"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-conversores-de-formatos-digitais-erros-comuns-e-como-evita-los/",
@@ -18435,18 +18822,18 @@
     },
     {
       "url": "/blog/como-melhorar-curriculos-e-cartas-de-apresentacao-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar currículos e cartas de apresentação: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar currículos e cartas de apresentação: erros comuns e como evitá-los",
-      "description": "Uma carta reaproveitada pode mencionar a vaga anterior. Quando houver dúvida, peça que a pessoa indique a frase em que se perdeu.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-curriculos-e-cartas-de-apresentacao-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 142,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-curriculos-e-cartas-de-apresentacao-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "6cec6b4"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-curriculos-em-pdf-erros-comuns-e-como-evita-los/",
@@ -20010,18 +20397,18 @@
     },
     {
       "url": "/blog/como-melhorar-qr-codes-em-convites-digitais-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar QR Codes em convites digitais: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar QR Codes em convites digitais: erros comuns e como evitá-los",
-      "description": "Depender apenas da câmera dificulta usar um código já exibido na própria tela.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-qr-codes-em-convites-digitais-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 150,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-em-convites-digitais-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "5542a145"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-qr-codes-em-embalagens-de-produtos-erros-comuns-e-como-evita-los/",
@@ -21270,33 +21657,33 @@
     },
     {
       "url": "/blog/como-organizar-conteudo-para-dispositivos-moveis-passo-a-passo/",
-      "title": "Como organizar conteúdo para dispositivos móveis: passo a passo | AntroLab",
-      "h1": "Como organizar conteúdo para dispositivos móveis: passo a passo",
-      "description": "Divida instruções extensas em etapas curtas. Separe o que todas as páginas usam do que pertence a uma tela específica.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-conteudo-para-dispositivos-moveis-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 146,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-para-dispositivos-moveis-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "4c2f700f"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-conteudo-para-navegacao-por-teclado-passo-a-passo/",
-      "title": "Como organizar conteúdo para navegação por teclado: passo a passo | AntroLab",
-      "h1": "Como organizar conteúdo para navegação por teclado: passo a passo",
-      "description": "Agrupe controles relacionados na sequência de leitura. Mantenha a mesma ação com o mesmo nome ao longo do percurso.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-conteudo-para-navegacao-por-teclado-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 145,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-para-navegacao-por-teclado-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "c7a6d4d6"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-conteudo-para-paginas-rapidas-passo-a-passo/",
@@ -21375,18 +21762,18 @@
     },
     {
       "url": "/blog/como-organizar-controle-de-versoes-passo-a-passo/",
-      "title": "Como organizar controle de versões: passo a passo | AntroLab",
-      "h1": "Como organizar controle de versões: passo a passo",
-      "description": "Registre cada mudança com uma descrição que explique sua finalidade.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-controle-de-versoes-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 141,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-controle-de-versoes-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "2b52bd5a"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-conversores-de-formatos-digitais-passo-a-passo/",
@@ -21450,18 +21837,18 @@
     },
     {
       "url": "/blog/como-organizar-curriculos-e-cartas-de-apresentacao-passo-a-passo/",
-      "title": "Como organizar currículos e cartas de apresentação: passo a passo | AntroLab",
-      "h1": "Como organizar currículos e cartas de apresentação: passo a passo",
-      "description": "Use um arquivo por candidatura e identifique a empresa. Separe o contexto da ação esperada.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-curriculos-e-cartas-de-apresentacao-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 146,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-curriculos-e-cartas-de-apresentacao-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "188693d6"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-curriculos-em-pdf-passo-a-passo/",
@@ -23025,18 +23412,18 @@
     },
     {
       "url": "/blog/como-organizar-qr-codes-em-convites-digitais-passo-a-passo/",
-      "title": "Como organizar QR Codes em convites digitais: passo a passo | AntroLab",
-      "h1": "Como organizar QR Codes em convites digitais: passo a passo",
-      "description": "Associe o código à edição, à data e ao local do evento. Registre o destino, o local de distribuição e quem pode atualizar a informação.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-qr-codes-em-convites-digitais-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 146,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-em-convites-digitais-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "8039c6bc"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-qr-codes-em-embalagens-de-produtos-passo-a-passo/",
@@ -24270,33 +24657,33 @@
     },
     {
       "url": "/blog/como-preparar-conteudo-para-dispositivos-moveis-um-guia-pratico/",
-      "title": "Como preparar conteúdo para dispositivos móveis: um guia prático | AntroLab",
-      "h1": "Como preparar conteúdo para dispositivos móveis: um guia prático",
-      "description": "Priorize o que a pessoa precisa fazer na primeira tela. Escolha uma página de entrada e uma página interna para o teste.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-conteudo-para-dispositivos-moveis-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 140,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-para-dispositivos-moveis-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "8683136f"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-conteudo-para-navegacao-por-teclado-um-guia-pratico/",
-      "title": "Como preparar conteúdo para navegação por teclado: um guia prático | AntroLab",
-      "h1": "Como preparar conteúdo para navegação por teclado: um guia prático",
-      "description": "Defina a ordem das ações a partir do início da página. Escolha uma tarefa completa, por exemplo localizar uma instrução e acionar seu controle.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-conteudo-para-navegacao-por-teclado-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 134,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-para-navegacao-por-teclado-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "8ba59f9"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-conteudo-para-paginas-rapidas-um-guia-pratico/",
@@ -24375,18 +24762,18 @@
     },
     {
       "url": "/blog/como-preparar-controle-de-versoes-um-guia-pratico/",
-      "title": "Como preparar controle de versões: um guia prático | AntroLab",
-      "h1": "Como preparar controle de versões: um guia prático",
-      "description": "Defina onde ficará o histórico antes de iniciar as alterações. Escolha um conjunto pequeno que represente o acervo.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-controle-de-versoes-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 133,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-controle-de-versoes-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "8cdad5a7"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-conversores-de-formatos-digitais-um-guia-pratico/",
@@ -24450,18 +24837,18 @@
     },
     {
       "url": "/blog/como-preparar-curriculos-e-cartas-de-apresentacao-um-guia-pratico/",
-      "title": "Como preparar currículos e cartas de apresentação: um guia prático | AntroLab",
-      "h1": "Como preparar currículos e cartas de apresentação: um guia prático",
-      "description": "Separe experiências que respondem aos requisitos da vaga. Comece por uma pergunta concreta do público.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-curriculos-e-cartas-de-apresentacao-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 138,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-curriculos-e-cartas-de-apresentacao-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "75b1fb0c"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-curriculos-em-pdf-um-guia-pratico/",
@@ -26025,18 +26412,18 @@
     },
     {
       "url": "/blog/como-preparar-qr-codes-em-convites-digitais-um-guia-pratico/",
-      "title": "Como preparar QR Codes em convites digitais: um guia prático | AntroLab",
-      "h1": "Como preparar QR Codes em convites digitais: um guia prático",
-      "description": "Prepare um link clicável junto ao QR para quem recebe o convite no celular.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-qr-codes-em-convites-digitais-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 140,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-em-convites-digitais-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "c18547f8"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-qr-codes-em-embalagens-de-produtos-um-guia-pratico/",
@@ -27315,33 +27702,33 @@
     },
     {
       "url": "/blog/como-revisar-conteudo-para-dispositivos-moveis-checklist-de-qualidade/",
-      "title": "Como revisar conteúdo para dispositivos móveis: checklist de qualidade | AntroLab",
-      "h1": "Como revisar conteúdo para dispositivos móveis: checklist de qualidade",
-      "description": "Abra a página em orientação retrato e tente preencher os campos. Faça uma visita com o cache vazio e percorra a primeira ação disponível.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-conteudo-para-dispositivos-moveis-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 148,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-para-dispositivos-moveis-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "fc76d6e5"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-conteudo-para-navegacao-por-teclado-checklist-de-qualidade/",
-      "title": "Como revisar conteúdo para navegação por teclado: checklist de qualidade | AntroLab",
-      "h1": "Como revisar conteúdo para navegação por teclado: checklist de qualidade",
-      "description": "Percorra os controles com Tab e volte com Shift+Tab. Comece fora do componente e tente entrar, agir e sair.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-conteudo-para-navegacao-por-teclado-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 149,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-para-navegacao-por-teclado-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "e80399a4"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-conteudo-para-paginas-rapidas-checklist-de-qualidade/",
@@ -27420,18 +27807,18 @@
     },
     {
       "url": "/blog/como-revisar-controle-de-versoes-checklist-de-qualidade/",
-      "title": "Como revisar controle de versões: checklist de qualidade | AntroLab",
-      "h1": "Como revisar controle de versões: checklist de qualidade",
-      "description": "Recupere uma versão de teste e compare seu conteúdo. Peça a outra pessoa que encontre uma entrega sem indicar a pasta exata.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-controle-de-versoes-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 139,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-controle-de-versoes-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "88498995"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-conversores-de-formatos-digitais-checklist-de-qualidade/",
@@ -27495,18 +27882,18 @@
     },
     {
       "url": "/blog/como-revisar-curriculos-e-cartas-de-apresentacao-checklist-de-qualidade/",
-      "title": "Como revisar currículos e cartas de apresentação: checklist de qualidade | AntroLab",
-      "h1": "Como revisar currículos e cartas de apresentação: checklist de qualidade",
-      "description": "Confira destinatário, cargo e dados de contato antes de enviar. Leia o resultado como alguém que chega sem o histórico da equipe.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-curriculos-e-cartas-de-apresentacao-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 146,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-curriculos-e-cartas-de-apresentacao-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "133fbce6"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-curriculos-em-pdf-checklist-de-qualidade/",
@@ -29070,18 +29457,18 @@
     },
     {
       "url": "/blog/como-revisar-qr-codes-em-convites-digitais-checklist-de-qualidade/",
-      "title": "Como revisar QR Codes em convites digitais: checklist de qualidade | AntroLab",
-      "h1": "Como revisar QR Codes em convites digitais: checklist de qualidade",
-      "description": "Abra o convite no mesmo celular usado para confirmar participação.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-qr-codes-em-convites-digitais-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 146,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-em-convites-digitais-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "e4408284"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-qr-codes-em-embalagens-de-produtos-checklist-de-qualidade/",
