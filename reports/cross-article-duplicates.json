@@ -1,7 +1,7 @@
 {
   "scanned": 2587,
-  "affected": 1310,
-  "indexableAffected": 1018,
+  "affected": 1321,
+  "indexableAffected": 1029,
   "identicalBodyGroups": [
     [
       "blog/diminuir-imagens-para-email/index.html",
@@ -8060,6 +8060,24 @@
       "sharedRatio": 0.1875
     },
     {
+      "file": "blog/dungeon-clawler-gratis-epic-games-store-ate-hoje-13h/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 16,
+      "shared": 3,
+      "emptyHeadings": [],
+      "sharedRatio": 0.1875
+    },
+    {
+      "file": "blog/fortune-seller-gratis-epic-games-store-ate-hoje-13h/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 16,
+      "shared": 3,
+      "emptyHeadings": [],
+      "sharedRatio": 0.1875
+    },
+    {
       "file": "en/blog/ark-domar-basilisk-ovos-rock-drake/index.html",
       "lang": "en",
       "indexable": true,
@@ -8441,24 +8459,6 @@
       "sharedRatio": 0.15384615384615385
     },
     {
-      "file": "blog/dungeon-clawler-gratis-epic-games-store-ate-hoje-13h/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 14,
-      "shared": 2,
-      "emptyHeadings": [],
-      "sharedRatio": 0.14285714285714285
-    },
-    {
-      "file": "blog/fortune-seller-gratis-epic-games-store-ate-hoje-13h/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 14,
-      "shared": 2,
-      "emptyHeadings": [],
-      "sharedRatio": 0.14285714285714285
-    },
-    {
       "file": "en/blog/ark-domar-achatina-pasta-cimentante/index.html",
       "lang": "en",
       "indexable": true,
@@ -8747,6 +8747,51 @@
       "sharedRatio": 0.07692307692307693
     },
     {
+      "file": "blog/my-time-at-sandrock-gratis-epic-games-store-ate-hoje-13h/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 14,
+      "shared": 1,
+      "emptyHeadings": [],
+      "sharedRatio": 0.07142857142857142
+    },
+    {
+      "file": "blog/modern-warfare-4-gratis-xbox-ate-21-dezembro-sem-game-pass/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 15,
+      "shared": 1,
+      "emptyHeadings": [],
+      "sharedRatio": 0.06666666666666667
+    },
+    {
+      "file": "blog/1000xresist-gratis-epic-games-store-ate-hoje-13h/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 16,
+      "shared": 1,
+      "emptyHeadings": [],
+      "sharedRatio": 0.0625
+    },
+    {
+      "file": "blog/demonic-mahjong-gratis-epic-games-store-ate-hoje-13h/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 16,
+      "shared": 1,
+      "emptyHeadings": [],
+      "sharedRatio": 0.0625
+    },
+    {
+      "file": "blog/graveyard-keeper-gratis-epic-games-store-ate-hoje-13h/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 16,
+      "shared": 1,
+      "emptyHeadings": [],
+      "sharedRatio": 0.0625
+    },
+    {
       "file": "en/blog/ark-domar-snow-owl-guia-cura/index.html",
       "lang": "en",
       "indexable": true,
@@ -8754,6 +8799,33 @@
       "shared": 1,
       "emptyHeadings": [],
       "sharedRatio": 0.0625
+    },
+    {
+      "file": "blog/circle-empires-gratis-gog-ate-21-dezembro-sem-drm/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 17,
+      "shared": 1,
+      "emptyHeadings": [],
+      "sharedRatio": 0.058823529411764705
+    },
+    {
+      "file": "blog/plateup-gratis-epic-games-store-ate-hoje-13h/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 17,
+      "shared": 1,
+      "emptyHeadings": [],
+      "sharedRatio": 0.058823529411764705
+    },
+    {
+      "file": "blog/sea-of-stars-sunset-edition-gratis-epic-games-store-ate-hoje-13h/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 17,
+      "shared": 1,
+      "emptyHeadings": [],
+      "sharedRatio": 0.058823529411764705
     },
     {
       "file": "en/blog/gta-6-como-explorar-leonida-sem-spoilers/index.html",
@@ -8783,6 +8855,15 @@
       "sharedRatio": 0.05263157894736842
     },
     {
+      "file": "blog/skull-and-bones-deluxe-gratis-epic-games-store-ate-17-dezembro/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 19,
+      "shared": 1,
+      "emptyHeadings": [],
+      "sharedRatio": 0.05263157894736842
+    },
+    {
       "file": "en/blog/ark-checklist-antes-de-entrar-em-uma-arena/index.html",
       "lang": "en",
       "indexable": true,
@@ -8799,6 +8880,15 @@
       "shared": 1,
       "emptyHeadings": [],
       "sharedRatio": 0.05
+    },
+    {
+      "file": "blog/deathloop-gratis-epic-games-store-ate-26-dezembro-13h/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 21,
+      "shared": 1,
+      "emptyHeadings": [],
+      "sharedRatio": 0.047619047619047616
     },
     {
       "file": "blog/iphone-17-pro-max-vs-galaxy-s25-ultra/index.html",
@@ -8820,6 +8910,15 @@
     },
     {
       "file": "blog/iphone-17-vs-galaxy-s25/index.html",
+      "lang": "pt-BR",
+      "indexable": true,
+      "paragraphs": 22,
+      "shared": 1,
+      "emptyHeadings": [],
+      "sharedRatio": 0.045454545454545456
+    },
+    {
+      "file": "blog/unbeatable-gratis-epic-games-store-ate-27-dezembro-13h/index.html",
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 22,
@@ -9417,15 +9516,6 @@
       "sharedRatio": 0
     },
     {
-      "file": "blog/1000xresist-gratis-epic-games-store-ate-hoje-13h/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 14,
-      "shared": 0,
-      "emptyHeadings": [],
-      "sharedRatio": 0
-    },
-    {
       "file": "blog/ace-combat-8-demo-gratis-quatro-missoes-ps5-xbox-steam/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -9944,15 +10034,6 @@
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 11,
-      "shared": 0,
-      "emptyHeadings": [],
-      "sharedRatio": 0
-    },
-    {
-      "file": "blog/circle-empires-gratis-gog-ate-21-dezembro-sem-drm/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 15,
       "shared": 0,
       "emptyHeadings": [],
       "sharedRatio": 0
@@ -10789,15 +10870,6 @@
       "sharedRatio": 0
     },
     {
-      "file": "blog/deathloop-gratis-epic-games-store-ate-26-dezembro-13h/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 19,
-      "shared": 0,
-      "emptyHeadings": [],
-      "sharedRatio": 0
-    },
-    {
       "file": "blog/deepfake-como-identificar-video-falso-ia/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -10808,15 +10880,6 @@
     },
     {
       "file": "blog/demon-turf-switch-2-22-dezembro-60fps-modo-mouse/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 14,
-      "shared": 0,
-      "emptyHeadings": [],
-      "sharedRatio": 0
-    },
-    {
-      "file": "blog/demonic-mahjong-gratis-epic-games-store-ate-hoje-13h/index.html",
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 14,
@@ -11394,15 +11457,6 @@
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 17,
-      "shared": 0,
-      "emptyHeadings": [],
-      "sharedRatio": 0
-    },
-    {
-      "file": "blog/graveyard-keeper-gratis-epic-games-store-ate-hoje-13h/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 14,
       "shared": 0,
       "emptyHeadings": [],
       "sharedRatio": 0
@@ -12017,15 +12071,6 @@
       "sharedRatio": 0
     },
     {
-      "file": "blog/modern-warfare-4-gratis-xbox-ate-21-dezembro-sem-game-pass/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 13,
-      "shared": 0,
-      "emptyHeadings": [],
-      "sharedRatio": 0
-    },
-    {
       "file": "blog/modo-anonimo-navegador-o-que-esconde-o-que-nao-esconde/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -12090,15 +12135,6 @@
     },
     {
       "file": "blog/moto-g86-5g-vs-redmi-note-14-pro-5g/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 12,
-      "shared": 0,
-      "emptyHeadings": [],
-      "sharedRatio": 0
-    },
-    {
-      "file": "blog/my-time-at-sandrock-gratis-epic-games-store-ate-hoje-13h/index.html",
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 12,
@@ -12398,15 +12434,6 @@
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 14,
-      "shared": 0,
-      "emptyHeadings": [],
-      "sharedRatio": 0
-    },
-    {
-      "file": "blog/plateup-gratis-epic-games-store-ate-hoje-13h/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 15,
       "shared": 0,
       "emptyHeadings": [],
       "sharedRatio": 0
@@ -12840,15 +12867,6 @@
       "sharedRatio": 0
     },
     {
-      "file": "blog/sea-of-stars-sunset-edition-gratis-epic-games-store-ate-hoje-13h/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 15,
-      "shared": 0,
-      "emptyHeadings": [],
-      "sharedRatio": 0
-    },
-    {
       "file": "blog/service-worker-funcionamento-offline/index.html",
       "lang": "pt-BR",
       "indexable": true,
@@ -12871,15 +12889,6 @@
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 18,
-      "shared": 0,
-      "emptyHeadings": [],
-      "sharedRatio": 0
-    },
-    {
-      "file": "blog/skull-and-bones-deluxe-gratis-epic-games-store-ate-17-dezembro/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 17,
       "shared": 0,
       "emptyHeadings": [],
       "sharedRatio": 0
@@ -13171,15 +13180,6 @@
       "lang": "pt-BR",
       "indexable": true,
       "paragraphs": 14,
-      "shared": 0,
-      "emptyHeadings": [],
-      "sharedRatio": 0
-    },
-    {
-      "file": "blog/unbeatable-gratis-epic-games-store-ate-27-dezembro-13h/index.html",
-      "lang": "pt-BR",
-      "indexable": true,
-      "paragraphs": 20,
       "shared": 0,
       "emptyHeadings": [],
       "sharedRatio": 0
@@ -24571,6 +24571,24 @@
         "blog/como-revisar-imagens-para-materiais-educativos-checklist-de-qualidade/index.html",
         "blog/como-revisar-metadados-em-fotografias-checklist-de-qualidade/index.html",
         "blog/como-revisar-redimensionadores-de-imagens-checklist-de-qualidade/index.html"
+      ]
+    },
+    {
+      "text": "atualizamos esta página em 29/12/2026 para deixar o encerramento claro. o texto abaixo fica como registro do que era o jogo e de como funcionava o resgate na época; quem resgatou dentro do prazo manteve o jogo na biblioteca.",
+      "files": [
+        "blog/1000xresist-gratis-epic-games-store-ate-hoje-13h/index.html",
+        "blog/circle-empires-gratis-gog-ate-21-dezembro-sem-drm/index.html",
+        "blog/deathloop-gratis-epic-games-store-ate-26-dezembro-13h/index.html",
+        "blog/demonic-mahjong-gratis-epic-games-store-ate-hoje-13h/index.html",
+        "blog/dungeon-clawler-gratis-epic-games-store-ate-hoje-13h/index.html",
+        "blog/fortune-seller-gratis-epic-games-store-ate-hoje-13h/index.html",
+        "blog/graveyard-keeper-gratis-epic-games-store-ate-hoje-13h/index.html",
+        "blog/modern-warfare-4-gratis-xbox-ate-21-dezembro-sem-game-pass/index.html",
+        "blog/my-time-at-sandrock-gratis-epic-games-store-ate-hoje-13h/index.html",
+        "blog/plateup-gratis-epic-games-store-ate-hoje-13h/index.html",
+        "blog/sea-of-stars-sunset-edition-gratis-epic-games-store-ate-hoje-13h/index.html",
+        "blog/skull-and-bones-deluxe-gratis-epic-games-store-ate-17-dezembro/index.html",
+        "blog/unbeatable-gratis-epic-games-store-ate-27-dezembro-13h/index.html"
       ]
     },
     {
