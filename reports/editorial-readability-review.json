@@ -1,6 +1,6 @@
 {
   "scanned": 2587,
-  "changed": 153,
+  "changed": 151,
   "articles": [
     {
       "file": "blog/007-first-light-guia-jogo-james-bond/index.html",
@@ -2545,8 +2545,8 @@
     },
     {
       "file": "blog/cnh-2027-renovacao-automatica-exame-prazo-8-janeiro/index.html",
-      "title": "CNH em 2027: renovação automática, exame e prazo de 8/1",
-      "words": 1608,
+      "title": "CNH 2027: renovação automática, exame e prazo",
+      "words": 1670,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -2917,15 +2917,12 @@
     },
     {
       "file": "blog/como-escolher-certificados-digitais-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher certificados digitais: critérios para escolher a melhor solução",
-      "words": 147,
+      "title": "Certificado digital A1 ou A3: como escolher sem erro",
+      "words": 1562,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-checklists-de-publicacao-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3667,15 +3664,12 @@
     },
     {
       "file": "blog/como-escolher-fotos-de-perfil-profissional-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher fotos de perfil profissional: critérios para escolher a melhor solução",
-      "words": 149,
+      "title": "Foto de perfil profissional: acerte no LinkedIn",
+      "words": 1489,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-fotos-para-anuncios-classificados-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -5134,15 +5128,7 @@
     },
     {
       "file": "blog/como-melhorar-certificados-digitais-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar certificados digitais: erros comuns e como evitá-los",
-      "words": 137,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-checklists-de-publicacao-erros-comuns-e-como-evita-los/index.html",
@@ -5763,15 +5749,7 @@
     },
     {
       "file": "blog/como-melhorar-fotos-de-perfil-profissional-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar fotos de perfil profissional: erros comuns e como evitá-los",
-      "words": 143,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-fotos-para-anuncios-classificados-erros-comuns-e-como-evita-los/index.html",
@@ -7131,15 +7109,7 @@
     },
     {
       "file": "blog/como-organizar-certificados-digitais-passo-a-passo/index.html",
-      "title": "Como organizar certificados digitais: passo a passo",
-      "words": 136,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-checklists-de-publicacao-passo-a-passo/index.html",
@@ -7760,15 +7730,7 @@
     },
     {
       "file": "blog/como-organizar-fotos-de-perfil-profissional-passo-a-passo/index.html",
-      "title": "Como organizar fotos de perfil profissional: passo a passo",
-      "words": 145,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-fotos-para-anuncios-classificados-passo-a-passo/index.html",
@@ -9117,15 +9079,7 @@
     },
     {
       "file": "blog/como-preparar-certificados-digitais-um-guia-pratico/index.html",
-      "title": "Como preparar certificados digitais: um guia prático",
-      "words": 125,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-checklists-de-publicacao-um-guia-pratico/index.html",
@@ -9746,15 +9700,7 @@
     },
     {
       "file": "blog/como-preparar-fotos-de-perfil-profissional-um-guia-pratico/index.html",
-      "title": "Como preparar fotos de perfil profissional: um guia prático",
-      "words": 138,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-fotos-para-anuncios-classificados-um-guia-pratico/index.html",
@@ -11136,15 +11082,7 @@
     },
     {
       "file": "blog/como-revisar-certificados-digitais-checklist-de-qualidade/index.html",
-      "title": "Como revisar certificados digitais: checklist de qualidade",
-      "words": 133,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-checklists-de-publicacao-checklist-de-qualidade/index.html",
@@ -11765,15 +11703,7 @@
     },
     {
       "file": "blog/como-revisar-fotos-de-perfil-profissional-checklist-de-qualidade/index.html",
-      "title": "Como revisar fotos de perfil profissional: checklist de qualidade",
-      "words": 140,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-fotos-para-anuncios-classificados-checklist-de-qualidade/index.html",
@@ -14637,8 +14567,8 @@
     },
     {
       "file": "blog/ipva-2027-sp-calendario-pagamento-desconto/index.html",
-      "title": "IPVA 2027 SP: calendário, desconto de 3% em janeiro e como pagar sem cair em golpe",
-      "words": 2035,
+      "title": "IPVA 2027 SP: calendário, desconto de 3% e parcelas",
+      "words": 1549,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -16974,8 +16904,8 @@
     },
     {
       "file": "blog/valorant-season-2027-v27-patch-14-00-neon-reset/index.html",
-      "title": "Valorant Season 2027 (V27): patch 14.00, nerf da Neon e reset",
-      "words": 1482,
+      "title": "Valorant Season 2027 (V27): patch 14.00 em janeiro",
+      "words": 1563,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -18170,15 +18100,7 @@
     },
     {
       "file": "en/blog/como-melhorar-certificados-digitais-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve digital certificates: common mistakes and how to avoid them",
-      "words": 95,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-checklists-de-publicacao-erros-comuns-e-como-evita-los/index.html",
@@ -18799,15 +18721,7 @@
     },
     {
       "file": "en/blog/como-melhorar-fotos-de-perfil-profissional-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve professional profile photos: common mistakes and how to avoid them",
-      "words": 123,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-fotos-para-anuncios-classificados-erros-comuns-e-como-evita-los/index.html",
@@ -21210,15 +21124,7 @@
     },
     {
       "file": "es/blog/como-melhorar-certificados-digitais-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar certificados digitales: errores comunes y cómo evitarlos",
-      "words": 88,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-checklists-de-publicacao-erros-comuns-e-como-evita-los/index.html",
@@ -21839,15 +21745,7 @@
     },
     {
       "file": "es/blog/como-melhorar-fotos-de-perfil-profissional-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar fotos de perfil profesional: errores comunes y cómo evitarlos",
-      "words": 116,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-fotos-para-anuncios-classificados-erros-comuns-e-como-evita-los/index.html",
@@ -24349,15 +24247,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-certificados-digitais-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进数字证书：常见错误及避免方法",
-      "words": 17,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-checklists-de-publicacao-erros-comuns-e-como-evita-los/index.html",
@@ -24978,15 +24868,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-fotos-de-perfil-profissional-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进职业形象照片：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-fotos-para-anuncios-classificados-erros-comuns-e-como-evita-los/index.html",

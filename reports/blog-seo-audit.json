@@ -2,22 +2,22 @@
   "summary": {
     "articlePagesScanned": 1663,
     "issueCounts": {
-      "thin-content-review": 1086,
-      "description-length": 152,
-      "article-content-missing": 204,
-      "no-images-review": 353,
-      "no-internal-blog-links": 204,
-      "missing-description": 116,
-      "canonical-mismatch": 116,
+      "thin-content-review": 1084,
+      "description-length": 150,
+      "article-content-missing": 212,
+      "no-images-review": 359,
+      "no-internal-blog-links": 212,
+      "missing-description": 124,
+      "canonical-mismatch": 124,
       "duplicate-title": 1,
       "duplicate-description": 39,
       "duplicate-body": 1
     },
-    "noindexPages": 487,
+    "noindexPages": 493,
     "pagesMissingFromSitemap": 0,
-    "noindexPagesCorrectlyExcludedFromSitemap": 487,
-    "pagesWithImages": 1176,
-    "pagesBelow250Words": 1086,
+    "noindexPagesCorrectlyExcludedFromSitemap": 493,
+    "pagesWithImages": 1170,
+    "pagesBelow250Words": 1084,
     "duplicateTitleGroups": 1,
     "duplicateDescriptionGroups": 39,
     "duplicateBodyGroups": 1
@@ -688,15 +688,6 @@
     },
     {
       "type": "no-images-review",
-      "url": "/blog/como-escolher-certificados-digitais-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-certificados-digitais-criterios-para-escolher-a-melhor-solucao/",
-      "words": 147
-    },
-    {
-      "type": "no-images-review",
       "url": "/blog/como-escolher-colecoes-de-fotografias-criterios-para-escolher-a-melhor-solucao/"
     },
     {
@@ -1139,15 +1130,6 @@
     {
       "type": "thin-content-review",
       "url": "/blog/como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao/",
-      "words": 149
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-fotos-de-perfil-profissional-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-fotos-de-perfil-profissional-criterios-para-escolher-a-melhor-solucao/",
       "words": 149
     },
     {
@@ -2617,9 +2599,30 @@
       "url": "/blog/como-melhorar-campos-de-formulario-identificados-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-certificados-digitais-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-certificados-digitais-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-certificados-digitais-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-certificados-digitais-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-certificados-digitais-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-certificados-digitais-erros-comuns-e-como-evita-los/",
-      "words": 137
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-certificados-digitais-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "missing-description",
@@ -3402,9 +3405,30 @@
       "url": "/blog/como-melhorar-fotografias-para-catalogos-impressos-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-fotos-de-perfil-profissional-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-fotos-de-perfil-profissional-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fotos-de-perfil-profissional-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-fotos-de-perfil-profissional-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-fotos-de-perfil-profissional-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-fotos-de-perfil-profissional-erros-comuns-e-como-evita-los/",
-      "words": 143
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-fotos-de-perfil-profissional-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -4610,9 +4634,30 @@
       "url": "/blog/como-organizar-campos-de-formulario-identificados-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-certificados-digitais-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-certificados-digitais-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-certificados-digitais-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-certificados-digitais-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-certificados-digitais-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-certificados-digitais-passo-a-passo/",
-      "words": 136
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-certificados-digitais-passo-a-passo/"
     },
     {
       "type": "missing-description",
@@ -5390,14 +5435,30 @@
       "url": "/blog/como-organizar-fotografias-para-catalogos-impressos-passo-a-passo/"
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-organizar-fotos-de-perfil-profissional-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-organizar-fotos-de-perfil-profissional-passo-a-passo/",
-      "length": 68
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fotos-de-perfil-profissional-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-fotos-de-perfil-profissional-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-fotos-de-perfil-profissional-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-fotos-de-perfil-profissional-passo-a-passo/",
-      "words": 145
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-fotos-de-perfil-profissional-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -6578,9 +6639,30 @@
       "url": "/blog/como-preparar-campos-de-formulario-identificados-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-certificados-digitais-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-certificados-digitais-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-certificados-digitais-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-certificados-digitais-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-certificados-digitais-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-certificados-digitais-um-guia-pratico/",
-      "words": 125
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-certificados-digitais-um-guia-pratico/"
     },
     {
       "type": "missing-description",
@@ -7358,9 +7440,30 @@
       "url": "/blog/como-preparar-fotografias-para-catalogos-impressos-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-fotos-de-perfil-profissional-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-fotos-de-perfil-profissional-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fotos-de-perfil-profissional-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-fotos-de-perfil-profissional-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-fotos-de-perfil-profissional-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-fotos-de-perfil-profissional-um-guia-pratico/",
-      "words": 138
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-fotos-de-perfil-profissional-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -8546,14 +8649,30 @@
       "url": "/blog/como-revisar-campos-de-formulario-identificados-checklist-de-qualidade/"
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-revisar-certificados-digitais-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-revisar-certificados-digitais-checklist-de-qualidade/",
-      "length": 68
+      "canonical": "https://antrolab.com.br/blog/como-escolher-certificados-digitais-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-certificados-digitais-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-certificados-digitais-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-certificados-digitais-checklist-de-qualidade/",
-      "words": 133
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-certificados-digitais-checklist-de-qualidade/"
     },
     {
       "type": "missing-description",
@@ -9346,9 +9465,30 @@
       "url": "/blog/como-revisar-fotografias-para-catalogos-impressos-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-fotos-de-perfil-profissional-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-fotos-de-perfil-profissional-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fotos-de-perfil-profissional-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-fotos-de-perfil-profissional-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-fotos-de-perfil-profissional-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-fotos-de-perfil-profissional-checklist-de-qualidade/",
-      "words": 140
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-fotos-de-perfil-profissional-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -10325,6 +10465,7 @@
         "/blog/como-melhorar-arquivos-recebidos-de-terceiros-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-temporarios-do-navegador-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-campos-de-formulario-identificados-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-certificados-digitais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-checklists-de-publicacao-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-componentes-reutilizaveis-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-compressores-de-arquivos-online-erros-comuns-e-como-evita-los/",
@@ -10348,6 +10489,7 @@
         "/blog/como-melhorar-fotografias-de-imoveis-para-anuncios-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-de-produtos-para-lojas-virtuais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-para-catalogos-impressos-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-fotos-de-perfil-profissional-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-ambientes-de-trabalho-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-apresentacoes-erros-comuns-e-como-evita-los/",
@@ -10376,6 +10518,7 @@
         "/blog/como-organizar-arquivos-recebidos-de-terceiros-passo-a-passo/",
         "/blog/como-organizar-arquivos-temporarios-do-navegador-passo-a-passo/",
         "/blog/como-organizar-campos-de-formulario-identificados-passo-a-passo/",
+        "/blog/como-organizar-certificados-digitais-passo-a-passo/",
         "/blog/como-organizar-checklists-de-publicacao-passo-a-passo/",
         "/blog/como-organizar-componentes-reutilizaveis-passo-a-passo/",
         "/blog/como-organizar-compressores-de-arquivos-online-passo-a-passo/",
@@ -10399,6 +10542,7 @@
         "/blog/como-organizar-fotografias-de-imoveis-para-anuncios-passo-a-passo/",
         "/blog/como-organizar-fotografias-de-produtos-para-lojas-virtuais-passo-a-passo/",
         "/blog/como-organizar-fotografias-para-catalogos-impressos-passo-a-passo/",
+        "/blog/como-organizar-fotos-de-perfil-profissional-passo-a-passo/",
         "/blog/como-organizar-organizacao-de-projetos-pessoais-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-ambientes-de-trabalho-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-apresentacoes-passo-a-passo/",
@@ -10427,6 +10571,7 @@
         "/blog/como-preparar-arquivos-recebidos-de-terceiros-um-guia-pratico/",
         "/blog/como-preparar-arquivos-temporarios-do-navegador-um-guia-pratico/",
         "/blog/como-preparar-campos-de-formulario-identificados-um-guia-pratico/",
+        "/blog/como-preparar-certificados-digitais-um-guia-pratico/",
         "/blog/como-preparar-checklists-de-publicacao-um-guia-pratico/",
         "/blog/como-preparar-componentes-reutilizaveis-um-guia-pratico/",
         "/blog/como-preparar-compressores-de-arquivos-online-um-guia-pratico/",
@@ -10450,6 +10595,7 @@
         "/blog/como-preparar-fotografias-de-imoveis-para-anuncios-um-guia-pratico/",
         "/blog/como-preparar-fotografias-de-produtos-para-lojas-virtuais-um-guia-pratico/",
         "/blog/como-preparar-fotografias-para-catalogos-impressos-um-guia-pratico/",
+        "/blog/como-preparar-fotos-de-perfil-profissional-um-guia-pratico/",
         "/blog/como-preparar-organizacao-de-projetos-pessoais-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-ambientes-de-trabalho-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-apresentacoes-um-guia-pratico/",
@@ -10478,6 +10624,7 @@
         "/blog/como-revisar-arquivos-recebidos-de-terceiros-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-temporarios-do-navegador-checklist-de-qualidade/",
         "/blog/como-revisar-campos-de-formulario-identificados-checklist-de-qualidade/",
+        "/blog/como-revisar-certificados-digitais-checklist-de-qualidade/",
         "/blog/como-revisar-checklists-de-publicacao-checklist-de-qualidade/",
         "/blog/como-revisar-componentes-reutilizaveis-checklist-de-qualidade/",
         "/blog/como-revisar-compressores-de-arquivos-online-checklist-de-qualidade/",
@@ -10501,6 +10648,7 @@
         "/blog/como-revisar-fotografias-de-imoveis-para-anuncios-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-de-produtos-para-lojas-virtuais-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-para-catalogos-impressos-checklist-de-qualidade/",
+        "/blog/como-revisar-fotos-de-perfil-profissional-checklist-de-qualidade/",
         "/blog/como-revisar-organizacao-de-projetos-pessoais-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-ambientes-de-trabalho-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-apresentacoes-checklist-de-qualidade/",
@@ -10565,15 +10713,6 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-escolher-certificados-digitais-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-documentos-com-assinaturas-digitais-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-documentos-com-informacoes-financeiras-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-entrega-de-trabalhos-academicos-criterios-para-escolher-a-melhor-solucao/"
-      ]
-    },
-    {
-      "type": "duplicate-description",
-      "urls": [
         "/blog/como-escolher-compartilhamento-de-pastas-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-documentos-antes-de-compartilhar-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-documentos-compartilhados-em-equipe-criterios-para-escolher-a-melhor-solucao/",
@@ -10608,6 +10747,14 @@
         "/blog/como-escolher-dados-exif-de-celulares-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-dados-pessoais-em-pdfs-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-documentos-com-imagens-incorporadas-criterios-para-escolher-a-melhor-solucao/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
+        "/blog/como-escolher-documentos-com-assinaturas-digitais-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-documentos-com-informacoes-financeiras-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-entrega-de-trabalhos-academicos-criterios-para-escolher-a-melhor-solucao/"
       ]
     },
     {
@@ -10659,7 +10806,6 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-escolher-fotos-de-perfil-profissional-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-fotos-para-anuncios-classificados-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-fotos-para-documentos-academicos-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-fotos-para-marketplaces-criterios-para-escolher-a-melhor-solucao/",
@@ -10908,6 +11054,7 @@
         "/blog/como-melhorar-arquivos-recebidos-de-terceiros-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-temporarios-do-navegador-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-campos-de-formulario-identificados-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-certificados-digitais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-checklists-de-publicacao-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-componentes-reutilizaveis-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-compressores-de-arquivos-online-erros-comuns-e-como-evita-los/",
@@ -10931,6 +11078,7 @@
         "/blog/como-melhorar-fotografias-de-imoveis-para-anuncios-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-de-produtos-para-lojas-virtuais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-para-catalogos-impressos-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-fotos-de-perfil-profissional-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-ambientes-de-trabalho-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-apresentacoes-erros-comuns-e-como-evita-los/",
@@ -10959,6 +11107,7 @@
         "/blog/como-organizar-arquivos-recebidos-de-terceiros-passo-a-passo/",
         "/blog/como-organizar-arquivos-temporarios-do-navegador-passo-a-passo/",
         "/blog/como-organizar-campos-de-formulario-identificados-passo-a-passo/",
+        "/blog/como-organizar-certificados-digitais-passo-a-passo/",
         "/blog/como-organizar-checklists-de-publicacao-passo-a-passo/",
         "/blog/como-organizar-componentes-reutilizaveis-passo-a-passo/",
         "/blog/como-organizar-compressores-de-arquivos-online-passo-a-passo/",
@@ -10982,6 +11131,7 @@
         "/blog/como-organizar-fotografias-de-imoveis-para-anuncios-passo-a-passo/",
         "/blog/como-organizar-fotografias-de-produtos-para-lojas-virtuais-passo-a-passo/",
         "/blog/como-organizar-fotografias-para-catalogos-impressos-passo-a-passo/",
+        "/blog/como-organizar-fotos-de-perfil-profissional-passo-a-passo/",
         "/blog/como-organizar-organizacao-de-projetos-pessoais-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-ambientes-de-trabalho-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-apresentacoes-passo-a-passo/",
@@ -11010,6 +11160,7 @@
         "/blog/como-preparar-arquivos-recebidos-de-terceiros-um-guia-pratico/",
         "/blog/como-preparar-arquivos-temporarios-do-navegador-um-guia-pratico/",
         "/blog/como-preparar-campos-de-formulario-identificados-um-guia-pratico/",
+        "/blog/como-preparar-certificados-digitais-um-guia-pratico/",
         "/blog/como-preparar-checklists-de-publicacao-um-guia-pratico/",
         "/blog/como-preparar-componentes-reutilizaveis-um-guia-pratico/",
         "/blog/como-preparar-compressores-de-arquivos-online-um-guia-pratico/",
@@ -11033,6 +11184,7 @@
         "/blog/como-preparar-fotografias-de-imoveis-para-anuncios-um-guia-pratico/",
         "/blog/como-preparar-fotografias-de-produtos-para-lojas-virtuais-um-guia-pratico/",
         "/blog/como-preparar-fotografias-para-catalogos-impressos-um-guia-pratico/",
+        "/blog/como-preparar-fotos-de-perfil-profissional-um-guia-pratico/",
         "/blog/como-preparar-organizacao-de-projetos-pessoais-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-ambientes-de-trabalho-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-apresentacoes-um-guia-pratico/",
@@ -11061,6 +11213,7 @@
         "/blog/como-revisar-arquivos-recebidos-de-terceiros-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-temporarios-do-navegador-checklist-de-qualidade/",
         "/blog/como-revisar-campos-de-formulario-identificados-checklist-de-qualidade/",
+        "/blog/como-revisar-certificados-digitais-checklist-de-qualidade/",
         "/blog/como-revisar-checklists-de-publicacao-checklist-de-qualidade/",
         "/blog/como-revisar-componentes-reutilizaveis-checklist-de-qualidade/",
         "/blog/como-revisar-compressores-de-arquivos-online-checklist-de-qualidade/",
@@ -11084,6 +11237,7 @@
         "/blog/como-revisar-fotografias-de-imoveis-para-anuncios-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-de-produtos-para-lojas-virtuais-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-para-catalogos-impressos-checklist-de-qualidade/",
+        "/blog/como-revisar-fotos-de-perfil-profissional-checklist-de-qualidade/",
         "/blog/como-revisar-organizacao-de-projetos-pessoais-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-ambientes-de-trabalho-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-apresentacoes-checklist-de-qualidade/",
@@ -14772,18 +14926,18 @@
     },
     {
       "url": "/blog/cnh-2027-renovacao-automatica-exame-prazo-8-janeiro/",
-      "title": "CNH em 2027: renovação automática, exame e prazo de 8/1 | AntroLab",
-      "h1": "CNH em 2027: renovação automática, exame e prazo de 8/1",
-      "description": "CNH em 2027: bom condutor do RNPC mantém renovação automática, mas exame físico e mental é obrigatório. Veja o prazo de 8 de janeiro e o passo a passo.",
+      "title": "CNH 2027: renovação automática, exame e prazo | AntroLab",
+      "h1": "CNH 2027: renovação automática, exame e prazo",
+      "description": "Renovação automática da CNH em 2027: quem tem direito, exame obrigatório, teto de R$ 180 e o prazo final de 8 de janeiro para CNH vencida.",
       "canonical": "https://antrolab.com.br/blog/cnh-2027-renovacao-automatica-exame-prazo-8-janeiro/",
       "robots": "index,follow,max-image-preview:large",
-      "words": 1608,
+      "words": 1670,
       "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 5,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "7829405d"
+      "bodyFingerprint": "3366b8bf"
     },
     {
       "url": "/blog/codigos-status-http-301-302-404-410/",
@@ -15342,18 +15496,18 @@
     },
     {
       "url": "/blog/como-escolher-certificados-digitais-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher certificados digitais: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher certificados digitais: critérios para escolher a melhor solução",
-      "description": "Considere o que o destinatário precisa comprovar e como fará a conferência. Uma imagem pode servir para consulta visual enquanto o processo exige um...",
+      "title": "Certificado digital A1 ou A3: como escolher sem erro | AntroLab",
+      "h1": "Certificado digital A1 ou A3: como escolher sem erro",
+      "description": "A1, A3, e-CPF, e-CNPJ e gov.br: entenda validade, segurança e as novas regras da ICP-Brasil para escolher o certificado digital certo.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-certificados-digitais-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 147,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1562,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "e783f57e"
+      "inSitemap": true,
+      "bodyFingerprint": "e31c8ca4"
     },
     {
       "url": "/blog/como-escolher-checklists-de-publicacao-criterios-para-escolher-a-melhor-solucao/",
@@ -16362,18 +16516,18 @@
     },
     {
       "url": "/blog/como-escolher-fotos-de-perfil-profissional-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher fotos de perfil profissional: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher fotos de perfil profissional: critérios para escolher a melhor solução",
-      "description": "Compare os candidatos lado a lado no tamanho de publicação. Verifique se o detalhe que motivou a escolha da foto sobrevive ao corte e à redução. Considere...",
+      "title": "Foto de perfil profissional: acerte no LinkedIn | AntroLab",
+      "h1": "Foto de perfil profissional: acerte no LinkedIn",
+      "description": "Foto de perfil profissional que passa confiança: enquadramento, luz de janela, fundo, roupa, specs do LinkedIn e passo a passo com o celular.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-fotos-de-perfil-profissional-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 149,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1489,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "406fcc5b"
+      "inSitemap": true,
+      "bodyFingerprint": "f6e33201"
     },
     {
       "url": "/blog/como-escolher-fotos-para-anuncios-classificados-criterios-para-escolher-a-melhor-solucao/",
@@ -18432,18 +18586,18 @@
     },
     {
       "url": "/blog/como-melhorar-certificados-digitais-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar certificados digitais: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar certificados digitais: erros comuns e como evitá-los",
-      "description": "Compartilhar o arquivo da chave privada para pedir ajuda expõe a credencial.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-certificados-digitais-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 137,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-certificados-digitais-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "e6a2494a"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-checklists-de-publicacao-erros-comuns-e-como-evita-los/",
@@ -19452,18 +19606,18 @@
     },
     {
       "url": "/blog/como-melhorar-fotos-de-perfil-profissional-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar fotos de perfil profissional: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar fotos de perfil profissional: erros comuns e como evitá-los",
-      "description": "Um corte aceitável em formato quadrado pode cortar o rosto no avatar circular.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-fotos-de-perfil-profissional-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 143,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fotos-de-perfil-profissional-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "db389f66"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-fotos-para-anuncios-classificados-erros-comuns-e-como-evita-los/",
@@ -21447,18 +21601,18 @@
     },
     {
       "url": "/blog/como-organizar-certificados-digitais-passo-a-passo/",
-      "title": "Como organizar certificados digitais: passo a passo | AntroLab",
-      "h1": "Como organizar certificados digitais: passo a passo",
-      "description": "Registre os vencimentos sem guardar senhas junto ao inventário. Agrupe cada operação com seus documentos de apoio.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-certificados-digitais-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 136,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-certificados-digitais-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "3ad56683"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-checklists-de-publicacao-passo-a-passo/",
@@ -22467,18 +22621,18 @@
     },
     {
       "url": "/blog/como-organizar-fotos-de-perfil-profissional-passo-a-passo/",
-      "title": "Como organizar fotos de perfil profissional: passo a passo | AntroLab",
-      "h1": "Como organizar fotos de perfil profissional: passo a passo",
-      "description": "Guarde cortes quadrados e circulares como versões do mesmo original.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-fotos-de-perfil-profissional-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 145,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fotos-de-perfil-profissional-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "a1ea1aa1"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-fotos-para-anuncios-classificados-passo-a-passo/",
@@ -24447,18 +24601,18 @@
     },
     {
       "url": "/blog/como-preparar-certificados-digitais-um-guia-pratico/",
-      "title": "Como preparar certificados digitais: um guia prático | AntroLab",
-      "h1": "Como preparar certificados digitais: um guia prático",
-      "description": "Identifique o titular, o emissor e o prazo de validade. Separe a versão que será apresentada ao destinatário e registre sua origem.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-certificados-digitais-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 125,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-certificados-digitais-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "945c9910"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-checklists-de-publicacao-um-guia-pratico/",
@@ -25467,18 +25621,18 @@
     },
     {
       "url": "/blog/como-preparar-fotos-de-perfil-profissional-um-guia-pratico/",
-      "title": "Como preparar fotos de perfil profissional: um guia prático | AntroLab",
-      "h1": "Como preparar fotos de perfil profissional: um guia prático",
-      "description": "Prepare um retrato com espaço em volta do rosto. Prepare uma prova com o enquadramento e o tamanho de destino.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-fotos-de-perfil-profissional-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 138,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fotos-de-perfil-profissional-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "494bb798"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-fotos-para-anuncios-classificados-um-guia-pratico/",
@@ -27492,18 +27646,18 @@
     },
     {
       "url": "/blog/como-revisar-certificados-digitais-checklist-de-qualidade/",
-      "title": "Como revisar certificados digitais: checklist de qualidade | AntroLab",
-      "h1": "Como revisar certificados digitais: checklist de qualidade",
-      "description": "Verifique se o certificado selecionado pertence ao titular esperado.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-certificados-digitais-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 133,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-certificados-digitais-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "98338719"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-checklists-de-publicacao-checklist-de-qualidade/",
@@ -28512,18 +28666,18 @@
     },
     {
       "url": "/blog/como-revisar-fotos-de-perfil-profissional-checklist-de-qualidade/",
-      "title": "Como revisar fotos de perfil profissional: checklist de qualidade | AntroLab",
-      "h1": "Como revisar fotos de perfil profissional: checklist de qualidade",
-      "description": "Veja a foto no tamanho em que aparece ao lado do nome. Examine primeiro a imagem inteira e depois amplie as regiões importantes.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-fotos-de-perfil-profissional-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 140,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fotos-de-perfil-profissional-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "d0e3a031"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-fotos-para-anuncios-classificados-checklist-de-qualidade/",
@@ -32427,18 +32581,18 @@
     },
     {
       "url": "/blog/ipva-2027-sp-calendario-pagamento-desconto/",
-      "title": "IPVA 2027 SP: calendário, desconto de 3% em janeiro e como pagar sem cair em golpe | AntroLab",
-      "h1": "IPVA 2027 SP: calendário, desconto de 3% em janeiro e como pagar sem cair em golpe",
-      "description": "IPVA 2027 em SP tem 3% de desconto na cota única de janeiro e até 5 parcelas. Veja calendário por placa, alíquotas, como consultar e pagar com segurança.",
+      "title": "IPVA 2027 SP: calendário, desconto de 3% e parcelas | AntroLab",
+      "h1": "IPVA 2027 SP: calendário, desconto de 3% e parcelas",
+      "description": "Confira o calendário do IPVA 2027 em SP por final de placa, o desconto de 3% em janeiro, o parcelamento em até 5 vezes e como consultar com segurança.",
       "canonical": "https://antrolab.com.br/blog/ipva-2027-sp-calendario-pagamento-desconto/",
       "robots": "index,follow,max-image-preview:large",
-      "words": 2035,
+      "words": 1549,
       "images": 1,
       "missingAlt": 0,
       "internalBlogLinks": 6,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "83f30072"
+      "bodyFingerprint": "57a06129"
     },
     {
       "url": "/blog/jbl-charge-6-vs-anker-soundcore-boom-2/",
@@ -35667,18 +35821,18 @@
     },
     {
       "url": "/blog/valorant-season-2027-v27-patch-14-00-neon-reset/",
-      "title": "Valorant Season 2027 (V27): patch 14.00, nerf da Neon e reset | AntroLab",
-      "h1": "Valorant Season 2027 (V27): patch 14.00, nerf da Neon e reset",
-      "description": "Valorant Season 2027 chega em janeiro com patch 14.00, reset de rank, nerf gradual da Neon, Competitive Flex, AROS: Replication e anti-cheat reforçado.",
+      "title": "Valorant Season 2027 (V27): patch 14.00 em janeiro | AntroLab",
+      "h1": "Valorant Season 2027 (V27): patch 14.00 em janeiro",
+      "description": "A Riot confirmou a V27 em janeiro de 2027 com o patch 14.00, AROS, nerf da Neon e Competitive Flex. Veja o que é fato e o que ainda é expectativa.",
       "canonical": "https://antrolab.com.br/blog/valorant-season-2027-v27-patch-14-00-neon-reset/",
       "robots": "index,follow,max-image-preview:large",
-      "words": 1482,
+      "words": 1563,
       "images": 1,
       "missingAlt": 0,
       "internalBlogLinks": 6,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "2a26634a"
+      "bodyFingerprint": "1fd54142"
     },
     {
       "url": "/blog/ver-senhas-salvas-celular-chrome-apagar/",
