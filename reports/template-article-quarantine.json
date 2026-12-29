@@ -1,16 +1,11 @@
 {
-  "generatedAt": "2026-12-29T17:47:53.168Z",
+  "generatedAt": "2026-12-29T19:36:45.186Z",
   "rule": "Slug termina em -criterios-para-escolher-a-melhor-solucao, exceto artigos consolidados reescritos com marcador ANTROLAB-CONSOLIDADO e 800+ palavras visiveis",
-  "quarantinedCount": 148,
+  "quarantinedCount": 143,
   "pages": [
     {
       "slug": "como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-arquivos-para-transferencia-entre-dispositivos-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-arquivos-para-transferencia-entre-dispositivos-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
@@ -31,11 +26,6 @@
     {
       "slug": "como-escolher-colecoes-de-fotografias-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-colecoes-de-fotografias-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-compartilhamento-de-pastas-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-compartilhamento-de-pastas-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
@@ -99,11 +89,6 @@
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
-      "slug": "como-escolher-documentos-colaborativos-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-documentos-colaborativos-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
       "slug": "como-escolher-documentos-com-assinaturas-digitais-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-documentos-com-assinaturas-digitais-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
@@ -164,18 +149,8 @@
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
-      "slug": "como-escolher-entrega-de-trabalhos-academicos-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-entrega-de-trabalhos-academicos-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
       "slug": "como-escolher-estrutura-de-artigos-longos-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-estrutura-de-artigos-longos-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-ferramentas-de-organizacao-pessoal-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-ferramentas-de-organizacao-pessoal-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {

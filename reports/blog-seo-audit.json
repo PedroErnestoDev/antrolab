@@ -2,24 +2,24 @@
   "summary": {
     "articlePagesScanned": 1663,
     "issueCounts": {
-      "thin-content-review": 1084,
-      "description-length": 150,
-      "article-content-missing": 212,
-      "no-images-review": 359,
-      "no-internal-blog-links": 212,
-      "missing-description": 124,
-      "canonical-mismatch": 124,
+      "thin-content-review": 1079,
+      "description-length": 148,
+      "article-content-missing": 232,
+      "no-images-review": 374,
+      "no-internal-blog-links": 232,
+      "missing-description": 144,
+      "canonical-mismatch": 144,
       "duplicate-title": 1,
-      "duplicate-description": 39,
+      "duplicate-description": 38,
       "duplicate-body": 1
     },
-    "noindexPages": 493,
+    "noindexPages": 508,
     "pagesMissingFromSitemap": 0,
-    "noindexPagesCorrectlyExcludedFromSitemap": 493,
-    "pagesWithImages": 1170,
-    "pagesBelow250Words": 1084,
+    "noindexPagesCorrectlyExcludedFromSitemap": 508,
+    "pagesWithImages": 1155,
+    "pagesBelow250Words": 1079,
     "duplicateTitleGroups": 1,
-    "duplicateDescriptionGroups": 39,
+    "duplicateDescriptionGroups": 38,
     "duplicateBodyGroups": 1
   },
   "issues": [
@@ -652,15 +652,6 @@
     },
     {
       "type": "no-images-review",
-      "url": "/blog/como-escolher-arquivos-para-transferencia-entre-dispositivos-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-arquivos-para-transferencia-entre-dispositivos-criterios-para-escolher-a-melhor-solucao/",
-      "words": 151
-    },
-    {
-      "type": "no-images-review",
       "url": "/blog/como-escolher-arquivos-recebidos-por-e-mail-criterios-para-escolher-a-melhor-solucao/"
     },
     {
@@ -694,15 +685,6 @@
       "type": "thin-content-review",
       "url": "/blog/como-escolher-colecoes-de-fotografias-criterios-para-escolher-a-melhor-solucao/",
       "words": 151
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-compartilhamento-de-pastas-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-compartilhamento-de-pastas-criterios-para-escolher-a-melhor-solucao/",
-      "words": 144
     },
     {
       "type": "description-length",
@@ -829,15 +811,6 @@
     },
     {
       "type": "no-images-review",
-      "url": "/blog/como-escolher-documentos-colaborativos-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-documentos-colaborativos-criterios-para-escolher-a-melhor-solucao/",
-      "words": 141
-    },
-    {
-      "type": "no-images-review",
       "url": "/blog/como-escolher-documentos-com-assinaturas-digitais-criterios-para-escolher-a-melhor-solucao/"
     },
     {
@@ -961,30 +934,12 @@
     },
     {
       "type": "no-images-review",
-      "url": "/blog/como-escolher-entrega-de-trabalhos-academicos-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-entrega-de-trabalhos-academicos-criterios-para-escolher-a-melhor-solucao/",
-      "words": 143
-    },
-    {
-      "type": "no-images-review",
       "url": "/blog/como-escolher-estrutura-de-artigos-longos-criterios-para-escolher-a-melhor-solucao/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-escolher-estrutura-de-artigos-longos-criterios-para-escolher-a-melhor-solucao/",
       "words": 153
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-ferramentas-de-organizacao-pessoal-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-ferramentas-de-organizacao-pessoal-criterios-para-escolher-a-melhor-solucao/",
-      "words": 151
     },
     {
       "type": "no-images-review",
@@ -2458,9 +2413,30 @@
       "url": "/blog/como-melhorar-arquivos-javascript-no-navegador-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-arquivos-para-transferencia-entre-dispositivos-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-arquivos-para-transferencia-entre-dispositivos-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-para-transferencia-entre-dispositivos-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-arquivos-para-transferencia-entre-dispositivos-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-arquivos-para-transferencia-entre-dispositivos-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-arquivos-para-transferencia-entre-dispositivos-erros-comuns-e-como-evita-los/",
-      "words": 146
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-arquivos-para-transferencia-entre-dispositivos-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "article-content-missing",
@@ -2656,14 +2632,30 @@
       "words": 142
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-compartilhamento-de-pastas-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-melhorar-compartilhamento-de-pastas-erros-comuns-e-como-evita-los/",
-      "length": 69
+      "canonical": "https://antrolab.com.br/blog/como-escolher-compartilhamento-de-pastas-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-compartilhamento-de-pastas-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-compartilhamento-de-pastas-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-compartilhamento-de-pastas-erros-comuns-e-como-evita-los/",
-      "words": 139
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-compartilhamento-de-pastas-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "missing-description",
@@ -3116,9 +3108,30 @@
       "words": 140
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-documentos-colaborativos-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-documentos-colaborativos-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-colaborativos-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-documentos-colaborativos-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-documentos-colaborativos-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-documentos-colaborativos-erros-comuns-e-como-evita-los/",
-      "words": 136
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-documentos-colaborativos-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -3186,9 +3199,30 @@
       "words": 145
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-entrega-de-trabalhos-academicos-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-entrega-de-trabalhos-academicos-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-entrega-de-trabalhos-academicos-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-entrega-de-trabalhos-academicos-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-entrega-de-trabalhos-academicos-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-entrega-de-trabalhos-academicos-erros-comuns-e-como-evita-los/",
-      "words": 133
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-entrega-de-trabalhos-academicos-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -3213,9 +3247,30 @@
       "url": "/blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-ferramentas-de-organizacao-pessoal-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-ferramentas-de-organizacao-pessoal-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-ferramentas-de-organizacao-pessoal-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-ferramentas-de-organizacao-pessoal-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-ferramentas-de-organizacao-pessoal-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-ferramentas-de-organizacao-pessoal-erros-comuns-e-como-evita-los/",
-      "words": 144
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-ferramentas-de-organizacao-pessoal-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -4488,14 +4543,30 @@
       "url": "/blog/como-organizar-arquivos-javascript-no-navegador-passo-a-passo/"
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-organizar-arquivos-para-transferencia-entre-dispositivos-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-organizar-arquivos-para-transferencia-entre-dispositivos-passo-a-passo/",
-      "length": 67
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-para-transferencia-entre-dispositivos-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-arquivos-para-transferencia-entre-dispositivos-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-arquivos-para-transferencia-entre-dispositivos-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-arquivos-para-transferencia-entre-dispositivos-passo-a-passo/",
-      "words": 149
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-arquivos-para-transferencia-entre-dispositivos-passo-a-passo/"
     },
     {
       "type": "article-content-missing",
@@ -4696,9 +4767,30 @@
       "words": 145
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-compartilhamento-de-pastas-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-compartilhamento-de-pastas-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-compartilhamento-de-pastas-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-compartilhamento-de-pastas-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-compartilhamento-de-pastas-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-compartilhamento-de-pastas-passo-a-passo/",
-      "words": 134
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-compartilhamento-de-pastas-passo-a-passo/"
     },
     {
       "type": "missing-description",
@@ -5146,9 +5238,30 @@
       "words": 140
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-documentos-colaborativos-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-documentos-colaborativos-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-colaborativos-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-documentos-colaborativos-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-documentos-colaborativos-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-documentos-colaborativos-passo-a-passo/",
-      "words": 132
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-documentos-colaborativos-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -5216,9 +5329,30 @@
       "words": 151
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-entrega-de-trabalhos-academicos-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-entrega-de-trabalhos-academicos-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-entrega-de-trabalhos-academicos-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-entrega-de-trabalhos-academicos-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-entrega-de-trabalhos-academicos-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-entrega-de-trabalhos-academicos-passo-a-passo/",
-      "words": 139
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-entrega-de-trabalhos-academicos-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -5243,9 +5377,30 @@
       "url": "/blog/como-organizar-estrutura-semantica-de-artigos-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-ferramentas-de-organizacao-pessoal-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-ferramentas-de-organizacao-pessoal-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-ferramentas-de-organizacao-pessoal-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-ferramentas-de-organizacao-pessoal-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-ferramentas-de-organizacao-pessoal-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-ferramentas-de-organizacao-pessoal-passo-a-passo/",
-      "words": 146
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-ferramentas-de-organizacao-pessoal-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -6498,9 +6653,30 @@
       "url": "/blog/como-preparar-arquivos-javascript-no-navegador-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-arquivos-para-transferencia-entre-dispositivos-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-arquivos-para-transferencia-entre-dispositivos-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-para-transferencia-entre-dispositivos-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-arquivos-para-transferencia-entre-dispositivos-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-arquivos-para-transferencia-entre-dispositivos-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-arquivos-para-transferencia-entre-dispositivos-um-guia-pratico/",
-      "words": 145
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-arquivos-para-transferencia-entre-dispositivos-um-guia-pratico/"
     },
     {
       "type": "article-content-missing",
@@ -6696,9 +6872,30 @@
       "words": 137
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-compartilhamento-de-pastas-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-compartilhamento-de-pastas-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-compartilhamento-de-pastas-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-compartilhamento-de-pastas-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-compartilhamento-de-pastas-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-compartilhamento-de-pastas-um-guia-pratico/",
-      "words": 124
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-compartilhamento-de-pastas-um-guia-pratico/"
     },
     {
       "type": "missing-description",
@@ -7146,9 +7343,30 @@
       "words": 130
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-documentos-colaborativos-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-documentos-colaborativos-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-colaborativos-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-documentos-colaborativos-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-documentos-colaborativos-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-documentos-colaborativos-um-guia-pratico/",
-      "words": 122
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-documentos-colaborativos-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -7221,9 +7439,30 @@
       "words": 147
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-entrega-de-trabalhos-academicos-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-entrega-de-trabalhos-academicos-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-entrega-de-trabalhos-academicos-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-entrega-de-trabalhos-academicos-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-entrega-de-trabalhos-academicos-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-entrega-de-trabalhos-academicos-um-guia-pratico/",
-      "words": 129
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-entrega-de-trabalhos-academicos-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -7248,9 +7487,30 @@
       "url": "/blog/como-preparar-estrutura-semantica-de-artigos-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-ferramentas-de-organizacao-pessoal-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-ferramentas-de-organizacao-pessoal-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-ferramentas-de-organizacao-pessoal-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-ferramentas-de-organizacao-pessoal-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-ferramentas-de-organizacao-pessoal-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-ferramentas-de-organizacao-pessoal-um-guia-pratico/",
-      "words": 136
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-ferramentas-de-organizacao-pessoal-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -8508,9 +8768,30 @@
       "url": "/blog/como-revisar-arquivos-javascript-no-navegador-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-arquivos-para-transferencia-entre-dispositivos-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-arquivos-para-transferencia-entre-dispositivos-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-para-transferencia-entre-dispositivos-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-arquivos-para-transferencia-entre-dispositivos-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-arquivos-para-transferencia-entre-dispositivos-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-arquivos-para-transferencia-entre-dispositivos-checklist-de-qualidade/",
-      "words": 154
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-arquivos-para-transferencia-entre-dispositivos-checklist-de-qualidade/"
     },
     {
       "type": "article-content-missing",
@@ -8706,9 +8987,30 @@
       "words": 145
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-compartilhamento-de-pastas-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-compartilhamento-de-pastas-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-compartilhamento-de-pastas-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-compartilhamento-de-pastas-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-compartilhamento-de-pastas-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-compartilhamento-de-pastas-checklist-de-qualidade/",
-      "words": 139
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-compartilhamento-de-pastas-checklist-de-qualidade/"
     },
     {
       "type": "missing-description",
@@ -9171,9 +9473,30 @@
       "words": 141
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-documentos-colaborativos-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-documentos-colaborativos-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-colaborativos-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-documentos-colaborativos-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-documentos-colaborativos-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-documentos-colaborativos-checklist-de-qualidade/",
-      "words": 134
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-documentos-colaborativos-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -9241,9 +9564,30 @@
       "words": 153
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-entrega-de-trabalhos-academicos-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-entrega-de-trabalhos-academicos-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-entrega-de-trabalhos-academicos-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-entrega-de-trabalhos-academicos-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-entrega-de-trabalhos-academicos-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-entrega-de-trabalhos-academicos-checklist-de-qualidade/",
-      "words": 137
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-entrega-de-trabalhos-academicos-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -9268,9 +9612,30 @@
       "url": "/blog/como-revisar-estrutura-semantica-de-artigos-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-ferramentas-de-organizacao-pessoal-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-ferramentas-de-organizacao-pessoal-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-ferramentas-de-organizacao-pessoal-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-ferramentas-de-organizacao-pessoal-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-ferramentas-de-organizacao-pessoal-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-ferramentas-de-organizacao-pessoal-checklist-de-qualidade/",
-      "words": 146
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-ferramentas-de-organizacao-pessoal-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -10460,6 +10825,7 @@
         "/blog/como-melhorar-arquivos-enviados-a-conversores-online-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-estaticos-de-um-site-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-javascript-no-navegador-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-arquivos-para-transferencia-entre-dispositivos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-pdf-acessiveis-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-pdf-com-tabelas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-recebidos-de-terceiros-erros-comuns-e-como-evita-los/",
@@ -10467,6 +10833,7 @@
         "/blog/como-melhorar-campos-de-formulario-identificados-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-certificados-digitais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-checklists-de-publicacao-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-compartilhamento-de-pastas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-componentes-reutilizaveis-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-compressores-de-arquivos-online-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-comunicacao-entre-equipes-erros-comuns-e-como-evita-los/",
@@ -10483,7 +10850,10 @@
         "/blog/como-melhorar-conversores-de-midia-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-curriculos-e-cartas-de-apresentacao-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-descricoes-de-produtos-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-documentos-colaborativos-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-entrega-de-trabalhos-academicos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-ferramentas-de-organizacao-pessoal-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-de-eventos-para-compartilhar-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-de-imoveis-para-anuncios-erros-comuns-e-como-evita-los/",
@@ -10513,6 +10883,7 @@
         "/blog/como-organizar-arquivos-enviados-a-conversores-online-passo-a-passo/",
         "/blog/como-organizar-arquivos-estaticos-de-um-site-passo-a-passo/",
         "/blog/como-organizar-arquivos-javascript-no-navegador-passo-a-passo/",
+        "/blog/como-organizar-arquivos-para-transferencia-entre-dispositivos-passo-a-passo/",
         "/blog/como-organizar-arquivos-pdf-acessiveis-passo-a-passo/",
         "/blog/como-organizar-arquivos-pdf-com-tabelas-passo-a-passo/",
         "/blog/como-organizar-arquivos-recebidos-de-terceiros-passo-a-passo/",
@@ -10520,6 +10891,7 @@
         "/blog/como-organizar-campos-de-formulario-identificados-passo-a-passo/",
         "/blog/como-organizar-certificados-digitais-passo-a-passo/",
         "/blog/como-organizar-checklists-de-publicacao-passo-a-passo/",
+        "/blog/como-organizar-compartilhamento-de-pastas-passo-a-passo/",
         "/blog/como-organizar-componentes-reutilizaveis-passo-a-passo/",
         "/blog/como-organizar-compressores-de-arquivos-online-passo-a-passo/",
         "/blog/como-organizar-comunicacao-entre-equipes-passo-a-passo/",
@@ -10536,7 +10908,10 @@
         "/blog/como-organizar-conversores-de-midia-passo-a-passo/",
         "/blog/como-organizar-curriculos-e-cartas-de-apresentacao-passo-a-passo/",
         "/blog/como-organizar-descricoes-de-produtos-passo-a-passo/",
+        "/blog/como-organizar-documentos-colaborativos-passo-a-passo/",
+        "/blog/como-organizar-entrega-de-trabalhos-academicos-passo-a-passo/",
         "/blog/como-organizar-estrutura-semantica-de-artigos-passo-a-passo/",
+        "/blog/como-organizar-ferramentas-de-organizacao-pessoal-passo-a-passo/",
         "/blog/como-organizar-fotografias-antigas-digitalizadas-passo-a-passo/",
         "/blog/como-organizar-fotografias-de-eventos-para-compartilhar-passo-a-passo/",
         "/blog/como-organizar-fotografias-de-imoveis-para-anuncios-passo-a-passo/",
@@ -10566,6 +10941,7 @@
         "/blog/como-preparar-arquivos-enviados-a-conversores-online-um-guia-pratico/",
         "/blog/como-preparar-arquivos-estaticos-de-um-site-um-guia-pratico/",
         "/blog/como-preparar-arquivos-javascript-no-navegador-um-guia-pratico/",
+        "/blog/como-preparar-arquivos-para-transferencia-entre-dispositivos-um-guia-pratico/",
         "/blog/como-preparar-arquivos-pdf-acessiveis-um-guia-pratico/",
         "/blog/como-preparar-arquivos-pdf-com-tabelas-um-guia-pratico/",
         "/blog/como-preparar-arquivos-recebidos-de-terceiros-um-guia-pratico/",
@@ -10573,6 +10949,7 @@
         "/blog/como-preparar-campos-de-formulario-identificados-um-guia-pratico/",
         "/blog/como-preparar-certificados-digitais-um-guia-pratico/",
         "/blog/como-preparar-checklists-de-publicacao-um-guia-pratico/",
+        "/blog/como-preparar-compartilhamento-de-pastas-um-guia-pratico/",
         "/blog/como-preparar-componentes-reutilizaveis-um-guia-pratico/",
         "/blog/como-preparar-compressores-de-arquivos-online-um-guia-pratico/",
         "/blog/como-preparar-comunicacao-entre-equipes-um-guia-pratico/",
@@ -10589,7 +10966,10 @@
         "/blog/como-preparar-conversores-de-midia-um-guia-pratico/",
         "/blog/como-preparar-curriculos-e-cartas-de-apresentacao-um-guia-pratico/",
         "/blog/como-preparar-descricoes-de-produtos-um-guia-pratico/",
+        "/blog/como-preparar-documentos-colaborativos-um-guia-pratico/",
+        "/blog/como-preparar-entrega-de-trabalhos-academicos-um-guia-pratico/",
         "/blog/como-preparar-estrutura-semantica-de-artigos-um-guia-pratico/",
+        "/blog/como-preparar-ferramentas-de-organizacao-pessoal-um-guia-pratico/",
         "/blog/como-preparar-fotografias-antigas-digitalizadas-um-guia-pratico/",
         "/blog/como-preparar-fotografias-de-eventos-para-compartilhar-um-guia-pratico/",
         "/blog/como-preparar-fotografias-de-imoveis-para-anuncios-um-guia-pratico/",
@@ -10619,6 +10999,7 @@
         "/blog/como-revisar-arquivos-enviados-a-conversores-online-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-estaticos-de-um-site-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-javascript-no-navegador-checklist-de-qualidade/",
+        "/blog/como-revisar-arquivos-para-transferencia-entre-dispositivos-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-pdf-acessiveis-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-pdf-com-tabelas-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-recebidos-de-terceiros-checklist-de-qualidade/",
@@ -10626,6 +11007,7 @@
         "/blog/como-revisar-campos-de-formulario-identificados-checklist-de-qualidade/",
         "/blog/como-revisar-certificados-digitais-checklist-de-qualidade/",
         "/blog/como-revisar-checklists-de-publicacao-checklist-de-qualidade/",
+        "/blog/como-revisar-compartilhamento-de-pastas-checklist-de-qualidade/",
         "/blog/como-revisar-componentes-reutilizaveis-checklist-de-qualidade/",
         "/blog/como-revisar-compressores-de-arquivos-online-checklist-de-qualidade/",
         "/blog/como-revisar-comunicacao-entre-equipes-checklist-de-qualidade/",
@@ -10642,7 +11024,10 @@
         "/blog/como-revisar-conversores-de-midia-checklist-de-qualidade/",
         "/blog/como-revisar-curriculos-e-cartas-de-apresentacao-checklist-de-qualidade/",
         "/blog/como-revisar-descricoes-de-produtos-checklist-de-qualidade/",
+        "/blog/como-revisar-documentos-colaborativos-checklist-de-qualidade/",
+        "/blog/como-revisar-entrega-de-trabalhos-academicos-checklist-de-qualidade/",
         "/blog/como-revisar-estrutura-semantica-de-artigos-checklist-de-qualidade/",
+        "/blog/como-revisar-ferramentas-de-organizacao-pessoal-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-antigas-digitalizadas-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-de-eventos-para-compartilhar-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-de-imoveis-para-anuncios-checklist-de-qualidade/",
@@ -10688,13 +11073,6 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-escolher-arquivos-para-transferencia-entre-dispositivos-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-servicos-de-compartilhamento-de-arquivos-criterios-para-escolher-a-melhor-solucao/"
-      ]
-    },
-    {
-      "type": "duplicate-description",
-      "urls": [
         "/blog/como-escolher-arquivos-recebidos-por-e-mail-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-links-recebidos-em-mensagens-criterios-para-escolher-a-melhor-solucao/"
       ]
@@ -10708,15 +11086,6 @@
         "/blog/como-escolher-documentos-de-uso-recorrente-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-nomes-de-arquivos-em-equipes-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-pastas-de-referencia-criterios-para-escolher-a-melhor-solucao/"
-      ]
-    },
-    {
-      "type": "duplicate-description",
-      "urls": [
-        "/blog/como-escolher-compartilhamento-de-pastas-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-documentos-antes-de-compartilhar-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-documentos-compartilhados-em-equipe-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-revisoes-de-documentos-em-equipe-criterios-para-escolher-a-melhor-solucao/"
       ]
     },
     {
@@ -10752,9 +11121,16 @@
     {
       "type": "duplicate-description",
       "urls": [
+        "/blog/como-escolher-documentos-antes-de-compartilhar-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-documentos-compartilhados-em-equipe-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-revisoes-de-documentos-em-equipe-criterios-para-escolher-a-melhor-solucao/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
         "/blog/como-escolher-documentos-com-assinaturas-digitais-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-documentos-com-informacoes-financeiras-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-entrega-de-trabalhos-academicos-criterios-para-escolher-a-melhor-solucao/"
+        "/blog/como-escolher-documentos-com-informacoes-financeiras-criterios-para-escolher-a-melhor-solucao/"
       ]
     },
     {
@@ -10785,7 +11161,6 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-escolher-ferramentas-de-organizacao-pessoal-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-ferramentas-de-produtividade-online-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-ferramentas-para-criadores-de-conteudo-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-ferramentas-para-pequenos-negocios-criterios-para-escolher-a-melhor-solucao/",
@@ -11049,6 +11424,7 @@
         "/blog/como-melhorar-arquivos-enviados-a-conversores-online-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-estaticos-de-um-site-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-javascript-no-navegador-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-arquivos-para-transferencia-entre-dispositivos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-pdf-acessiveis-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-pdf-com-tabelas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-recebidos-de-terceiros-erros-comuns-e-como-evita-los/",
@@ -11056,6 +11432,7 @@
         "/blog/como-melhorar-campos-de-formulario-identificados-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-certificados-digitais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-checklists-de-publicacao-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-compartilhamento-de-pastas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-componentes-reutilizaveis-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-compressores-de-arquivos-online-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-comunicacao-entre-equipes-erros-comuns-e-como-evita-los/",
@@ -11072,7 +11449,10 @@
         "/blog/como-melhorar-conversores-de-midia-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-curriculos-e-cartas-de-apresentacao-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-descricoes-de-produtos-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-documentos-colaborativos-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-entrega-de-trabalhos-academicos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-ferramentas-de-organizacao-pessoal-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-de-eventos-para-compartilhar-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-de-imoveis-para-anuncios-erros-comuns-e-como-evita-los/",
@@ -11102,6 +11482,7 @@
         "/blog/como-organizar-arquivos-enviados-a-conversores-online-passo-a-passo/",
         "/blog/como-organizar-arquivos-estaticos-de-um-site-passo-a-passo/",
         "/blog/como-organizar-arquivos-javascript-no-navegador-passo-a-passo/",
+        "/blog/como-organizar-arquivos-para-transferencia-entre-dispositivos-passo-a-passo/",
         "/blog/como-organizar-arquivos-pdf-acessiveis-passo-a-passo/",
         "/blog/como-organizar-arquivos-pdf-com-tabelas-passo-a-passo/",
         "/blog/como-organizar-arquivos-recebidos-de-terceiros-passo-a-passo/",
@@ -11109,6 +11490,7 @@
         "/blog/como-organizar-campos-de-formulario-identificados-passo-a-passo/",
         "/blog/como-organizar-certificados-digitais-passo-a-passo/",
         "/blog/como-organizar-checklists-de-publicacao-passo-a-passo/",
+        "/blog/como-organizar-compartilhamento-de-pastas-passo-a-passo/",
         "/blog/como-organizar-componentes-reutilizaveis-passo-a-passo/",
         "/blog/como-organizar-compressores-de-arquivos-online-passo-a-passo/",
         "/blog/como-organizar-comunicacao-entre-equipes-passo-a-passo/",
@@ -11125,7 +11507,10 @@
         "/blog/como-organizar-conversores-de-midia-passo-a-passo/",
         "/blog/como-organizar-curriculos-e-cartas-de-apresentacao-passo-a-passo/",
         "/blog/como-organizar-descricoes-de-produtos-passo-a-passo/",
+        "/blog/como-organizar-documentos-colaborativos-passo-a-passo/",
+        "/blog/como-organizar-entrega-de-trabalhos-academicos-passo-a-passo/",
         "/blog/como-organizar-estrutura-semantica-de-artigos-passo-a-passo/",
+        "/blog/como-organizar-ferramentas-de-organizacao-pessoal-passo-a-passo/",
         "/blog/como-organizar-fotografias-antigas-digitalizadas-passo-a-passo/",
         "/blog/como-organizar-fotografias-de-eventos-para-compartilhar-passo-a-passo/",
         "/blog/como-organizar-fotografias-de-imoveis-para-anuncios-passo-a-passo/",
@@ -11155,6 +11540,7 @@
         "/blog/como-preparar-arquivos-enviados-a-conversores-online-um-guia-pratico/",
         "/blog/como-preparar-arquivos-estaticos-de-um-site-um-guia-pratico/",
         "/blog/como-preparar-arquivos-javascript-no-navegador-um-guia-pratico/",
+        "/blog/como-preparar-arquivos-para-transferencia-entre-dispositivos-um-guia-pratico/",
         "/blog/como-preparar-arquivos-pdf-acessiveis-um-guia-pratico/",
         "/blog/como-preparar-arquivos-pdf-com-tabelas-um-guia-pratico/",
         "/blog/como-preparar-arquivos-recebidos-de-terceiros-um-guia-pratico/",
@@ -11162,6 +11548,7 @@
         "/blog/como-preparar-campos-de-formulario-identificados-um-guia-pratico/",
         "/blog/como-preparar-certificados-digitais-um-guia-pratico/",
         "/blog/como-preparar-checklists-de-publicacao-um-guia-pratico/",
+        "/blog/como-preparar-compartilhamento-de-pastas-um-guia-pratico/",
         "/blog/como-preparar-componentes-reutilizaveis-um-guia-pratico/",
         "/blog/como-preparar-compressores-de-arquivos-online-um-guia-pratico/",
         "/blog/como-preparar-comunicacao-entre-equipes-um-guia-pratico/",
@@ -11178,7 +11565,10 @@
         "/blog/como-preparar-conversores-de-midia-um-guia-pratico/",
         "/blog/como-preparar-curriculos-e-cartas-de-apresentacao-um-guia-pratico/",
         "/blog/como-preparar-descricoes-de-produtos-um-guia-pratico/",
+        "/blog/como-preparar-documentos-colaborativos-um-guia-pratico/",
+        "/blog/como-preparar-entrega-de-trabalhos-academicos-um-guia-pratico/",
         "/blog/como-preparar-estrutura-semantica-de-artigos-um-guia-pratico/",
+        "/blog/como-preparar-ferramentas-de-organizacao-pessoal-um-guia-pratico/",
         "/blog/como-preparar-fotografias-antigas-digitalizadas-um-guia-pratico/",
         "/blog/como-preparar-fotografias-de-eventos-para-compartilhar-um-guia-pratico/",
         "/blog/como-preparar-fotografias-de-imoveis-para-anuncios-um-guia-pratico/",
@@ -11208,6 +11598,7 @@
         "/blog/como-revisar-arquivos-enviados-a-conversores-online-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-estaticos-de-um-site-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-javascript-no-navegador-checklist-de-qualidade/",
+        "/blog/como-revisar-arquivos-para-transferencia-entre-dispositivos-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-pdf-acessiveis-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-pdf-com-tabelas-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-recebidos-de-terceiros-checklist-de-qualidade/",
@@ -11215,6 +11606,7 @@
         "/blog/como-revisar-campos-de-formulario-identificados-checklist-de-qualidade/",
         "/blog/como-revisar-certificados-digitais-checklist-de-qualidade/",
         "/blog/como-revisar-checklists-de-publicacao-checklist-de-qualidade/",
+        "/blog/como-revisar-compartilhamento-de-pastas-checklist-de-qualidade/",
         "/blog/como-revisar-componentes-reutilizaveis-checklist-de-qualidade/",
         "/blog/como-revisar-compressores-de-arquivos-online-checklist-de-qualidade/",
         "/blog/como-revisar-comunicacao-entre-equipes-checklist-de-qualidade/",
@@ -11231,7 +11623,10 @@
         "/blog/como-revisar-conversores-de-midia-checklist-de-qualidade/",
         "/blog/como-revisar-curriculos-e-cartas-de-apresentacao-checklist-de-qualidade/",
         "/blog/como-revisar-descricoes-de-produtos-checklist-de-qualidade/",
+        "/blog/como-revisar-documentos-colaborativos-checklist-de-qualidade/",
+        "/blog/como-revisar-entrega-de-trabalhos-academicos-checklist-de-qualidade/",
         "/blog/como-revisar-estrutura-semantica-de-artigos-checklist-de-qualidade/",
+        "/blog/como-revisar-ferramentas-de-organizacao-pessoal-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-antigas-digitalizadas-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-de-eventos-para-compartilhar-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-de-imoveis-para-anuncios-checklist-de-qualidade/",
@@ -15361,18 +15756,18 @@
     },
     {
       "url": "/blog/como-escolher-arquivos-para-transferencia-entre-dispositivos-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher arquivos para transferência entre dispositivos: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher arquivos para transferência entre dispositivos: critérios para escolher a melhor solução",
-      "description": "Compare as alternativas com o mesmo arquivo. Anote o tamanho final, o tempo de espera e quais elementos do original continuam disponíveis depois de baixar...",
+      "title": "Transferir arquivos entre dispositivos: guia prático | AntroLab",
+      "h1": "Transferir arquivos entre dispositivos: guia prático",
+      "description": "Quick Share, AirDrop, cabo USB, nuvem ou pendrive: escolha o método certo para transferir arquivos entre celular e PC sem perder qualidade.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-para-transferencia-entre-dispositivos-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 151,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1487,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "3c2c73e3"
+      "inSitemap": true,
+      "bodyFingerprint": "b43ffa37"
     },
     {
       "url": "/blog/como-escolher-arquivos-pdf-acessiveis-criterios-para-escolher-a-melhor-solucao/",
@@ -15541,18 +15936,18 @@
     },
     {
       "url": "/blog/como-escolher-compartilhamento-de-pastas-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher compartilhamento de pastas: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher compartilhamento de pastas: critérios para escolher a melhor solução",
-      "description": "Compare as opções a partir de três tarefas concretas: consultar, sugerir uma alteração e recuperar uma versão. Use o nível de acesso previsto para cada...",
+      "title": "Compartilhar pasta na nuvem com segurança: guia prático | AntroLab",
+      "h1": "Compartilhar pasta na nuvem com segurança: guia prático",
+      "description": "Google Drive e OneDrive: permissões de leitor, comentador e editor, link restrito, herança de acesso e checklist para compartilhar pastas sem expor dados.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-compartilhamento-de-pastas-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 144,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1382,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "362965ba"
+      "inSitemap": true,
+      "bodyFingerprint": "e961d3e9"
     },
     {
       "url": "/blog/como-escolher-componentes-reutilizaveis-criterios-para-escolher-a-melhor-solucao/",
@@ -15976,18 +16371,18 @@
     },
     {
       "url": "/blog/como-escolher-documentos-colaborativos-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher documentos colaborativos: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher documentos colaborativos: critérios para escolher a melhor solução",
-      "description": "Use comentários para dúvidas e alterações rastreadas para propostas de redação.",
+      "title": "Documentos colaborativos: como trabalhar em grupo | AntroLab",
+      "h1": "Documentos colaborativos: como trabalhar em grupo",
+      "description": "Um arquivo só na nuvem, permissões certas e modo sugestão: como colaborar em documentos sem versões conflitantes, comentários perdidos e retrabalho.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-colaborativos-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 141,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1451,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "e407077c"
+      "inSitemap": true,
+      "bodyFingerprint": "19790f3a"
     },
     {
       "url": "/blog/como-escolher-documentos-com-assinaturas-digitais-criterios-para-escolher-a-melhor-solucao/",
@@ -16171,18 +16566,18 @@
     },
     {
       "url": "/blog/como-escolher-entrega-de-trabalhos-academicos-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher entrega de trabalhos acadêmicos: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher entrega de trabalhos acadêmicos: critérios para escolher a melhor solução",
-      "description": "Considere o que o destinatário precisa comprovar e como fará a conferência. Uma imagem pode servir para consulta visual enquanto o processo exige um...",
+      "title": "Entrega de trabalho acadêmico: checklist sem erro | AntroLab",
+      "h1": "Entrega de trabalho acadêmico: checklist sem erro",
+      "description": "Confira edital, formatação ABNT, referências, PDF, nome do arquivo e prazo antes de entregar seu trabalho acadêmico e guarde o comprovante.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-entrega-de-trabalhos-academicos-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 143,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1386,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "5f745329"
+      "inSitemap": true,
+      "bodyFingerprint": "4f3593ed"
     },
     {
       "url": "/blog/como-escolher-estrutura-de-artigos-longos-criterios-para-escolher-a-melhor-solucao/",
@@ -16216,18 +16611,18 @@
     },
     {
       "url": "/blog/como-escolher-ferramentas-de-organizacao-pessoal-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher ferramentas de organização pessoal: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher ferramentas de organização pessoal: critérios para escolher a melhor solução",
-      "description": "Teste a mesma tarefa nas duas opções. Compare os passos até obter um resultado utilizável, inclusive cadastro, recursos pagos, limites e possibilidade de...",
+      "title": "Organização pessoal: tarefas, agenda, notas ou tudo em um? | AntroLab",
+      "h1": "Organização pessoal: tarefas, agenda, notas ou tudo em um?",
+      "description": "Lista de tarefas, agenda, notas ou app tudo-em-um? Veja critérios de captura, lembrete, sincronização e exportação para montar um sistema simples.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-ferramentas-de-organizacao-pessoal-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 151,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1500,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "5a003ed"
+      "inSitemap": true,
+      "bodyFingerprint": "456c717b"
     },
     {
       "url": "/blog/como-escolher-ferramentas-de-produtividade-online-criterios-para-escolher-a-melhor-solucao/",
@@ -18451,18 +18846,18 @@
     },
     {
       "url": "/blog/como-melhorar-arquivos-para-transferencia-entre-dispositivos-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar arquivos para transferência entre dispositivos: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar arquivos para transferência entre dispositivos: erros comuns e como evitá-los",
-      "description": "Apagar a origem logo após iniciar a cópia pode deixar uma transferência incompleta.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-arquivos-para-transferencia-entre-dispositivos-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 146,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-para-transferencia-entre-dispositivos-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "698fd279"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-arquivos-pdf-acessiveis-erros-comuns-e-como-evita-los/",
@@ -18631,18 +19026,18 @@
     },
     {
       "url": "/blog/como-melhorar-compartilhamento-de-pastas-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar compartilhamento de pastas: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar compartilhamento de pastas: erros comuns e como evitá-los",
-      "description": "Um colaborador pode continuar com acesso por pertencer a outro grupo.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-compartilhamento-de-pastas-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 139,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-compartilhamento-de-pastas-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "4d3de41d"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-componentes-reutilizaveis-erros-comuns-e-como-evita-los/",
@@ -19066,18 +19461,18 @@
     },
     {
       "url": "/blog/como-melhorar-documentos-colaborativos-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar documentos colaborativos: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar documentos colaborativos: erros comuns e como evitá-los",
-      "description": "Distribuir cópias individuais pode criar alterações incompatíveis na mesma passagem.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-documentos-colaborativos-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 136,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-colaborativos-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "f47bd5eb"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-documentos-com-assinaturas-digitais-erros-comuns-e-como-evita-los/",
@@ -19261,18 +19656,18 @@
     },
     {
       "url": "/blog/como-melhorar-entrega-de-trabalhos-academicos-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar entrega de trabalhos acadêmicos: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar entrega de trabalhos acadêmicos: erros comuns e como evitá-los",
-      "description": "Um rascunho com nome quase igual pode ser selecionado no último clique.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-entrega-de-trabalhos-academicos-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 133,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-entrega-de-trabalhos-academicos-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "30acfa59"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-estrutura-de-artigos-longos-erros-comuns-e-como-evita-los/",
@@ -19306,18 +19701,18 @@
     },
     {
       "url": "/blog/como-melhorar-ferramentas-de-organizacao-pessoal-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar ferramentas de organização pessoal: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar ferramentas de organização pessoal: erros comuns e como evitá-los",
-      "description": "Espalhar a mesma lista em vários aplicativos dificulta saber o que já foi feito.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-ferramentas-de-organizacao-pessoal-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 144,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-ferramentas-de-organizacao-pessoal-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "6cd60a88"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-ferramentas-de-produtividade-online-erros-comuns-e-como-evita-los/",
@@ -21466,18 +21861,18 @@
     },
     {
       "url": "/blog/como-organizar-arquivos-para-transferencia-entre-dispositivos-passo-a-passo/",
-      "title": "Como organizar arquivos para transferência entre dispositivos: passo a passo | AntroLab",
-      "h1": "Como organizar arquivos para transferência entre dispositivos: passo a passo",
-      "description": "Agrupe os arquivos por transferência para conferir o que já chegou.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-arquivos-para-transferencia-entre-dispositivos-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 149,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-para-transferencia-entre-dispositivos-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "1f2ca6a6"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-arquivos-pdf-acessiveis-passo-a-passo/",
@@ -21646,18 +22041,18 @@
     },
     {
       "url": "/blog/como-organizar-compartilhamento-de-pastas-passo-a-passo/",
-      "title": "Como organizar compartilhamento de pastas: passo a passo | AntroLab",
-      "h1": "Como organizar compartilhamento de pastas: passo a passo",
-      "description": "Separe material público de documentos de acesso restrito. Agrupe os documentos conforme público e etapa de trabalho.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-compartilhamento-de-pastas-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 134,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-compartilhamento-de-pastas-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "bae7aae5"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-componentes-reutilizaveis-passo-a-passo/",
@@ -22081,18 +22476,18 @@
     },
     {
       "url": "/blog/como-organizar-documentos-colaborativos-passo-a-passo/",
-      "title": "Como organizar documentos colaborativos: passo a passo | AntroLab",
-      "h1": "Como organizar documentos colaborativos: passo a passo",
-      "description": "Concentre as sugestões em uma cópia compartilhada. Agrupe os documentos conforme público e etapa de trabalho.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-documentos-colaborativos-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 132,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-colaborativos-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "a5ff76f0"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-documentos-com-assinaturas-digitais-passo-a-passo/",
@@ -22276,18 +22671,18 @@
     },
     {
       "url": "/blog/como-organizar-entrega-de-trabalhos-academicos-passo-a-passo/",
-      "title": "Como organizar entrega de trabalhos acadêmicos: passo a passo | AntroLab",
-      "h1": "Como organizar entrega de trabalhos acadêmicos: passo a passo",
-      "description": "Separe texto, apêndices e comprovante de entrega. Agrupe cada operação com seus documentos de apoio.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-entrega-de-trabalhos-academicos-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 139,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-entrega-de-trabalhos-academicos-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "8a0a2d19"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-estrutura-de-artigos-longos-passo-a-passo/",
@@ -22321,18 +22716,18 @@
     },
     {
       "url": "/blog/como-organizar-ferramentas-de-organizacao-pessoal-passo-a-passo/",
-      "title": "Como organizar ferramentas de organização pessoal: passo a passo | AntroLab",
-      "h1": "Como organizar ferramentas de organização pessoal: passo a passo",
-      "description": "Separe calendário, próximas ações e material de referência. Anote onde ficam os dados de entrada e quem guarda os resultados.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-ferramentas-de-organizacao-pessoal-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 146,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-ferramentas-de-organizacao-pessoal-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "670a7d26"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-ferramentas-de-produtividade-online-passo-a-passo/",
@@ -24466,18 +24861,18 @@
     },
     {
       "url": "/blog/como-preparar-arquivos-para-transferencia-entre-dispositivos-um-guia-pratico/",
-      "title": "Como preparar arquivos para transferência entre dispositivos: um guia prático | AntroLab",
-      "h1": "Como preparar arquivos para transferência entre dispositivos: um guia prático",
-      "description": "Confira o espaço disponível no dispositivo de destino. Monte uma amostra com um arquivo pequeno e outro próximo do tamanho que pretende usar.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-arquivos-para-transferencia-entre-dispositivos-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 145,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-para-transferencia-entre-dispositivos-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "ddbaf807"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-arquivos-pdf-acessiveis-um-guia-pratico/",
@@ -24646,18 +25041,18 @@
     },
     {
       "url": "/blog/como-preparar-compartilhamento-de-pastas-um-guia-pratico/",
-      "title": "Como preparar compartilhamento de pastas: um guia prático | AntroLab",
-      "h1": "Como preparar compartilhamento de pastas: um guia prático",
-      "description": "Liste quem precisa ver a pasta e quem pode alterar arquivos. Defina quem precisa trabalhar no material e quem apenas o consulta.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-compartilhamento-de-pastas-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 124,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-compartilhamento-de-pastas-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "70520b2b"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-componentes-reutilizaveis-um-guia-pratico/",
@@ -25081,18 +25476,18 @@
     },
     {
       "url": "/blog/como-preparar-documentos-colaborativos-um-guia-pratico/",
-      "title": "Como preparar documentos colaborativos: um guia prático | AntroLab",
-      "h1": "Como preparar documentos colaborativos: um guia prático",
-      "description": "Combine quem edita, quem comenta e quem aprova. Defina quem precisa trabalhar no material e quem apenas o consulta.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-documentos-colaborativos-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 122,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-colaborativos-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "5fc48688"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-documentos-com-assinaturas-digitais-um-guia-pratico/",
@@ -25276,18 +25671,18 @@
     },
     {
       "url": "/blog/como-preparar-entrega-de-trabalhos-academicos-um-guia-pratico/",
-      "title": "Como preparar entrega de trabalhos acadêmicos: um guia prático | AntroLab",
-      "h1": "Como preparar entrega de trabalhos acadêmicos: um guia prático",
-      "description": "Leia as regras de formato e nomeação da instituição. Separe a versão que será apresentada ao destinatário e registre sua origem.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-entrega-de-trabalhos-academicos-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 129,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-entrega-de-trabalhos-academicos-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "9df293cb"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-estrutura-de-artigos-longos-um-guia-pratico/",
@@ -25321,18 +25716,18 @@
     },
     {
       "url": "/blog/como-preparar-ferramentas-de-organizacao-pessoal-um-guia-pratico/",
-      "title": "Como preparar ferramentas de organização pessoal: um guia prático | AntroLab",
-      "h1": "Como preparar ferramentas de organização pessoal: um guia prático",
-      "description": "Liste compromissos com hora marcada e tarefas flexíveis. Escolha uma tarefa que tenha começo e fim observáveis.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-ferramentas-de-organizacao-pessoal-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 136,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-ferramentas-de-organizacao-pessoal-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "934a798f"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-ferramentas-de-produtividade-online-um-guia-pratico/",
@@ -27511,18 +27906,18 @@
     },
     {
       "url": "/blog/como-revisar-arquivos-para-transferencia-entre-dispositivos-checklist-de-qualidade/",
-      "title": "Como revisar arquivos para transferência entre dispositivos: checklist de qualidade | AntroLab",
-      "h1": "Como revisar arquivos para transferência entre dispositivos: checklist de qualidade",
-      "description": "Abra no destino um dos maiores arquivos enviados. Reproduza o caminho de quem recebe o material, desde abrir o link ou anexo até usar seu conteúdo.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-arquivos-para-transferencia-entre-dispositivos-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 154,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-para-transferencia-entre-dispositivos-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "e3920b49"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-arquivos-pdf-acessiveis-checklist-de-qualidade/",
@@ -27691,18 +28086,18 @@
     },
     {
       "url": "/blog/como-revisar-compartilhamento-de-pastas-checklist-de-qualidade/",
-      "title": "Como revisar compartilhamento de pastas: checklist de qualidade | AntroLab",
-      "h1": "Como revisar compartilhamento de pastas: checklist de qualidade",
-      "description": "Confira as permissões herdadas pelas subpastas. Confira o material com o perfil de um destinatário real.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-compartilhamento-de-pastas-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 139,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-compartilhamento-de-pastas-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "aeb13d1c"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-componentes-reutilizaveis-checklist-de-qualidade/",
@@ -28126,18 +28521,18 @@
     },
     {
       "url": "/blog/como-revisar-documentos-colaborativos-checklist-de-qualidade/",
-      "title": "Como revisar documentos colaborativos: checklist de qualidade | AntroLab",
-      "h1": "Como revisar documentos colaborativos: checklist de qualidade",
-      "description": "Confira pendências antes de fechar a edição. Confira o material com o perfil de um destinatário real.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-documentos-colaborativos-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 134,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-colaborativos-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "22dce68b"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-documentos-com-assinaturas-digitais-checklist-de-qualidade/",
@@ -28321,18 +28716,18 @@
     },
     {
       "url": "/blog/como-revisar-entrega-de-trabalhos-academicos-checklist-de-qualidade/",
-      "title": "Como revisar entrega de trabalhos acadêmicos: checklist de qualidade | AntroLab",
-      "h1": "Como revisar entrega de trabalhos acadêmicos: checklist de qualidade",
-      "description": "Compare os dados com a operação correspondente e confira se a versão final ainda contém as informações necessárias à identificação. Compare o rascunho...",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-entrega-de-trabalhos-academicos-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 137,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-entrega-de-trabalhos-academicos-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "a50334b9"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-estrutura-de-artigos-longos-checklist-de-qualidade/",
@@ -28366,18 +28761,18 @@
     },
     {
       "url": "/blog/como-revisar-ferramentas-de-organizacao-pessoal-checklist-de-qualidade/",
-      "title": "Como revisar ferramentas de organização pessoal: checklist de qualidade | AntroLab",
-      "h1": "Como revisar ferramentas de organização pessoal: checklist de qualidade",
-      "description": "Tente localizar a próxima ação de um projeto parado. Use o tipo de conta de quem fará o trabalho.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-ferramentas-de-organizacao-pessoal-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 146,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-ferramentas-de-organizacao-pessoal-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "2742df21"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-ferramentas-de-produtividade-online-checklist-de-qualidade/",
