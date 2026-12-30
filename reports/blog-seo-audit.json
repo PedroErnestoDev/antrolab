@@ -2,24 +2,24 @@
   "summary": {
     "articlePagesScanned": 1663,
     "issueCounts": {
-      "thin-content-review": 1079,
-      "description-length": 148,
-      "article-content-missing": 232,
-      "no-images-review": 374,
-      "no-internal-blog-links": 232,
-      "missing-description": 144,
-      "canonical-mismatch": 144,
+      "thin-content-review": 1069,
+      "description-length": 141,
+      "article-content-missing": 272,
+      "no-images-review": 404,
+      "no-internal-blog-links": 272,
+      "missing-description": 184,
+      "canonical-mismatch": 184,
       "duplicate-title": 1,
-      "duplicate-description": 38,
+      "duplicate-description": 37,
       "duplicate-body": 1
     },
-    "noindexPages": 508,
+    "noindexPages": 538,
     "pagesMissingFromSitemap": 0,
-    "noindexPagesCorrectlyExcludedFromSitemap": 508,
-    "pagesWithImages": 1155,
-    "pagesBelow250Words": 1079,
+    "noindexPagesCorrectlyExcludedFromSitemap": 538,
+    "pagesWithImages": 1125,
+    "pagesBelow250Words": 1069,
     "duplicateTitleGroups": 1,
-    "duplicateDescriptionGroups": 38,
+    "duplicateDescriptionGroups": 37,
     "duplicateBodyGroups": 1
   },
   "issues": [
@@ -652,15 +652,6 @@
     },
     {
       "type": "no-images-review",
-      "url": "/blog/como-escolher-arquivos-recebidos-por-e-mail-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-arquivos-recebidos-por-e-mail-criterios-para-escolher-a-melhor-solucao/",
-      "words": 151
-    },
-    {
-      "type": "no-images-review",
       "url": "/blog/como-escolher-arquivos-temporarios-criterios-para-escolher-a-melhor-solucao/"
     },
     {
@@ -687,38 +678,6 @@
       "words": 151
     },
     {
-      "type": "description-length",
-      "url": "/blog/como-escolher-comprovantes-digitais-criterios-para-escolher-a-melhor-solucao/",
-      "length": 68
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-comprovantes-digitais-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-comprovantes-digitais-criterios-para-escolher-a-melhor-solucao/",
-      "words": 143
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-contas-usadas-em-computadores-publicos-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-contas-usadas-em-computadores-publicos-criterios-para-escolher-a-melhor-solucao/",
-      "words": 149
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-conteudo-para-paginas-rapidas-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-conteudo-para-paginas-rapidas-criterios-para-escolher-a-melhor-solucao/",
-      "words": 151
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/como-escolher-conteudo-para-sites-estaticos-criterios-para-escolher-a-melhor-solucao/"
     },
@@ -726,15 +685,6 @@
       "type": "thin-content-review",
       "url": "/blog/como-escolher-conteudo-para-sites-estaticos-criterios-para-escolher-a-melhor-solucao/",
       "words": 153
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-conteudo-que-nao-depende-so-de-cor-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-conteudo-que-nao-depende-so-de-cor-criterios-para-escolher-a-melhor-solucao/",
-      "words": 154
     },
     {
       "type": "description-length",
@@ -942,15 +892,6 @@
       "words": 153
     },
     {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-ferramentas-de-produtividade-online-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-ferramentas-de-produtividade-online-criterios-para-escolher-a-melhor-solucao/",
-      "words": 150
-    },
-    {
       "type": "description-length",
       "url": "/blog/como-escolher-ferramentas-executadas-no-navegador-criterios-para-escolher-a-melhor-solucao/",
       "length": 66
@@ -1001,20 +942,6 @@
       "words": 150
     },
     {
-      "type": "description-length",
-      "url": "/blog/como-escolher-fluxos-de-aprovacao-de-arquivos-criterios-para-escolher-a-melhor-solucao/",
-      "length": 65
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-fluxos-de-aprovacao-de-arquivos-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-fluxos-de-aprovacao-de-arquivos-criterios-para-escolher-a-melhor-solucao/",
-      "words": 146
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/como-escolher-folhas-de-estilo-css-criterios-para-escolher-a-melhor-solucao/"
     },
@@ -1051,15 +978,6 @@
       "words": 149
     },
     {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-formularios-com-limite-de-caracteres-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-formularios-com-limite-de-caracteres-criterios-para-escolher-a-melhor-solucao/",
-      "words": 151
-    },
-    {
       "type": "description-length",
       "url": "/blog/como-escolher-formularios-para-leitores-de-tela-criterios-para-escolher-a-melhor-solucao/",
       "length": 65
@@ -1086,15 +1004,6 @@
       "type": "thin-content-review",
       "url": "/blog/como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao/",
       "words": 149
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-fotos-para-anuncios-classificados-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-fotos-para-anuncios-classificados-criterios-para-escolher-a-melhor-solucao/",
-      "words": 150
     },
     {
       "type": "no-images-review",
@@ -1660,15 +1569,6 @@
       "type": "thin-content-review",
       "url": "/blog/como-escolher-propostas-comerciais-criterios-para-escolher-a-melhor-solucao/",
       "words": 150
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-qr-codes-em-embalagens-de-produtos-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-qr-codes-em-embalagens-de-produtos-criterios-para-escolher-a-melhor-solucao/",
-      "words": 159
     },
     {
       "type": "no-images-review",
@@ -2508,9 +2408,30 @@
       "url": "/blog/como-melhorar-arquivos-recebidos-de-terceiros-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-arquivos-recebidos-por-e-mail-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-arquivos-recebidos-por-e-mail-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-recebidos-por-e-mail-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-arquivos-recebidos-por-e-mail-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-arquivos-recebidos-por-e-mail-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-arquivos-recebidos-por-e-mail-erros-comuns-e-como-evita-los/",
-      "words": 140
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-arquivos-recebidos-por-e-mail-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "missing-description",
@@ -2710,9 +2631,30 @@
       "url": "/blog/como-melhorar-compressores-de-arquivos-online-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-comprovantes-digitais-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-comprovantes-digitais-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-comprovantes-digitais-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-comprovantes-digitais-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-comprovantes-digitais-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-comprovantes-digitais-erros-comuns-e-como-evita-los/",
-      "words": 133
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-comprovantes-digitais-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "missing-description",
@@ -2767,9 +2709,30 @@
       "url": "/blog/como-melhorar-contadores-de-palavras-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-contas-usadas-em-computadores-publicos-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-contas-usadas-em-computadores-publicos-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-contas-usadas-em-computadores-publicos-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-contas-usadas-em-computadores-publicos-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-contas-usadas-em-computadores-publicos-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-contas-usadas-em-computadores-publicos-erros-comuns-e-como-evita-los/",
-      "words": 142
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-contas-usadas-em-computadores-publicos-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "article-content-missing",
@@ -2919,14 +2882,30 @@
       "url": "/blog/como-melhorar-conteudo-para-navegacao-por-teclado-erros-comuns-e-como-evita-los/"
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-conteudo-para-paginas-rapidas-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-melhorar-conteudo-para-paginas-rapidas-erros-comuns-e-como-evita-los/",
-      "length": 68
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-para-paginas-rapidas-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-conteudo-para-paginas-rapidas-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-conteudo-para-paginas-rapidas-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-conteudo-para-paginas-rapidas-erros-comuns-e-como-evita-los/",
-      "words": 145
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-conteudo-para-paginas-rapidas-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -2934,9 +2913,30 @@
       "words": 147
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-conteudo-que-nao-depende-so-de-cor-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-conteudo-que-nao-depende-so-de-cor-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-que-nao-depende-so-de-cor-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-conteudo-que-nao-depende-so-de-cor-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-conteudo-que-nao-depende-so-de-cor-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-conteudo-que-nao-depende-so-de-cor-erros-comuns-e-como-evita-los/",
-      "words": 152
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-conteudo-que-nao-depende-so-de-cor-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "article-content-missing",
@@ -3273,9 +3273,30 @@
       "url": "/blog/como-melhorar-ferramentas-de-organizacao-pessoal-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-ferramentas-de-produtividade-online-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-ferramentas-de-produtividade-online-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-ferramentas-de-produtividade-online-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-ferramentas-de-produtividade-online-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-ferramentas-de-produtividade-online-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-ferramentas-de-produtividade-online-erros-comuns-e-como-evita-los/",
-      "words": 143
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-ferramentas-de-produtividade-online-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -3303,9 +3324,30 @@
       "words": 143
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-fluxos-de-aprovacao-de-arquivos-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-fluxos-de-aprovacao-de-arquivos-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fluxos-de-aprovacao-de-arquivos-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-fluxos-de-aprovacao-de-arquivos-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-fluxos-de-aprovacao-de-arquivos-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-fluxos-de-aprovacao-de-arquivos-erros-comuns-e-como-evita-los/",
-      "words": 141
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-fluxos-de-aprovacao-de-arquivos-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -3328,9 +3370,30 @@
       "words": 145
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-formularios-com-limite-de-caracteres-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-formularios-com-limite-de-caracteres-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formularios-com-limite-de-caracteres-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-formularios-com-limite-de-caracteres-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-formularios-com-limite-de-caracteres-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-formularios-com-limite-de-caracteres-erros-comuns-e-como-evita-los/",
-      "words": 147
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-formularios-com-limite-de-caracteres-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "description-length",
@@ -3486,9 +3549,30 @@
       "url": "/blog/como-melhorar-fotos-de-perfil-profissional-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-fotos-para-anuncios-classificados-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-fotos-para-anuncios-classificados-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fotos-para-anuncios-classificados-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-fotos-para-anuncios-classificados-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-fotos-para-anuncios-classificados-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-fotos-para-anuncios-classificados-erros-comuns-e-como-evita-los/",
-      "words": 144
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-fotos-para-anuncios-classificados-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "description-length",
@@ -3967,9 +4051,30 @@
       "url": "/blog/como-melhorar-qr-codes-em-convites-digitais-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-qr-codes-em-embalagens-de-produtos-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-qr-codes-em-embalagens-de-produtos-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-em-embalagens-de-produtos-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-qr-codes-em-embalagens-de-produtos-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-qr-codes-em-embalagens-de-produtos-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-qr-codes-em-embalagens-de-produtos-erros-comuns-e-como-evita-los/",
-      "words": 154
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-qr-codes-em-embalagens-de-produtos-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -4638,9 +4743,30 @@
       "url": "/blog/como-organizar-arquivos-recebidos-de-terceiros-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-arquivos-recebidos-por-e-mail-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-arquivos-recebidos-por-e-mail-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-recebidos-por-e-mail-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-arquivos-recebidos-por-e-mail-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-arquivos-recebidos-por-e-mail-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-arquivos-recebidos-por-e-mail-passo-a-passo/",
-      "words": 145
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-arquivos-recebidos-por-e-mail-passo-a-passo/"
     },
     {
       "type": "missing-description",
@@ -4845,9 +4971,30 @@
       "url": "/blog/como-organizar-compressores-de-arquivos-online-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-comprovantes-digitais-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-comprovantes-digitais-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-comprovantes-digitais-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-comprovantes-digitais-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-comprovantes-digitais-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-comprovantes-digitais-passo-a-passo/",
-      "words": 132
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-comprovantes-digitais-passo-a-passo/"
     },
     {
       "type": "missing-description",
@@ -4902,9 +5049,30 @@
       "url": "/blog/como-organizar-contadores-de-palavras-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-contas-usadas-em-computadores-publicos-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-contas-usadas-em-computadores-publicos-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-contas-usadas-em-computadores-publicos-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-contas-usadas-em-computadores-publicos-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-contas-usadas-em-computadores-publicos-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-contas-usadas-em-computadores-publicos-passo-a-passo/",
-      "words": 146
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-contas-usadas-em-computadores-publicos-passo-a-passo/"
     },
     {
       "type": "article-content-missing",
@@ -5054,9 +5222,30 @@
       "url": "/blog/como-organizar-conteudo-para-navegacao-por-teclado-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-conteudo-para-paginas-rapidas-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-conteudo-para-paginas-rapidas-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-para-paginas-rapidas-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-conteudo-para-paginas-rapidas-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-conteudo-para-paginas-rapidas-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-conteudo-para-paginas-rapidas-passo-a-passo/",
-      "words": 144
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-conteudo-para-paginas-rapidas-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -5064,9 +5253,30 @@
       "words": 145
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-conteudo-que-nao-depende-so-de-cor-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-conteudo-que-nao-depende-so-de-cor-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-que-nao-depende-so-de-cor-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-conteudo-que-nao-depende-so-de-cor-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-conteudo-que-nao-depende-so-de-cor-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-conteudo-que-nao-depende-so-de-cor-passo-a-passo/",
-      "words": 156
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-conteudo-que-nao-depende-so-de-cor-passo-a-passo/"
     },
     {
       "type": "article-content-missing",
@@ -5403,9 +5613,30 @@
       "url": "/blog/como-organizar-ferramentas-de-organizacao-pessoal-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-ferramentas-de-produtividade-online-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-ferramentas-de-produtividade-online-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-ferramentas-de-produtividade-online-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-ferramentas-de-produtividade-online-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-ferramentas-de-produtividade-online-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-ferramentas-de-produtividade-online-passo-a-passo/",
-      "words": 146
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-ferramentas-de-produtividade-online-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -5433,9 +5664,30 @@
       "words": 148
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-fluxos-de-aprovacao-de-arquivos-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-fluxos-de-aprovacao-de-arquivos-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fluxos-de-aprovacao-de-arquivos-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-fluxos-de-aprovacao-de-arquivos-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-fluxos-de-aprovacao-de-arquivos-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-fluxos-de-aprovacao-de-arquivos-passo-a-passo/",
-      "words": 146
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-fluxos-de-aprovacao-de-arquivos-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -5458,9 +5710,30 @@
       "words": 140
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-formularios-com-limite-de-caracteres-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-formularios-com-limite-de-caracteres-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formularios-com-limite-de-caracteres-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-formularios-com-limite-de-caracteres-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-formularios-com-limite-de-caracteres-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-formularios-com-limite-de-caracteres-passo-a-passo/",
-      "words": 151
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-formularios-com-limite-de-caracteres-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -5616,9 +5889,30 @@
       "url": "/blog/como-organizar-fotos-de-perfil-profissional-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-fotos-para-anuncios-classificados-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-fotos-para-anuncios-classificados-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fotos-para-anuncios-classificados-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-fotos-para-anuncios-classificados-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-fotos-para-anuncios-classificados-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-fotos-para-anuncios-classificados-passo-a-passo/",
-      "words": 144
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-fotos-para-anuncios-classificados-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -6072,9 +6366,30 @@
       "url": "/blog/como-organizar-qr-codes-em-convites-digitais-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-qr-codes-em-embalagens-de-produtos-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-qr-codes-em-embalagens-de-produtos-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-em-embalagens-de-produtos-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-qr-codes-em-embalagens-de-produtos-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-qr-codes-em-embalagens-de-produtos-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-qr-codes-em-embalagens-de-produtos-passo-a-passo/",
-      "words": 152
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-qr-codes-em-embalagens-de-produtos-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -6748,9 +7063,30 @@
       "url": "/blog/como-preparar-arquivos-recebidos-de-terceiros-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-arquivos-recebidos-por-e-mail-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-arquivos-recebidos-por-e-mail-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-recebidos-por-e-mail-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-arquivos-recebidos-por-e-mail-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-arquivos-recebidos-por-e-mail-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-arquivos-recebidos-por-e-mail-um-guia-pratico/",
-      "words": 139
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-arquivos-recebidos-por-e-mail-um-guia-pratico/"
     },
     {
       "type": "missing-description",
@@ -6950,9 +7286,30 @@
       "url": "/blog/como-preparar-compressores-de-arquivos-online-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-comprovantes-digitais-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-comprovantes-digitais-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-comprovantes-digitais-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-comprovantes-digitais-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-comprovantes-digitais-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-comprovantes-digitais-um-guia-pratico/",
-      "words": 121
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-comprovantes-digitais-um-guia-pratico/"
     },
     {
       "type": "missing-description",
@@ -7007,9 +7364,30 @@
       "url": "/blog/como-preparar-contadores-de-palavras-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-contas-usadas-em-computadores-publicos-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-contas-usadas-em-computadores-publicos-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-contas-usadas-em-computadores-publicos-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-contas-usadas-em-computadores-publicos-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-contas-usadas-em-computadores-publicos-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-contas-usadas-em-computadores-publicos-um-guia-pratico/",
-      "words": 140
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-contas-usadas-em-computadores-publicos-um-guia-pratico/"
     },
     {
       "type": "article-content-missing",
@@ -7159,9 +7537,30 @@
       "url": "/blog/como-preparar-conteudo-para-navegacao-por-teclado-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-conteudo-para-paginas-rapidas-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-conteudo-para-paginas-rapidas-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-para-paginas-rapidas-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-conteudo-para-paginas-rapidas-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-conteudo-para-paginas-rapidas-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-conteudo-para-paginas-rapidas-um-guia-pratico/",
-      "words": 138
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-conteudo-para-paginas-rapidas-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -7169,9 +7568,30 @@
       "words": 139
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-conteudo-que-nao-depende-so-de-cor-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-conteudo-que-nao-depende-so-de-cor-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-que-nao-depende-so-de-cor-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-conteudo-que-nao-depende-so-de-cor-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-conteudo-que-nao-depende-so-de-cor-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-conteudo-que-nao-depende-so-de-cor-um-guia-pratico/",
-      "words": 145
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-conteudo-que-nao-depende-so-de-cor-um-guia-pratico/"
     },
     {
       "type": "article-content-missing",
@@ -7513,9 +7933,30 @@
       "url": "/blog/como-preparar-ferramentas-de-organizacao-pessoal-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-ferramentas-de-produtividade-online-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-ferramentas-de-produtividade-online-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-ferramentas-de-produtividade-online-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-ferramentas-de-produtividade-online-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-ferramentas-de-produtividade-online-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-ferramentas-de-produtividade-online-um-guia-pratico/",
-      "words": 136
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-ferramentas-de-produtividade-online-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -7543,9 +7984,30 @@
       "words": 131
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-fluxos-de-aprovacao-de-arquivos-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-fluxos-de-aprovacao-de-arquivos-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fluxos-de-aprovacao-de-arquivos-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-fluxos-de-aprovacao-de-arquivos-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-fluxos-de-aprovacao-de-arquivos-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-fluxos-de-aprovacao-de-arquivos-um-guia-pratico/",
-      "words": 136
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-fluxos-de-aprovacao-de-arquivos-um-guia-pratico/"
     },
     {
       "type": "description-length",
@@ -7573,9 +8035,30 @@
       "words": 129
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-formularios-com-limite-de-caracteres-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-formularios-com-limite-de-caracteres-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formularios-com-limite-de-caracteres-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-formularios-com-limite-de-caracteres-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-formularios-com-limite-de-caracteres-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-formularios-com-limite-de-caracteres-um-guia-pratico/",
-      "words": 140
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-formularios-com-limite-de-caracteres-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -7726,9 +8209,30 @@
       "url": "/blog/como-preparar-fotos-de-perfil-profissional-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-fotos-para-anuncios-classificados-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-fotos-para-anuncios-classificados-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fotos-para-anuncios-classificados-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-fotos-para-anuncios-classificados-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-fotos-para-anuncios-classificados-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-fotos-para-anuncios-classificados-um-guia-pratico/",
-      "words": 137
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-fotos-para-anuncios-classificados-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -8192,9 +8696,30 @@
       "url": "/blog/como-preparar-qr-codes-em-convites-digitais-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-qr-codes-em-embalagens-de-produtos-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-qr-codes-em-embalagens-de-produtos-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-em-embalagens-de-produtos-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-qr-codes-em-embalagens-de-produtos-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-qr-codes-em-embalagens-de-produtos-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-qr-codes-em-embalagens-de-produtos-um-guia-pratico/",
-      "words": 146
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-qr-codes-em-embalagens-de-produtos-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -8863,9 +9388,30 @@
       "url": "/blog/como-revisar-arquivos-recebidos-de-terceiros-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-arquivos-recebidos-por-e-mail-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-arquivos-recebidos-por-e-mail-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-recebidos-por-e-mail-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-arquivos-recebidos-por-e-mail-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-arquivos-recebidos-por-e-mail-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-arquivos-recebidos-por-e-mail-checklist-de-qualidade/",
-      "words": 152
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-arquivos-recebidos-por-e-mail-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -9065,14 +9611,30 @@
       "url": "/blog/como-revisar-compressores-de-arquivos-online-checklist-de-qualidade/"
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-revisar-comprovantes-digitais-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-revisar-comprovantes-digitais-checklist-de-qualidade/",
-      "length": 65
+      "canonical": "https://antrolab.com.br/blog/como-escolher-comprovantes-digitais-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-comprovantes-digitais-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-comprovantes-digitais-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-comprovantes-digitais-checklist-de-qualidade/",
-      "words": 130
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-comprovantes-digitais-checklist-de-qualidade/"
     },
     {
       "type": "missing-description",
@@ -9127,14 +9689,30 @@
       "url": "/blog/como-revisar-contadores-de-palavras-checklist-de-qualidade/"
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-revisar-contas-usadas-em-computadores-publicos-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-revisar-contas-usadas-em-computadores-publicos-checklist-de-qualidade/",
-      "length": 69
+      "canonical": "https://antrolab.com.br/blog/como-escolher-contas-usadas-em-computadores-publicos-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-contas-usadas-em-computadores-publicos-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-contas-usadas-em-computadores-publicos-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-contas-usadas-em-computadores-publicos-checklist-de-qualidade/",
-      "words": 148
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-contas-usadas-em-computadores-publicos-checklist-de-qualidade/"
     },
     {
       "type": "article-content-missing",
@@ -9284,14 +9862,30 @@
       "url": "/blog/como-revisar-conteudo-para-navegacao-por-teclado-checklist-de-qualidade/"
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-revisar-conteudo-para-paginas-rapidas-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-revisar-conteudo-para-paginas-rapidas-checklist-de-qualidade/",
-      "length": 68
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-para-paginas-rapidas-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-conteudo-para-paginas-rapidas-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-conteudo-para-paginas-rapidas-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-conteudo-para-paginas-rapidas-checklist-de-qualidade/",
-      "words": 141
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-conteudo-para-paginas-rapidas-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -9299,14 +9893,30 @@
       "words": 145
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-revisar-conteudo-que-nao-depende-so-de-cor-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-revisar-conteudo-que-nao-depende-so-de-cor-checklist-de-qualidade/",
-      "length": 66
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-que-nao-depende-so-de-cor-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-conteudo-que-nao-depende-so-de-cor-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-conteudo-que-nao-depende-so-de-cor-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-conteudo-que-nao-depende-so-de-cor-checklist-de-qualidade/",
-      "words": 157
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-conteudo-que-nao-depende-so-de-cor-checklist-de-qualidade/"
     },
     {
       "type": "article-content-missing",
@@ -9638,9 +10248,30 @@
       "url": "/blog/como-revisar-ferramentas-de-organizacao-pessoal-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-ferramentas-de-produtividade-online-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-ferramentas-de-produtividade-online-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-ferramentas-de-produtividade-online-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-ferramentas-de-produtividade-online-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-ferramentas-de-produtividade-online-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-ferramentas-de-produtividade-online-checklist-de-qualidade/",
-      "words": 143
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-ferramentas-de-produtividade-online-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -9673,9 +10304,30 @@
       "words": 140
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-fluxos-de-aprovacao-de-arquivos-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-fluxos-de-aprovacao-de-arquivos-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fluxos-de-aprovacao-de-arquivos-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-fluxos-de-aprovacao-de-arquivos-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-fluxos-de-aprovacao-de-arquivos-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-fluxos-de-aprovacao-de-arquivos-checklist-de-qualidade/",
-      "words": 148
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-fluxos-de-aprovacao-de-arquivos-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -9698,9 +10350,30 @@
       "words": 142
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-formularios-com-limite-de-caracteres-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-formularios-com-limite-de-caracteres-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formularios-com-limite-de-caracteres-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-formularios-com-limite-de-caracteres-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-formularios-com-limite-de-caracteres-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-formularios-com-limite-de-caracteres-checklist-de-qualidade/",
-      "words": 152
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-formularios-com-limite-de-caracteres-checklist-de-qualidade/"
     },
     {
       "type": "description-length",
@@ -9856,9 +10529,30 @@
       "url": "/blog/como-revisar-fotos-de-perfil-profissional-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-fotos-para-anuncios-classificados-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-fotos-para-anuncios-classificados-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fotos-para-anuncios-classificados-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-fotos-para-anuncios-classificados-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-fotos-para-anuncios-classificados-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-fotos-para-anuncios-classificados-checklist-de-qualidade/",
-      "words": 147
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-fotos-para-anuncios-classificados-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -10342,9 +11036,30 @@
       "url": "/blog/como-revisar-qr-codes-em-convites-digitais-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-qr-codes-em-embalagens-de-produtos-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-qr-codes-em-embalagens-de-produtos-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-em-embalagens-de-produtos-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-qr-codes-em-embalagens-de-produtos-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-qr-codes-em-embalagens-de-produtos-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-qr-codes-em-embalagens-de-produtos-checklist-de-qualidade/",
-      "words": 147
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-qr-codes-em-embalagens-de-produtos-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -10829,6 +11544,7 @@
         "/blog/como-melhorar-arquivos-pdf-acessiveis-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-pdf-com-tabelas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-recebidos-de-terceiros-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-arquivos-recebidos-por-e-mail-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-temporarios-do-navegador-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-campos-de-formulario-identificados-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-certificados-digitais-erros-comuns-e-como-evita-los/",
@@ -10836,14 +11552,18 @@
         "/blog/como-melhorar-compartilhamento-de-pastas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-componentes-reutilizaveis-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-compressores-de-arquivos-online-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-comprovantes-digitais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-comunicacao-entre-equipes-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-contadores-de-palavras-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-contas-usadas-em-computadores-publicos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-conteudo-com-espacos-duplicados-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-conteudo-de-newsletters-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-conteudo-multilingue-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-conteudo-para-baixa-visao-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-conteudo-para-dispositivos-moveis-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-conteudo-para-navegacao-por-teclado-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-conteudo-para-paginas-rapidas-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-conteudo-que-nao-depende-so-de-cor-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-contraste-de-cores-em-interfaces-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-controle-de-versoes-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-conversores-de-formatos-digitais-erros-comuns-e-como-evita-los/",
@@ -10854,12 +11574,16 @@
         "/blog/como-melhorar-entrega-de-trabalhos-academicos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-ferramentas-de-organizacao-pessoal-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-ferramentas-de-produtividade-online-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-fluxos-de-aprovacao-de-arquivos-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-formularios-com-limite-de-caracteres-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-de-eventos-para-compartilhar-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-de-imoveis-para-anuncios-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-de-produtos-para-lojas-virtuais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-para-catalogos-impressos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotos-de-perfil-profissional-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-fotos-para-anuncios-classificados-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-ambientes-de-trabalho-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-apresentacoes-erros-comuns-e-como-evita-los/",
@@ -10867,6 +11591,7 @@
         "/blog/como-melhorar-qr-codes-em-cardapios-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-cartoes-de-visita-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-convites-digitais-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-qr-codes-em-embalagens-de-produtos-erros-comuns-e-como-evita-los/",
         "/blog/como-organizar-anexos-de-remetentes-desconhecidos-passo-a-passo/",
         "/blog/como-organizar-anexos-para-envio-passo-a-passo/",
         "/blog/como-organizar-aplicativos-web-gratuitos-passo-a-passo/",
@@ -10887,6 +11612,7 @@
         "/blog/como-organizar-arquivos-pdf-acessiveis-passo-a-passo/",
         "/blog/como-organizar-arquivos-pdf-com-tabelas-passo-a-passo/",
         "/blog/como-organizar-arquivos-recebidos-de-terceiros-passo-a-passo/",
+        "/blog/como-organizar-arquivos-recebidos-por-e-mail-passo-a-passo/",
         "/blog/como-organizar-arquivos-temporarios-do-navegador-passo-a-passo/",
         "/blog/como-organizar-campos-de-formulario-identificados-passo-a-passo/",
         "/blog/como-organizar-certificados-digitais-passo-a-passo/",
@@ -10894,14 +11620,18 @@
         "/blog/como-organizar-compartilhamento-de-pastas-passo-a-passo/",
         "/blog/como-organizar-componentes-reutilizaveis-passo-a-passo/",
         "/blog/como-organizar-compressores-de-arquivos-online-passo-a-passo/",
+        "/blog/como-organizar-comprovantes-digitais-passo-a-passo/",
         "/blog/como-organizar-comunicacao-entre-equipes-passo-a-passo/",
         "/blog/como-organizar-contadores-de-palavras-passo-a-passo/",
+        "/blog/como-organizar-contas-usadas-em-computadores-publicos-passo-a-passo/",
         "/blog/como-organizar-conteudo-com-espacos-duplicados-passo-a-passo/",
         "/blog/como-organizar-conteudo-de-newsletters-passo-a-passo/",
         "/blog/como-organizar-conteudo-multilingue-passo-a-passo/",
         "/blog/como-organizar-conteudo-para-baixa-visao-passo-a-passo/",
         "/blog/como-organizar-conteudo-para-dispositivos-moveis-passo-a-passo/",
         "/blog/como-organizar-conteudo-para-navegacao-por-teclado-passo-a-passo/",
+        "/blog/como-organizar-conteudo-para-paginas-rapidas-passo-a-passo/",
+        "/blog/como-organizar-conteudo-que-nao-depende-so-de-cor-passo-a-passo/",
         "/blog/como-organizar-contraste-de-cores-em-interfaces-passo-a-passo/",
         "/blog/como-organizar-controle-de-versoes-passo-a-passo/",
         "/blog/como-organizar-conversores-de-formatos-digitais-passo-a-passo/",
@@ -10912,12 +11642,16 @@
         "/blog/como-organizar-entrega-de-trabalhos-academicos-passo-a-passo/",
         "/blog/como-organizar-estrutura-semantica-de-artigos-passo-a-passo/",
         "/blog/como-organizar-ferramentas-de-organizacao-pessoal-passo-a-passo/",
+        "/blog/como-organizar-ferramentas-de-produtividade-online-passo-a-passo/",
+        "/blog/como-organizar-fluxos-de-aprovacao-de-arquivos-passo-a-passo/",
+        "/blog/como-organizar-formularios-com-limite-de-caracteres-passo-a-passo/",
         "/blog/como-organizar-fotografias-antigas-digitalizadas-passo-a-passo/",
         "/blog/como-organizar-fotografias-de-eventos-para-compartilhar-passo-a-passo/",
         "/blog/como-organizar-fotografias-de-imoveis-para-anuncios-passo-a-passo/",
         "/blog/como-organizar-fotografias-de-produtos-para-lojas-virtuais-passo-a-passo/",
         "/blog/como-organizar-fotografias-para-catalogos-impressos-passo-a-passo/",
         "/blog/como-organizar-fotos-de-perfil-profissional-passo-a-passo/",
+        "/blog/como-organizar-fotos-para-anuncios-classificados-passo-a-passo/",
         "/blog/como-organizar-organizacao-de-projetos-pessoais-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-ambientes-de-trabalho-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-apresentacoes-passo-a-passo/",
@@ -10925,6 +11659,7 @@
         "/blog/como-organizar-qr-codes-em-cardapios-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-cartoes-de-visita-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-convites-digitais-passo-a-passo/",
+        "/blog/como-organizar-qr-codes-em-embalagens-de-produtos-passo-a-passo/",
         "/blog/como-preparar-anexos-de-remetentes-desconhecidos-um-guia-pratico/",
         "/blog/como-preparar-anexos-para-envio-um-guia-pratico/",
         "/blog/como-preparar-aplicativos-web-gratuitos-um-guia-pratico/",
@@ -10945,6 +11680,7 @@
         "/blog/como-preparar-arquivos-pdf-acessiveis-um-guia-pratico/",
         "/blog/como-preparar-arquivos-pdf-com-tabelas-um-guia-pratico/",
         "/blog/como-preparar-arquivos-recebidos-de-terceiros-um-guia-pratico/",
+        "/blog/como-preparar-arquivos-recebidos-por-e-mail-um-guia-pratico/",
         "/blog/como-preparar-arquivos-temporarios-do-navegador-um-guia-pratico/",
         "/blog/como-preparar-campos-de-formulario-identificados-um-guia-pratico/",
         "/blog/como-preparar-certificados-digitais-um-guia-pratico/",
@@ -10952,14 +11688,18 @@
         "/blog/como-preparar-compartilhamento-de-pastas-um-guia-pratico/",
         "/blog/como-preparar-componentes-reutilizaveis-um-guia-pratico/",
         "/blog/como-preparar-compressores-de-arquivos-online-um-guia-pratico/",
+        "/blog/como-preparar-comprovantes-digitais-um-guia-pratico/",
         "/blog/como-preparar-comunicacao-entre-equipes-um-guia-pratico/",
         "/blog/como-preparar-contadores-de-palavras-um-guia-pratico/",
+        "/blog/como-preparar-contas-usadas-em-computadores-publicos-um-guia-pratico/",
         "/blog/como-preparar-conteudo-com-espacos-duplicados-um-guia-pratico/",
         "/blog/como-preparar-conteudo-de-newsletters-um-guia-pratico/",
         "/blog/como-preparar-conteudo-multilingue-um-guia-pratico/",
         "/blog/como-preparar-conteudo-para-baixa-visao-um-guia-pratico/",
         "/blog/como-preparar-conteudo-para-dispositivos-moveis-um-guia-pratico/",
         "/blog/como-preparar-conteudo-para-navegacao-por-teclado-um-guia-pratico/",
+        "/blog/como-preparar-conteudo-para-paginas-rapidas-um-guia-pratico/",
+        "/blog/como-preparar-conteudo-que-nao-depende-so-de-cor-um-guia-pratico/",
         "/blog/como-preparar-contraste-de-cores-em-interfaces-um-guia-pratico/",
         "/blog/como-preparar-controle-de-versoes-um-guia-pratico/",
         "/blog/como-preparar-conversores-de-formatos-digitais-um-guia-pratico/",
@@ -10970,12 +11710,16 @@
         "/blog/como-preparar-entrega-de-trabalhos-academicos-um-guia-pratico/",
         "/blog/como-preparar-estrutura-semantica-de-artigos-um-guia-pratico/",
         "/blog/como-preparar-ferramentas-de-organizacao-pessoal-um-guia-pratico/",
+        "/blog/como-preparar-ferramentas-de-produtividade-online-um-guia-pratico/",
+        "/blog/como-preparar-fluxos-de-aprovacao-de-arquivos-um-guia-pratico/",
+        "/blog/como-preparar-formularios-com-limite-de-caracteres-um-guia-pratico/",
         "/blog/como-preparar-fotografias-antigas-digitalizadas-um-guia-pratico/",
         "/blog/como-preparar-fotografias-de-eventos-para-compartilhar-um-guia-pratico/",
         "/blog/como-preparar-fotografias-de-imoveis-para-anuncios-um-guia-pratico/",
         "/blog/como-preparar-fotografias-de-produtos-para-lojas-virtuais-um-guia-pratico/",
         "/blog/como-preparar-fotografias-para-catalogos-impressos-um-guia-pratico/",
         "/blog/como-preparar-fotos-de-perfil-profissional-um-guia-pratico/",
+        "/blog/como-preparar-fotos-para-anuncios-classificados-um-guia-pratico/",
         "/blog/como-preparar-organizacao-de-projetos-pessoais-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-ambientes-de-trabalho-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-apresentacoes-um-guia-pratico/",
@@ -10983,6 +11727,7 @@
         "/blog/como-preparar-qr-codes-em-cardapios-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-cartoes-de-visita-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-convites-digitais-um-guia-pratico/",
+        "/blog/como-preparar-qr-codes-em-embalagens-de-produtos-um-guia-pratico/",
         "/blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/",
         "/blog/como-revisar-anexos-para-envio-checklist-de-qualidade/",
         "/blog/como-revisar-aplicativos-web-gratuitos-checklist-de-qualidade/",
@@ -11003,6 +11748,7 @@
         "/blog/como-revisar-arquivos-pdf-acessiveis-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-pdf-com-tabelas-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-recebidos-de-terceiros-checklist-de-qualidade/",
+        "/blog/como-revisar-arquivos-recebidos-por-e-mail-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-temporarios-do-navegador-checklist-de-qualidade/",
         "/blog/como-revisar-campos-de-formulario-identificados-checklist-de-qualidade/",
         "/blog/como-revisar-certificados-digitais-checklist-de-qualidade/",
@@ -11010,14 +11756,18 @@
         "/blog/como-revisar-compartilhamento-de-pastas-checklist-de-qualidade/",
         "/blog/como-revisar-componentes-reutilizaveis-checklist-de-qualidade/",
         "/blog/como-revisar-compressores-de-arquivos-online-checklist-de-qualidade/",
+        "/blog/como-revisar-comprovantes-digitais-checklist-de-qualidade/",
         "/blog/como-revisar-comunicacao-entre-equipes-checklist-de-qualidade/",
         "/blog/como-revisar-contadores-de-palavras-checklist-de-qualidade/",
+        "/blog/como-revisar-contas-usadas-em-computadores-publicos-checklist-de-qualidade/",
         "/blog/como-revisar-conteudo-com-espacos-duplicados-checklist-de-qualidade/",
         "/blog/como-revisar-conteudo-de-newsletters-checklist-de-qualidade/",
         "/blog/como-revisar-conteudo-multilingue-checklist-de-qualidade/",
         "/blog/como-revisar-conteudo-para-baixa-visao-checklist-de-qualidade/",
         "/blog/como-revisar-conteudo-para-dispositivos-moveis-checklist-de-qualidade/",
         "/blog/como-revisar-conteudo-para-navegacao-por-teclado-checklist-de-qualidade/",
+        "/blog/como-revisar-conteudo-para-paginas-rapidas-checklist-de-qualidade/",
+        "/blog/como-revisar-conteudo-que-nao-depende-so-de-cor-checklist-de-qualidade/",
         "/blog/como-revisar-contraste-de-cores-em-interfaces-checklist-de-qualidade/",
         "/blog/como-revisar-controle-de-versoes-checklist-de-qualidade/",
         "/blog/como-revisar-conversores-de-formatos-digitais-checklist-de-qualidade/",
@@ -11028,19 +11778,24 @@
         "/blog/como-revisar-entrega-de-trabalhos-academicos-checklist-de-qualidade/",
         "/blog/como-revisar-estrutura-semantica-de-artigos-checklist-de-qualidade/",
         "/blog/como-revisar-ferramentas-de-organizacao-pessoal-checklist-de-qualidade/",
+        "/blog/como-revisar-ferramentas-de-produtividade-online-checklist-de-qualidade/",
+        "/blog/como-revisar-fluxos-de-aprovacao-de-arquivos-checklist-de-qualidade/",
+        "/blog/como-revisar-formularios-com-limite-de-caracteres-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-antigas-digitalizadas-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-de-eventos-para-compartilhar-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-de-imoveis-para-anuncios-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-de-produtos-para-lojas-virtuais-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-para-catalogos-impressos-checklist-de-qualidade/",
         "/blog/como-revisar-fotos-de-perfil-profissional-checklist-de-qualidade/",
+        "/blog/como-revisar-fotos-para-anuncios-classificados-checklist-de-qualidade/",
         "/blog/como-revisar-organizacao-de-projetos-pessoais-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-ambientes-de-trabalho-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-apresentacoes-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-campanhas-promocionais-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-cardapios-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-cartoes-de-visita-checklist-de-qualidade/",
-        "/blog/como-revisar-qr-codes-em-convites-digitais-checklist-de-qualidade/"
+        "/blog/como-revisar-qr-codes-em-convites-digitais-checklist-de-qualidade/",
+        "/blog/como-revisar-qr-codes-em-embalagens-de-produtos-checklist-de-qualidade/"
       ]
     },
     {
@@ -11073,40 +11828,12 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-escolher-arquivos-recebidos-por-e-mail-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-links-recebidos-em-mensagens-criterios-para-escolher-a-melhor-solucao/"
-      ]
-    },
-    {
-      "type": "duplicate-description",
-      "urls": [
         "/blog/como-escolher-arquivos-temporarios-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-bibliotecas-de-midia-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-colecoes-de-fotografias-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-documentos-de-uso-recorrente-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-nomes-de-arquivos-em-equipes-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-pastas-de-referencia-criterios-para-escolher-a-melhor-solucao/"
-      ]
-    },
-    {
-      "type": "duplicate-description",
-      "urls": [
-        "/blog/como-escolher-conteudo-para-paginas-rapidas-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-folhas-de-estilo-css-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-fontes-web-em-projetos-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-imagens-acima-da-dobra-criterios-para-escolher-a-melhor-solucao/"
-      ]
-    },
-    {
-      "type": "duplicate-description",
-      "urls": [
-        "/blog/como-escolher-conteudo-que-nao-depende-so-de-cor-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-formularios-acessiveis-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-formularios-com-limite-de-caracteres-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-mensagens-de-erro-em-formularios-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-navegacao-por-teclado-em-sites-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-textos-alternativos-em-imagens-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-titulos-e-hierarquia-de-paginas-criterios-para-escolher-a-melhor-solucao/"
       ]
     },
     {
@@ -11161,7 +11888,6 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-escolher-ferramentas-de-produtividade-online-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-ferramentas-para-criadores-de-conteudo-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-ferramentas-para-pequenos-negocios-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-ferramentas-para-trabalho-remoto-criterios-para-escolher-a-melhor-solucao/",
@@ -11174,6 +11900,14 @@
     {
       "type": "duplicate-description",
       "urls": [
+        "/blog/como-escolher-folhas-de-estilo-css-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-fontes-web-em-projetos-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-imagens-acima-da-dobra-criterios-para-escolher-a-melhor-solucao/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
         "/blog/como-escolher-formatadores-de-texto-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-textos-copiados-de-pdfs-criterios-para-escolher-a-melhor-solucao/"
       ]
@@ -11181,7 +11915,16 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-escolher-fotos-para-anuncios-classificados-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-formularios-acessiveis-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-mensagens-de-erro-em-formularios-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-navegacao-por-teclado-em-sites-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-textos-alternativos-em-imagens-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-titulos-e-hierarquia-de-paginas-criterios-para-escolher-a-melhor-solucao/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
         "/blog/como-escolher-fotos-para-documentos-academicos-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-fotos-para-marketplaces-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-imagens-de-produtos-com-fundo-transparente-criterios-para-escolher-a-melhor-solucao/"
@@ -11192,7 +11935,6 @@
       "urls": [
         "/blog/como-escolher-geradores-de-qr-code-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-links-encurtados-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-qr-codes-em-embalagens-de-produtos-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-qr-codes-em-vitrines-comerciais-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-qr-codes-para-avaliacoes-de-clientes-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-qr-codes-para-eventos-presenciais-criterios-para-escolher-a-melhor-solucao/",
@@ -11428,6 +12170,7 @@
         "/blog/como-melhorar-arquivos-pdf-acessiveis-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-pdf-com-tabelas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-recebidos-de-terceiros-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-arquivos-recebidos-por-e-mail-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-arquivos-temporarios-do-navegador-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-campos-de-formulario-identificados-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-certificados-digitais-erros-comuns-e-como-evita-los/",
@@ -11435,14 +12178,18 @@
         "/blog/como-melhorar-compartilhamento-de-pastas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-componentes-reutilizaveis-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-compressores-de-arquivos-online-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-comprovantes-digitais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-comunicacao-entre-equipes-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-contadores-de-palavras-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-contas-usadas-em-computadores-publicos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-conteudo-com-espacos-duplicados-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-conteudo-de-newsletters-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-conteudo-multilingue-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-conteudo-para-baixa-visao-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-conteudo-para-dispositivos-moveis-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-conteudo-para-navegacao-por-teclado-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-conteudo-para-paginas-rapidas-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-conteudo-que-nao-depende-so-de-cor-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-contraste-de-cores-em-interfaces-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-controle-de-versoes-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-conversores-de-formatos-digitais-erros-comuns-e-como-evita-los/",
@@ -11453,12 +12200,16 @@
         "/blog/como-melhorar-entrega-de-trabalhos-academicos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-ferramentas-de-organizacao-pessoal-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-ferramentas-de-produtividade-online-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-fluxos-de-aprovacao-de-arquivos-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-formularios-com-limite-de-caracteres-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-de-eventos-para-compartilhar-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-de-imoveis-para-anuncios-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-de-produtos-para-lojas-virtuais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-para-catalogos-impressos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotos-de-perfil-profissional-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-fotos-para-anuncios-classificados-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-ambientes-de-trabalho-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-apresentacoes-erros-comuns-e-como-evita-los/",
@@ -11466,6 +12217,7 @@
         "/blog/como-melhorar-qr-codes-em-cardapios-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-cartoes-de-visita-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-convites-digitais-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-qr-codes-em-embalagens-de-produtos-erros-comuns-e-como-evita-los/",
         "/blog/como-organizar-anexos-de-remetentes-desconhecidos-passo-a-passo/",
         "/blog/como-organizar-anexos-para-envio-passo-a-passo/",
         "/blog/como-organizar-aplicativos-web-gratuitos-passo-a-passo/",
@@ -11486,6 +12238,7 @@
         "/blog/como-organizar-arquivos-pdf-acessiveis-passo-a-passo/",
         "/blog/como-organizar-arquivos-pdf-com-tabelas-passo-a-passo/",
         "/blog/como-organizar-arquivos-recebidos-de-terceiros-passo-a-passo/",
+        "/blog/como-organizar-arquivos-recebidos-por-e-mail-passo-a-passo/",
         "/blog/como-organizar-arquivos-temporarios-do-navegador-passo-a-passo/",
         "/blog/como-organizar-campos-de-formulario-identificados-passo-a-passo/",
         "/blog/como-organizar-certificados-digitais-passo-a-passo/",
@@ -11493,14 +12246,18 @@
         "/blog/como-organizar-compartilhamento-de-pastas-passo-a-passo/",
         "/blog/como-organizar-componentes-reutilizaveis-passo-a-passo/",
         "/blog/como-organizar-compressores-de-arquivos-online-passo-a-passo/",
+        "/blog/como-organizar-comprovantes-digitais-passo-a-passo/",
         "/blog/como-organizar-comunicacao-entre-equipes-passo-a-passo/",
         "/blog/como-organizar-contadores-de-palavras-passo-a-passo/",
+        "/blog/como-organizar-contas-usadas-em-computadores-publicos-passo-a-passo/",
         "/blog/como-organizar-conteudo-com-espacos-duplicados-passo-a-passo/",
         "/blog/como-organizar-conteudo-de-newsletters-passo-a-passo/",
         "/blog/como-organizar-conteudo-multilingue-passo-a-passo/",
         "/blog/como-organizar-conteudo-para-baixa-visao-passo-a-passo/",
         "/blog/como-organizar-conteudo-para-dispositivos-moveis-passo-a-passo/",
         "/blog/como-organizar-conteudo-para-navegacao-por-teclado-passo-a-passo/",
+        "/blog/como-organizar-conteudo-para-paginas-rapidas-passo-a-passo/",
+        "/blog/como-organizar-conteudo-que-nao-depende-so-de-cor-passo-a-passo/",
         "/blog/como-organizar-contraste-de-cores-em-interfaces-passo-a-passo/",
         "/blog/como-organizar-controle-de-versoes-passo-a-passo/",
         "/blog/como-organizar-conversores-de-formatos-digitais-passo-a-passo/",
@@ -11511,12 +12268,16 @@
         "/blog/como-organizar-entrega-de-trabalhos-academicos-passo-a-passo/",
         "/blog/como-organizar-estrutura-semantica-de-artigos-passo-a-passo/",
         "/blog/como-organizar-ferramentas-de-organizacao-pessoal-passo-a-passo/",
+        "/blog/como-organizar-ferramentas-de-produtividade-online-passo-a-passo/",
+        "/blog/como-organizar-fluxos-de-aprovacao-de-arquivos-passo-a-passo/",
+        "/blog/como-organizar-formularios-com-limite-de-caracteres-passo-a-passo/",
         "/blog/como-organizar-fotografias-antigas-digitalizadas-passo-a-passo/",
         "/blog/como-organizar-fotografias-de-eventos-para-compartilhar-passo-a-passo/",
         "/blog/como-organizar-fotografias-de-imoveis-para-anuncios-passo-a-passo/",
         "/blog/como-organizar-fotografias-de-produtos-para-lojas-virtuais-passo-a-passo/",
         "/blog/como-organizar-fotografias-para-catalogos-impressos-passo-a-passo/",
         "/blog/como-organizar-fotos-de-perfil-profissional-passo-a-passo/",
+        "/blog/como-organizar-fotos-para-anuncios-classificados-passo-a-passo/",
         "/blog/como-organizar-organizacao-de-projetos-pessoais-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-ambientes-de-trabalho-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-apresentacoes-passo-a-passo/",
@@ -11524,6 +12285,7 @@
         "/blog/como-organizar-qr-codes-em-cardapios-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-cartoes-de-visita-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-convites-digitais-passo-a-passo/",
+        "/blog/como-organizar-qr-codes-em-embalagens-de-produtos-passo-a-passo/",
         "/blog/como-preparar-anexos-de-remetentes-desconhecidos-um-guia-pratico/",
         "/blog/como-preparar-anexos-para-envio-um-guia-pratico/",
         "/blog/como-preparar-aplicativos-web-gratuitos-um-guia-pratico/",
@@ -11544,6 +12306,7 @@
         "/blog/como-preparar-arquivos-pdf-acessiveis-um-guia-pratico/",
         "/blog/como-preparar-arquivos-pdf-com-tabelas-um-guia-pratico/",
         "/blog/como-preparar-arquivos-recebidos-de-terceiros-um-guia-pratico/",
+        "/blog/como-preparar-arquivos-recebidos-por-e-mail-um-guia-pratico/",
         "/blog/como-preparar-arquivos-temporarios-do-navegador-um-guia-pratico/",
         "/blog/como-preparar-campos-de-formulario-identificados-um-guia-pratico/",
         "/blog/como-preparar-certificados-digitais-um-guia-pratico/",
@@ -11551,14 +12314,18 @@
         "/blog/como-preparar-compartilhamento-de-pastas-um-guia-pratico/",
         "/blog/como-preparar-componentes-reutilizaveis-um-guia-pratico/",
         "/blog/como-preparar-compressores-de-arquivos-online-um-guia-pratico/",
+        "/blog/como-preparar-comprovantes-digitais-um-guia-pratico/",
         "/blog/como-preparar-comunicacao-entre-equipes-um-guia-pratico/",
         "/blog/como-preparar-contadores-de-palavras-um-guia-pratico/",
+        "/blog/como-preparar-contas-usadas-em-computadores-publicos-um-guia-pratico/",
         "/blog/como-preparar-conteudo-com-espacos-duplicados-um-guia-pratico/",
         "/blog/como-preparar-conteudo-de-newsletters-um-guia-pratico/",
         "/blog/como-preparar-conteudo-multilingue-um-guia-pratico/",
         "/blog/como-preparar-conteudo-para-baixa-visao-um-guia-pratico/",
         "/blog/como-preparar-conteudo-para-dispositivos-moveis-um-guia-pratico/",
         "/blog/como-preparar-conteudo-para-navegacao-por-teclado-um-guia-pratico/",
+        "/blog/como-preparar-conteudo-para-paginas-rapidas-um-guia-pratico/",
+        "/blog/como-preparar-conteudo-que-nao-depende-so-de-cor-um-guia-pratico/",
         "/blog/como-preparar-contraste-de-cores-em-interfaces-um-guia-pratico/",
         "/blog/como-preparar-controle-de-versoes-um-guia-pratico/",
         "/blog/como-preparar-conversores-de-formatos-digitais-um-guia-pratico/",
@@ -11569,12 +12336,16 @@
         "/blog/como-preparar-entrega-de-trabalhos-academicos-um-guia-pratico/",
         "/blog/como-preparar-estrutura-semantica-de-artigos-um-guia-pratico/",
         "/blog/como-preparar-ferramentas-de-organizacao-pessoal-um-guia-pratico/",
+        "/blog/como-preparar-ferramentas-de-produtividade-online-um-guia-pratico/",
+        "/blog/como-preparar-fluxos-de-aprovacao-de-arquivos-um-guia-pratico/",
+        "/blog/como-preparar-formularios-com-limite-de-caracteres-um-guia-pratico/",
         "/blog/como-preparar-fotografias-antigas-digitalizadas-um-guia-pratico/",
         "/blog/como-preparar-fotografias-de-eventos-para-compartilhar-um-guia-pratico/",
         "/blog/como-preparar-fotografias-de-imoveis-para-anuncios-um-guia-pratico/",
         "/blog/como-preparar-fotografias-de-produtos-para-lojas-virtuais-um-guia-pratico/",
         "/blog/como-preparar-fotografias-para-catalogos-impressos-um-guia-pratico/",
         "/blog/como-preparar-fotos-de-perfil-profissional-um-guia-pratico/",
+        "/blog/como-preparar-fotos-para-anuncios-classificados-um-guia-pratico/",
         "/blog/como-preparar-organizacao-de-projetos-pessoais-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-ambientes-de-trabalho-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-apresentacoes-um-guia-pratico/",
@@ -11582,6 +12353,7 @@
         "/blog/como-preparar-qr-codes-em-cardapios-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-cartoes-de-visita-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-convites-digitais-um-guia-pratico/",
+        "/blog/como-preparar-qr-codes-em-embalagens-de-produtos-um-guia-pratico/",
         "/blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/",
         "/blog/como-revisar-anexos-para-envio-checklist-de-qualidade/",
         "/blog/como-revisar-aplicativos-web-gratuitos-checklist-de-qualidade/",
@@ -11602,6 +12374,7 @@
         "/blog/como-revisar-arquivos-pdf-acessiveis-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-pdf-com-tabelas-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-recebidos-de-terceiros-checklist-de-qualidade/",
+        "/blog/como-revisar-arquivos-recebidos-por-e-mail-checklist-de-qualidade/",
         "/blog/como-revisar-arquivos-temporarios-do-navegador-checklist-de-qualidade/",
         "/blog/como-revisar-campos-de-formulario-identificados-checklist-de-qualidade/",
         "/blog/como-revisar-certificados-digitais-checklist-de-qualidade/",
@@ -11609,14 +12382,18 @@
         "/blog/como-revisar-compartilhamento-de-pastas-checklist-de-qualidade/",
         "/blog/como-revisar-componentes-reutilizaveis-checklist-de-qualidade/",
         "/blog/como-revisar-compressores-de-arquivos-online-checklist-de-qualidade/",
+        "/blog/como-revisar-comprovantes-digitais-checklist-de-qualidade/",
         "/blog/como-revisar-comunicacao-entre-equipes-checklist-de-qualidade/",
         "/blog/como-revisar-contadores-de-palavras-checklist-de-qualidade/",
+        "/blog/como-revisar-contas-usadas-em-computadores-publicos-checklist-de-qualidade/",
         "/blog/como-revisar-conteudo-com-espacos-duplicados-checklist-de-qualidade/",
         "/blog/como-revisar-conteudo-de-newsletters-checklist-de-qualidade/",
         "/blog/como-revisar-conteudo-multilingue-checklist-de-qualidade/",
         "/blog/como-revisar-conteudo-para-baixa-visao-checklist-de-qualidade/",
         "/blog/como-revisar-conteudo-para-dispositivos-moveis-checklist-de-qualidade/",
         "/blog/como-revisar-conteudo-para-navegacao-por-teclado-checklist-de-qualidade/",
+        "/blog/como-revisar-conteudo-para-paginas-rapidas-checklist-de-qualidade/",
+        "/blog/como-revisar-conteudo-que-nao-depende-so-de-cor-checklist-de-qualidade/",
         "/blog/como-revisar-contraste-de-cores-em-interfaces-checklist-de-qualidade/",
         "/blog/como-revisar-controle-de-versoes-checklist-de-qualidade/",
         "/blog/como-revisar-conversores-de-formatos-digitais-checklist-de-qualidade/",
@@ -11627,19 +12404,24 @@
         "/blog/como-revisar-entrega-de-trabalhos-academicos-checklist-de-qualidade/",
         "/blog/como-revisar-estrutura-semantica-de-artigos-checklist-de-qualidade/",
         "/blog/como-revisar-ferramentas-de-organizacao-pessoal-checklist-de-qualidade/",
+        "/blog/como-revisar-ferramentas-de-produtividade-online-checklist-de-qualidade/",
+        "/blog/como-revisar-fluxos-de-aprovacao-de-arquivos-checklist-de-qualidade/",
+        "/blog/como-revisar-formularios-com-limite-de-caracteres-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-antigas-digitalizadas-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-de-eventos-para-compartilhar-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-de-imoveis-para-anuncios-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-de-produtos-para-lojas-virtuais-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-para-catalogos-impressos-checklist-de-qualidade/",
         "/blog/como-revisar-fotos-de-perfil-profissional-checklist-de-qualidade/",
+        "/blog/como-revisar-fotos-para-anuncios-classificados-checklist-de-qualidade/",
         "/blog/como-revisar-organizacao-de-projetos-pessoais-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-ambientes-de-trabalho-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-apresentacoes-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-campanhas-promocionais-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-cardapios-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-cartoes-de-visita-checklist-de-qualidade/",
-        "/blog/como-revisar-qr-codes-em-convites-digitais-checklist-de-qualidade/"
+        "/blog/como-revisar-qr-codes-em-convites-digitais-checklist-de-qualidade/",
+        "/blog/como-revisar-qr-codes-em-embalagens-de-produtos-checklist-de-qualidade/"
       ]
     }
   ],
@@ -14691,18 +15473,18 @@
     },
     {
       "url": "/blog/avatar-legends-patch-5-0-tagah-gratis-crossplay-switch-2/",
-      "title": "Avatar Legends ganha patch 5.0: lutador Tagah grátis até 27 de dezembro e crossplay no Switch 2 | AntroLab",
-      "h1": "Avatar Legends ganha patch 5.0: lutador Tagah grátis até 27 de dezembro e crossplay no Switch 2",
-      "description": "Avatar Legends: The Fighting Game recebeu o patch 5.0 , já disponível, e o recado mais urgente é para quem tem o jogo: o novo lutador de DLC, Tagah , pode...",
+      "title": "Avatar Legends: Tagah foi grátis até 27/12; patch 5.0 e crossplay | AntroLab",
+      "h1": "Avatar Legends: Tagah foi grátis até 27/12; patch 5.0 e crossplay",
+      "description": "A gratuidade do Tagah em Avatar Legends terminou em 27/12/2026 e ele virou DLC pago. O patch 5.0 segue valendo, com crossplay no Switch 2.",
       "canonical": "https://antrolab.com.br/blog/avatar-legends-patch-5-0-tagah-gratis-crossplay-switch-2/",
       "robots": "index,follow,max-image-preview:large",
-      "words": 611,
+      "words": 628,
       "images": 1,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "e3dab423"
+      "bodyFingerprint": "b01d75e1"
     },
     {
       "url": "/blog/avif-ou-webp/",
@@ -15816,18 +16598,18 @@
     },
     {
       "url": "/blog/como-escolher-arquivos-recebidos-por-e-mail-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher arquivos recebidos por e-mail: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher arquivos recebidos por e-mail: critérios para escolher a melhor solução",
-      "description": "Se duas formas de obter o material estiverem disponíveis, avalie em qual delas você consegue identificar quem o publicou e verificar o acesso sem usar...",
+      "title": "Arquivos recebidos por e-mail: como abrir com segurança | AntroLab",
+      "h1": "Arquivos recebidos por e-mail: como abrir com segurança",
+      "description": "Aprenda a verificar arquivos recebidos por e-mail, reconhecer phishing, entender extensões de risco, limites de tamanho e organizar anexos com segurança.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-recebidos-por-e-mail-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 151,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1395,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "661a6f77"
+      "inSitemap": true,
+      "bodyFingerprint": "766d75cf"
     },
     {
       "url": "/blog/como-escolher-arquivos-temporarios-criterios-para-escolher-a-melhor-solucao/",
@@ -15981,18 +16763,18 @@
     },
     {
       "url": "/blog/como-escolher-comprovantes-digitais-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher comprovantes digitais: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher comprovantes digitais: critérios para escolher a melhor solução",
-      "description": "Prefira o comprovante completo quando uma miniatura omitir detalhes.",
+      "title": "Comprovantes digitais: o que guardar e por quanto tempo | AntroLab",
+      "h1": "Comprovantes digitais: o que guardar e por quanto tempo",
+      "description": "Saiba quais comprovantes de Pix, boleto e transferência guardar, por que o PDF original vale mais que o print e como organizar sem expor seus dados.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-comprovantes-digitais-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 143,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1439,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "fae36785"
+      "inSitemap": true,
+      "bodyFingerprint": "8285ea4"
     },
     {
       "url": "/blog/como-escolher-comunicacao-entre-equipes-criterios-para-escolher-a-melhor-solucao/",
@@ -16026,18 +16808,18 @@
     },
     {
       "url": "/blog/como-escolher-contas-usadas-em-computadores-publicos-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher contas usadas em computadores públicos: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher contas usadas em computadores públicos: critérios para escolher a melhor solução",
-      "description": "Prefira seu próprio dispositivo para operações que dependem de credenciais.",
+      "title": "Computador público: como usar suas contas sem deixar rastro | AntroLab",
+      "h1": "Computador público: como usar suas contas sem deixar rastro",
+      "description": "Use contas em computador público com janela privativa, sem salvar senha, saindo de tudo e apagando downloads. Veja o passo a passo e os riscos reais.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-contas-usadas-em-computadores-publicos-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 149,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1450,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "c91d340c"
+      "inSitemap": true,
+      "bodyFingerprint": "4b2de9ac"
     },
     {
       "url": "/blog/como-escolher-conteudo-com-espacos-duplicados-criterios-para-escolher-a-melhor-solucao/",
@@ -16131,18 +16913,18 @@
     },
     {
       "url": "/blog/como-escolher-conteudo-para-paginas-rapidas-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher conteúdo para páginas rápidas: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher conteúdo para páginas rápidas: critérios para escolher a melhor solução",
-      "description": "Experimente as opções na mesma tela, com os mesmos dados. Observe tanto a primeira visita quanto o retorno, quando parte dos recursos já pode estar em...",
+      "title": "Conteúdo para páginas rápidas: o que pesa e como otimizar | AntroLab",
+      "h1": "Conteúdo para páginas rápidas: o que pesa e como otimizar",
+      "description": "Escolha e otimize conteúdo para páginas rápidas: Core Web Vitals, imagens, fontes, JavaScript, checklist prático e erros que atrasam o carregamento.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-para-paginas-rapidas-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 151,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1481,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "e473df25"
+      "inSitemap": true,
+      "bodyFingerprint": "2b3e594c"
     },
     {
       "url": "/blog/como-escolher-conteudo-para-sites-estaticos-criterios-para-escolher-a-melhor-solucao/",
@@ -16161,18 +16943,18 @@
     },
     {
       "url": "/blog/como-escolher-conteudo-que-nao-depende-so-de-cor-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher conteúdo que não depende só de cor: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher conteúdo que não depende só de cor: critérios para escolher a melhor solução",
-      "description": "Compare duas versões executando a tarefa com teclado, texto ampliado ou outra forma de acesso relevante para o público. Observe onde se perde o contexto....",
+      "title": "Conteúdo que não depende só de cor: guia WCAG 1.4.1 | AntroLab",
+      "h1": "Conteúdo que não depende só de cor: guia WCAG 1.4.1",
+      "description": "Aprenda a não depender só da cor: o que a WCAG 1.4.1 exige, onde formulários, gráficos e links falham e como corrigir com texto, ícones e padrões.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-que-nao-depende-so-de-cor-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 154,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1450,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "6ed02ce7"
+      "inSitemap": true,
+      "bodyFingerprint": "ef889fd7"
     },
     {
       "url": "/blog/como-escolher-contraste-de-cores-em-interfaces-criterios-para-escolher-a-melhor-solucao/",
@@ -16626,18 +17408,18 @@
     },
     {
       "url": "/blog/como-escolher-ferramentas-de-produtividade-online-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher ferramentas de produtividade online: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher ferramentas de produtividade online: critérios para escolher a melhor solução",
-      "description": "Teste a mesma tarefa nas duas opções. Compare os passos até obter um resultado utilizável, inclusive cadastro, recursos pagos, limites e possibilidade de...",
+      "title": "Ferramentas de produtividade online: como escolher bem | AntroLab",
+      "h1": "Ferramentas de produtividade online: como escolher bem",
+      "description": "Aprenda a escolher ferramentas de produtividade online para tarefas, notas, calendário e colaboração, avaliando privacidade, custo e exportação de dados.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-ferramentas-de-produtividade-online-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 150,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1328,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "3557d364"
+      "inSitemap": true,
+      "bodyFingerprint": "7d40c51f"
     },
     {
       "url": "/blog/como-escolher-ferramentas-executadas-no-navegador-criterios-para-escolher-a-melhor-solucao/",
@@ -16716,18 +17498,18 @@
     },
     {
       "url": "/blog/como-escolher-fluxos-de-aprovacao-de-arquivos-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher fluxos de aprovação de arquivos: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher fluxos de aprovação de arquivos: critérios para escolher a melhor solução",
-      "description": "Use aprovação sequencial quando uma decisão depender da anterior.",
+      "title": "Fluxos de aprovação de arquivos: como escolher e montar | AntroLab",
+      "h1": "Fluxos de aprovação de arquivos: como escolher e montar",
+      "description": "Aprenda a montar fluxos de aprovação de arquivos com versões claras, responsáveis definidos, prazos combinados e registro de cada decisão.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-fluxos-de-aprovacao-de-arquivos-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 146,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1344,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "224d7693"
+      "inSitemap": true,
+      "bodyFingerprint": "495a33bb"
     },
     {
       "url": "/blog/como-escolher-folhas-de-estilo-css-criterios-para-escolher-a-melhor-solucao/",
@@ -16791,18 +17573,18 @@
     },
     {
       "url": "/blog/como-escolher-formularios-com-limite-de-caracteres-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher formulários com limite de caracteres: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher formulários com limite de caracteres: critérios para escolher a melhor solução",
-      "description": "Compare duas versões executando a tarefa com teclado, texto ampliado ou outra forma de acesso relevante para o público. Observe onde se perde o contexto....",
+      "title": "Formulários com limite de caracteres: guia prático de UX | AntroLab",
+      "h1": "Formulários com limite de caracteres: guia prático de UX",
+      "description": "Aprenda a usar limite de caracteres em formulários sem frustrar ninguém: contador acessível, maxlength, mensagens de erro claras e texto enxuto.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-formularios-com-limite-de-caracteres-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 151,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1458,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "12966456"
+      "inSitemap": true,
+      "bodyFingerprint": "8fcddf45"
     },
     {
       "url": "/blog/como-escolher-formularios-para-leitores-de-tela-criterios-para-escolher-a-melhor-solucao/",
@@ -16926,18 +17708,18 @@
     },
     {
       "url": "/blog/como-escolher-fotos-para-anuncios-classificados-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher fotos para anúncios classificados: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher fotos para anúncios classificados: critérios para escolher a melhor solução",
-      "description": "Compare os candidatos lado a lado no tamanho de publicação. Verifique se o detalhe que motivou a escolha da foto sobrevive ao corte e à redução. Considere...",
+      "title": "Fotos para anúncios classificados: como vender mais rápido | AntroLab",
+      "h1": "Fotos para anúncios classificados: como vender mais rápido",
+      "description": "Aprenda a fotografar produtos para OLX e Marketplace com luz natural, fundo limpo, ângulos certos e defeitos à mostra para gerar mais cliques e confiança.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-fotos-para-anuncios-classificados-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 150,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1452,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "f66718b"
+      "inSitemap": true,
+      "bodyFingerprint": "35b31f7a"
     },
     {
       "url": "/blog/como-escolher-fotos-para-documentos-academicos-criterios-para-escolher-a-melhor-solucao/",
@@ -17871,18 +18653,18 @@
     },
     {
       "url": "/blog/como-escolher-qr-codes-em-embalagens-de-produtos-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher QR Codes em embalagens de produtos: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher QR Codes em embalagens de produtos: critérios para escolher a melhor solução",
-      "description": "Compare a facilidade de acesso hoje e o custo de corrigir o destino depois da distribuição. Uma peça impressa é mais trabalhosa de substituir que uma...",
+      "title": "QR code em embalagem: tamanho, contraste e leitura | AntroLab",
+      "h1": "QR code em embalagem: tamanho, contraste e leitura",
+      "description": "Veja como dimensionar QR code em embalagens, respeitar a zona de silêncio, escolher contraste e destino do link e testar a prova impressa antes da tiragem.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-em-embalagens-de-produtos-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 159,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1511,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "3b960d0a"
+      "inSitemap": true,
+      "bodyFingerprint": "bd933b8e"
     },
     {
       "url": "/blog/como-escolher-qr-codes-em-etiquetas-de-estoque-criterios-para-escolher-a-melhor-solucao/",
@@ -18906,18 +19688,18 @@
     },
     {
       "url": "/blog/como-melhorar-arquivos-recebidos-por-e-mail-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar arquivos recebidos por e-mail: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar arquivos recebidos por e-mail: erros comuns e como evitá-los",
-      "description": "O endereço usado para responder pode ser diferente do que aparece no nome de exibição.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-arquivos-recebidos-por-e-mail-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 140,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-recebidos-por-e-mail-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "329571c0"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-arquivos-temporarios-do-navegador-erros-comuns-e-como-evita-los/",
@@ -19071,18 +19853,18 @@
     },
     {
       "url": "/blog/como-melhorar-comprovantes-digitais-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar comprovantes digitais: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar comprovantes digitais: erros comuns e como evitá-los",
-      "description": "Um recorte muito fechado pode esconder o identificador necessário para localizar o pagamento.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-comprovantes-digitais-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 133,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-comprovantes-digitais-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "58e3edcf"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-comunicacao-entre-equipes-erros-comuns-e-como-evita-los/",
@@ -19116,18 +19898,18 @@
     },
     {
       "url": "/blog/como-melhorar-contas-usadas-em-computadores-publicos-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar contas usadas em computadores públicos: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar contas usadas em computadores públicos: erros comuns e como evitá-los",
-      "description": "Se já informou uma credencial em uma página inesperada, entre no serviço pelo endereço conhecido e consulte as opções de proteção da conta. Uma forma de...",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-contas-usadas-em-computadores-publicos-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 142,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-contas-usadas-em-computadores-publicos-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "2a6a19cf"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-conteudo-com-espacos-duplicados-erros-comuns-e-como-evita-los/",
@@ -19221,18 +20003,18 @@
     },
     {
       "url": "/blog/como-melhorar-conteudo-para-paginas-rapidas-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar conteúdo para páginas rápidas: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar conteúdo para páginas rápidas: erros comuns e como evitá-los",
-      "description": "Um teste com o cache cheio pode esconder o custo da primeira visita.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-conteudo-para-paginas-rapidas-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 145,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-para-paginas-rapidas-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "39dddef6"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-conteudo-para-sites-estaticos-erros-comuns-e-como-evita-los/",
@@ -19251,18 +20033,18 @@
     },
     {
       "url": "/blog/como-melhorar-conteudo-que-nao-depende-so-de-cor-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar conteúdo que não depende só de cor: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar conteúdo que não depende só de cor: erros comuns e como evitá-los",
-      "description": "Um campo com borda vermelha ainda precisa explicar o que deve ser corrigido.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-conteudo-que-nao-depende-so-de-cor-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 152,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-que-nao-depende-so-de-cor-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "d1e24eb8"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-contraste-de-cores-em-interfaces-erros-comuns-e-como-evita-los/",
@@ -19716,18 +20498,18 @@
     },
     {
       "url": "/blog/como-melhorar-ferramentas-de-produtividade-online-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar ferramentas de produtividade online: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar ferramentas de produtividade online: erros comuns e como evitá-los",
-      "description": "Uma integração incluída no período de teste pode exigir pagamento depois.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-ferramentas-de-produtividade-online-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 143,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-ferramentas-de-produtividade-online-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "4fa4aff9"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-ferramentas-executadas-no-navegador-erros-comuns-e-como-evita-los/",
@@ -19806,18 +20588,18 @@
     },
     {
       "url": "/blog/como-melhorar-fluxos-de-aprovacao-de-arquivos-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar fluxos de aprovação de arquivos: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar fluxos de aprovação de arquivos: erros comuns e como evitá-los",
-      "description": "Alterar o arquivo depois da aprovação torna ambíguo o que foi autorizado.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-fluxos-de-aprovacao-de-arquivos-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 141,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fluxos-de-aprovacao-de-arquivos-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "18b3082"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-folhas-de-estilo-css-erros-comuns-e-como-evita-los/",
@@ -19881,18 +20663,18 @@
     },
     {
       "url": "/blog/como-melhorar-formularios-com-limite-de-caracteres-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar formulários com limite de caracteres: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar formulários com limite de caracteres: erros comuns e como evitá-los",
-      "description": "Cortar o texto silenciosamente pode eliminar a parte mais importante da resposta.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-formularios-com-limite-de-caracteres-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 147,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formularios-com-limite-de-caracteres-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "cf786fcd"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-formularios-para-leitores-de-tela-erros-comuns-e-como-evita-los/",
@@ -20016,18 +20798,18 @@
     },
     {
       "url": "/blog/como-melhorar-fotos-para-anuncios-classificados-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar fotos para anúncios classificados: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar fotos para anúncios classificados: erros comuns e como evitá-los",
-      "description": "Uma foto de catálogo pode impedir o comprador de avaliar o estado do item anunciado.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-fotos-para-anuncios-classificados-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 144,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fotos-para-anuncios-classificados-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "b2c51856"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-fotos-para-documentos-academicos-erros-comuns-e-como-evita-los/",
@@ -20961,18 +21743,18 @@
     },
     {
       "url": "/blog/como-melhorar-qr-codes-em-embalagens-de-produtos-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar QR Codes em embalagens de produtos: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar QR Codes em embalagens de produtos: erros comuns e como evitá-los",
-      "description": "Uma dobra ou emenda pode deformar o código após a montagem. Descubra em que etapa a pessoa para: leitura, abertura do destino ou conclusão da tarefa.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-qr-codes-em-embalagens-de-produtos-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 154,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-em-embalagens-de-produtos-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "3f6a49b8"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-qr-codes-em-etiquetas-de-estoque-erros-comuns-e-como-evita-los/",
@@ -21921,18 +22703,18 @@
     },
     {
       "url": "/blog/como-organizar-arquivos-recebidos-por-e-mail-passo-a-passo/",
-      "title": "Como organizar arquivos recebidos por e-mail: passo a passo | AntroLab",
-      "h1": "Como organizar arquivos recebidos por e-mail: passo a passo",
-      "description": "Guarde o anexo junto à mensagem que explica sua finalidade. Registre a origem junto ao material que decidir guardar.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-arquivos-recebidos-por-e-mail-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 145,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-recebidos-por-e-mail-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "3923664c"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-arquivos-temporarios-do-navegador-passo-a-passo/",
@@ -22086,18 +22868,18 @@
     },
     {
       "url": "/blog/como-organizar-comprovantes-digitais-passo-a-passo/",
-      "title": "Como organizar comprovantes digitais: passo a passo | AntroLab",
-      "h1": "Como organizar comprovantes digitais: passo a passo",
-      "description": "Nomeie por período e finalidade sem expor dados desnecessários. Agrupe cada operação com seus documentos de apoio.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-comprovantes-digitais-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 132,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-comprovantes-digitais-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "756cef1e"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-comunicacao-entre-equipes-passo-a-passo/",
@@ -22131,18 +22913,18 @@
     },
     {
       "url": "/blog/como-organizar-contas-usadas-em-computadores-publicos-passo-a-passo/",
-      "title": "Como organizar contas usadas em computadores públicos: passo a passo | AntroLab",
-      "h1": "Como organizar contas usadas em computadores públicos: passo a passo",
-      "description": "Identifique quais contas foram usadas durante a sessão. Registre a origem junto ao material que decidir guardar.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-contas-usadas-em-computadores-publicos-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 146,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-contas-usadas-em-computadores-publicos-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "c767adc6"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-conteudo-com-espacos-duplicados-passo-a-passo/",
@@ -22236,18 +23018,18 @@
     },
     {
       "url": "/blog/como-organizar-conteudo-para-paginas-rapidas-passo-a-passo/",
-      "title": "Como organizar conteúdo para páginas rápidas: passo a passo | AntroLab",
-      "h1": "Como organizar conteúdo para páginas rápidas: passo a passo",
-      "description": "Liste imagens, scripts e fontes pelo tamanho transferido. Separe o que todas as páginas usam do que pertence a uma tela específica.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-conteudo-para-paginas-rapidas-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 144,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-para-paginas-rapidas-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "48bf49b3"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-conteudo-para-sites-estaticos-passo-a-passo/",
@@ -22266,18 +23048,18 @@
     },
     {
       "url": "/blog/como-organizar-conteudo-que-nao-depende-so-de-cor-passo-a-passo/",
-      "title": "Como organizar conteúdo que não depende só de cor: passo a passo | AntroLab",
-      "h1": "Como organizar conteúdo que não depende só de cor: passo a passo",
-      "description": "Use símbolos consistentes junto às legendas. Mantenha a mesma ação com o mesmo nome ao longo do percurso.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-conteudo-que-nao-depende-so-de-cor-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 156,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-que-nao-depende-so-de-cor-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "d13f3b34"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-contraste-de-cores-em-interfaces-passo-a-passo/",
@@ -22731,18 +23513,18 @@
     },
     {
       "url": "/blog/como-organizar-ferramentas-de-produtividade-online-passo-a-passo/",
-      "title": "Como organizar ferramentas de produtividade online: passo a passo | AntroLab",
-      "h1": "Como organizar ferramentas de produtividade online: passo a passo",
-      "description": "Registre entradas, saídas e pessoas que participam do fluxo. Anote onde ficam os dados de entrada e quem guarda os resultados.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-ferramentas-de-produtividade-online-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 146,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-ferramentas-de-produtividade-online-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "12bac505"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-ferramentas-executadas-no-navegador-passo-a-passo/",
@@ -22821,18 +23603,18 @@
     },
     {
       "url": "/blog/como-organizar-fluxos-de-aprovacao-de-arquivos-passo-a-passo/",
-      "title": "Como organizar fluxos de aprovação de arquivos: passo a passo | AntroLab",
-      "h1": "Como organizar fluxos de aprovação de arquivos: passo a passo",
-      "description": "Vincule cada parecer à versão que foi examinada. Agrupe os documentos conforme público e etapa de trabalho.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-fluxos-de-aprovacao-de-arquivos-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 146,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fluxos-de-aprovacao-de-arquivos-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "29dad6cb"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-folhas-de-estilo-css-passo-a-passo/",
@@ -22896,18 +23678,18 @@
     },
     {
       "url": "/blog/como-organizar-formularios-com-limite-de-caracteres-passo-a-passo/",
-      "title": "Como organizar formulários com limite de caracteres: passo a passo | AntroLab",
-      "h1": "Como organizar formulários com limite de caracteres: passo a passo",
-      "description": "Mantenha a contagem próxima do campo. Mantenha a mesma ação com o mesmo nome ao longo do percurso.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-formularios-com-limite-de-caracteres-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 151,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formularios-com-limite-de-caracteres-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "8902f194"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-formularios-para-leitores-de-tela-passo-a-passo/",
@@ -23031,18 +23813,18 @@
     },
     {
       "url": "/blog/como-organizar-fotos-para-anuncios-classificados-passo-a-passo/",
-      "title": "Como organizar fotos para anúncios classificados: passo a passo | AntroLab",
-      "h1": "Como organizar fotos para anúncios classificados: passo a passo",
-      "description": "Ordene vista geral, detalhes, medidas e acessórios. Identifique o original e derive dele as versões de uso.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-fotos-para-anuncios-classificados-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 144,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fotos-para-anuncios-classificados-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "b14e9e18"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-fotos-para-documentos-academicos-passo-a-passo/",
@@ -23976,18 +24758,18 @@
     },
     {
       "url": "/blog/como-organizar-qr-codes-em-embalagens-de-produtos-passo-a-passo/",
-      "title": "Como organizar QR Codes em embalagens de produtos: passo a passo | AntroLab",
-      "h1": "Como organizar QR Codes em embalagens de produtos: passo a passo",
-      "description": "Vincule cada arte ao produto e à versão da embalagem. Registre o destino, o local de distribuição e quem pode atualizar a informação.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-qr-codes-em-embalagens-de-produtos-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 152,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-em-embalagens-de-produtos-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "1319e1ad"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-qr-codes-em-etiquetas-de-estoque-passo-a-passo/",
@@ -24921,18 +25703,18 @@
     },
     {
       "url": "/blog/como-preparar-arquivos-recebidos-por-e-mail-um-guia-pratico/",
-      "title": "Como preparar arquivos recebidos por e-mail: um guia prático | AntroLab",
-      "h1": "Como preparar arquivos recebidos por e-mail: um guia prático",
-      "description": "Confira se a conversa previa o recebimento do arquivo. Se a mensagem pede urgência, procure a conversa anterior por conta própria.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-arquivos-recebidos-por-e-mail-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 139,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-recebidos-por-e-mail-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "c99a0d72"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-arquivos-temporarios-do-navegador-um-guia-pratico/",
@@ -25086,18 +25868,18 @@
     },
     {
       "url": "/blog/como-preparar-comprovantes-digitais-um-guia-pratico/",
-      "title": "Como preparar comprovantes digitais: um guia prático | AntroLab",
-      "h1": "Como preparar comprovantes digitais: um guia prático",
-      "description": "Capture a identificação da transação junto à data e ao valor. Separe a versão que será apresentada ao destinatário e registre sua origem.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-comprovantes-digitais-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 121,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-comprovantes-digitais-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "11d3e411"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-comunicacao-entre-equipes-um-guia-pratico/",
@@ -25131,18 +25913,18 @@
     },
     {
       "url": "/blog/como-preparar-contas-usadas-em-computadores-publicos-um-guia-pratico/",
-      "title": "Como preparar contas usadas em computadores públicos: um guia prático | AntroLab",
-      "h1": "Como preparar contas usadas em computadores públicos: um guia prático",
-      "description": "Evite abrir contas sensíveis em um computador compartilhado. Se a mensagem pede urgência, procure a conversa anterior por conta própria.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-contas-usadas-em-computadores-publicos-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 140,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-contas-usadas-em-computadores-publicos-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "befafeac"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-conteudo-com-espacos-duplicados-um-guia-pratico/",
@@ -25236,18 +26018,18 @@
     },
     {
       "url": "/blog/como-preparar-conteudo-para-paginas-rapidas-um-guia-pratico/",
-      "title": "Como preparar conteúdo para páginas rápidas: um guia prático | AntroLab",
-      "h1": "Como preparar conteúdo para páginas rápidas: um guia prático",
-      "description": "Meça o carregamento da página antes de alterar os recursos. Escolha uma página de entrada e uma página interna para o teste.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-conteudo-para-paginas-rapidas-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 138,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-para-paginas-rapidas-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "c295da99"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-conteudo-para-sites-estaticos-um-guia-pratico/",
@@ -25266,18 +26048,18 @@
     },
     {
       "url": "/blog/como-preparar-conteudo-que-nao-depende-so-de-cor-um-guia-pratico/",
-      "title": "Como preparar conteúdo que não depende só de cor: um guia prático | AntroLab",
-      "h1": "Como preparar conteúdo que não depende só de cor: um guia prático",
-      "description": "Acrescente texto aos estados de erro, sucesso e aviso. Escolha uma tarefa completa, por exemplo localizar uma instrução e acionar seu controle.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-conteudo-que-nao-depende-so-de-cor-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 145,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-que-nao-depende-so-de-cor-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "52305189"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-contraste-de-cores-em-interfaces-um-guia-pratico/",
@@ -25731,18 +26513,18 @@
     },
     {
       "url": "/blog/como-preparar-ferramentas-de-produtividade-online-um-guia-pratico/",
-      "title": "Como preparar ferramentas de produtividade online: um guia prático | AntroLab",
-      "h1": "Como preparar ferramentas de produtividade online: um guia prático",
-      "description": "Escolha uma tarefa recorrente para o primeiro teste. Escolha uma tarefa que tenha começo e fim observáveis.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-ferramentas-de-produtividade-online-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 136,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-ferramentas-de-produtividade-online-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "55dc555e"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-ferramentas-executadas-no-navegador-um-guia-pratico/",
@@ -25821,18 +26603,18 @@
     },
     {
       "url": "/blog/como-preparar-fluxos-de-aprovacao-de-arquivos-um-guia-pratico/",
-      "title": "Como preparar fluxos de aprovação de arquivos: um guia prático | AntroLab",
-      "h1": "Como preparar fluxos de aprovação de arquivos: um guia prático",
-      "description": "Identifique quem pode aprovar e o que deve ser entregue. Defina quem precisa trabalhar no material e quem apenas o consulta.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-fluxos-de-aprovacao-de-arquivos-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 136,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fluxos-de-aprovacao-de-arquivos-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "9c38c44b"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-folhas-de-estilo-css-um-guia-pratico/",
@@ -25896,18 +26678,18 @@
     },
     {
       "url": "/blog/como-preparar-formularios-com-limite-de-caracteres-um-guia-pratico/",
-      "title": "Como preparar formulários com limite de caracteres: um guia prático | AntroLab",
-      "h1": "Como preparar formulários com limite de caracteres: um guia prático",
-      "description": "Declare o limite antes da caixa de texto. Escolha uma tarefa completa, por exemplo localizar uma instrução e acionar seu controle.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-formularios-com-limite-de-caracteres-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 140,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formularios-com-limite-de-caracteres-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "a59ad49b"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-formularios-para-leitores-de-tela-um-guia-pratico/",
@@ -26031,18 +26813,18 @@
     },
     {
       "url": "/blog/como-preparar-fotos-para-anuncios-classificados-um-guia-pratico/",
-      "title": "Como preparar fotos para anúncios classificados: um guia prático | AntroLab",
-      "h1": "Como preparar fotos para anúncios classificados: um guia prático",
-      "description": "Fotografe o item real e os sinais de uso relevantes. Prepare uma prova com o enquadramento e o tamanho de destino.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-fotos-para-anuncios-classificados-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 137,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fotos-para-anuncios-classificados-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "243e45b9"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-fotos-para-documentos-academicos-um-guia-pratico/",
@@ -26976,18 +27758,18 @@
     },
     {
       "url": "/blog/como-preparar-qr-codes-em-embalagens-de-produtos-um-guia-pratico/",
-      "title": "Como preparar QR Codes em embalagens de produtos: um guia prático | AntroLab",
-      "h1": "Como preparar QR Codes em embalagens de produtos: um guia prático",
-      "description": "Prepare o destino antes de distribuir o código ou link. Percorra a ação até o fim com as mesmas permissões de quem vai receber o material. Separe a arte...",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-qr-codes-em-embalagens-de-produtos-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 146,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-em-embalagens-de-produtos-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "7de09247"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-qr-codes-em-etiquetas-de-estoque-um-guia-pratico/",
@@ -27966,18 +28748,18 @@
     },
     {
       "url": "/blog/como-revisar-arquivos-recebidos-por-e-mail-checklist-de-qualidade/",
-      "title": "Como revisar arquivos recebidos por e-mail: checklist de qualidade | AntroLab",
-      "h1": "Como revisar arquivos recebidos por e-mail: checklist de qualidade",
-      "description": "Confira a extensão completa antes de abrir. Faça a conferência pelo canal que você já usava antes de receber a mensagem.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-arquivos-recebidos-por-e-mail-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 152,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-arquivos-recebidos-por-e-mail-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "cf8ec432"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-arquivos-temporarios-checklist-de-qualidade/",
@@ -28131,18 +28913,18 @@
     },
     {
       "url": "/blog/como-revisar-comprovantes-digitais-checklist-de-qualidade/",
-      "title": "Como revisar comprovantes digitais: checklist de qualidade | AntroLab",
-      "h1": "Como revisar comprovantes digitais: checklist de qualidade",
-      "description": "Compare beneficiário, valor e referência com a operação esperada.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-comprovantes-digitais-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 130,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-comprovantes-digitais-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "b3d3ff7a"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-comunicacao-entre-equipes-checklist-de-qualidade/",
@@ -28176,18 +28958,18 @@
     },
     {
       "url": "/blog/como-revisar-contas-usadas-em-computadores-publicos-checklist-de-qualidade/",
-      "title": "Como revisar contas usadas em computadores públicos: checklist de qualidade | AntroLab",
-      "h1": "Como revisar contas usadas em computadores públicos: checklist de qualidade",
-      "description": "Encerre a sessão e confira se documentos baixados ficaram na máquina.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-contas-usadas-em-computadores-publicos-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 148,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-contas-usadas-em-computadores-publicos-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "cbe1d5f8"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-conteudo-com-espacos-duplicados-checklist-de-qualidade/",
@@ -28281,18 +29063,18 @@
     },
     {
       "url": "/blog/como-revisar-conteudo-para-paginas-rapidas-checklist-de-qualidade/",
-      "title": "Como revisar conteúdo para páginas rápidas: checklist de qualidade | AntroLab",
-      "h1": "Como revisar conteúdo para páginas rápidas: checklist de qualidade",
-      "description": "Repita a medição com a mesma conexão e o cache nas mesmas condições.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-conteudo-para-paginas-rapidas-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 141,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-para-paginas-rapidas-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "1989c9dd"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-conteudo-para-sites-estaticos-checklist-de-qualidade/",
@@ -28311,18 +29093,18 @@
     },
     {
       "url": "/blog/como-revisar-conteudo-que-nao-depende-so-de-cor-checklist-de-qualidade/",
-      "title": "Como revisar conteúdo que não depende só de cor: checklist de qualidade | AntroLab",
-      "h1": "Como revisar conteúdo que não depende só de cor: checklist de qualidade",
-      "description": "Observe o gráfico em tons de cinza e tente identificar cada série.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-conteudo-que-nao-depende-so-de-cor-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 157,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-conteudo-que-nao-depende-so-de-cor-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "514eaff4"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-contraste-de-cores-em-interfaces-checklist-de-qualidade/",
@@ -28776,18 +29558,18 @@
     },
     {
       "url": "/blog/como-revisar-ferramentas-de-produtividade-online-checklist-de-qualidade/",
-      "title": "Como revisar ferramentas de produtividade online: checklist de qualidade | AntroLab",
-      "h1": "Como revisar ferramentas de produtividade online: checklist de qualidade",
-      "description": "Repita uma tarefa real usando o plano disponível. Use o tipo de conta de quem fará o trabalho.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-ferramentas-de-produtividade-online-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 143,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-ferramentas-de-produtividade-online-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "c3e8a8f8"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-ferramentas-executadas-no-navegador-checklist-de-qualidade/",
@@ -28866,18 +29648,18 @@
     },
     {
       "url": "/blog/como-revisar-fluxos-de-aprovacao-de-arquivos-checklist-de-qualidade/",
-      "title": "Como revisar fluxos de aprovação de arquivos: checklist de qualidade | AntroLab",
-      "h1": "Como revisar fluxos de aprovação de arquivos: checklist de qualidade",
-      "description": "Confira se a versão aprovada é a mesma enviada ao público. Confira o material com o perfil de um destinatário real.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-fluxos-de-aprovacao-de-arquivos-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 148,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fluxos-de-aprovacao-de-arquivos-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "ea9d1c4"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-folhas-de-estilo-css-checklist-de-qualidade/",
@@ -28941,18 +29723,18 @@
     },
     {
       "url": "/blog/como-revisar-formularios-com-limite-de-caracteres-checklist-de-qualidade/",
-      "title": "Como revisar formulários com limite de caracteres: checklist de qualidade | AntroLab",
-      "h1": "Como revisar formulários com limite de caracteres: checklist de qualidade",
-      "description": "Cole um exemplo com emoji e confira o limite aceito. Comece fora do componente e tente entrar, agir e sair.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-formularios-com-limite-de-caracteres-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 152,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formularios-com-limite-de-caracteres-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "36a03b39"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-formularios-para-leitores-de-tela-checklist-de-qualidade/",
@@ -29076,18 +29858,18 @@
     },
     {
       "url": "/blog/como-revisar-fotos-para-anuncios-classificados-checklist-de-qualidade/",
-      "title": "Como revisar fotos para anúncios classificados: checklist de qualidade | AntroLab",
-      "h1": "Como revisar fotos para anúncios classificados: checklist de qualidade",
-      "description": "Confira placas, endereços e reflexos antes de publicar. Examine primeiro a imagem inteira e depois amplie as regiões importantes.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-fotos-para-anuncios-classificados-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 147,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fotos-para-anuncios-classificados-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "4edde4ef"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-fotos-para-documentos-academicos-checklist-de-qualidade/",
@@ -30021,18 +30803,18 @@
     },
     {
       "url": "/blog/como-revisar-qr-codes-em-embalagens-de-produtos-checklist-de-qualidade/",
-      "title": "Como revisar QR Codes em embalagens de produtos: checklist de qualidade | AntroLab",
-      "h1": "Como revisar QR Codes em embalagens de produtos: checklist de qualidade",
-      "description": "Teste uma unidade montada com o material e o acabamento reais. Teste a peça pronta em vez de testar só a imagem ou o endereço copiado.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-qr-codes-em-embalagens-de-produtos-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 147,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-em-embalagens-de-produtos-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "c1822e8f"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-qr-codes-em-etiquetas-de-estoque-checklist-de-qualidade/",
@@ -34566,18 +35348,18 @@
     },
     {
       "url": "/blog/pokemon-go-winter-holiday-2026-22-a-28-dezembro-shiny-rolycoly/",
-      "title": "Pokémon GO Winter Holiday começa amanhã (22): fantasias novas, Shiny Rolycoly e GO Pass grátis | AntroLab",
-      "h1": "Pokémon GO Winter Holiday começa amanhã (22): fantasias novas, Shiny Rolycoly e GO Pass grátis",
-      "description": "O evento de Natal do Pokémon GO já tem data: o Winter Holiday começa amanhã, terça-feira, 22 de dezembro, às 10h , e vai até segunda-feira, 28 de...",
+      "title": "Pokémon GO Winter Holiday acabou: o que foi o evento de 22 a 28/12 | AntroLab",
+      "h1": "Pokémon GO Winter Holiday acabou: o que foi o evento de 22 a 28/12",
+      "description": "O Winter Holiday do Pokémon GO terminou em 28/12/2026 às 20h. Veja o que o evento trouxe e o prazo final do GO Pass: recompensas até 30/12 às 20h.",
       "canonical": "https://antrolab.com.br/blog/pokemon-go-winter-holiday-2026-22-a-28-dezembro-shiny-rolycoly/",
       "robots": "index,follow,max-image-preview:large",
-      "words": 767,
+      "words": 775,
       "images": 1,
       "missingAlt": 0,
       "internalBlogLinks": 3,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "fe04dad1"
+      "bodyFingerprint": "52e0a12c"
     },
     {
       "url": "/blog/pokemon-legends-z-a-guia-comecar/",

@@ -1,16 +1,11 @@
 {
-  "generatedAt": "2026-12-29T19:36:45.186Z",
+  "generatedAt": "2026-12-30T11:03:31.273Z",
   "rule": "Slug termina em -criterios-para-escolher-a-melhor-solucao, exceto artigos consolidados reescritos com marcador ANTROLAB-CONSOLIDADO e 800+ palavras visiveis",
-  "quarantinedCount": 143,
+  "quarantinedCount": 133,
   "pages": [
     {
       "slug": "como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-arquivos-recebidos-por-e-mail-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-arquivos-recebidos-por-e-mail-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
@@ -29,28 +24,8 @@
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
-      "slug": "como-escolher-comprovantes-digitais-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-comprovantes-digitais-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-contas-usadas-em-computadores-publicos-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-contas-usadas-em-computadores-publicos-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-conteudo-para-paginas-rapidas-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-conteudo-para-paginas-rapidas-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
       "slug": "como-escolher-conteudo-para-sites-estaticos-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-conteudo-para-sites-estaticos-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-conteudo-que-nao-depende-so-de-cor-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-conteudo-que-nao-depende-so-de-cor-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
@@ -154,11 +129,6 @@
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
-      "slug": "como-escolher-ferramentas-de-produtividade-online-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-ferramentas-de-produtividade-online-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
       "slug": "como-escolher-ferramentas-executadas-no-navegador-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-ferramentas-executadas-no-navegador-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
@@ -184,11 +154,6 @@
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
-      "slug": "como-escolher-fluxos-de-aprovacao-de-arquivos-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-fluxos-de-aprovacao-de-arquivos-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
       "slug": "como-escolher-folhas-de-estilo-css-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-folhas-de-estilo-css-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
@@ -209,11 +174,6 @@
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
-      "slug": "como-escolher-formularios-com-limite-de-caracteres-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-formularios-com-limite-de-caracteres-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
       "slug": "como-escolher-formularios-para-leitores-de-tela-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-formularios-para-leitores-de-tela-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
@@ -221,11 +181,6 @@
     {
       "slug": "como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-fotos-para-anuncios-classificados-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-fotos-para-anuncios-classificados-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
@@ -501,11 +456,6 @@
     {
       "slug": "como-escolher-propostas-comerciais-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-propostas-comerciais-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-qr-codes-em-embalagens-de-produtos-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-qr-codes-em-embalagens-de-produtos-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
