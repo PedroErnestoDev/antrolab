@@ -1,6 +1,6 @@
 {
   "scanned": 2587,
-  "changed": 142,
+  "changed": 139,
   "articles": [
     {
       "file": "blog/007-first-light-guia-jogo-james-bond/index.html",
@@ -3068,15 +3068,12 @@
     },
     {
       "file": "blog/como-escolher-conteudo-para-sites-estaticos-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher conteúdo para sites estáticos: critérios para escolher a melhor solução",
-      "words": 153,
+      "title": "Conteúdo para sites estáticos: quando vale a pena",
+      "words": 1462,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-conteudo-que-nao-depende-so-de-cor-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3098,15 +3095,12 @@
     },
     {
       "file": "blog/como-escolher-contratos-digitais-para-revisao-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher contratos digitais para revisão: critérios para escolher a melhor solução",
-      "words": 141,
+      "title": "Contratos digitais para revisão: fluxo seguro",
+      "words": 1768,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/como-escolher-controle-de-versoes-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3275,15 +3269,12 @@
     },
     {
       "file": "blog/como-escolher-documentos-com-ordem-de-leitura-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher documentos com ordem de leitura: critérios para escolher a melhor solução",
-      "words": 151,
+      "title": "Ordem de leitura em documentos: PDF e Word acessíveis",
+      "words": 1523,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/como-escolher-documentos-compartilhados-em-equipe-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3644,15 +3635,12 @@
     },
     {
       "file": "blog/como-escolher-fotos-para-documentos-academicos-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher fotos para documentos acadêmicos: critérios para escolher a melhor solução",
-      "words": 146,
+      "title": "Fotos em TCC e artigo: como escolher, legendar e creditar",
+      "words": 1499,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-fotos-para-marketplaces-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -4378,15 +4366,12 @@
     },
     {
       "file": "blog/como-escolher-qr-codes-em-etiquetas-de-estoque-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher QR Codes em etiquetas de estoque: critérios para escolher a melhor solução",
-      "words": 158,
+      "title": "QR Code em etiqueta de estoque: como usar sem erro",
+      "words": 1766,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-qr-codes-em-locais-publicos-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -5145,15 +5130,7 @@
     },
     {
       "file": "blog/como-melhorar-conteudo-para-sites-estaticos-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar conteúdo para sites estáticos: erros comuns e como evitá-los",
-      "words": 147,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-conteudo-que-nao-depende-so-de-cor-erros-comuns-e-como-evita-los/index.html",
@@ -5165,15 +5142,7 @@
     },
     {
       "file": "blog/como-melhorar-contratos-digitais-para-revisao-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar contratos digitais para revisão: erros comuns e como evitá-los",
-      "words": 131,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-controle-de-versoes-erros-comuns-e-como-evita-los/index.html",
@@ -5308,15 +5277,7 @@
     },
     {
       "file": "blog/como-melhorar-documentos-com-ordem-de-leitura-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar documentos com ordem de leitura: erros comuns e como evitá-los",
-      "words": 150,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-documentos-compartilhados-em-equipe-erros-comuns-e-como-evita-los/index.html",
@@ -5610,15 +5571,7 @@
     },
     {
       "file": "blog/como-melhorar-fotos-para-documentos-academicos-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar fotos para documentos acadêmicos: erros comuns e como evitá-los",
-      "words": 140,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-fotos-para-marketplaces-erros-comuns-e-como-evita-los/index.html",
@@ -6300,15 +6253,7 @@
     },
     {
       "file": "blog/como-melhorar-qr-codes-em-etiquetas-de-estoque-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar QR Codes em etiquetas de estoque: erros comuns e como evitá-los",
-      "words": 153,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-qr-codes-em-locais-publicos-erros-comuns-e-como-evita-los/index.html",
@@ -7007,15 +6952,7 @@
     },
     {
       "file": "blog/como-organizar-conteudo-para-sites-estaticos-passo-a-passo/index.html",
-      "title": "Como organizar conteúdo para sites estáticos: passo a passo",
-      "words": 145,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-conteudo-que-nao-depende-so-de-cor-passo-a-passo/index.html",
@@ -7027,15 +6964,7 @@
     },
     {
       "file": "blog/como-organizar-contratos-digitais-para-revisao-passo-a-passo/index.html",
-      "title": "Como organizar contratos digitais para revisão: passo a passo",
-      "words": 138,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-controle-de-versoes-passo-a-passo/index.html",
@@ -7170,15 +7099,7 @@
     },
     {
       "file": "blog/como-organizar-documentos-com-ordem-de-leitura-passo-a-passo/index.html",
-      "title": "Como organizar documentos com ordem de leitura: passo a passo",
-      "words": 151,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-documentos-compartilhados-em-equipe-passo-a-passo/index.html",
@@ -7472,15 +7393,7 @@
     },
     {
       "file": "blog/como-organizar-fotos-para-documentos-academicos-passo-a-passo/index.html",
-      "title": "Como organizar fotos para documentos acadêmicos: passo a passo",
-      "words": 142,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-fotos-para-marketplaces-passo-a-passo/index.html",
@@ -8162,15 +8075,7 @@
     },
     {
       "file": "blog/como-organizar-qr-codes-em-etiquetas-de-estoque-passo-a-passo/index.html",
-      "title": "Como organizar QR Codes em etiquetas de estoque: passo a passo",
-      "words": 152,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-qr-codes-em-locais-publicos-passo-a-passo/index.html",
@@ -8858,15 +8763,7 @@
     },
     {
       "file": "blog/como-preparar-conteudo-para-sites-estaticos-um-guia-pratico/index.html",
-      "title": "Como preparar conteúdo para sites estáticos: um guia prático",
-      "words": 139,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-conteudo-que-nao-depende-so-de-cor-um-guia-pratico/index.html",
@@ -8878,15 +8775,7 @@
     },
     {
       "file": "blog/como-preparar-contratos-digitais-para-revisao-um-guia-pratico/index.html",
-      "title": "Como preparar contratos digitais para revisão: um guia prático",
-      "words": 128,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-controle-de-versoes-um-guia-pratico/index.html",
@@ -9021,15 +8910,7 @@
     },
     {
       "file": "blog/como-preparar-documentos-com-ordem-de-leitura-um-guia-pratico/index.html",
-      "title": "Como preparar documentos com ordem de leitura: um guia prático",
-      "words": 145,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-documentos-compartilhados-em-equipe-um-guia-pratico/index.html",
@@ -9323,15 +9204,7 @@
     },
     {
       "file": "blog/como-preparar-fotos-para-documentos-academicos-um-guia-pratico/index.html",
-      "title": "Como preparar fotos para documentos acadêmicos: um guia prático",
-      "words": 135,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-fotos-para-marketplaces-um-guia-pratico/index.html",
@@ -10013,15 +9886,7 @@
     },
     {
       "file": "blog/como-preparar-qr-codes-em-etiquetas-de-estoque-um-guia-pratico/index.html",
-      "title": "Como preparar QR Codes em etiquetas de estoque: um guia prático",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-qr-codes-em-locais-publicos-um-guia-pratico/index.html",
@@ -10742,15 +10607,7 @@
     },
     {
       "file": "blog/como-revisar-conteudo-para-sites-estaticos-checklist-de-qualidade/index.html",
-      "title": "Como revisar conteúdo para sites estáticos: checklist de qualidade",
-      "words": 145,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-conteudo-que-nao-depende-so-de-cor-checklist-de-qualidade/index.html",
@@ -10762,15 +10619,7 @@
     },
     {
       "file": "blog/como-revisar-contratos-digitais-para-revisao-checklist-de-qualidade/index.html",
-      "title": "Como revisar contratos digitais para revisão: checklist de qualidade",
-      "words": 130,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-controle-de-versoes-checklist-de-qualidade/index.html",
@@ -10905,15 +10754,7 @@
     },
     {
       "file": "blog/como-revisar-documentos-com-ordem-de-leitura-checklist-de-qualidade/index.html",
-      "title": "Como revisar documentos com ordem de leitura: checklist de qualidade",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-documentos-compartilhados-em-equipe-checklist-de-qualidade/index.html",
@@ -11207,15 +11048,7 @@
     },
     {
       "file": "blog/como-revisar-fotos-para-documentos-academicos-checklist-de-qualidade/index.html",
-      "title": "Como revisar fotos para documentos acadêmicos: checklist de qualidade",
-      "words": 138,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-fotos-para-marketplaces-checklist-de-qualidade/index.html",
@@ -11897,15 +11730,7 @@
     },
     {
       "file": "blog/como-revisar-qr-codes-em-etiquetas-de-estoque-checklist-de-qualidade/index.html",
-      "title": "Como revisar QR Codes em etiquetas de estoque: checklist de qualidade",
-      "words": 143,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-qr-codes-em-locais-publicos-checklist-de-qualidade/index.html",
@@ -17641,15 +17466,7 @@
     },
     {
       "file": "en/blog/como-melhorar-conteudo-para-sites-estaticos-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve content for static sites: common mistakes and how to avoid them",
-      "words": 130,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-conteudo-que-nao-depende-so-de-cor-erros-comuns-e-como-evita-los/index.html",
@@ -17661,15 +17478,7 @@
     },
     {
       "file": "en/blog/como-melhorar-contratos-digitais-para-revisao-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve digital contracts for review: common mistakes and how to avoid them",
-      "words": 92,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-controle-de-versoes-erros-comuns-e-como-evita-los/index.html",
@@ -17804,15 +17613,7 @@
     },
     {
       "file": "en/blog/como-melhorar-documentos-com-ordem-de-leitura-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve documents with reading order: common mistakes and how to avoid them",
-      "words": 95,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-documentos-compartilhados-em-equipe-erros-comuns-e-como-evita-los/index.html",
@@ -18106,15 +17907,7 @@
     },
     {
       "file": "en/blog/como-melhorar-fotos-para-documentos-academicos-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve photos for academic documents: common mistakes and how to avoid them",
-      "words": 97,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-fotos-para-marketplaces-erros-comuns-e-como-evita-los/index.html",
@@ -20554,15 +20347,7 @@
     },
     {
       "file": "es/blog/como-melhorar-conteudo-para-sites-estaticos-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar contenido para sitios estáticos: errores comunes y cómo evitarlos",
-      "words": 121,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-conteudo-que-nao-depende-so-de-cor-erros-comuns-e-como-evita-los/index.html",
@@ -20574,15 +20359,7 @@
     },
     {
       "file": "es/blog/como-melhorar-contratos-digitais-para-revisao-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar contratos digitales para revisión: errores comunes y cómo evitarlos",
-      "words": 87,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-controle-de-versoes-erros-comuns-e-como-evita-los/index.html",
@@ -20717,15 +20494,7 @@
     },
     {
       "file": "es/blog/como-melhorar-documentos-com-ordem-de-leitura-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar documentos con orden de lectura: errores comunes y cómo evitarlos",
-      "words": 92,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-documentos-compartilhados-em-equipe-erros-comuns-e-como-evita-los/index.html",
@@ -21019,15 +20788,7 @@
     },
     {
       "file": "es/blog/como-melhorar-fotos-para-documentos-academicos-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar fotos para documentos académicos: errores comunes y cómo evitarlos",
-      "words": 89,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-fotos-para-marketplaces-erros-comuns-e-como-evita-los/index.html",
@@ -23566,15 +23327,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-conteudo-para-sites-estaticos-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进面向静态网站的内容：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-conteudo-que-nao-depende-so-de-cor-erros-comuns-e-como-evita-los/index.html",
@@ -23586,15 +23339,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-contratos-digitais-para-revisao-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进待审核的数字合同：常见错误及如何避免",
-      "words": 17,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-controle-de-versoes-erros-comuns-e-como-evita-los/index.html",
@@ -23729,15 +23474,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-documentos-com-ordem-de-leitura-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进具有阅读顺序的文档：常见错误及如何避免",
-      "words": 19,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-documentos-compartilhados-em-equipe-erros-comuns-e-como-evita-los/index.html",
@@ -24031,15 +23768,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-fotos-para-documentos-academicos-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进学术文件照片：常见错误及如何避免",
-      "words": 17,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-fotos-para-marketplaces-erros-comuns-e-como-evita-los/index.html",
