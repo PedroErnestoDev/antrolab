@@ -1,6 +1,6 @@
 {
   "scanned": 2587,
-  "changed": 139,
+  "changed": 129,
   "articles": [
     {
       "file": "blog/007-first-light-guia-jogo-james-bond/index.html",
@@ -2870,15 +2870,12 @@
     },
     {
       "file": "blog/como-escolher-arquivos-temporarios-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher arquivos temporários: critérios para escolher a melhor solução",
-      "words": 144,
+      "title": "Arquivos temporários: o que apagar sem perder nada",
+      "words": 1617,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-arquivos-temporarios-do-navegador-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -2891,15 +2888,12 @@
     },
     {
       "file": "blog/como-escolher-bibliotecas-de-midia-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher bibliotecas de mídia: critérios para escolher a melhor solução",
-      "words": 149,
+      "title": "Biblioteca de mídia organizada: ache foto e vídeo depois",
+      "words": 1377,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-campos-de-formulario-identificados-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3133,15 +3127,12 @@
     },
     {
       "file": "blog/como-escolher-copias-de-seguranca-criptografadas-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher cópias de segurança criptografadas: critérios para escolher a melhor solução",
-      "words": 148,
+      "title": "Backup criptografado: como escolher e não perder a chave",
+      "words": 1628,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/como-escolher-copias-de-seguranca-pessoais-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3166,27 +3157,21 @@
     },
     {
       "file": "blog/como-escolher-curriculos-em-pdf-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher currículos em PDF: critérios para escolher a melhor solução",
-      "words": 150,
+      "title": "Currículo em PDF que passa na triagem e no recrutador",
+      "words": 1426,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-dados-exif-de-celulares-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher dados EXIF de celulares: critérios para escolher a melhor solução",
-      "words": 147,
+      "title": "Dados EXIF da foto: o que ela revela e como remover",
+      "words": 1538,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-dados-pessoais-em-pdfs-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3350,15 +3335,12 @@
     },
     {
       "file": "blog/como-escolher-documentos-pdf-acessiveis-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher documentos PDF acessíveis: critérios para escolher a melhor solução",
-      "words": 149,
+      "title": "PDF acessível: tags, leitura e checklist prático",
+      "words": 1549,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/como-escolher-documentos-pdf-para-envio-por-e-mail-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3422,27 +3404,21 @@
     },
     {
       "file": "blog/como-escolher-ferramentas-executadas-no-navegador-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher ferramentas executadas no navegador: critérios para escolher a melhor solução",
-      "words": 150,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
-    },
-    {
-      "file": "blog/como-escolher-ferramentas-para-criadores-de-conteudo-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher ferramentas para criadores de conteúdo: critérios para escolher a melhor solução",
-      "words": 150,
+      "title": "Ferramenta no navegador: local ou envia seu arquivo?",
+      "words": 1582,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
+    },
+    {
+      "file": "blog/como-escolher-ferramentas-para-criadores-de-conteudo-criterios-para-escolher-a-melhor-solucao/index.html",
+      "title": "Ferramentas para criadores: kit enxuto por etapa",
+      "words": 1540,
+      "duplicatesRemoved": 0,
+      "paragraphsSplit": 0,
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/como-escolher-ferramentas-para-pequenos-negocios-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3491,15 +3467,12 @@
     },
     {
       "file": "blog/como-escolher-folhas-de-estilo-css-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher folhas de estilo CSS: critérios para escolher a melhor solução",
-      "words": 153,
+      "title": "CSS organizado: cascata, especificidade e camadas",
+      "words": 1676,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-fontes-web-em-projetos-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3644,15 +3617,12 @@
     },
     {
       "file": "blog/como-escolher-fotos-para-marketplaces-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher fotos para marketplaces: critérios para escolher a melhor solução",
-      "words": 141,
+      "title": "Fotos para marketplaces: como fotografar com celular",
+      "words": 1581,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-fotos-para-paginas-de-servicos-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3884,15 +3854,12 @@
     },
     {
       "file": "blog/como-escolher-legendas-para-redes-sociais-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher legendas para redes sociais: critérios para escolher a melhor solução",
-      "words": 150,
+      "title": "Legendas para Reels, TikTok e Shorts: guia prático",
+      "words": 1543,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-links-descritivos-em-sites-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -4051,15 +4018,12 @@
     },
     {
       "file": "blog/como-escolher-organizacao-de-estudos-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher organização de estudos: critérios para escolher a melhor solução",
-      "words": 144,
+      "title": "Organização de estudos: sistema simples que funciona",
+      "words": 1622,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-organizacao-de-projetos-pessoais-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -4074,15 +4038,12 @@
     },
     {
       "file": "blog/como-escolher-padronizacao-de-processos-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher padronização de processos: critérios para escolher a melhor solução",
-      "words": 151,
+      "title": "Padronização de processos sem burocracia para equipes",
+      "words": 1552,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-paginas-com-linguagem-simples-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -4387,15 +4348,12 @@
     },
     {
       "file": "blog/como-escolher-qr-codes-em-materiais-impressos-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher QR Codes em materiais impressos: critérios para escolher a melhor solução",
-      "words": 150,
+      "title": "QR Code impresso: tamanho certo para cada distância",
+      "words": 1897,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/como-escolher-qr-codes-em-placas-informativas-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -5026,27 +4984,11 @@
     },
     {
       "file": "blog/como-melhorar-arquivos-temporarios-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar arquivos temporários: erros comuns e como evitá-los",
-      "words": 135,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-bibliotecas-de-midia-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar bibliotecas de mídia: erros comuns e como evitá-los",
-      "words": 140,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-campos-de-formulario-identificados-erros-comuns-e-como-evita-los/index.html",
@@ -5158,15 +5100,7 @@
     },
     {
       "file": "blog/como-melhorar-copias-de-seguranca-criptografadas-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar cópias de segurança criptografadas: erros comuns e como evitá-los",
-      "words": 145,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-copias-de-seguranca-pessoais-erros-comuns-e-como-evita-los/index.html",
@@ -5186,27 +5120,11 @@
     },
     {
       "file": "blog/como-melhorar-curriculos-em-pdf-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar currículos em PDF: erros comuns e como evitá-los",
-      "words": 149,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-dados-exif-de-celulares-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar dados EXIF de celulares: erros comuns e como evitá-los",
-      "words": 144,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-dados-pessoais-em-pdfs-erros-comuns-e-como-evita-los/index.html",
@@ -5353,15 +5271,7 @@
     },
     {
       "file": "blog/como-melhorar-documentos-pdf-acessiveis-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar documentos PDF acessíveis: erros comuns e como evitá-los",
-      "words": 148,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-documentos-pdf-para-envio-por-e-mail-erros-comuns-e-como-evita-los/index.html",
@@ -5405,27 +5315,11 @@
     },
     {
       "file": "blog/como-melhorar-ferramentas-executadas-no-navegador-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar ferramentas executadas no navegador: erros comuns e como evitá-los",
-      "words": 143,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-ferramentas-para-criadores-de-conteudo-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar ferramentas para criadores de conteúdo: erros comuns e como evitá-los",
-      "words": 143,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-ferramentas-para-pequenos-negocios-erros-comuns-e-como-evita-los/index.html",
@@ -5469,15 +5363,7 @@
     },
     {
       "file": "blog/como-melhorar-folhas-de-estilo-css-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar folhas de estilo CSS: erros comuns e como evitá-los",
-      "words": 147,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-fontes-web-em-projetos-erros-comuns-e-como-evita-los/index.html",
@@ -5575,15 +5461,7 @@
     },
     {
       "file": "blog/como-melhorar-fotos-para-marketplaces-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar fotos para marketplaces: erros comuns e como evitá-los",
-      "words": 139,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-fotos-para-paginas-de-servicos-erros-comuns-e-como-evita-los/index.html",
@@ -5815,15 +5693,7 @@
     },
     {
       "file": "blog/como-melhorar-legendas-para-redes-sociais-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar legendas para redes sociais: erros comuns e como evitá-los",
-      "words": 142,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-links-descritivos-em-sites-erros-comuns-e-como-evita-los/index.html",
@@ -5982,15 +5852,7 @@
     },
     {
       "file": "blog/como-melhorar-organizacao-de-estudos-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar organização de estudos: erros comuns e como evitá-los",
-      "words": 144,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/index.html",
@@ -5998,15 +5860,7 @@
     },
     {
       "file": "blog/como-melhorar-padronizacao-de-processos-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar padronização de processos: erros comuns e como evitá-los",
-      "words": 145,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-paginas-com-linguagem-simples-erros-comuns-e-como-evita-los/index.html",
@@ -6269,15 +6123,7 @@
     },
     {
       "file": "blog/como-melhorar-qr-codes-em-materiais-impressos-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar QR Codes em materiais impressos: erros comuns e como evitá-los",
-      "words": 145,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-qr-codes-em-placas-informativas-erros-comuns-e-como-evita-los/index.html",
@@ -6848,27 +6694,11 @@
     },
     {
       "file": "blog/como-organizar-arquivos-temporarios-passo-a-passo/index.html",
-      "title": "Como organizar arquivos temporários: passo a passo",
-      "words": 136,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-bibliotecas-de-midia-passo-a-passo/index.html",
-      "title": "Como organizar bibliotecas de mídia: passo a passo",
-      "words": 143,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-campos-de-formulario-identificados-passo-a-passo/index.html",
@@ -6980,15 +6810,7 @@
     },
     {
       "file": "blog/como-organizar-copias-de-seguranca-criptografadas-passo-a-passo/index.html",
-      "title": "Como organizar cópias de segurança criptografadas: passo a passo",
-      "words": 142,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-copias-de-seguranca-pessoais-passo-a-passo/index.html",
@@ -7008,27 +6830,11 @@
     },
     {
       "file": "blog/como-organizar-curriculos-em-pdf-passo-a-passo/index.html",
-      "title": "Como organizar currículos em PDF: passo a passo",
-      "words": 145,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-dados-exif-de-celulares-passo-a-passo/index.html",
-      "title": "Como organizar dados EXIF de celulares: passo a passo",
-      "words": 141,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-dados-pessoais-em-pdfs-passo-a-passo/index.html",
@@ -7175,15 +6981,7 @@
     },
     {
       "file": "blog/como-organizar-documentos-pdf-acessiveis-passo-a-passo/index.html",
-      "title": "Como organizar documentos PDF acessíveis: passo a passo",
-      "words": 141,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-documentos-pdf-para-envio-por-e-mail-passo-a-passo/index.html",
@@ -7227,27 +7025,11 @@
     },
     {
       "file": "blog/como-organizar-ferramentas-executadas-no-navegador-passo-a-passo/index.html",
-      "title": "Como organizar ferramentas executadas no navegador: passo a passo",
-      "words": 145,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-ferramentas-para-criadores-de-conteudo-passo-a-passo/index.html",
-      "title": "Como organizar ferramentas para criadores de conteúdo: passo a passo",
-      "words": 149,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-ferramentas-para-pequenos-negocios-passo-a-passo/index.html",
@@ -7291,15 +7073,7 @@
     },
     {
       "file": "blog/como-organizar-folhas-de-estilo-css-passo-a-passo/index.html",
-      "title": "Como organizar folhas de estilo CSS: passo a passo",
-      "words": 147,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-fontes-web-em-projetos-passo-a-passo/index.html",
@@ -7397,15 +7171,7 @@
     },
     {
       "file": "blog/como-organizar-fotos-para-marketplaces-passo-a-passo/index.html",
-      "title": "Como organizar fotos para marketplaces: passo a passo",
-      "words": 143,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-fotos-para-paginas-de-servicos-passo-a-passo/index.html",
@@ -7637,15 +7403,7 @@
     },
     {
       "file": "blog/como-organizar-legendas-para-redes-sociais-passo-a-passo/index.html",
-      "title": "Como organizar legendas para redes sociais: passo a passo",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-links-descritivos-em-sites-passo-a-passo/index.html",
@@ -7804,15 +7562,7 @@
     },
     {
       "file": "blog/como-organizar-organizacao-de-estudos-passo-a-passo/index.html",
-      "title": "Como organizar organização de estudos: passo a passo",
-      "words": 138,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-organizacao-de-projetos-pessoais-passo-a-passo/index.html",
@@ -7820,15 +7570,7 @@
     },
     {
       "file": "blog/como-organizar-padronizacao-de-processos-passo-a-passo/index.html",
-      "title": "Como organizar padronização de processos: passo a passo",
-      "words": 143,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-paginas-com-linguagem-simples-passo-a-passo/index.html",
@@ -8091,15 +7833,7 @@
     },
     {
       "file": "blog/como-organizar-qr-codes-em-materiais-impressos-passo-a-passo/index.html",
-      "title": "Como organizar QR Codes em materiais impressos: passo a passo",
-      "words": 141,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-qr-codes-em-placas-informativas-passo-a-passo/index.html",
@@ -8659,27 +8393,11 @@
     },
     {
       "file": "blog/como-preparar-arquivos-temporarios-um-guia-pratico/index.html",
-      "title": "Como preparar arquivos temporários: um guia prático",
-      "words": 126,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-bibliotecas-de-midia-um-guia-pratico/index.html",
-      "title": "Como preparar bibliotecas de mídia: um guia prático",
-      "words": 135,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-campos-de-formulario-identificados-um-guia-pratico/index.html",
@@ -8791,15 +8509,7 @@
     },
     {
       "file": "blog/como-preparar-copias-de-seguranca-criptografadas-um-guia-pratico/index.html",
-      "title": "Como preparar cópias de segurança criptografadas: um guia prático",
-      "words": 130,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-copias-de-seguranca-pessoais-um-guia-pratico/index.html",
@@ -8819,27 +8529,11 @@
     },
     {
       "file": "blog/como-preparar-curriculos-em-pdf-um-guia-pratico/index.html",
-      "title": "Como preparar currículos em PDF: um guia prático",
-      "words": 135,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-dados-exif-de-celulares-um-guia-pratico/index.html",
-      "title": "Como preparar dados EXIF de celulares: um guia prático",
-      "words": 129,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-dados-pessoais-em-pdfs-um-guia-pratico/index.html",
@@ -8986,15 +8680,7 @@
     },
     {
       "file": "blog/como-preparar-documentos-pdf-acessiveis-um-guia-pratico/index.html",
-      "title": "Como preparar documentos PDF acessíveis: um guia prático",
-      "words": 135,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-documentos-pdf-para-envio-por-e-mail-um-guia-pratico/index.html",
@@ -9038,27 +8724,11 @@
     },
     {
       "file": "blog/como-preparar-ferramentas-executadas-no-navegador-um-guia-pratico/index.html",
-      "title": "Como preparar ferramentas executadas no navegador: um guia prático",
-      "words": 135,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-ferramentas-para-criadores-de-conteudo-um-guia-pratico/index.html",
-      "title": "Como preparar ferramentas para criadores de conteúdo: um guia prático",
-      "words": 139,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-ferramentas-para-pequenos-negocios-um-guia-pratico/index.html",
@@ -9102,15 +8772,7 @@
     },
     {
       "file": "blog/como-preparar-folhas-de-estilo-css-um-guia-pratico/index.html",
-      "title": "Como preparar folhas de estilo CSS: um guia prático",
-      "words": 141,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-fontes-web-em-projetos-um-guia-pratico/index.html",
@@ -9208,15 +8870,7 @@
     },
     {
       "file": "blog/como-preparar-fotos-para-marketplaces-um-guia-pratico/index.html",
-      "title": "Como preparar fotos para marketplaces: um guia prático",
-      "words": 136,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-fotos-para-paginas-de-servicos-um-guia-pratico/index.html",
@@ -9448,15 +9102,7 @@
     },
     {
       "file": "blog/como-preparar-legendas-para-redes-sociais-um-guia-pratico/index.html",
-      "title": "Como preparar legendas para redes sociais: um guia prático",
-      "words": 137,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-links-descritivos-em-sites-um-guia-pratico/index.html",
@@ -9615,15 +9261,7 @@
     },
     {
       "file": "blog/como-preparar-organizacao-de-estudos-um-guia-pratico/index.html",
-      "title": "Como preparar organização de estudos: um guia prático",
-      "words": 134,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-organizacao-de-projetos-pessoais-um-guia-pratico/index.html",
@@ -9631,15 +9269,7 @@
     },
     {
       "file": "blog/como-preparar-padronizacao-de-processos-um-guia-pratico/index.html",
-      "title": "Como preparar padronização de processos: um guia prático",
-      "words": 135,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-paginas-com-linguagem-simples-um-guia-pratico/index.html",
@@ -9902,15 +9532,7 @@
     },
     {
       "file": "blog/como-preparar-qr-codes-em-materiais-impressos-um-guia-pratico/index.html",
-      "title": "Como preparar QR Codes em materiais impressos: um guia prático",
-      "words": 135,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-qr-codes-em-placas-informativas-um-guia-pratico/index.html",
@@ -10499,15 +10121,7 @@
     },
     {
       "file": "blog/como-revisar-arquivos-temporarios-checklist-de-qualidade/index.html",
-      "title": "Como revisar arquivos temporários: checklist de qualidade",
-      "words": 139,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-arquivos-temporarios-do-navegador-checklist-de-qualidade/index.html",
@@ -10515,15 +10129,7 @@
     },
     {
       "file": "blog/como-revisar-bibliotecas-de-midia-checklist-de-qualidade/index.html",
-      "title": "Como revisar bibliotecas de mídia: checklist de qualidade",
-      "words": 143,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-campos-de-formulario-identificados-checklist-de-qualidade/index.html",
@@ -10635,15 +10241,7 @@
     },
     {
       "file": "blog/como-revisar-copias-de-seguranca-criptografadas-checklist-de-qualidade/index.html",
-      "title": "Como revisar cópias de segurança criptografadas: checklist de qualidade",
-      "words": 145,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-copias-de-seguranca-pessoais-checklist-de-qualidade/index.html",
@@ -10663,27 +10261,11 @@
     },
     {
       "file": "blog/como-revisar-curriculos-em-pdf-checklist-de-qualidade/index.html",
-      "title": "Como revisar currículos em PDF: checklist de qualidade",
-      "words": 139,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-dados-exif-de-celulares-checklist-de-qualidade/index.html",
-      "title": "Como revisar dados EXIF de celulares: checklist de qualidade",
-      "words": 142,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-dados-pessoais-em-pdfs-checklist-de-qualidade/index.html",
@@ -10830,15 +10412,7 @@
     },
     {
       "file": "blog/como-revisar-documentos-pdf-acessiveis-checklist-de-qualidade/index.html",
-      "title": "Como revisar documentos PDF acessíveis: checklist de qualidade",
-      "words": 139,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-documentos-pdf-para-envio-por-e-mail-checklist-de-qualidade/index.html",
@@ -10882,27 +10456,11 @@
     },
     {
       "file": "blog/como-revisar-ferramentas-executadas-no-navegador-checklist-de-qualidade/index.html",
-      "title": "Como revisar ferramentas executadas no navegador: checklist de qualidade",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-ferramentas-para-criadores-de-conteudo-checklist-de-qualidade/index.html",
-      "title": "Como revisar ferramentas para criadores de conteúdo: checklist de qualidade",
-      "words": 141,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-ferramentas-para-pequenos-negocios-checklist-de-qualidade/index.html",
@@ -10946,15 +10504,7 @@
     },
     {
       "file": "blog/como-revisar-folhas-de-estilo-css-checklist-de-qualidade/index.html",
-      "title": "Como revisar folhas de estilo CSS: checklist de qualidade",
-      "words": 150,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-fontes-web-em-projetos-checklist-de-qualidade/index.html",
@@ -11052,15 +10602,7 @@
     },
     {
       "file": "blog/como-revisar-fotos-para-marketplaces-checklist-de-qualidade/index.html",
-      "title": "Como revisar fotos para marketplaces: checklist de qualidade",
-      "words": 148,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-fotos-para-paginas-de-servicos-checklist-de-qualidade/index.html",
@@ -11292,15 +10834,7 @@
     },
     {
       "file": "blog/como-revisar-legendas-para-redes-sociais-checklist-de-qualidade/index.html",
-      "title": "Como revisar legendas para redes sociais: checklist de qualidade",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-links-descritivos-em-sites-checklist-de-qualidade/index.html",
@@ -11459,15 +10993,7 @@
     },
     {
       "file": "blog/como-revisar-organizacao-de-estudos-checklist-de-qualidade/index.html",
-      "title": "Como revisar organização de estudos: checklist de qualidade",
-      "words": 134,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-organizacao-de-projetos-pessoais-checklist-de-qualidade/index.html",
@@ -11475,15 +11001,7 @@
     },
     {
       "file": "blog/como-revisar-padronizacao-de-processos-checklist-de-qualidade/index.html",
-      "title": "Como revisar padronização de processos: checklist de qualidade",
-      "words": 139,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-paginas-com-linguagem-simples-checklist-de-qualidade/index.html",
@@ -11746,15 +11264,7 @@
     },
     {
       "file": "blog/como-revisar-qr-codes-em-materiais-impressos-checklist-de-qualidade/index.html",
-      "title": "Como revisar QR Codes em materiais impressos: checklist de qualidade",
-      "words": 141,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-qr-codes-em-placas-informativas-checklist-de-qualidade/index.html",
@@ -15178,8 +14688,8 @@
     },
     {
       "file": "blog/ps-plus-game-pass-janeiro-2027-jogos-datas/index.html",
-      "title": "PS Plus e Game Pass em janeiro de 2027: jogos, datas e saídas",
-      "words": 1472,
+      "title": "PS Plus e Game Pass em janeiro de 2027: jogos e datas",
+      "words": 1771,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -17362,27 +16872,11 @@
     },
     {
       "file": "en/blog/como-melhorar-arquivos-temporarios-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve temporary files: common mistakes and how to avoid them",
-      "words": 99,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-bibliotecas-de-midia-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve media libraries: common mistakes and how to avoid them",
-      "words": 96,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-campos-de-formulario-identificados-erros-comuns-e-como-evita-los/index.html",
@@ -17494,15 +16988,7 @@
     },
     {
       "file": "en/blog/como-melhorar-copias-de-seguranca-criptografadas-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve encrypted backups: common mistakes and how to avoid them",
-      "words": 102,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-copias-de-seguranca-pessoais-erros-comuns-e-como-evita-los/index.html",
@@ -17522,27 +17008,11 @@
     },
     {
       "file": "en/blog/como-melhorar-curriculos-em-pdf-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve résumés in PDF: common mistakes and how to avoid them",
-      "words": 122,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-dados-exif-de-celulares-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve phone EXIF data: common mistakes and how to avoid them",
-      "words": 98,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-dados-pessoais-em-pdfs-erros-comuns-e-como-evita-los/index.html",
@@ -17689,15 +17159,7 @@
     },
     {
       "file": "en/blog/como-melhorar-documentos-pdf-acessiveis-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve accessible PDF documents: common mistakes and how to avoid them",
-      "words": 124,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-documentos-pdf-para-envio-por-e-mail-erros-comuns-e-como-evita-los/index.html",
@@ -17741,27 +17203,11 @@
     },
     {
       "file": "en/blog/como-melhorar-ferramentas-executadas-no-navegador-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve browser-based tools: common mistakes and how to avoid them",
-      "words": 116,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-ferramentas-para-criadores-de-conteudo-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve tools for content creators: common mistakes and how to avoid them",
-      "words": 115,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-ferramentas-para-pequenos-negocios-erros-comuns-e-como-evita-los/index.html",
@@ -17805,15 +17251,7 @@
     },
     {
       "file": "en/blog/como-melhorar-folhas-de-estilo-css-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve CSS stylesheets: common mistakes and how to avoid them",
-      "words": 130,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-fontes-web-em-projetos-erros-comuns-e-como-evita-los/index.html",
@@ -17911,15 +17349,7 @@
     },
     {
       "file": "en/blog/como-melhorar-fotos-para-marketplaces-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve photos for marketplaces: common mistakes and how to avoid them",
-      "words": 117,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-fotos-para-paginas-de-servicos-erros-comuns-e-como-evita-los/index.html",
@@ -18151,15 +17581,7 @@
     },
     {
       "file": "en/blog/como-melhorar-legendas-para-redes-sociais-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve captions for social media: common mistakes and how to avoid them",
-      "words": 96,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-links-descritivos-em-sites-erros-comuns-e-como-evita-los/index.html",
@@ -18318,15 +17740,7 @@
     },
     {
       "file": "en/blog/como-melhorar-organizacao-de-estudos-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve study organization: common mistakes and how to avoid them",
-      "words": 92,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/index.html",
@@ -18334,15 +17748,7 @@
     },
     {
       "file": "en/blog/como-melhorar-padronizacao-de-processos-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve process standardization: common mistakes and how to avoid them",
-      "words": 93,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-sinal-wifi-em-casa/index.html",
@@ -20243,27 +19649,11 @@
     },
     {
       "file": "es/blog/como-melhorar-arquivos-temporarios-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar archivos temporales: errores comunes y cómo evitarlos",
-      "words": 87,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-bibliotecas-de-midia-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar bibliotecas de medios: errores comunes y cómo evitarlos",
-      "words": 92,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-campos-de-formulario-identificados-erros-comuns-e-como-evita-los/index.html",
@@ -20375,15 +19765,7 @@
     },
     {
       "file": "es/blog/como-melhorar-copias-de-seguranca-criptografadas-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar las copias de seguridad cifradas: errores comunes y cómo evitarlos",
-      "words": 89,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-copias-de-seguranca-pessoais-erros-comuns-e-como-evita-los/index.html",
@@ -20403,27 +19785,11 @@
     },
     {
       "file": "es/blog/como-melhorar-curriculos-em-pdf-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar currículums en PDF: errores comunes y cómo evitarlos",
-      "words": 117,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-dados-exif-de-celulares-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar datos EXIF de móviles: errores comunes y cómo evitarlos",
-      "words": 89,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-dados-pessoais-em-pdfs-erros-comuns-e-como-evita-los/index.html",
@@ -20570,15 +19936,7 @@
     },
     {
       "file": "es/blog/como-melhorar-documentos-pdf-acessiveis-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar documentos PDF accesibles: errores comunes y cómo evitarlos",
-      "words": 116,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-documentos-pdf-para-envio-por-e-mail-erros-comuns-e-como-evita-los/index.html",
@@ -20622,27 +19980,11 @@
     },
     {
       "file": "es/blog/como-melhorar-ferramentas-executadas-no-navegador-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar herramientas ejecutadas en el navegador: errores comunes y cómo evitarlos",
-      "words": 120,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-ferramentas-para-criadores-de-conteudo-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar herramientas para creadores de contenido: errores comunes y cómo evitarlos",
-      "words": 119,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-ferramentas-para-pequenos-negocios-erros-comuns-e-como-evita-los/index.html",
@@ -20686,15 +20028,7 @@
     },
     {
       "file": "es/blog/como-melhorar-folhas-de-estilo-css-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar hojas de estilo CSS: errores comunes y cómo evitarlos",
-      "words": 120,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-fontes-web-em-projetos-erros-comuns-e-como-evita-los/index.html",
@@ -20792,15 +20126,7 @@
     },
     {
       "file": "es/blog/como-melhorar-fotos-para-marketplaces-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar fotos para marketplaces: errores comunes y cómo evitarlos",
-      "words": 110,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-fotos-para-paginas-de-servicos-erros-comuns-e-como-evita-los/index.html",
@@ -21032,15 +20358,7 @@
     },
     {
       "file": "es/blog/como-melhorar-legendas-para-redes-sociais-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar subtítulos para redes sociales: errores comunes y cómo evitarlos",
-      "words": 91,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-links-descritivos-em-sites-erros-comuns-e-como-evita-los/index.html",
@@ -21199,15 +20517,7 @@
     },
     {
       "file": "es/blog/como-melhorar-organizacao-de-estudos-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar organización de estudios: errores comunes y cómo evitarlos",
-      "words": 92,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/index.html",
@@ -21215,15 +20525,7 @@
     },
     {
       "file": "es/blog/como-melhorar-padronizacao-de-processos-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar estandarización de procesos: errores comunes y cómo evitarlos",
-      "words": 93,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-sinal-wifi-em-casa/index.html",
@@ -23223,27 +22525,11 @@
     },
     {
       "file": "zh/blog/como-melhorar-arquivos-temporarios-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进临时文件：常见错误及避免方法",
-      "words": 19,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-bibliotecas-de-midia-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进媒体库：常见错误及避免方法",
-      "words": 19,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-campos-de-formulario-identificados-erros-comuns-e-como-evita-los/index.html",
@@ -23355,15 +22641,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-copias-de-seguranca-criptografadas-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进加密备份：常见错误及如何避免",
-      "words": 17,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-copias-de-seguranca-pessoais-erros-comuns-e-como-evita-los/index.html",
@@ -23383,27 +22661,11 @@
     },
     {
       "file": "zh/blog/como-melhorar-curriculos-em-pdf-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进 PDF 格式的简历：常见错误及如何避免",
-      "words": 24,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-dados-exif-de-celulares-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进手机 EXIF 数据：常见错误及如何避免",
-      "words": 19,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-dados-pessoais-em-pdfs-erros-comuns-e-como-evita-los/index.html",
@@ -23550,15 +22812,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-documentos-pdf-acessiveis-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进无障碍 PDF 文档：常见错误及如何避免",
-      "words": 21,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-documentos-pdf-para-envio-por-e-mail-erros-comuns-e-como-evita-los/index.html",
@@ -23602,27 +22856,11 @@
     },
     {
       "file": "zh/blog/como-melhorar-ferramentas-executadas-no-navegador-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进在浏览器中运行的工具：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-ferramentas-para-criadores-de-conteudo-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进面向内容创作者的工具：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-ferramentas-para-pequenos-negocios-erros-comuns-e-como-evita-los/index.html",
@@ -23666,15 +22904,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-folhas-de-estilo-css-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进 CSS 样式表：常见错误及如何避免",
-      "words": 22,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-fontes-web-em-projetos-erros-comuns-e-como-evita-los/index.html",
@@ -23772,15 +23002,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-fotos-para-marketplaces-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进电商平台照片：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-fotos-para-paginas-de-servicos-erros-comuns-e-como-evita-los/index.html",
@@ -24012,15 +23234,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-legendas-para-redes-sociais-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进社交媒体的字幕：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-links-descritivos-em-sites-erros-comuns-e-como-evita-los/index.html",
@@ -24179,15 +23393,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-organizacao-de-estudos-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进学习整理：常见错误及如何避免",
-      "words": 17,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/index.html",
@@ -24195,15 +23401,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-padronizacao-de-processos-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进流程标准化：常见错误及如何避免",
-      "words": 17,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-sinal-wifi-em-casa/index.html",
