@@ -2,22 +2,22 @@
   "summary": {
     "articlePagesScanned": 1663,
     "issueCounts": {
-      "thin-content-review": 1045,
-      "description-length": 126,
-      "article-content-missing": 368,
-      "no-images-review": 476,
-      "no-internal-blog-links": 368,
-      "missing-description": 280,
-      "canonical-mismatch": 280,
+      "thin-content-review": 1040,
+      "description-length": 123,
+      "article-content-missing": 388,
+      "no-images-review": 491,
+      "no-internal-blog-links": 388,
+      "missing-description": 300,
+      "canonical-mismatch": 300,
       "duplicate-title": 1,
       "duplicate-description": 34,
       "duplicate-body": 1
     },
-    "noindexPages": 610,
+    "noindexPages": 625,
     "pagesMissingFromSitemap": 0,
-    "noindexPagesCorrectlyExcludedFromSitemap": 610,
-    "pagesWithImages": 1053,
-    "pagesBelow250Words": 1045,
+    "noindexPagesCorrectlyExcludedFromSitemap": 625,
+    "pagesWithImages": 1038,
+    "pagesBelow250Words": 1040,
     "duplicateTitleGroups": 1,
     "duplicateDescriptionGroups": 34,
     "duplicateBodyGroups": 1
@@ -652,30 +652,12 @@
     },
     {
       "type": "no-images-review",
-      "url": "/blog/como-escolher-colecoes-de-fotografias-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-colecoes-de-fotografias-criterios-para-escolher-a-melhor-solucao/",
-      "words": 151
-    },
-    {
-      "type": "no-images-review",
       "url": "/blog/como-escolher-copias-de-seguranca-pessoais-criterios-para-escolher-a-melhor-solucao/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-escolher-copias-de-seguranca-pessoais-criterios-para-escolher-a-melhor-solucao/",
       "words": 145
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-dados-pessoais-em-pdfs-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-dados-pessoais-em-pdfs-criterios-para-escolher-a-melhor-solucao/",
-      "words": 156
     },
     {
       "type": "no-images-review",
@@ -774,15 +756,6 @@
     },
     {
       "type": "no-images-review",
-      "url": "/blog/como-escolher-ferramentas-para-pequenos-negocios-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-ferramentas-para-pequenos-negocios-criterios-para-escolher-a-melhor-solucao/",
-      "words": 147
-    },
-    {
-      "type": "no-images-review",
       "url": "/blog/como-escolher-ferramentas-para-trabalho-remoto-criterios-para-escolher-a-melhor-solucao/"
     },
     {
@@ -844,20 +817,6 @@
       "type": "thin-content-review",
       "url": "/blog/como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao/",
       "words": 149
-    },
-    {
-      "type": "description-length",
-      "url": "/blog/como-escolher-fotos-para-paginas-de-servicos-criterios-para-escolher-a-melhor-solucao/",
-      "length": 68
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-fotos-para-paginas-de-servicos-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-fotos-para-paginas-de-servicos-criterios-para-escolher-a-melhor-solucao/",
-      "words": 150
     },
     {
       "type": "no-images-review",
@@ -1268,20 +1227,6 @@
       "type": "thin-content-review",
       "url": "/blog/como-escolher-permissoes-de-arquivos-na-nuvem-criterios-para-escolher-a-melhor-solucao/",
       "words": 157
-    },
-    {
-      "type": "description-length",
-      "url": "/blog/como-escolher-pesquisa-e-coleta-de-informacoes-criterios-para-escolher-a-melhor-solucao/",
-      "length": 65
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-pesquisa-e-coleta-de-informacoes-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-pesquisa-e-coleta-de-informacoes-criterios-para-escolher-a-melhor-solucao/",
-      "words": 148
     },
     {
       "type": "no-images-review",
@@ -2339,9 +2284,30 @@
       "url": "/blog/como-melhorar-checklists-de-publicacao-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-colecoes-de-fotografias-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-colecoes-de-fotografias-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-colecoes-de-fotografias-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-colecoes-de-fotografias-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-colecoes-de-fotografias-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-colecoes-de-fotografias-erros-comuns-e-como-evita-los/",
-      "words": 142
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-colecoes-de-fotografias-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "missing-description",
@@ -2977,9 +2943,30 @@
       "url": "/blog/como-melhorar-dados-exif-de-celulares-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-dados-pessoais-em-pdfs-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-dados-pessoais-em-pdfs-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-dados-pessoais-em-pdfs-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-dados-pessoais-em-pdfs-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-dados-pessoais-em-pdfs-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-dados-pessoais-em-pdfs-erros-comuns-e-como-evita-los/",
-      "words": 153
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-dados-pessoais-em-pdfs-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "article-content-missing",
@@ -3331,9 +3318,30 @@
       "url": "/blog/como-melhorar-ferramentas-para-criadores-de-conteudo-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-ferramentas-para-pequenos-negocios-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-ferramentas-para-pequenos-negocios-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-ferramentas-para-pequenos-negocios-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-ferramentas-para-pequenos-negocios-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-ferramentas-para-pequenos-negocios-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-ferramentas-para-pequenos-negocios-erros-comuns-e-como-evita-los/",
-      "words": 140
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-ferramentas-para-pequenos-negocios-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -3691,9 +3699,30 @@
       "url": "/blog/como-melhorar-fotos-para-marketplaces-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-fotos-para-paginas-de-servicos-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-fotos-para-paginas-de-servicos-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fotos-para-paginas-de-servicos-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-fotos-para-paginas-de-servicos-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-fotos-para-paginas-de-servicos-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-fotos-para-paginas-de-servicos-erros-comuns-e-como-evita-los/",
-      "words": 144
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-fotos-para-paginas-de-servicos-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -4062,9 +4091,30 @@
       "words": 152
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-pesquisa-e-coleta-de-informacoes-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-pesquisa-e-coleta-de-informacoes-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-pesquisa-e-coleta-de-informacoes-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-pesquisa-e-coleta-de-informacoes-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-pesquisa-e-coleta-de-informacoes-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-pesquisa-e-coleta-de-informacoes-erros-comuns-e-como-evita-los/",
-      "words": 142
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-pesquisa-e-coleta-de-informacoes-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -5168,14 +5218,30 @@
       "url": "/blog/como-organizar-checklists-de-publicacao-passo-a-passo/"
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-organizar-colecoes-de-fotografias-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-organizar-colecoes-de-fotografias-passo-a-passo/",
-      "length": 68
+      "canonical": "https://antrolab.com.br/blog/como-escolher-colecoes-de-fotografias-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-colecoes-de-fotografias-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-colecoes-de-fotografias-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-colecoes-de-fotografias-passo-a-passo/",
-      "words": 145
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-colecoes-de-fotografias-passo-a-passo/"
     },
     {
       "type": "missing-description",
@@ -5806,9 +5872,30 @@
       "url": "/blog/como-organizar-dados-exif-de-celulares-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-dados-pessoais-em-pdfs-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-dados-pessoais-em-pdfs-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-dados-pessoais-em-pdfs-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-dados-pessoais-em-pdfs-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-dados-pessoais-em-pdfs-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-dados-pessoais-em-pdfs-passo-a-passo/",
-      "words": 150
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-dados-pessoais-em-pdfs-passo-a-passo/"
     },
     {
       "type": "article-content-missing",
@@ -6160,9 +6247,30 @@
       "url": "/blog/como-organizar-ferramentas-para-criadores-de-conteudo-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-ferramentas-para-pequenos-negocios-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-ferramentas-para-pequenos-negocios-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-ferramentas-para-pequenos-negocios-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-ferramentas-para-pequenos-negocios-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-ferramentas-para-pequenos-negocios-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-ferramentas-para-pequenos-negocios-passo-a-passo/",
-      "words": 143
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-ferramentas-para-pequenos-negocios-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -6520,9 +6628,30 @@
       "url": "/blog/como-organizar-fotos-para-marketplaces-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-fotos-para-paginas-de-servicos-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-fotos-para-paginas-de-servicos-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fotos-para-paginas-de-servicos-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-fotos-para-paginas-de-servicos-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-fotos-para-paginas-de-servicos-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-fotos-para-paginas-de-servicos-passo-a-passo/",
-      "words": 148
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-fotos-para-paginas-de-servicos-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -6866,9 +6995,30 @@
       "words": 152
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-pesquisa-e-coleta-de-informacoes-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-pesquisa-e-coleta-de-informacoes-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-pesquisa-e-coleta-de-informacoes-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-pesquisa-e-coleta-de-informacoes-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-pesquisa-e-coleta-de-informacoes-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-pesquisa-e-coleta-de-informacoes-passo-a-passo/",
-      "words": 146
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-pesquisa-e-coleta-de-informacoes-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -7982,9 +8132,30 @@
       "url": "/blog/como-preparar-checklists-de-publicacao-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-colecoes-de-fotografias-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-colecoes-de-fotografias-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-colecoes-de-fotografias-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-colecoes-de-fotografias-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-colecoes-de-fotografias-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-colecoes-de-fotografias-um-guia-pratico/",
-      "words": 137
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-colecoes-de-fotografias-um-guia-pratico/"
     },
     {
       "type": "missing-description",
@@ -8620,9 +8791,30 @@
       "url": "/blog/como-preparar-dados-exif-de-celulares-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-dados-pessoais-em-pdfs-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-dados-pessoais-em-pdfs-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-dados-pessoais-em-pdfs-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-dados-pessoais-em-pdfs-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-dados-pessoais-em-pdfs-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-dados-pessoais-em-pdfs-um-guia-pratico/",
-      "words": 138
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-dados-pessoais-em-pdfs-um-guia-pratico/"
     },
     {
       "type": "article-content-missing",
@@ -8974,9 +9166,30 @@
       "url": "/blog/como-preparar-ferramentas-para-criadores-de-conteudo-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-ferramentas-para-pequenos-negocios-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-ferramentas-para-pequenos-negocios-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-ferramentas-para-pequenos-negocios-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-ferramentas-para-pequenos-negocios-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-ferramentas-para-pequenos-negocios-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-ferramentas-para-pequenos-negocios-um-guia-pratico/",
-      "words": 133
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-ferramentas-para-pequenos-negocios-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -9329,9 +9542,30 @@
       "url": "/blog/como-preparar-fotos-para-marketplaces-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-fotos-para-paginas-de-servicos-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-fotos-para-paginas-de-servicos-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fotos-para-paginas-de-servicos-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-fotos-para-paginas-de-servicos-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-fotos-para-paginas-de-servicos-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-fotos-para-paginas-de-servicos-um-guia-pratico/",
-      "words": 141
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-fotos-para-paginas-de-servicos-um-guia-pratico/"
     },
     {
       "type": "description-length",
@@ -9685,9 +9919,30 @@
       "words": 142
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-pesquisa-e-coleta-de-informacoes-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-pesquisa-e-coleta-de-informacoes-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-pesquisa-e-coleta-de-informacoes-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-pesquisa-e-coleta-de-informacoes-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-pesquisa-e-coleta-de-informacoes-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-pesquisa-e-coleta-de-informacoes-um-guia-pratico/",
-      "words": 138
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-pesquisa-e-coleta-de-informacoes-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -10796,9 +11051,30 @@
       "url": "/blog/como-revisar-checklists-de-publicacao-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-colecoes-de-fotografias-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-colecoes-de-fotografias-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-colecoes-de-fotografias-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-colecoes-de-fotografias-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-colecoes-de-fotografias-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-colecoes-de-fotografias-checklist-de-qualidade/",
-      "words": 145
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-colecoes-de-fotografias-checklist-de-qualidade/"
     },
     {
       "type": "missing-description",
@@ -11429,9 +11705,30 @@
       "url": "/blog/como-revisar-dados-exif-de-celulares-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-dados-pessoais-em-pdfs-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-dados-pessoais-em-pdfs-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-dados-pessoais-em-pdfs-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-dados-pessoais-em-pdfs-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-dados-pessoais-em-pdfs-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-dados-pessoais-em-pdfs-checklist-de-qualidade/",
-      "words": 151
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-dados-pessoais-em-pdfs-checklist-de-qualidade/"
     },
     {
       "type": "article-content-missing",
@@ -11783,9 +12080,30 @@
       "url": "/blog/como-revisar-ferramentas-para-criadores-de-conteudo-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-ferramentas-para-pequenos-negocios-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-ferramentas-para-pequenos-negocios-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-ferramentas-para-pequenos-negocios-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-ferramentas-para-pequenos-negocios-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-ferramentas-para-pequenos-negocios-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-ferramentas-para-pequenos-negocios-checklist-de-qualidade/",
-      "words": 141
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-ferramentas-para-pequenos-negocios-checklist-de-qualidade/"
     },
     {
       "type": "description-length",
@@ -12148,9 +12466,30 @@
       "url": "/blog/como-revisar-fotos-para-marketplaces-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-fotos-para-paginas-de-servicos-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-fotos-para-paginas-de-servicos-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fotos-para-paginas-de-servicos-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-fotos-para-paginas-de-servicos-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-fotos-para-paginas-de-servicos-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-fotos-para-paginas-de-servicos-checklist-de-qualidade/",
-      "words": 145
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-fotos-para-paginas-de-servicos-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -12524,9 +12863,30 @@
       "words": 147
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-pesquisa-e-coleta-de-informacoes-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-pesquisa-e-coleta-de-informacoes-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-pesquisa-e-coleta-de-informacoes-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-pesquisa-e-coleta-de-informacoes-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-pesquisa-e-coleta-de-informacoes-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-pesquisa-e-coleta-de-informacoes-checklist-de-qualidade/",
-      "words": 151
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-pesquisa-e-coleta-de-informacoes-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -13276,6 +13636,7 @@
         "/blog/como-melhorar-campos-de-formulario-identificados-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-certificados-digitais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-checklists-de-publicacao-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-colecoes-de-fotografias-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-compartilhamento-de-pastas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-componentes-reutilizaveis-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-compressores-de-arquivos-online-erros-comuns-e-como-evita-los/",
@@ -13301,6 +13662,7 @@
         "/blog/como-melhorar-curriculos-e-cartas-de-apresentacao-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-curriculos-em-pdf-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-dados-exif-de-celulares-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-dados-pessoais-em-pdfs-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-descricoes-de-produtos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-documentos-colaborativos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-documentos-com-assinaturas-digitais-erros-comuns-e-como-evita-los/",
@@ -13313,6 +13675,7 @@
         "/blog/como-melhorar-ferramentas-de-produtividade-online-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-ferramentas-executadas-no-navegador-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-ferramentas-para-criadores-de-conteudo-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-ferramentas-para-pequenos-negocios-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fluxos-de-aprovacao-de-arquivos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-folhas-de-estilo-css-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fontes-web-em-projetos-erros-comuns-e-como-evita-los/",
@@ -13326,11 +13689,13 @@
         "/blog/como-melhorar-fotos-para-anuncios-classificados-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotos-para-documentos-academicos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotos-para-marketplaces-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-fotos-para-paginas-de-servicos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-legendas-para-redes-sociais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-listas-de-tarefas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-organizacao-de-estudos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-padronizacao-de-processos-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-pesquisa-e-coleta-de-informacoes-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-ambientes-de-trabalho-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-apresentacoes-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-campanhas-promocionais-erros-comuns-e-como-evita-los/",
@@ -13368,6 +13733,7 @@
         "/blog/como-organizar-campos-de-formulario-identificados-passo-a-passo/",
         "/blog/como-organizar-certificados-digitais-passo-a-passo/",
         "/blog/como-organizar-checklists-de-publicacao-passo-a-passo/",
+        "/blog/como-organizar-colecoes-de-fotografias-passo-a-passo/",
         "/blog/como-organizar-compartilhamento-de-pastas-passo-a-passo/",
         "/blog/como-organizar-componentes-reutilizaveis-passo-a-passo/",
         "/blog/como-organizar-compressores-de-arquivos-online-passo-a-passo/",
@@ -13393,6 +13759,7 @@
         "/blog/como-organizar-curriculos-e-cartas-de-apresentacao-passo-a-passo/",
         "/blog/como-organizar-curriculos-em-pdf-passo-a-passo/",
         "/blog/como-organizar-dados-exif-de-celulares-passo-a-passo/",
+        "/blog/como-organizar-dados-pessoais-em-pdfs-passo-a-passo/",
         "/blog/como-organizar-descricoes-de-produtos-passo-a-passo/",
         "/blog/como-organizar-documentos-colaborativos-passo-a-passo/",
         "/blog/como-organizar-documentos-com-assinaturas-digitais-passo-a-passo/",
@@ -13405,6 +13772,7 @@
         "/blog/como-organizar-ferramentas-de-produtividade-online-passo-a-passo/",
         "/blog/como-organizar-ferramentas-executadas-no-navegador-passo-a-passo/",
         "/blog/como-organizar-ferramentas-para-criadores-de-conteudo-passo-a-passo/",
+        "/blog/como-organizar-ferramentas-para-pequenos-negocios-passo-a-passo/",
         "/blog/como-organizar-fluxos-de-aprovacao-de-arquivos-passo-a-passo/",
         "/blog/como-organizar-folhas-de-estilo-css-passo-a-passo/",
         "/blog/como-organizar-fontes-web-em-projetos-passo-a-passo/",
@@ -13418,11 +13786,13 @@
         "/blog/como-organizar-fotos-para-anuncios-classificados-passo-a-passo/",
         "/blog/como-organizar-fotos-para-documentos-academicos-passo-a-passo/",
         "/blog/como-organizar-fotos-para-marketplaces-passo-a-passo/",
+        "/blog/como-organizar-fotos-para-paginas-de-servicos-passo-a-passo/",
         "/blog/como-organizar-legendas-para-redes-sociais-passo-a-passo/",
         "/blog/como-organizar-listas-de-tarefas-passo-a-passo/",
         "/blog/como-organizar-organizacao-de-estudos-passo-a-passo/",
         "/blog/como-organizar-organizacao-de-projetos-pessoais-passo-a-passo/",
         "/blog/como-organizar-padronizacao-de-processos-passo-a-passo/",
+        "/blog/como-organizar-pesquisa-e-coleta-de-informacoes-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-ambientes-de-trabalho-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-apresentacoes-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-campanhas-promocionais-passo-a-passo/",
@@ -13460,6 +13830,7 @@
         "/blog/como-preparar-campos-de-formulario-identificados-um-guia-pratico/",
         "/blog/como-preparar-certificados-digitais-um-guia-pratico/",
         "/blog/como-preparar-checklists-de-publicacao-um-guia-pratico/",
+        "/blog/como-preparar-colecoes-de-fotografias-um-guia-pratico/",
         "/blog/como-preparar-compartilhamento-de-pastas-um-guia-pratico/",
         "/blog/como-preparar-componentes-reutilizaveis-um-guia-pratico/",
         "/blog/como-preparar-compressores-de-arquivos-online-um-guia-pratico/",
@@ -13485,6 +13856,7 @@
         "/blog/como-preparar-curriculos-e-cartas-de-apresentacao-um-guia-pratico/",
         "/blog/como-preparar-curriculos-em-pdf-um-guia-pratico/",
         "/blog/como-preparar-dados-exif-de-celulares-um-guia-pratico/",
+        "/blog/como-preparar-dados-pessoais-em-pdfs-um-guia-pratico/",
         "/blog/como-preparar-descricoes-de-produtos-um-guia-pratico/",
         "/blog/como-preparar-documentos-colaborativos-um-guia-pratico/",
         "/blog/como-preparar-documentos-com-assinaturas-digitais-um-guia-pratico/",
@@ -13497,6 +13869,7 @@
         "/blog/como-preparar-ferramentas-de-produtividade-online-um-guia-pratico/",
         "/blog/como-preparar-ferramentas-executadas-no-navegador-um-guia-pratico/",
         "/blog/como-preparar-ferramentas-para-criadores-de-conteudo-um-guia-pratico/",
+        "/blog/como-preparar-ferramentas-para-pequenos-negocios-um-guia-pratico/",
         "/blog/como-preparar-fluxos-de-aprovacao-de-arquivos-um-guia-pratico/",
         "/blog/como-preparar-folhas-de-estilo-css-um-guia-pratico/",
         "/blog/como-preparar-fontes-web-em-projetos-um-guia-pratico/",
@@ -13510,11 +13883,13 @@
         "/blog/como-preparar-fotos-para-anuncios-classificados-um-guia-pratico/",
         "/blog/como-preparar-fotos-para-documentos-academicos-um-guia-pratico/",
         "/blog/como-preparar-fotos-para-marketplaces-um-guia-pratico/",
+        "/blog/como-preparar-fotos-para-paginas-de-servicos-um-guia-pratico/",
         "/blog/como-preparar-legendas-para-redes-sociais-um-guia-pratico/",
         "/blog/como-preparar-listas-de-tarefas-um-guia-pratico/",
         "/blog/como-preparar-organizacao-de-estudos-um-guia-pratico/",
         "/blog/como-preparar-organizacao-de-projetos-pessoais-um-guia-pratico/",
         "/blog/como-preparar-padronizacao-de-processos-um-guia-pratico/",
+        "/blog/como-preparar-pesquisa-e-coleta-de-informacoes-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-ambientes-de-trabalho-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-apresentacoes-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-campanhas-promocionais-um-guia-pratico/",
@@ -13552,6 +13927,7 @@
         "/blog/como-revisar-campos-de-formulario-identificados-checklist-de-qualidade/",
         "/blog/como-revisar-certificados-digitais-checklist-de-qualidade/",
         "/blog/como-revisar-checklists-de-publicacao-checklist-de-qualidade/",
+        "/blog/como-revisar-colecoes-de-fotografias-checklist-de-qualidade/",
         "/blog/como-revisar-compartilhamento-de-pastas-checklist-de-qualidade/",
         "/blog/como-revisar-componentes-reutilizaveis-checklist-de-qualidade/",
         "/blog/como-revisar-compressores-de-arquivos-online-checklist-de-qualidade/",
@@ -13577,6 +13953,7 @@
         "/blog/como-revisar-curriculos-e-cartas-de-apresentacao-checklist-de-qualidade/",
         "/blog/como-revisar-curriculos-em-pdf-checklist-de-qualidade/",
         "/blog/como-revisar-dados-exif-de-celulares-checklist-de-qualidade/",
+        "/blog/como-revisar-dados-pessoais-em-pdfs-checklist-de-qualidade/",
         "/blog/como-revisar-descricoes-de-produtos-checklist-de-qualidade/",
         "/blog/como-revisar-documentos-colaborativos-checklist-de-qualidade/",
         "/blog/como-revisar-documentos-com-assinaturas-digitais-checklist-de-qualidade/",
@@ -13589,6 +13966,7 @@
         "/blog/como-revisar-ferramentas-de-produtividade-online-checklist-de-qualidade/",
         "/blog/como-revisar-ferramentas-executadas-no-navegador-checklist-de-qualidade/",
         "/blog/como-revisar-ferramentas-para-criadores-de-conteudo-checklist-de-qualidade/",
+        "/blog/como-revisar-ferramentas-para-pequenos-negocios-checklist-de-qualidade/",
         "/blog/como-revisar-fluxos-de-aprovacao-de-arquivos-checklist-de-qualidade/",
         "/blog/como-revisar-folhas-de-estilo-css-checklist-de-qualidade/",
         "/blog/como-revisar-fontes-web-em-projetos-checklist-de-qualidade/",
@@ -13602,11 +13980,13 @@
         "/blog/como-revisar-fotos-para-anuncios-classificados-checklist-de-qualidade/",
         "/blog/como-revisar-fotos-para-documentos-academicos-checklist-de-qualidade/",
         "/blog/como-revisar-fotos-para-marketplaces-checklist-de-qualidade/",
+        "/blog/como-revisar-fotos-para-paginas-de-servicos-checklist-de-qualidade/",
         "/blog/como-revisar-legendas-para-redes-sociais-checklist-de-qualidade/",
         "/blog/como-revisar-listas-de-tarefas-checklist-de-qualidade/",
         "/blog/como-revisar-organizacao-de-estudos-checklist-de-qualidade/",
         "/blog/como-revisar-organizacao-de-projetos-pessoais-checklist-de-qualidade/",
         "/blog/como-revisar-padronizacao-de-processos-checklist-de-qualidade/",
+        "/blog/como-revisar-pesquisa-e-coleta-de-informacoes-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-ambientes-de-trabalho-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-apresentacoes-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-campanhas-promocionais-checklist-de-qualidade/",
@@ -13649,17 +14029,7 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-escolher-colecoes-de-fotografias-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-documentos-de-uso-recorrente-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-nomes-de-arquivos-em-equipes-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-pastas-de-referencia-criterios-para-escolher-a-melhor-solucao/"
-      ]
-    },
-    {
-      "type": "duplicate-description",
-      "urls": [
         "/blog/como-escolher-copias-de-seguranca-pessoais-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-dados-pessoais-em-pdfs-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-documentos-com-imagens-incorporadas-criterios-para-escolher-a-melhor-solucao/"
       ]
     },
@@ -13674,6 +14044,14 @@
     {
       "type": "duplicate-description",
       "urls": [
+        "/blog/como-escolher-documentos-de-uso-recorrente-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-nomes-de-arquivos-em-equipes-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-pastas-de-referencia-criterios-para-escolher-a-melhor-solucao/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
         "/blog/como-escolher-documentos-para-impressao-domestica-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-manuais-tecnicos-em-pdf-criterios-para-escolher-a-melhor-solucao/"
       ]
@@ -13681,7 +14059,6 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-escolher-ferramentas-para-pequenos-negocios-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-ferramentas-para-trabalho-remoto-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-ferramentas-para-uso-em-celular-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-privacidade-em-ferramentas-digitais-criterios-para-escolher-a-melhor-solucao/",
@@ -13967,6 +14344,7 @@
         "/blog/como-melhorar-campos-de-formulario-identificados-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-certificados-digitais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-checklists-de-publicacao-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-colecoes-de-fotografias-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-compartilhamento-de-pastas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-componentes-reutilizaveis-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-compressores-de-arquivos-online-erros-comuns-e-como-evita-los/",
@@ -13992,6 +14370,7 @@
         "/blog/como-melhorar-curriculos-e-cartas-de-apresentacao-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-curriculos-em-pdf-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-dados-exif-de-celulares-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-dados-pessoais-em-pdfs-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-descricoes-de-produtos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-documentos-colaborativos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-documentos-com-assinaturas-digitais-erros-comuns-e-como-evita-los/",
@@ -14004,6 +14383,7 @@
         "/blog/como-melhorar-ferramentas-de-produtividade-online-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-ferramentas-executadas-no-navegador-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-ferramentas-para-criadores-de-conteudo-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-ferramentas-para-pequenos-negocios-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fluxos-de-aprovacao-de-arquivos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-folhas-de-estilo-css-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fontes-web-em-projetos-erros-comuns-e-como-evita-los/",
@@ -14017,11 +14397,13 @@
         "/blog/como-melhorar-fotos-para-anuncios-classificados-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotos-para-documentos-academicos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotos-para-marketplaces-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-fotos-para-paginas-de-servicos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-legendas-para-redes-sociais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-listas-de-tarefas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-organizacao-de-estudos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-padronizacao-de-processos-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-pesquisa-e-coleta-de-informacoes-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-ambientes-de-trabalho-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-apresentacoes-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-campanhas-promocionais-erros-comuns-e-como-evita-los/",
@@ -14059,6 +14441,7 @@
         "/blog/como-organizar-campos-de-formulario-identificados-passo-a-passo/",
         "/blog/como-organizar-certificados-digitais-passo-a-passo/",
         "/blog/como-organizar-checklists-de-publicacao-passo-a-passo/",
+        "/blog/como-organizar-colecoes-de-fotografias-passo-a-passo/",
         "/blog/como-organizar-compartilhamento-de-pastas-passo-a-passo/",
         "/blog/como-organizar-componentes-reutilizaveis-passo-a-passo/",
         "/blog/como-organizar-compressores-de-arquivos-online-passo-a-passo/",
@@ -14084,6 +14467,7 @@
         "/blog/como-organizar-curriculos-e-cartas-de-apresentacao-passo-a-passo/",
         "/blog/como-organizar-curriculos-em-pdf-passo-a-passo/",
         "/blog/como-organizar-dados-exif-de-celulares-passo-a-passo/",
+        "/blog/como-organizar-dados-pessoais-em-pdfs-passo-a-passo/",
         "/blog/como-organizar-descricoes-de-produtos-passo-a-passo/",
         "/blog/como-organizar-documentos-colaborativos-passo-a-passo/",
         "/blog/como-organizar-documentos-com-assinaturas-digitais-passo-a-passo/",
@@ -14096,6 +14480,7 @@
         "/blog/como-organizar-ferramentas-de-produtividade-online-passo-a-passo/",
         "/blog/como-organizar-ferramentas-executadas-no-navegador-passo-a-passo/",
         "/blog/como-organizar-ferramentas-para-criadores-de-conteudo-passo-a-passo/",
+        "/blog/como-organizar-ferramentas-para-pequenos-negocios-passo-a-passo/",
         "/blog/como-organizar-fluxos-de-aprovacao-de-arquivos-passo-a-passo/",
         "/blog/como-organizar-folhas-de-estilo-css-passo-a-passo/",
         "/blog/como-organizar-fontes-web-em-projetos-passo-a-passo/",
@@ -14109,11 +14494,13 @@
         "/blog/como-organizar-fotos-para-anuncios-classificados-passo-a-passo/",
         "/blog/como-organizar-fotos-para-documentos-academicos-passo-a-passo/",
         "/blog/como-organizar-fotos-para-marketplaces-passo-a-passo/",
+        "/blog/como-organizar-fotos-para-paginas-de-servicos-passo-a-passo/",
         "/blog/como-organizar-legendas-para-redes-sociais-passo-a-passo/",
         "/blog/como-organizar-listas-de-tarefas-passo-a-passo/",
         "/blog/como-organizar-organizacao-de-estudos-passo-a-passo/",
         "/blog/como-organizar-organizacao-de-projetos-pessoais-passo-a-passo/",
         "/blog/como-organizar-padronizacao-de-processos-passo-a-passo/",
+        "/blog/como-organizar-pesquisa-e-coleta-de-informacoes-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-ambientes-de-trabalho-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-apresentacoes-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-campanhas-promocionais-passo-a-passo/",
@@ -14151,6 +14538,7 @@
         "/blog/como-preparar-campos-de-formulario-identificados-um-guia-pratico/",
         "/blog/como-preparar-certificados-digitais-um-guia-pratico/",
         "/blog/como-preparar-checklists-de-publicacao-um-guia-pratico/",
+        "/blog/como-preparar-colecoes-de-fotografias-um-guia-pratico/",
         "/blog/como-preparar-compartilhamento-de-pastas-um-guia-pratico/",
         "/blog/como-preparar-componentes-reutilizaveis-um-guia-pratico/",
         "/blog/como-preparar-compressores-de-arquivos-online-um-guia-pratico/",
@@ -14176,6 +14564,7 @@
         "/blog/como-preparar-curriculos-e-cartas-de-apresentacao-um-guia-pratico/",
         "/blog/como-preparar-curriculos-em-pdf-um-guia-pratico/",
         "/blog/como-preparar-dados-exif-de-celulares-um-guia-pratico/",
+        "/blog/como-preparar-dados-pessoais-em-pdfs-um-guia-pratico/",
         "/blog/como-preparar-descricoes-de-produtos-um-guia-pratico/",
         "/blog/como-preparar-documentos-colaborativos-um-guia-pratico/",
         "/blog/como-preparar-documentos-com-assinaturas-digitais-um-guia-pratico/",
@@ -14188,6 +14577,7 @@
         "/blog/como-preparar-ferramentas-de-produtividade-online-um-guia-pratico/",
         "/blog/como-preparar-ferramentas-executadas-no-navegador-um-guia-pratico/",
         "/blog/como-preparar-ferramentas-para-criadores-de-conteudo-um-guia-pratico/",
+        "/blog/como-preparar-ferramentas-para-pequenos-negocios-um-guia-pratico/",
         "/blog/como-preparar-fluxos-de-aprovacao-de-arquivos-um-guia-pratico/",
         "/blog/como-preparar-folhas-de-estilo-css-um-guia-pratico/",
         "/blog/como-preparar-fontes-web-em-projetos-um-guia-pratico/",
@@ -14201,11 +14591,13 @@
         "/blog/como-preparar-fotos-para-anuncios-classificados-um-guia-pratico/",
         "/blog/como-preparar-fotos-para-documentos-academicos-um-guia-pratico/",
         "/blog/como-preparar-fotos-para-marketplaces-um-guia-pratico/",
+        "/blog/como-preparar-fotos-para-paginas-de-servicos-um-guia-pratico/",
         "/blog/como-preparar-legendas-para-redes-sociais-um-guia-pratico/",
         "/blog/como-preparar-listas-de-tarefas-um-guia-pratico/",
         "/blog/como-preparar-organizacao-de-estudos-um-guia-pratico/",
         "/blog/como-preparar-organizacao-de-projetos-pessoais-um-guia-pratico/",
         "/blog/como-preparar-padronizacao-de-processos-um-guia-pratico/",
+        "/blog/como-preparar-pesquisa-e-coleta-de-informacoes-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-ambientes-de-trabalho-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-apresentacoes-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-campanhas-promocionais-um-guia-pratico/",
@@ -14243,6 +14635,7 @@
         "/blog/como-revisar-campos-de-formulario-identificados-checklist-de-qualidade/",
         "/blog/como-revisar-certificados-digitais-checklist-de-qualidade/",
         "/blog/como-revisar-checklists-de-publicacao-checklist-de-qualidade/",
+        "/blog/como-revisar-colecoes-de-fotografias-checklist-de-qualidade/",
         "/blog/como-revisar-compartilhamento-de-pastas-checklist-de-qualidade/",
         "/blog/como-revisar-componentes-reutilizaveis-checklist-de-qualidade/",
         "/blog/como-revisar-compressores-de-arquivos-online-checklist-de-qualidade/",
@@ -14268,6 +14661,7 @@
         "/blog/como-revisar-curriculos-e-cartas-de-apresentacao-checklist-de-qualidade/",
         "/blog/como-revisar-curriculos-em-pdf-checklist-de-qualidade/",
         "/blog/como-revisar-dados-exif-de-celulares-checklist-de-qualidade/",
+        "/blog/como-revisar-dados-pessoais-em-pdfs-checklist-de-qualidade/",
         "/blog/como-revisar-descricoes-de-produtos-checklist-de-qualidade/",
         "/blog/como-revisar-documentos-colaborativos-checklist-de-qualidade/",
         "/blog/como-revisar-documentos-com-assinaturas-digitais-checklist-de-qualidade/",
@@ -14280,6 +14674,7 @@
         "/blog/como-revisar-ferramentas-de-produtividade-online-checklist-de-qualidade/",
         "/blog/como-revisar-ferramentas-executadas-no-navegador-checklist-de-qualidade/",
         "/blog/como-revisar-ferramentas-para-criadores-de-conteudo-checklist-de-qualidade/",
+        "/blog/como-revisar-ferramentas-para-pequenos-negocios-checklist-de-qualidade/",
         "/blog/como-revisar-fluxos-de-aprovacao-de-arquivos-checklist-de-qualidade/",
         "/blog/como-revisar-folhas-de-estilo-css-checklist-de-qualidade/",
         "/blog/como-revisar-fontes-web-em-projetos-checklist-de-qualidade/",
@@ -14293,11 +14688,13 @@
         "/blog/como-revisar-fotos-para-anuncios-classificados-checklist-de-qualidade/",
         "/blog/como-revisar-fotos-para-documentos-academicos-checklist-de-qualidade/",
         "/blog/como-revisar-fotos-para-marketplaces-checklist-de-qualidade/",
+        "/blog/como-revisar-fotos-para-paginas-de-servicos-checklist-de-qualidade/",
         "/blog/como-revisar-legendas-para-redes-sociais-checklist-de-qualidade/",
         "/blog/como-revisar-listas-de-tarefas-checklist-de-qualidade/",
         "/blog/como-revisar-organizacao-de-estudos-checklist-de-qualidade/",
         "/blog/como-revisar-organizacao-de-projetos-pessoais-checklist-de-qualidade/",
         "/blog/como-revisar-padronizacao-de-processos-checklist-de-qualidade/",
+        "/blog/como-revisar-pesquisa-e-coleta-de-informacoes-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-ambientes-de-trabalho-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-apresentacoes-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-campanhas-promocionais-checklist-de-qualidade/",
@@ -18589,18 +18986,18 @@
     },
     {
       "url": "/blog/como-escolher-colecoes-de-fotografias-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher coleções de fotografias: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher coleções de fotografias: critérios para escolher a melhor solução",
-      "description": "Teste a estrutura com duas buscas reais. Cronometre quanto demora para localizar o item certo e confira se o nome é suficiente para distingui-lo de uma...",
+      "title": "Coleção de fotos organizada: pastas, nomes e backup 3-2-1 | AntroLab",
+      "h1": "Coleção de fotos organizada: pastas, nomes e backup 3-2-1",
+      "description": "Coleção de fotos se organiza com pastas por data, nome consistente, metadados e backup 3-2-1. Veja o sistema completo, do celular ao arquivo de longo prazo.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-colecoes-de-fotografias-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 151,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1262,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "9ded517a"
+      "inSitemap": true,
+      "bodyFingerprint": "a7794fdb"
     },
     {
       "url": "/blog/como-escolher-compartilhamento-de-pastas-criterios-para-escolher-a-melhor-solucao/",
@@ -18994,18 +19391,18 @@
     },
     {
       "url": "/blog/como-escolher-dados-pessoais-em-pdfs-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher dados pessoais em PDFs: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher dados pessoais em PDFs: critérios para escolher a melhor solução",
-      "description": "Use uma amostra sem informações reais para comparar as opções. Avalie se o resultado abre no destino e quais dados ficam visíveis após a transformação....",
+      "title": "Dados pessoais em PDF: tarjar e limpar antes de enviar | AntroLab",
+      "h1": "Dados pessoais em PDF: tarjar e limpar antes de enviar",
+      "description": "Cobrir com retângulo preto não apaga o dado do PDF. Veja como tarjar de verdade, remover metadados e conferir se o texto oculto sumiu antes de enviar.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-dados-pessoais-em-pdfs-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 156,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1345,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "2062c100"
+      "inSitemap": true,
+      "bodyFingerprint": "f2ca79d4"
     },
     {
       "url": "/blog/como-escolher-descricoes-de-produtos-criterios-para-escolher-a-melhor-solucao/",
@@ -19339,18 +19736,18 @@
     },
     {
       "url": "/blog/como-escolher-ferramentas-para-pequenos-negocios-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher ferramentas para pequenos negócios: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher ferramentas para pequenos negócios: critérios para escolher a melhor solução",
-      "description": "Teste a mesma tarefa nas duas opções. Compare os passos até obter um resultado utilizável, inclusive cadastro, recursos pagos, limites e possibilidade de...",
+      "title": "Ferramentas para pequenos negócios: kit enxuto por função | AntroLab",
+      "h1": "Ferramentas para pequenos negócios: kit enxuto por função",
+      "description": "Pequeno negócio não precisa de dez sistemas: precisa de financeiro, vendas, tarefas e comunicação funcionando juntos. Veja o kit por função e como escolher.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-ferramentas-para-pequenos-negocios-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 147,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1318,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "845c728b"
+      "inSitemap": true,
+      "bodyFingerprint": "ad71d273"
     },
     {
       "url": "/blog/como-escolher-ferramentas-para-trabalho-remoto-criterios-para-escolher-a-melhor-solucao/",
@@ -19639,18 +20036,18 @@
     },
     {
       "url": "/blog/como-escolher-fotos-para-paginas-de-servicos-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher fotos para páginas de serviços: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher fotos para páginas de serviços: critérios para escolher a melhor solução",
-      "description": "Escolha imagens que ajudem o cliente a entender o que será entregue.",
+      "title": "Fotos para página de serviços: reais, claras e leves | AntroLab",
+      "h1": "Fotos para página de serviços: reais, claras e leves",
+      "description": "Foto de página de serviços precisa mostrar seu trabalho real, quem atende e onde acontece, sem pesar a página. Veja quais tirar, onde colocar e como tratar.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-fotos-para-paginas-de-servicos-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 150,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1432,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "cd9e3e34"
+      "inSitemap": true,
+      "bodyFingerprint": "2fed275c"
     },
     {
       "url": "/blog/como-escolher-geradores-de-qr-code-criterios-para-escolher-a-melhor-solucao/",
@@ -20329,18 +20726,18 @@
     },
     {
       "url": "/blog/como-escolher-pesquisa-e-coleta-de-informacoes-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher pesquisa e coleta de informações: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher pesquisa e coleta de informações: critérios para escolher a melhor solução",
-      "description": "Prefira a fonte original quando precisar verificar uma afirmação.",
+      "title": "Pesquisa e coleta de informações com fontes verificáveis | AntroLab",
+      "h1": "Pesquisa e coleta de informações com fontes verificáveis",
+      "description": "Pesquisar bem é definir a pergunta, ir à fonte primária, cruzar fontes independentes e registrar tudo. Veja o método completo, com IA sem cair em invenção.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-pesquisa-e-coleta-de-informacoes-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 148,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1250,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "a3842f08"
+      "inSitemap": true,
+      "bodyFingerprint": "16691574"
     },
     {
       "url": "/blog/como-escolher-planejamento-de-conteudo-criterios-para-escolher-a-melhor-solucao/",
@@ -21679,18 +22076,18 @@
     },
     {
       "url": "/blog/como-melhorar-colecoes-de-fotografias-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar coleções de fotografias: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar coleções de fotografias: erros comuns e como evitá-los",
-      "description": "Apagar uma imagem de uma biblioteca sincronizada pode afetar todos os aparelhos.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-colecoes-de-fotografias-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 142,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-colecoes-de-fotografias-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "e227f930"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-compartilhamento-de-pastas-erros-comuns-e-como-evita-los/",
@@ -22084,18 +22481,18 @@
     },
     {
       "url": "/blog/como-melhorar-dados-pessoais-em-pdfs-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar dados pessoais em PDFs: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar dados pessoais em PDFs: erros comuns e como evitá-los",
-      "description": "Cobrir texto com um retângulo pode deixar os caracteres acessíveis por baixo.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-dados-pessoais-em-pdfs-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 153,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-dados-pessoais-em-pdfs-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "8921b526"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-descricoes-de-produtos-erros-comuns-e-como-evita-los/",
@@ -22429,18 +22826,18 @@
     },
     {
       "url": "/blog/como-melhorar-ferramentas-para-pequenos-negocios-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar ferramentas para pequenos negócios: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar ferramentas para pequenos negócios: erros comuns e como evitá-los",
-      "description": "Um relatório agregado pode não permitir recuperar os dados de cada venda.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-ferramentas-para-pequenos-negocios-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 140,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-ferramentas-para-pequenos-negocios-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "6ccfa4fc"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-ferramentas-para-trabalho-remoto-erros-comuns-e-como-evita-los/",
@@ -22729,18 +23126,18 @@
     },
     {
       "url": "/blog/como-melhorar-fotos-para-paginas-de-servicos-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar fotos para páginas de serviços: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar fotos para páginas de serviços: erros comuns e como evitá-los",
-      "description": "Uma imagem genérica pode dar a impressão de que instalações de terceiros pertencem à empresa.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-fotos-para-paginas-de-servicos-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 144,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fotos-para-paginas-de-servicos-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "406090df"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-geradores-de-qr-code-erros-comuns-e-como-evita-los/",
@@ -23419,18 +23816,18 @@
     },
     {
       "url": "/blog/como-melhorar-pesquisa-e-coleta-de-informacoes-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar pesquisa e coleta de informações: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar pesquisa e coleta de informações: erros comuns e como evitá-los",
-      "description": "Uma citação isolada pode perder a ressalva presente no parágrafo anterior.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-pesquisa-e-coleta-de-informacoes-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 142,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-pesquisa-e-coleta-de-informacoes-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "64c8601"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-planejamento-de-conteudo-erros-comuns-e-como-evita-los/",
@@ -24694,18 +25091,18 @@
     },
     {
       "url": "/blog/como-organizar-colecoes-de-fotografias-passo-a-passo/",
-      "title": "Como organizar coleções de fotografias: passo a passo | AntroLab",
-      "h1": "Como organizar coleções de fotografias: passo a passo",
-      "description": "Identifique eventos e datas e use etiquetas para pessoas ou lugares.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-colecoes-de-fotografias-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 145,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-colecoes-de-fotografias-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "69287ea4"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-compartilhamento-de-pastas-passo-a-passo/",
@@ -25099,18 +25496,18 @@
     },
     {
       "url": "/blog/como-organizar-dados-pessoais-em-pdfs-passo-a-passo/",
-      "title": "Como organizar dados pessoais em PDFs: passo a passo | AntroLab",
-      "h1": "Como organizar dados pessoais em PDFs: passo a passo",
-      "description": "Trabalhe em uma cópia destinada à divulgação. Separe o material de referência do arquivo de circulação.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-dados-pessoais-em-pdfs-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 150,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-dados-pessoais-em-pdfs-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "ffccec67"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-descricoes-de-produtos-passo-a-passo/",
@@ -25444,18 +25841,18 @@
     },
     {
       "url": "/blog/como-organizar-ferramentas-para-pequenos-negocios-passo-a-passo/",
-      "title": "Como organizar ferramentas para pequenos negócios: passo a passo | AntroLab",
-      "h1": "Como organizar ferramentas para pequenos negócios: passo a passo",
-      "description": "Defina quem lança dados e quem consulta relatórios. Anote onde ficam os dados de entrada e quem guarda os resultados.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-ferramentas-para-pequenos-negocios-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 143,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-ferramentas-para-pequenos-negocios-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "aa48087"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-ferramentas-para-trabalho-remoto-passo-a-passo/",
@@ -25744,18 +26141,18 @@
     },
     {
       "url": "/blog/como-organizar-fotos-para-paginas-de-servicos-passo-a-passo/",
-      "title": "Como organizar fotos para páginas de serviços: passo a passo | AntroLab",
-      "h1": "Como organizar fotos para páginas de serviços: passo a passo",
-      "description": "Agrupe as fotos por etapa do atendimento. Identifique o original e derive dele as versões de uso.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-fotos-para-paginas-de-servicos-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 148,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fotos-para-paginas-de-servicos-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "8003aafa"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-geradores-de-qr-code-passo-a-passo/",
@@ -26434,18 +26831,18 @@
     },
     {
       "url": "/blog/como-organizar-pesquisa-e-coleta-de-informacoes-passo-a-passo/",
-      "title": "Como organizar pesquisa e coleta de informações: passo a passo | AntroLab",
-      "h1": "Como organizar pesquisa e coleta de informações: passo a passo",
-      "description": "Registre a fonte junto de cada dado ou citação. Separe o contexto da ação esperada.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-pesquisa-e-coleta-de-informacoes-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 146,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-pesquisa-e-coleta-de-informacoes-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "a64161bc"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-planejamento-de-conteudo-passo-a-passo/",
@@ -27694,18 +28091,18 @@
     },
     {
       "url": "/blog/como-preparar-colecoes-de-fotografias-um-guia-pratico/",
-      "title": "Como preparar coleções de fotografias: um guia prático | AntroLab",
-      "h1": "Como preparar coleções de fotografias: um guia prático",
-      "description": "Preserve o original antes de editar cor ou enquadramento. Escolha um conjunto pequeno que represente o acervo.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-colecoes-de-fotografias-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 137,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-colecoes-de-fotografias-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "1b8b0c3f"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-compartilhamento-de-pastas-um-guia-pratico/",
@@ -28099,18 +28496,18 @@
     },
     {
       "url": "/blog/como-preparar-dados-pessoais-em-pdfs-um-guia-pratico/",
-      "title": "Como preparar dados pessoais em PDFs: um guia prático | AntroLab",
-      "h1": "Como preparar dados pessoais em PDFs: um guia prático",
-      "description": "Identifique nomes, endereços e números também nos anexos. Trabalhe em uma cópia e identifique quais informações devem permanecer disponíveis no resultado.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-dados-pessoais-em-pdfs-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 138,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-dados-pessoais-em-pdfs-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "4a0a5f55"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-descricoes-de-produtos-um-guia-pratico/",
@@ -28444,18 +28841,18 @@
     },
     {
       "url": "/blog/como-preparar-ferramentas-para-pequenos-negocios-um-guia-pratico/",
-      "title": "Como preparar ferramentas para pequenos negócios: um guia prático | AntroLab",
-      "h1": "Como preparar ferramentas para pequenos negócios: um guia prático",
-      "description": "Escolha uma operação diária, como registrar um pedido. Escolha uma tarefa que tenha começo e fim observáveis.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-ferramentas-para-pequenos-negocios-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 133,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-ferramentas-para-pequenos-negocios-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "17843c3c"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-ferramentas-para-trabalho-remoto-um-guia-pratico/",
@@ -28744,18 +29141,18 @@
     },
     {
       "url": "/blog/como-preparar-fotos-para-paginas-de-servicos-um-guia-pratico/",
-      "title": "Como preparar fotos para páginas de serviços: um guia prático | AntroLab",
-      "h1": "Como preparar fotos para páginas de serviços: um guia prático",
-      "description": "Fotografe o serviço em execução ou um resultado representativo. Prepare uma prova com o enquadramento e o tamanho de destino.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-fotos-para-paginas-de-servicos-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 141,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fotos-para-paginas-de-servicos-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "23aa730d"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-geradores-de-qr-code-um-guia-pratico/",
@@ -29434,18 +29831,18 @@
     },
     {
       "url": "/blog/como-preparar-pesquisa-e-coleta-de-informacoes-um-guia-pratico/",
-      "title": "Como preparar pesquisa e coleta de informações: um guia prático | AntroLab",
-      "h1": "Como preparar pesquisa e coleta de informações: um guia prático",
-      "description": "Defina a pergunta que orienta a pesquisa. Comece por uma pergunta concreta do público.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-pesquisa-e-coleta-de-informacoes-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 138,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-pesquisa-e-coleta-de-informacoes-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "9ce9ad7e"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-planejamento-de-conteudo-um-guia-pratico/",
@@ -30739,18 +31136,18 @@
     },
     {
       "url": "/blog/como-revisar-colecoes-de-fotografias-checklist-de-qualidade/",
-      "title": "Como revisar coleções de fotografias: checklist de qualidade | AntroLab",
-      "h1": "Como revisar coleções de fotografias: checklist de qualidade",
-      "description": "Abra algumas imagens antigas diretamente da cópia de segurança. Peça a outra pessoa que encontre uma entrega sem indicar a pasta exata.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-colecoes-de-fotografias-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 145,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-colecoes-de-fotografias-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "35bd042c"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-compartilhamento-de-pastas-checklist-de-qualidade/",
@@ -31144,18 +31541,18 @@
     },
     {
       "url": "/blog/como-revisar-dados-pessoais-em-pdfs-checklist-de-qualidade/",
-      "title": "Como revisar dados pessoais em PDFs: checklist de qualidade | AntroLab",
-      "h1": "Como revisar dados pessoais em PDFs: checklist de qualidade",
-      "description": "Tente pesquisar e copiar o trecho removido na versão exportada. Reabra o arquivo que será entregue em outro aplicativo compatível.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-dados-pessoais-em-pdfs-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 151,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-dados-pessoais-em-pdfs-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "debf27b4"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-descricoes-de-produtos-checklist-de-qualidade/",
@@ -31489,18 +31886,18 @@
     },
     {
       "url": "/blog/como-revisar-ferramentas-para-pequenos-negocios-checklist-de-qualidade/",
-      "title": "Como revisar ferramentas para pequenos negócios: checklist de qualidade | AntroLab",
-      "h1": "Como revisar ferramentas para pequenos negócios: checklist de qualidade",
-      "description": "Simule corrigir um lançamento e recuperar seu histórico. Use o tipo de conta de quem fará o trabalho.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-ferramentas-para-pequenos-negocios-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 141,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-ferramentas-para-pequenos-negocios-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "96905f8f"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-ferramentas-para-trabalho-remoto-checklist-de-qualidade/",
@@ -31789,18 +32186,18 @@
     },
     {
       "url": "/blog/como-revisar-fotos-para-paginas-de-servicos-checklist-de-qualidade/",
-      "title": "Como revisar fotos para páginas de serviços: checklist de qualidade | AntroLab",
-      "h1": "Como revisar fotos para páginas de serviços: checklist de qualidade",
-      "description": "Confira se pessoas, telas e endereços podem aparecer na página. Examine primeiro a imagem inteira e depois amplie as regiões importantes.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-fotos-para-paginas-de-servicos-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 145,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-fotos-para-paginas-de-servicos-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "4c9eaba5"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-geradores-de-qr-code-checklist-de-qualidade/",
@@ -32479,18 +32876,18 @@
     },
     {
       "url": "/blog/como-revisar-pesquisa-e-coleta-de-informacoes-checklist-de-qualidade/",
-      "title": "Como revisar pesquisa e coleta de informações: checklist de qualidade | AntroLab",
-      "h1": "Como revisar pesquisa e coleta de informações: checklist de qualidade",
-      "description": "Confira data, contexto e unidade do dado coletado. Leia o resultado como alguém que chega sem o histórico da equipe.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-pesquisa-e-coleta-de-informacoes-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 151,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-pesquisa-e-coleta-de-informacoes-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "fade4e39"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-planejamento-de-conteudo-checklist-de-qualidade/",
