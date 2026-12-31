@@ -1,6 +1,6 @@
 {
   "scanned": 2587,
-  "changed": 129,
+  "changed": 127,
   "articles": [
     {
       "file": "blog/007-first-light-guia-jogo-james-bond/index.html",
@@ -3218,15 +3218,12 @@
     },
     {
       "file": "blog/como-escolher-documentos-com-assinaturas-digitais-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher documentos com assinaturas digitais: critérios para escolher a melhor solução",
-      "words": 142,
+      "title": "Assinatura digital em documento: tipos, validade e como conferir",
+      "words": 1170,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-documentos-com-imagens-incorporadas-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3365,15 +3362,12 @@
     },
     {
       "file": "blog/como-escolher-estrutura-de-artigos-longos-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher estrutura de artigos longos: critérios para escolher a melhor solução",
-      "words": 153,
+      "title": "Estrutura de artigo longo: títulos, índice e leitura fácil",
+      "words": 1201,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-estrutura-semantica-de-artigos-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3476,15 +3470,12 @@
     },
     {
       "file": "blog/como-escolher-fontes-web-em-projetos-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher fontes web em projetos: critérios para escolher a melhor solução",
-      "words": 154,
+      "title": "Fontes web sem travar a página: font-display e desempenho",
+      "words": 1219,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-formatadores-de-texto-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3910,15 +3901,12 @@
     },
     {
       "file": "blog/como-escolher-listas-de-tarefas-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher listas de tarefas: critérios para escolher a melhor solução",
-      "words": 142,
+      "title": "Lista de tarefas que funciona: como montar e priorizar",
+      "words": 1317,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-manuais-tecnicos-em-pdf-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -4357,15 +4345,12 @@
     },
     {
       "file": "blog/como-escolher-qr-codes-em-placas-informativas-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher QR Codes em placas informativas: critérios para escolher a melhor solução",
-      "words": 155,
+      "title": "QR Code em placa informativa: tamanho, contraste e teste",
+      "words": 1193,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/como-escolher-qr-codes-em-salas-de-aula-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -5159,15 +5144,7 @@
     },
     {
       "file": "blog/como-melhorar-documentos-com-assinaturas-digitais-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar documentos com assinaturas digitais: erros comuns e como evitá-los",
-      "words": 132,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-documentos-com-imagens-incorporadas-erros-comuns-e-como-evita-los/index.html",
@@ -5291,15 +5268,7 @@
     },
     {
       "file": "blog/como-melhorar-estrutura-de-artigos-longos-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar estrutura de artigos longos: erros comuns e como evitá-los",
-      "words": 147,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/index.html",
@@ -5367,15 +5336,7 @@
     },
     {
       "file": "blog/como-melhorar-fontes-web-em-projetos-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar fontes web em projetos: erros comuns e como evitá-los",
-      "words": 148,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-formatadores-de-texto-erros-comuns-e-como-evita-los/index.html",
@@ -5744,15 +5705,7 @@
     },
     {
       "file": "blog/como-melhorar-listas-de-tarefas-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar listas de tarefas: erros comuns e como evitá-los",
-      "words": 142,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-manuais-tecnicos-em-pdf-erros-comuns-e-como-evita-los/index.html",
@@ -6127,15 +6080,7 @@
     },
     {
       "file": "blog/como-melhorar-qr-codes-em-placas-informativas-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar QR Codes em placas informativas: erros comuns e como evitá-los",
-      "words": 150,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-qr-codes-em-salas-de-aula-erros-comuns-e-como-evita-los/index.html",
@@ -6869,15 +6814,7 @@
     },
     {
       "file": "blog/como-organizar-documentos-com-assinaturas-digitais-passo-a-passo/index.html",
-      "title": "Como organizar documentos com assinaturas digitais: passo a passo",
-      "words": 139,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-documentos-com-imagens-incorporadas-passo-a-passo/index.html",
@@ -7001,15 +6938,7 @@
     },
     {
       "file": "blog/como-organizar-estrutura-de-artigos-longos-passo-a-passo/index.html",
-      "title": "Como organizar estrutura de artigos longos: passo a passo",
-      "words": 145,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-estrutura-semantica-de-artigos-passo-a-passo/index.html",
@@ -7077,15 +7006,7 @@
     },
     {
       "file": "blog/como-organizar-fontes-web-em-projetos-passo-a-passo/index.html",
-      "title": "Como organizar fontes web em projetos: passo a passo",
-      "words": 148,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-formatadores-de-texto-passo-a-passo/index.html",
@@ -7454,15 +7375,7 @@
     },
     {
       "file": "blog/como-organizar-listas-de-tarefas-passo-a-passo/index.html",
-      "title": "Como organizar listas de tarefas: passo a passo",
-      "words": 136,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-manuais-tecnicos-em-pdf-passo-a-passo/index.html",
@@ -7837,15 +7750,7 @@
     },
     {
       "file": "blog/como-organizar-qr-codes-em-placas-informativas-passo-a-passo/index.html",
-      "title": "Como organizar QR Codes em placas informativas: passo a passo",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-qr-codes-em-salas-de-aula-passo-a-passo/index.html",
@@ -8568,15 +8473,7 @@
     },
     {
       "file": "blog/como-preparar-documentos-com-assinaturas-digitais-um-guia-pratico/index.html",
-      "title": "Como preparar documentos com assinaturas digitais: um guia prático",
-      "words": 129,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-documentos-com-imagens-incorporadas-um-guia-pratico/index.html",
@@ -8700,15 +8597,7 @@
     },
     {
       "file": "blog/como-preparar-estrutura-de-artigos-longos-um-guia-pratico/index.html",
-      "title": "Como preparar estrutura de artigos longos: um guia prático",
-      "words": 137,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-estrutura-semantica-de-artigos-um-guia-pratico/index.html",
@@ -8776,15 +8665,7 @@
     },
     {
       "file": "blog/como-preparar-fontes-web-em-projetos-um-guia-pratico/index.html",
-      "title": "Como preparar fontes web em projetos: um guia prático",
-      "words": 142,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-formatadores-de-texto-um-guia-pratico/index.html",
@@ -9153,15 +9034,7 @@
     },
     {
       "file": "blog/como-preparar-listas-de-tarefas-um-guia-pratico/index.html",
-      "title": "Como preparar listas de tarefas: um guia prático",
-      "words": 132,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-manuais-tecnicos-em-pdf-um-guia-pratico/index.html",
@@ -9536,15 +9409,7 @@
     },
     {
       "file": "blog/como-preparar-qr-codes-em-placas-informativas-um-guia-pratico/index.html",
-      "title": "Como preparar QR Codes em placas informativas: um guia prático",
-      "words": 140,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-qr-codes-em-salas-de-aula-um-guia-pratico/index.html",
@@ -10300,15 +10165,7 @@
     },
     {
       "file": "blog/como-revisar-documentos-com-assinaturas-digitais-checklist-de-qualidade/index.html",
-      "title": "Como revisar documentos com assinaturas digitais: checklist de qualidade",
-      "words": 123,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-documentos-com-imagens-incorporadas-checklist-de-qualidade/index.html",
@@ -10432,15 +10289,7 @@
     },
     {
       "file": "blog/como-revisar-estrutura-de-artigos-longos-checklist-de-qualidade/index.html",
-      "title": "Como estruturar um artigo longo sem repetir ideias",
-      "words": 197,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-estrutura-semantica-de-artigos-checklist-de-qualidade/index.html",
@@ -10508,15 +10357,7 @@
     },
     {
       "file": "blog/como-revisar-fontes-web-em-projetos-checklist-de-qualidade/index.html",
-      "title": "Como revisar fontes web em projetos: checklist de qualidade",
-      "words": 150,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-formatadores-de-texto-checklist-de-qualidade/index.html",
@@ -10885,15 +10726,7 @@
     },
     {
       "file": "blog/como-revisar-listas-de-tarefas-checklist-de-qualidade/index.html",
-      "title": "Como revisar listas de tarefas: checklist de qualidade",
-      "words": 137,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-manuais-tecnicos-em-pdf-checklist-de-qualidade/index.html",
@@ -11268,15 +11101,7 @@
     },
     {
       "file": "blog/como-revisar-qr-codes-em-placas-informativas-checklist-de-qualidade/index.html",
-      "title": "Como revisar QR Codes em placas informativas: checklist de qualidade",
-      "words": 143,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-qr-codes-em-salas-de-aula-checklist-de-qualidade/index.html",
@@ -17047,15 +16872,7 @@
     },
     {
       "file": "en/blog/como-melhorar-documentos-com-assinaturas-digitais-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve documents with digital signatures: common mistakes and how to avoid them",
-      "words": 120,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-documentos-com-imagens-incorporadas-erros-comuns-e-como-evita-los/index.html",
@@ -17179,15 +16996,7 @@
     },
     {
       "file": "en/blog/como-melhorar-estrutura-de-artigos-longos-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve the structure of long articles: common mistakes and how to avoid them",
-      "words": 120,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/index.html",
@@ -17255,15 +17064,7 @@
     },
     {
       "file": "en/blog/como-melhorar-fontes-web-em-projetos-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve web fonts in projects: common mistakes and how to avoid them",
-      "words": 125,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-formatadores-de-texto-erros-comuns-e-como-evita-los/index.html",
@@ -17632,15 +17433,7 @@
     },
     {
       "file": "en/blog/como-melhorar-listas-de-tarefas-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve task lists: common mistakes and how to avoid them",
-      "words": 99,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-manuais-tecnicos-em-pdf-erros-comuns-e-como-evita-los/index.html",
@@ -19824,15 +19617,7 @@
     },
     {
       "file": "es/blog/como-melhorar-documentos-com-assinaturas-digitais-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar documentos con firmas digitales: errores comunes y cómo evitarlos",
-      "words": 105,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-documentos-com-imagens-incorporadas-erros-comuns-e-como-evita-los/index.html",
@@ -19956,15 +19741,7 @@
     },
     {
       "file": "es/blog/como-melhorar-estrutura-de-artigos-longos-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar estructura de artículos largos: errores comunes y cómo evitarlos",
-      "words": 115,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/index.html",
@@ -20032,15 +19809,7 @@
     },
     {
       "file": "es/blog/como-melhorar-fontes-web-em-projetos-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar fuentes web en proyectos: errores comunes y cómo evitarlos",
-      "words": 120,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-formatadores-de-texto-erros-comuns-e-como-evita-los/index.html",
@@ -20409,15 +20178,7 @@
     },
     {
       "file": "es/blog/como-melhorar-listas-de-tarefas-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar listas de tareas: errores comunes y cómo evitarlos",
-      "words": 93,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-manuais-tecnicos-em-pdf-erros-comuns-e-como-evita-los/index.html",
@@ -22700,15 +22461,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-documentos-com-assinaturas-digitais-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进带有数字签名的文档：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-documentos-com-imagens-incorporadas-erros-comuns-e-como-evita-los/index.html",
@@ -22832,15 +22585,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-estrutura-de-artigos-longos-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进长篇文章的结构：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/index.html",
@@ -22908,15 +22653,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-fontes-web-em-projetos-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进项目中的网络字体：常见错误及如何避免",
-      "words": 20,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-formatadores-de-texto-erros-comuns-e-como-evita-los/index.html",
@@ -23285,15 +23022,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-listas-de-tarefas-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进任务清单：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-manuais-tecnicos-em-pdf-erros-comuns-e-como-evita-los/index.html",
