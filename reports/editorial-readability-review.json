@@ -1,6 +1,6 @@
 {
   "scanned": 2587,
-  "changed": 124,
+  "changed": 121,
   "articles": [
     {
       "file": "blog/007-first-light-guia-jogo-james-bond/index.html",
@@ -3483,14 +3483,12 @@
     },
     {
       "file": "blog/como-escolher-formularios-acessiveis-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher formulários acessíveis: critérios para escolher a melhor solução",
-      "words": 149,
+      "title": "Formulário acessível: rótulos, erros, teclado e contraste",
+      "words": 1108,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-formularios-com-limite-de-caracteres-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3503,14 +3501,12 @@
     },
     {
       "file": "blog/como-escolher-formularios-para-leitores-de-tela-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher formulários para leitores de tela: critérios para escolher a melhor solução",
-      "words": 153,
+      "title": "Formulário para leitor de tela: o que é anunciado e como testar",
+      "words": 1152,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content"
-      ]
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3935,15 +3931,12 @@
     },
     {
       "file": "blog/como-escolher-mensagens-profissionais-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher mensagens profissionais: critérios para escolher a melhor solução",
-      "words": 147,
+      "title": "Mensagem profissional clara: estrutura, exemplos e revisão",
+      "words": 1124,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-metadados-de-paginas-html-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -4340,15 +4333,12 @@
     },
     {
       "file": "blog/como-escolher-qr-codes-em-salas-de-aula-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher QR Codes em salas de aula: critérios para escolher a melhor solução",
-      "words": 160,
+      "title": "QR Code em sala de aula: usos, tamanho e cuidados",
+      "words": 1131,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-qr-codes-em-vitrines-comerciais-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -5315,14 +5305,7 @@
     },
     {
       "file": "blog/como-melhorar-formularios-acessiveis-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar formulários acessíveis: erros comuns e como evitá-los",
-      "words": 145,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-formularios-com-limite-de-caracteres-erros-comuns-e-como-evita-los/index.html",
@@ -5330,14 +5313,7 @@
     },
     {
       "file": "blog/como-melhorar-formularios-para-leitores-de-tela-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar formulários para leitores de tela: erros comuns e como evitá-los",
-      "words": 149,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-formularios-preenchiveis-erros-comuns-e-como-evita-los/index.html",
@@ -5700,15 +5676,7 @@
     },
     {
       "file": "blog/como-melhorar-mensagens-profissionais-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar mensagens profissionais: erros comuns e como evitá-los",
-      "words": 141,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-metadados-de-paginas-html-erros-comuns-e-como-evita-los/index.html",
@@ -6031,15 +5999,7 @@
     },
     {
       "file": "blog/como-melhorar-qr-codes-em-salas-de-aula-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar QR Codes em salas de aula: erros comuns e como evitá-los",
-      "words": 155,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-qr-codes-em-vitrines-comerciais-erros-comuns-e-como-evita-los/index.html",
@@ -6946,14 +6906,7 @@
     },
     {
       "file": "blog/como-organizar-formularios-acessiveis-passo-a-passo/index.html",
-      "title": "Como organizar formulários acessíveis: passo a passo",
-      "words": 140,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-formularios-com-limite-de-caracteres-passo-a-passo/index.html",
@@ -6961,14 +6914,7 @@
     },
     {
       "file": "blog/como-organizar-formularios-para-leitores-de-tela-passo-a-passo/index.html",
-      "title": "Como organizar formulários para leitores de tela: passo a passo",
-      "words": 151,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-formularios-preenchiveis-passo-a-passo/index.html",
@@ -7331,15 +7277,7 @@
     },
     {
       "file": "blog/como-organizar-mensagens-profissionais-passo-a-passo/index.html",
-      "title": "Como organizar mensagens profissionais: passo a passo",
-      "words": 136,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-metadados-de-paginas-html-passo-a-passo/index.html",
@@ -7662,15 +7600,7 @@
     },
     {
       "file": "blog/como-organizar-qr-codes-em-salas-de-aula-passo-a-passo/index.html",
-      "title": "Como organizar QR Codes em salas de aula: passo a passo",
-      "words": 154,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-qr-codes-em-vitrines-comerciais-passo-a-passo/index.html",
@@ -8566,14 +8496,7 @@
     },
     {
       "file": "blog/como-preparar-formularios-acessiveis-um-guia-pratico/index.html",
-      "title": "Como preparar formulários acessíveis: um guia prático",
-      "words": 129,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-formularios-com-limite-de-caracteres-um-guia-pratico/index.html",
@@ -8581,14 +8504,7 @@
     },
     {
       "file": "blog/como-preparar-formularios-para-leitores-de-tela-um-guia-pratico/index.html",
-      "title": "Como preparar formulários para leitores de tela: um guia prático",
-      "words": 140,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-formularios-preenchiveis-um-guia-pratico/index.html",
@@ -8951,15 +8867,7 @@
     },
     {
       "file": "blog/como-preparar-mensagens-profissionais-um-guia-pratico/index.html",
-      "title": "Como preparar mensagens profissionais: um guia prático",
-      "words": 128,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-metadados-de-paginas-html-um-guia-pratico/index.html",
@@ -9282,15 +9190,7 @@
     },
     {
       "file": "blog/como-preparar-qr-codes-em-salas-de-aula-um-guia-pratico/index.html",
-      "title": "Como preparar QR Codes em salas de aula: um guia prático",
-      "words": 148,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-qr-codes-em-vitrines-comerciais-um-guia-pratico/index.html",
@@ -10219,14 +10119,7 @@
     },
     {
       "file": "blog/como-revisar-formularios-acessiveis-checklist-de-qualidade/index.html",
-      "title": "Como revisar formulários acessíveis: checklist de qualidade",
-      "words": 142,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-formularios-com-limite-de-caracteres-checklist-de-qualidade/index.html",
@@ -10234,14 +10127,7 @@
     },
     {
       "file": "blog/como-revisar-formularios-para-leitores-de-tela-checklist-de-qualidade/index.html",
-      "title": "Como revisar formulários para leitores de tela: checklist de qualidade",
-      "words": 153,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-formularios-preenchiveis-checklist-de-qualidade/index.html",
@@ -10604,15 +10490,7 @@
     },
     {
       "file": "blog/como-revisar-mensagens-profissionais-checklist-de-qualidade/index.html",
-      "title": "Como revisar mensagens profissionais: checklist de qualidade",
-      "words": 134,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-metadados-de-paginas-html-checklist-de-qualidade/index.html",
@@ -10935,15 +10813,7 @@
     },
     {
       "file": "blog/como-revisar-qr-codes-em-salas-de-aula-checklist-de-qualidade/index.html",
-      "title": "Como revisar QR Codes em salas de aula: checklist de qualidade",
-      "words": 148,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-qr-codes-em-vitrines-comerciais-checklist-de-qualidade/index.html",
@@ -14746,8 +14616,8 @@
     },
     {
       "file": "blog/roblox-giftsplosion-2026-hoje-22h-como-pegar-presentes-gratis/index.html",
-      "title": "Roblox Giftsplosion 2026: presentes grátis hoje às 22h",
-      "words": 1588,
+      "title": "Roblox Giftsplosion: abertura final hoje, 31/12, às 14h",
+      "words": 1120,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -16887,14 +16757,7 @@
     },
     {
       "file": "en/blog/como-melhorar-formularios-acessiveis-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve accessible forms: common mistakes and how to avoid them",
-      "words": 128,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-formularios-com-limite-de-caracteres-erros-comuns-e-como-evita-los/index.html",
@@ -16902,14 +16765,7 @@
     },
     {
       "file": "en/blog/como-melhorar-formularios-para-leitores-de-tela-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve forms for screen readers: common mistakes and how to avoid them",
-      "words": 127,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-formularios-preenchiveis-erros-comuns-e-como-evita-los/index.html",
@@ -17272,15 +17128,7 @@
     },
     {
       "file": "en/blog/como-melhorar-mensagens-profissionais-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve professional messages: common mistakes and how to avoid them",
-      "words": 93,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-metadados-de-paginas-html-erros-comuns-e-como-evita-los/index.html",
@@ -19601,14 +19449,7 @@
     },
     {
       "file": "es/blog/como-melhorar-formularios-acessiveis-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar formularios accesibles: errores comunes y cómo evitarlos",
-      "words": 119,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-formularios-com-limite-de-caracteres-erros-comuns-e-como-evita-los/index.html",
@@ -19616,14 +19457,7 @@
     },
     {
       "file": "es/blog/como-melhorar-formularios-para-leitores-de-tela-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar formularios para lectores de pantalla: errores comunes y cómo evitarlos",
-      "words": 121,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-formularios-preenchiveis-erros-comuns-e-como-evita-los/index.html",
@@ -19986,15 +19820,7 @@
     },
     {
       "file": "es/blog/como-melhorar-mensagens-profissionais-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar mensajes profesionales: errores comunes y cómo evitarlos",
-      "words": 86,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-metadados-de-paginas-html-erros-comuns-e-como-evita-los/index.html",
@@ -22414,14 +22240,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-formularios-acessiveis-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进无障碍表单：常见错误及如何避免",
-      "words": 24,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-formularios-com-limite-de-caracteres-erros-comuns-e-como-evita-los/index.html",
@@ -22429,14 +22248,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-formularios-para-leitores-de-tela-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进面向屏幕阅读器的表单：常见错误及如何避免",
-      "words": 22,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-formularios-preenchiveis-erros-comuns-e-como-evita-los/index.html",
@@ -22799,15 +22611,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-mensagens-profissionais-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进专业消息：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-metadados-de-paginas-html-erros-comuns-e-como-evita-los/index.html",

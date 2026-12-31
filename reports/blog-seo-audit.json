@@ -2,22 +2,22 @@
   "summary": {
     "articlePagesScanned": 1663,
     "issueCounts": {
-      "thin-content-review": 1040,
-      "description-length": 123,
-      "article-content-missing": 388,
-      "no-images-review": 491,
-      "no-internal-blog-links": 388,
-      "missing-description": 300,
-      "canonical-mismatch": 300,
+      "thin-content-review": 1036,
+      "description-length": 120,
+      "article-content-missing": 404,
+      "no-images-review": 503,
+      "no-internal-blog-links": 404,
+      "missing-description": 316,
+      "canonical-mismatch": 316,
       "duplicate-title": 1,
       "duplicate-description": 34,
       "duplicate-body": 1
     },
-    "noindexPages": 625,
+    "noindexPages": 637,
     "pagesMissingFromSitemap": 0,
-    "noindexPagesCorrectlyExcludedFromSitemap": 625,
-    "pagesWithImages": 1038,
-    "pagesBelow250Words": 1040,
+    "noindexPagesCorrectlyExcludedFromSitemap": 637,
+    "pagesWithImages": 1026,
+    "pagesBelow250Words": 1036,
     "duplicateTitleGroups": 1,
     "duplicateDescriptionGroups": 34,
     "duplicateBodyGroups": 1
@@ -782,29 +782,6 @@
       "words": 147
     },
     {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-formularios-acessiveis-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-formularios-acessiveis-criterios-para-escolher-a-melhor-solucao/",
-      "words": 149
-    },
-    {
-      "type": "description-length",
-      "url": "/blog/como-escolher-formularios-para-leitores-de-tela-criterios-para-escolher-a-melhor-solucao/",
-      "length": 65
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-formularios-para-leitores-de-tela-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-formularios-para-leitores-de-tela-criterios-para-escolher-a-melhor-solucao/",
-      "words": 153
-    },
-    {
       "type": "description-length",
       "url": "/blog/como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao/",
       "length": 65
@@ -1084,15 +1061,6 @@
       "words": 148
     },
     {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-mensagens-profissionais-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-mensagens-profissionais-criterios-para-escolher-a-melhor-solucao/",
-      "words": 147
-    },
-    {
       "type": "description-length",
       "url": "/blog/como-escolher-metadados-de-paginas-html-criterios-para-escolher-a-melhor-solucao/",
       "length": 67
@@ -1309,15 +1277,6 @@
       "type": "thin-content-review",
       "url": "/blog/como-escolher-qr-codes-em-locais-publicos-criterios-para-escolher-a-melhor-solucao/",
       "words": 154
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-qr-codes-em-salas-de-aula-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-qr-codes-em-salas-de-aula-criterios-para-escolher-a-melhor-solucao/",
-      "words": 160
     },
     {
       "type": "no-images-review",
@@ -3437,9 +3396,30 @@
       "words": 138
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-formularios-acessiveis-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-formularios-acessiveis-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formularios-acessiveis-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-formularios-acessiveis-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-formularios-acessiveis-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-formularios-acessiveis-erros-comuns-e-como-evita-los/",
-      "words": 145
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-formularios-acessiveis-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "missing-description",
@@ -3468,14 +3448,30 @@
       "url": "/blog/como-melhorar-formularios-com-limite-de-caracteres-erros-comuns-e-como-evita-los/"
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-formularios-para-leitores-de-tela-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-melhorar-formularios-para-leitores-de-tela-erros-comuns-e-como-evita-los/",
-      "length": 66
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formularios-para-leitores-de-tela-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-formularios-para-leitores-de-tela-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-formularios-para-leitores-de-tela-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-formularios-para-leitores-de-tela-erros-comuns-e-como-evita-los/",
-      "words": 149
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-formularios-para-leitores-de-tela-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -3942,9 +3938,30 @@
       "words": 144
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-mensagens-profissionais-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-mensagens-profissionais-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-mensagens-profissionais-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-mensagens-profissionais-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-mensagens-profissionais-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-mensagens-profissionais-erros-comuns-e-como-evita-los/",
-      "words": 141
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-mensagens-profissionais-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -4400,9 +4417,30 @@
       "url": "/blog/como-melhorar-qr-codes-em-placas-informativas-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-qr-codes-em-salas-de-aula-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-qr-codes-em-salas-de-aula-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-em-salas-de-aula-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-qr-codes-em-salas-de-aula-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-qr-codes-em-salas-de-aula-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-qr-codes-em-salas-de-aula-erros-comuns-e-como-evita-los/",
-      "words": 155
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-qr-codes-em-salas-de-aula-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -6366,9 +6404,30 @@
       "words": 138
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-formularios-acessiveis-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-formularios-acessiveis-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formularios-acessiveis-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-formularios-acessiveis-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-formularios-acessiveis-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-formularios-acessiveis-passo-a-passo/",
-      "words": 140
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-formularios-acessiveis-passo-a-passo/"
     },
     {
       "type": "missing-description",
@@ -6397,9 +6456,30 @@
       "url": "/blog/como-organizar-formularios-com-limite-de-caracteres-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-formularios-para-leitores-de-tela-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-formularios-para-leitores-de-tela-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formularios-para-leitores-de-tela-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-formularios-para-leitores-de-tela-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-formularios-para-leitores-de-tela-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-formularios-para-leitores-de-tela-passo-a-passo/",
-      "words": 151
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-formularios-para-leitores-de-tela-passo-a-passo/"
     },
     {
       "type": "description-length",
@@ -6836,9 +6916,30 @@
       "words": 146
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-mensagens-profissionais-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-mensagens-profissionais-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-mensagens-profissionais-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-mensagens-profissionais-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-mensagens-profissionais-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-mensagens-profissionais-passo-a-passo/",
-      "words": 136
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-mensagens-profissionais-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -7299,9 +7400,30 @@
       "url": "/blog/como-organizar-qr-codes-em-placas-informativas-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-qr-codes-em-salas-de-aula-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-qr-codes-em-salas-de-aula-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-em-salas-de-aula-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-qr-codes-em-salas-de-aula-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-qr-codes-em-salas-de-aula-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-qr-codes-em-salas-de-aula-passo-a-passo/",
-      "words": 154
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-qr-codes-em-salas-de-aula-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -9285,9 +9407,30 @@
       "words": 130
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-formularios-acessiveis-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-formularios-acessiveis-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formularios-acessiveis-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-formularios-acessiveis-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-formularios-acessiveis-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-formularios-acessiveis-um-guia-pratico/",
-      "words": 129
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-formularios-acessiveis-um-guia-pratico/"
     },
     {
       "type": "missing-description",
@@ -9316,9 +9459,30 @@
       "url": "/blog/como-preparar-formularios-com-limite-de-caracteres-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-formularios-para-leitores-de-tela-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-formularios-para-leitores-de-tela-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formularios-para-leitores-de-tela-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-formularios-para-leitores-de-tela-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-formularios-para-leitores-de-tela-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-formularios-para-leitores-de-tela-um-guia-pratico/",
-      "words": 140
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-formularios-para-leitores-de-tela-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -9765,9 +9929,30 @@
       "words": 135
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-mensagens-profissionais-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-mensagens-profissionais-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-mensagens-profissionais-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-mensagens-profissionais-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-mensagens-profissionais-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-mensagens-profissionais-um-guia-pratico/",
-      "words": 128
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-mensagens-profissionais-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -10223,9 +10408,30 @@
       "url": "/blog/como-preparar-qr-codes-em-placas-informativas-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-qr-codes-em-salas-de-aula-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-qr-codes-em-salas-de-aula-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-em-salas-de-aula-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-qr-codes-em-salas-de-aula-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-qr-codes-em-salas-de-aula-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-qr-codes-em-salas-de-aula-um-guia-pratico/",
-      "words": 148
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-qr-codes-em-salas-de-aula-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -12204,9 +12410,30 @@
       "words": 137
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-formularios-acessiveis-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-formularios-acessiveis-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formularios-acessiveis-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-formularios-acessiveis-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-formularios-acessiveis-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-formularios-acessiveis-checklist-de-qualidade/",
-      "words": 142
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-formularios-acessiveis-checklist-de-qualidade/"
     },
     {
       "type": "missing-description",
@@ -12235,14 +12462,30 @@
       "url": "/blog/como-revisar-formularios-com-limite-de-caracteres-checklist-de-qualidade/"
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-revisar-formularios-para-leitores-de-tela-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-revisar-formularios-para-leitores-de-tela-checklist-de-qualidade/",
-      "length": 65
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formularios-para-leitores-de-tela-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-formularios-para-leitores-de-tela-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-formularios-para-leitores-de-tela-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-formularios-para-leitores-de-tela-checklist-de-qualidade/",
-      "words": 153
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-formularios-para-leitores-de-tela-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -12689,9 +12932,30 @@
       "words": 145
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-mensagens-profissionais-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-mensagens-profissionais-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-mensagens-profissionais-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-mensagens-profissionais-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-mensagens-profissionais-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-mensagens-profissionais-checklist-de-qualidade/",
-      "words": 134
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-mensagens-profissionais-checklist-de-qualidade/"
     },
     {
       "type": "description-length",
@@ -13167,9 +13431,30 @@
       "url": "/blog/como-revisar-qr-codes-em-placas-informativas-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-qr-codes-em-salas-de-aula-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-qr-codes-em-salas-de-aula-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-em-salas-de-aula-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-qr-codes-em-salas-de-aula-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-qr-codes-em-salas-de-aula-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-qr-codes-em-salas-de-aula-checklist-de-qualidade/",
-      "words": 148
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-qr-codes-em-salas-de-aula-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -13679,7 +13964,9 @@
         "/blog/como-melhorar-fluxos-de-aprovacao-de-arquivos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-folhas-de-estilo-css-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fontes-web-em-projetos-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-formularios-acessiveis-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-formularios-com-limite-de-caracteres-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-formularios-para-leitores-de-tela-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-de-eventos-para-compartilhar-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-de-imoveis-para-anuncios-erros-comuns-e-como-evita-los/",
@@ -13692,6 +13979,7 @@
         "/blog/como-melhorar-fotos-para-paginas-de-servicos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-legendas-para-redes-sociais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-listas-de-tarefas-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-mensagens-profissionais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-organizacao-de-estudos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-padronizacao-de-processos-erros-comuns-e-como-evita-los/",
@@ -13706,6 +13994,7 @@
         "/blog/como-melhorar-qr-codes-em-etiquetas-de-estoque-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-materiais-impressos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-placas-informativas-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-qr-codes-em-salas-de-aula-erros-comuns-e-como-evita-los/",
         "/blog/como-organizar-anexos-de-remetentes-desconhecidos-passo-a-passo/",
         "/blog/como-organizar-anexos-para-envio-passo-a-passo/",
         "/blog/como-organizar-aplicativos-web-gratuitos-passo-a-passo/",
@@ -13776,7 +14065,9 @@
         "/blog/como-organizar-fluxos-de-aprovacao-de-arquivos-passo-a-passo/",
         "/blog/como-organizar-folhas-de-estilo-css-passo-a-passo/",
         "/blog/como-organizar-fontes-web-em-projetos-passo-a-passo/",
+        "/blog/como-organizar-formularios-acessiveis-passo-a-passo/",
         "/blog/como-organizar-formularios-com-limite-de-caracteres-passo-a-passo/",
+        "/blog/como-organizar-formularios-para-leitores-de-tela-passo-a-passo/",
         "/blog/como-organizar-fotografias-antigas-digitalizadas-passo-a-passo/",
         "/blog/como-organizar-fotografias-de-eventos-para-compartilhar-passo-a-passo/",
         "/blog/como-organizar-fotografias-de-imoveis-para-anuncios-passo-a-passo/",
@@ -13789,6 +14080,7 @@
         "/blog/como-organizar-fotos-para-paginas-de-servicos-passo-a-passo/",
         "/blog/como-organizar-legendas-para-redes-sociais-passo-a-passo/",
         "/blog/como-organizar-listas-de-tarefas-passo-a-passo/",
+        "/blog/como-organizar-mensagens-profissionais-passo-a-passo/",
         "/blog/como-organizar-organizacao-de-estudos-passo-a-passo/",
         "/blog/como-organizar-organizacao-de-projetos-pessoais-passo-a-passo/",
         "/blog/como-organizar-padronizacao-de-processos-passo-a-passo/",
@@ -13803,6 +14095,7 @@
         "/blog/como-organizar-qr-codes-em-etiquetas-de-estoque-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-materiais-impressos-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-placas-informativas-passo-a-passo/",
+        "/blog/como-organizar-qr-codes-em-salas-de-aula-passo-a-passo/",
         "/blog/como-preparar-anexos-de-remetentes-desconhecidos-um-guia-pratico/",
         "/blog/como-preparar-anexos-para-envio-um-guia-pratico/",
         "/blog/como-preparar-aplicativos-web-gratuitos-um-guia-pratico/",
@@ -13873,7 +14166,9 @@
         "/blog/como-preparar-fluxos-de-aprovacao-de-arquivos-um-guia-pratico/",
         "/blog/como-preparar-folhas-de-estilo-css-um-guia-pratico/",
         "/blog/como-preparar-fontes-web-em-projetos-um-guia-pratico/",
+        "/blog/como-preparar-formularios-acessiveis-um-guia-pratico/",
         "/blog/como-preparar-formularios-com-limite-de-caracteres-um-guia-pratico/",
+        "/blog/como-preparar-formularios-para-leitores-de-tela-um-guia-pratico/",
         "/blog/como-preparar-fotografias-antigas-digitalizadas-um-guia-pratico/",
         "/blog/como-preparar-fotografias-de-eventos-para-compartilhar-um-guia-pratico/",
         "/blog/como-preparar-fotografias-de-imoveis-para-anuncios-um-guia-pratico/",
@@ -13886,6 +14181,7 @@
         "/blog/como-preparar-fotos-para-paginas-de-servicos-um-guia-pratico/",
         "/blog/como-preparar-legendas-para-redes-sociais-um-guia-pratico/",
         "/blog/como-preparar-listas-de-tarefas-um-guia-pratico/",
+        "/blog/como-preparar-mensagens-profissionais-um-guia-pratico/",
         "/blog/como-preparar-organizacao-de-estudos-um-guia-pratico/",
         "/blog/como-preparar-organizacao-de-projetos-pessoais-um-guia-pratico/",
         "/blog/como-preparar-padronizacao-de-processos-um-guia-pratico/",
@@ -13900,6 +14196,7 @@
         "/blog/como-preparar-qr-codes-em-etiquetas-de-estoque-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-materiais-impressos-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-placas-informativas-um-guia-pratico/",
+        "/blog/como-preparar-qr-codes-em-salas-de-aula-um-guia-pratico/",
         "/blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/",
         "/blog/como-revisar-anexos-para-envio-checklist-de-qualidade/",
         "/blog/como-revisar-aplicativos-web-gratuitos-checklist-de-qualidade/",
@@ -13970,7 +14267,9 @@
         "/blog/como-revisar-fluxos-de-aprovacao-de-arquivos-checklist-de-qualidade/",
         "/blog/como-revisar-folhas-de-estilo-css-checklist-de-qualidade/",
         "/blog/como-revisar-fontes-web-em-projetos-checklist-de-qualidade/",
+        "/blog/como-revisar-formularios-acessiveis-checklist-de-qualidade/",
         "/blog/como-revisar-formularios-com-limite-de-caracteres-checklist-de-qualidade/",
+        "/blog/como-revisar-formularios-para-leitores-de-tela-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-antigas-digitalizadas-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-de-eventos-para-compartilhar-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-de-imoveis-para-anuncios-checklist-de-qualidade/",
@@ -13983,6 +14282,7 @@
         "/blog/como-revisar-fotos-para-paginas-de-servicos-checklist-de-qualidade/",
         "/blog/como-revisar-legendas-para-redes-sociais-checklist-de-qualidade/",
         "/blog/como-revisar-listas-de-tarefas-checklist-de-qualidade/",
+        "/blog/como-revisar-mensagens-profissionais-checklist-de-qualidade/",
         "/blog/como-revisar-organizacao-de-estudos-checklist-de-qualidade/",
         "/blog/como-revisar-organizacao-de-projetos-pessoais-checklist-de-qualidade/",
         "/blog/como-revisar-padronizacao-de-processos-checklist-de-qualidade/",
@@ -13996,7 +14296,8 @@
         "/blog/como-revisar-qr-codes-em-embalagens-de-produtos-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-etiquetas-de-estoque-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-materiais-impressos-checklist-de-qualidade/",
-        "/blog/como-revisar-qr-codes-em-placas-informativas-checklist-de-qualidade/"
+        "/blog/como-revisar-qr-codes-em-placas-informativas-checklist-de-qualidade/",
+        "/blog/como-revisar-qr-codes-em-salas-de-aula-checklist-de-qualidade/"
       ]
     },
     {
@@ -14076,16 +14377,6 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-escolher-formularios-acessiveis-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-mensagens-de-erro-em-formularios-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-navegacao-por-teclado-em-sites-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-textos-alternativos-em-imagens-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-titulos-e-hierarquia-de-paginas-criterios-para-escolher-a-melhor-solucao/"
-      ]
-    },
-    {
-      "type": "duplicate-description",
-      "urls": [
         "/blog/como-escolher-geradores-de-qr-code-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-links-encurtados-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-qr-codes-em-vitrines-comerciais-criterios-para-escolher-a-melhor-solucao/",
@@ -14105,7 +14396,15 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-escolher-mensagens-profissionais-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-mensagens-de-erro-em-formularios-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-navegacao-por-teclado-em-sites-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-textos-alternativos-em-imagens-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-titulos-e-hierarquia-de-paginas-criterios-para-escolher-a-melhor-solucao/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
         "/blog/como-escolher-paginas-de-categoria-de-um-blog-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-paginas-de-documentacao-tecnica-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-paginas-de-erro-uteis-criterios-para-escolher-a-melhor-solucao/",
@@ -14387,7 +14686,9 @@
         "/blog/como-melhorar-fluxos-de-aprovacao-de-arquivos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-folhas-de-estilo-css-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fontes-web-em-projetos-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-formularios-acessiveis-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-formularios-com-limite-de-caracteres-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-formularios-para-leitores-de-tela-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-de-eventos-para-compartilhar-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-de-imoveis-para-anuncios-erros-comuns-e-como-evita-los/",
@@ -14400,6 +14701,7 @@
         "/blog/como-melhorar-fotos-para-paginas-de-servicos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-legendas-para-redes-sociais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-listas-de-tarefas-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-mensagens-profissionais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-organizacao-de-estudos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-padronizacao-de-processos-erros-comuns-e-como-evita-los/",
@@ -14414,6 +14716,7 @@
         "/blog/como-melhorar-qr-codes-em-etiquetas-de-estoque-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-materiais-impressos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-em-placas-informativas-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-qr-codes-em-salas-de-aula-erros-comuns-e-como-evita-los/",
         "/blog/como-organizar-anexos-de-remetentes-desconhecidos-passo-a-passo/",
         "/blog/como-organizar-anexos-para-envio-passo-a-passo/",
         "/blog/como-organizar-aplicativos-web-gratuitos-passo-a-passo/",
@@ -14484,7 +14787,9 @@
         "/blog/como-organizar-fluxos-de-aprovacao-de-arquivos-passo-a-passo/",
         "/blog/como-organizar-folhas-de-estilo-css-passo-a-passo/",
         "/blog/como-organizar-fontes-web-em-projetos-passo-a-passo/",
+        "/blog/como-organizar-formularios-acessiveis-passo-a-passo/",
         "/blog/como-organizar-formularios-com-limite-de-caracteres-passo-a-passo/",
+        "/blog/como-organizar-formularios-para-leitores-de-tela-passo-a-passo/",
         "/blog/como-organizar-fotografias-antigas-digitalizadas-passo-a-passo/",
         "/blog/como-organizar-fotografias-de-eventos-para-compartilhar-passo-a-passo/",
         "/blog/como-organizar-fotografias-de-imoveis-para-anuncios-passo-a-passo/",
@@ -14497,6 +14802,7 @@
         "/blog/como-organizar-fotos-para-paginas-de-servicos-passo-a-passo/",
         "/blog/como-organizar-legendas-para-redes-sociais-passo-a-passo/",
         "/blog/como-organizar-listas-de-tarefas-passo-a-passo/",
+        "/blog/como-organizar-mensagens-profissionais-passo-a-passo/",
         "/blog/como-organizar-organizacao-de-estudos-passo-a-passo/",
         "/blog/como-organizar-organizacao-de-projetos-pessoais-passo-a-passo/",
         "/blog/como-organizar-padronizacao-de-processos-passo-a-passo/",
@@ -14511,6 +14817,7 @@
         "/blog/como-organizar-qr-codes-em-etiquetas-de-estoque-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-materiais-impressos-passo-a-passo/",
         "/blog/como-organizar-qr-codes-em-placas-informativas-passo-a-passo/",
+        "/blog/como-organizar-qr-codes-em-salas-de-aula-passo-a-passo/",
         "/blog/como-preparar-anexos-de-remetentes-desconhecidos-um-guia-pratico/",
         "/blog/como-preparar-anexos-para-envio-um-guia-pratico/",
         "/blog/como-preparar-aplicativos-web-gratuitos-um-guia-pratico/",
@@ -14581,7 +14888,9 @@
         "/blog/como-preparar-fluxos-de-aprovacao-de-arquivos-um-guia-pratico/",
         "/blog/como-preparar-folhas-de-estilo-css-um-guia-pratico/",
         "/blog/como-preparar-fontes-web-em-projetos-um-guia-pratico/",
+        "/blog/como-preparar-formularios-acessiveis-um-guia-pratico/",
         "/blog/como-preparar-formularios-com-limite-de-caracteres-um-guia-pratico/",
+        "/blog/como-preparar-formularios-para-leitores-de-tela-um-guia-pratico/",
         "/blog/como-preparar-fotografias-antigas-digitalizadas-um-guia-pratico/",
         "/blog/como-preparar-fotografias-de-eventos-para-compartilhar-um-guia-pratico/",
         "/blog/como-preparar-fotografias-de-imoveis-para-anuncios-um-guia-pratico/",
@@ -14594,6 +14903,7 @@
         "/blog/como-preparar-fotos-para-paginas-de-servicos-um-guia-pratico/",
         "/blog/como-preparar-legendas-para-redes-sociais-um-guia-pratico/",
         "/blog/como-preparar-listas-de-tarefas-um-guia-pratico/",
+        "/blog/como-preparar-mensagens-profissionais-um-guia-pratico/",
         "/blog/como-preparar-organizacao-de-estudos-um-guia-pratico/",
         "/blog/como-preparar-organizacao-de-projetos-pessoais-um-guia-pratico/",
         "/blog/como-preparar-padronizacao-de-processos-um-guia-pratico/",
@@ -14608,6 +14918,7 @@
         "/blog/como-preparar-qr-codes-em-etiquetas-de-estoque-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-materiais-impressos-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-em-placas-informativas-um-guia-pratico/",
+        "/blog/como-preparar-qr-codes-em-salas-de-aula-um-guia-pratico/",
         "/blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/",
         "/blog/como-revisar-anexos-para-envio-checklist-de-qualidade/",
         "/blog/como-revisar-aplicativos-web-gratuitos-checklist-de-qualidade/",
@@ -14678,7 +14989,9 @@
         "/blog/como-revisar-fluxos-de-aprovacao-de-arquivos-checklist-de-qualidade/",
         "/blog/como-revisar-folhas-de-estilo-css-checklist-de-qualidade/",
         "/blog/como-revisar-fontes-web-em-projetos-checklist-de-qualidade/",
+        "/blog/como-revisar-formularios-acessiveis-checklist-de-qualidade/",
         "/blog/como-revisar-formularios-com-limite-de-caracteres-checklist-de-qualidade/",
+        "/blog/como-revisar-formularios-para-leitores-de-tela-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-antigas-digitalizadas-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-de-eventos-para-compartilhar-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-de-imoveis-para-anuncios-checklist-de-qualidade/",
@@ -14691,6 +15004,7 @@
         "/blog/como-revisar-fotos-para-paginas-de-servicos-checklist-de-qualidade/",
         "/blog/como-revisar-legendas-para-redes-sociais-checklist-de-qualidade/",
         "/blog/como-revisar-listas-de-tarefas-checklist-de-qualidade/",
+        "/blog/como-revisar-mensagens-profissionais-checklist-de-qualidade/",
         "/blog/como-revisar-organizacao-de-estudos-checklist-de-qualidade/",
         "/blog/como-revisar-organizacao-de-projetos-pessoais-checklist-de-qualidade/",
         "/blog/como-revisar-padronizacao-de-processos-checklist-de-qualidade/",
@@ -14704,7 +15018,8 @@
         "/blog/como-revisar-qr-codes-em-embalagens-de-produtos-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-etiquetas-de-estoque-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-em-materiais-impressos-checklist-de-qualidade/",
-        "/blog/como-revisar-qr-codes-em-placas-informativas-checklist-de-qualidade/"
+        "/blog/como-revisar-qr-codes-em-placas-informativas-checklist-de-qualidade/",
+        "/blog/como-revisar-qr-codes-em-salas-de-aula-checklist-de-qualidade/"
       ]
     }
   ],
@@ -19841,18 +20156,18 @@
     },
     {
       "url": "/blog/como-escolher-formularios-acessiveis-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher formulários acessíveis: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher formulários acessíveis: critérios para escolher a melhor solução",
-      "description": "Compare duas versões executando a tarefa com teclado, texto ampliado ou outra forma de acesso relevante para o público. Observe onde se perde o contexto....",
+      "title": "Formulário acessível: rótulos, erros, teclado e contraste | AntroLab",
+      "h1": "Formulário acessível: rótulos, erros, teclado e contraste",
+      "description": "Formulário acessível tem rótulo ligado ao campo, erro em texto, foco visível, contraste e preenchimento automático. Veja a construção completa com checklist.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-formularios-acessiveis-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 149,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1108,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 5,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "22eec5d8"
+      "inSitemap": true,
+      "bodyFingerprint": "4d6a0224"
     },
     {
       "url": "/blog/como-escolher-formularios-com-limite-de-caracteres-criterios-para-escolher-a-melhor-solucao/",
@@ -19871,18 +20186,18 @@
     },
     {
       "url": "/blog/como-escolher-formularios-para-leitores-de-tela-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher formulários para leitores de tela: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher formulários para leitores de tela: critérios para escolher a melhor solução",
-      "description": "Prefira controles com estado anunciado pela tecnologia assistiva.",
+      "title": "Formulário para leitor de tela: o que é anunciado e como testar | AntroLab",
+      "h1": "Formulário para leitor de tela: o que é anunciado e como testar",
+      "description": "No leitor de tela, formulário bom anuncia rótulo, tipo, obrigatório, dica e erro de cada campo. Veja o que conferir, os erros que silenciam campos e como testar.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-formularios-para-leitores-de-tela-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 153,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1152,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 5,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "50dcea88"
+      "inSitemap": true,
+      "bodyFingerprint": "6640906d"
     },
     {
       "url": "/blog/como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao/",
@@ -20456,18 +20771,18 @@
     },
     {
       "url": "/blog/como-escolher-mensagens-profissionais-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher mensagens profissionais: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher mensagens profissionais: critérios para escolher a melhor solução",
-      "description": "Compare duas redações dando a um leitor a mesma tarefa. Veja em qual versão ele encontra a resposta e consegue explicar o passo seguinte com menos...",
+      "title": "Mensagem profissional clara: estrutura, exemplos e revisão | AntroLab",
+      "h1": "Mensagem profissional clara: estrutura, exemplos e revisão",
+      "description": "Mensagem profissional boa diz o pedido na primeira frase, com assunto específico, contexto curto e prazo. Veja a estrutura completa, modelos por situação...",
       "canonical": "https://antrolab.com.br/blog/como-escolher-mensagens-profissionais-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 147,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1124,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 5,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "95097b83"
+      "inSitemap": true,
+      "bodyFingerprint": "b1a9bd03"
     },
     {
       "url": "/blog/como-escolher-metadados-de-paginas-html-criterios-para-escolher-a-melhor-solucao/",
@@ -21011,18 +21326,18 @@
     },
     {
       "url": "/blog/como-escolher-qr-codes-em-salas-de-aula-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher QR Codes em salas de aula: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher QR Codes em salas de aula: critérios para escolher a melhor solução",
-      "description": "Prefira um destino que funcione com as contas disponíveis aos estudantes.",
+      "title": "QR Code em sala de aula: usos, tamanho e cuidados | AntroLab",
+      "h1": "QR Code em sala de aula: usos, tamanho e cuidados",
+      "description": "QR Code em sala de aula liga papel a vídeo, gabarito e formulário sem digitar endereço. Veja usos que funcionam, tamanho de impressão e cuidados com privacidade.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-em-salas-de-aula-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 160,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1131,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 5,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "593f06d4"
+      "inSitemap": true,
+      "bodyFingerprint": "bb32faa7"
     },
     {
       "url": "/blog/como-escolher-qr-codes-em-vitrines-comerciais-criterios-para-escolher-a-melhor-solucao/",
@@ -22931,18 +23246,18 @@
     },
     {
       "url": "/blog/como-melhorar-formularios-acessiveis-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar formulários acessíveis: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar formulários acessíveis: erros comuns e como evitá-los",
-      "description": "Destacar um campo apenas por cor pode deixar a correção sem explicação.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-formularios-acessiveis-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 145,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formularios-acessiveis-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "1faa0909"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-formularios-com-limite-de-caracteres-erros-comuns-e-como-evita-los/",
@@ -22961,18 +23276,18 @@
     },
     {
       "url": "/blog/como-melhorar-formularios-para-leitores-de-tela-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar formulários para leitores de tela: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar formulários para leitores de tela: erros comuns e como evitá-los",
-      "description": "Um rótulo visível ao lado do campo pode não estar associado a ele.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-formularios-para-leitores-de-tela-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 149,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formularios-para-leitores-de-tela-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "8f76f0d5"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-formularios-preenchiveis-erros-comuns-e-como-evita-los/",
@@ -23546,18 +23861,18 @@
     },
     {
       "url": "/blog/como-melhorar-mensagens-profissionais-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar mensagens profissionais: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar mensagens profissionais: erros comuns e como evitá-los",
-      "description": "Encaminhar uma sequência longa pode esconder o pedido atual. Quando houver dúvida, peça que a pessoa indique a frase em que se perdeu.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-mensagens-profissionais-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 141,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-mensagens-profissionais-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "853a2642"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-metadados-de-paginas-html-erros-comuns-e-como-evita-los/",
@@ -24101,18 +24416,18 @@
     },
     {
       "url": "/blog/como-melhorar-qr-codes-em-salas-de-aula-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar QR Codes em salas de aula: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar QR Codes em salas de aula: erros comuns e como evitá-los",
-      "description": "Um link que abre para o professor pode pedir autorização aos estudantes.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-qr-codes-em-salas-de-aula-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 155,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-em-salas-de-aula-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "5b43d95c"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-qr-codes-em-vitrines-comerciais-erros-comuns-e-como-evita-los/",
@@ -25946,18 +26261,18 @@
     },
     {
       "url": "/blog/como-organizar-formularios-acessiveis-passo-a-passo/",
-      "title": "Como organizar formulários acessíveis: passo a passo | AntroLab",
-      "h1": "Como organizar formulários acessíveis: passo a passo",
-      "description": "Agrupe os campos por assunto e associe cada rótulo ao controle. Mantenha a mesma ação com o mesmo nome ao longo do percurso.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-formularios-acessiveis-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 140,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formularios-acessiveis-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "3a1f700c"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-formularios-com-limite-de-caracteres-passo-a-passo/",
@@ -25976,18 +26291,18 @@
     },
     {
       "url": "/blog/como-organizar-formularios-para-leitores-de-tela-passo-a-passo/",
-      "title": "Como organizar formulários para leitores de tela: passo a passo | AntroLab",
-      "h1": "Como organizar formulários para leitores de tela: passo a passo",
-      "description": "Agrupe opções relacionadas com uma descrição comum. Mantenha a mesma ação com o mesmo nome ao longo do percurso.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-formularios-para-leitores-de-tela-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 151,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formularios-para-leitores-de-tela-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "ddef9112"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-formularios-preenchiveis-passo-a-passo/",
@@ -26561,18 +26876,18 @@
     },
     {
       "url": "/blog/como-organizar-mensagens-profissionais-passo-a-passo/",
-      "title": "Como organizar mensagens profissionais: passo a passo | AntroLab",
-      "h1": "Como organizar mensagens profissionais: passo a passo",
-      "description": "Separe contexto, decisão solicitada e anexos. Separe o contexto da ação esperada.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-mensagens-profissionais-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 136,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-mensagens-profissionais-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "6b7fe446"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-metadados-de-paginas-html-passo-a-passo/",
@@ -27116,18 +27431,18 @@
     },
     {
       "url": "/blog/como-organizar-qr-codes-em-salas-de-aula-passo-a-passo/",
-      "title": "Como organizar QR Codes em salas de aula: passo a passo | AntroLab",
-      "h1": "Como organizar QR Codes em salas de aula: passo a passo",
-      "description": "Identifique os códigos por aula e exercício. Registre o destino, o local de distribuição e quem pode atualizar a informação.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-qr-codes-em-salas-de-aula-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 154,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-em-salas-de-aula-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "5bacd3de"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-qr-codes-em-vitrines-comerciais-passo-a-passo/",
@@ -28946,18 +29261,18 @@
     },
     {
       "url": "/blog/como-preparar-formularios-acessiveis-um-guia-pratico/",
-      "title": "Como preparar formulários acessíveis: um guia prático | AntroLab",
-      "h1": "Como preparar formulários acessíveis: um guia prático",
-      "description": "Identifique os campos obrigatórios antes de iniciar a tarefa. Escolha uma tarefa completa, por exemplo localizar uma instrução e acionar seu controle.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-formularios-acessiveis-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 129,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formularios-acessiveis-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "92fc3c59"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-formularios-com-limite-de-caracteres-um-guia-pratico/",
@@ -28976,18 +29291,18 @@
     },
     {
       "url": "/blog/como-preparar-formularios-para-leitores-de-tela-um-guia-pratico/",
-      "title": "Como preparar formulários para leitores de tela: um guia prático | AntroLab",
-      "h1": "Como preparar formulários para leitores de tela: um guia prático",
-      "description": "Defina o nome acessível de cada campo. Escolha uma tarefa completa, por exemplo localizar uma instrução e acionar seu controle.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-formularios-para-leitores-de-tela-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 140,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formularios-para-leitores-de-tela-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "70897159"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-formularios-preenchiveis-um-guia-pratico/",
@@ -29561,18 +29876,18 @@
     },
     {
       "url": "/blog/como-preparar-mensagens-profissionais-um-guia-pratico/",
-      "title": "Como preparar mensagens profissionais: um guia prático | AntroLab",
-      "h1": "Como preparar mensagens profissionais: um guia prático",
-      "description": "Coloque o pedido e o prazo nas primeiras linhas. Comece por uma pergunta concreta do público.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-mensagens-profissionais-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 128,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-mensagens-profissionais-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "2ddcfbc4"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-metadados-de-paginas-html-um-guia-pratico/",
@@ -30116,18 +30431,18 @@
     },
     {
       "url": "/blog/como-preparar-qr-codes-em-salas-de-aula-um-guia-pratico/",
-      "title": "Como preparar QR Codes em salas de aula: um guia prático | AntroLab",
-      "h1": "Como preparar QR Codes em salas de aula: um guia prático",
-      "description": "Separe o material que a turma precisa abrir durante a atividade. Prepare o destino antes de distribuir o código ou link.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-qr-codes-em-salas-de-aula-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 148,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-em-salas-de-aula-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "858c800"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-qr-codes-em-vitrines-comerciais-um-guia-pratico/",
@@ -31991,18 +32306,18 @@
     },
     {
       "url": "/blog/como-revisar-formularios-acessiveis-checklist-de-qualidade/",
-      "title": "Como revisar formulários acessíveis: checklist de qualidade | AntroLab",
-      "h1": "Como revisar formulários acessíveis: checklist de qualidade",
-      "description": "Preencha o formulário só pelo teclado e corrija um erro. Comece fora do componente e tente entrar, agir e sair.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-formularios-acessiveis-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 142,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formularios-acessiveis-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "85cf6caf"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-formularios-com-limite-de-caracteres-checklist-de-qualidade/",
@@ -32021,18 +32336,18 @@
     },
     {
       "url": "/blog/como-revisar-formularios-para-leitores-de-tela-checklist-de-qualidade/",
-      "title": "Como revisar formulários para leitores de tela: checklist de qualidade | AntroLab",
-      "h1": "Como revisar formulários para leitores de tela: checklist de qualidade",
-      "description": "Ouça as mensagens de erro e tente chegar ao campo correspondente.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-formularios-para-leitores-de-tela-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 153,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formularios-para-leitores-de-tela-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "a45ed930"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-formularios-preenchiveis-checklist-de-qualidade/",
@@ -32606,18 +32921,18 @@
     },
     {
       "url": "/blog/como-revisar-mensagens-profissionais-checklist-de-qualidade/",
-      "title": "Como revisar mensagens profissionais: checklist de qualidade | AntroLab",
-      "h1": "Como revisar mensagens profissionais: checklist de qualidade",
-      "description": "Releia a mensagem como alguém que não participou da conversa anterior.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-mensagens-profissionais-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 134,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-mensagens-profissionais-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "57b02d6"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-metadados-de-paginas-html-checklist-de-qualidade/",
@@ -33161,18 +33476,18 @@
     },
     {
       "url": "/blog/como-revisar-qr-codes-em-salas-de-aula-checklist-de-qualidade/",
-      "title": "Como revisar QR Codes em salas de aula: checklist de qualidade | AntroLab",
-      "h1": "Como revisar QR Codes em salas de aula: checklist de qualidade",
-      "description": "Teste com uma conta de aluno e na rede usada pela turma. Teste a peça pronta em vez de testar só a imagem ou o endereço copiado.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-qr-codes-em-salas-de-aula-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 148,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-em-salas-de-aula-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "41988373"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-qr-codes-em-vitrines-comerciais-checklist-de-qualidade/",
@@ -38411,18 +38726,18 @@
     },
     {
       "url": "/blog/roblox-giftsplosion-2026-hoje-22h-como-pegar-presentes-gratis/",
-      "title": "Roblox Giftsplosion 2026: presentes grátis hoje às 22h | AntroLab",
-      "h1": "Roblox Giftsplosion 2026: presentes grátis hoje às 22h",
-      "description": "Roblox Giftsplosion abre a segunda leva de presentes hoje, 26 de dezembro, às 22h de Brasília. Veja como pegar itens grátis até 31 de dezembro.",
+      "title": "Roblox Giftsplosion: abertura final hoje, 31/12, às 14h | AntroLab",
+      "h1": "Roblox Giftsplosion: abertura final hoje, 31/12, às 14h",
+      "description": "A abertura final do Roblox Giftsplosion é hoje, 31 de dezembro, às 14h de Brasília. Embrulhe o último presente antes dela e veja como pegar os itens grátis.",
       "canonical": "https://antrolab.com.br/blog/roblox-giftsplosion-2026-hoje-22h-como-pegar-presentes-gratis/",
       "robots": "index,follow,max-image-preview:large",
-      "words": 1588,
+      "words": 1120,
       "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 6,
+      "internalBlogLinks": 5,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "9848f8ac"
+      "bodyFingerprint": "76909012"
     },
     {
       "url": "/blog/rog-xbox-ally-x-vs-legion-go-2/",
