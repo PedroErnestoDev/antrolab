@@ -2,24 +2,24 @@
   "summary": {
     "articlePagesScanned": 1663,
     "issueCounts": {
-      "thin-content-review": 1026,
-      "description-length": 114,
-      "article-content-missing": 444,
-      "no-images-review": 533,
-      "no-internal-blog-links": 444,
-      "missing-description": 356,
-      "canonical-mismatch": 356,
+      "thin-content-review": 1021,
+      "description-length": 111,
+      "article-content-missing": 464,
+      "no-images-review": 548,
+      "no-internal-blog-links": 464,
+      "missing-description": 376,
+      "canonical-mismatch": 376,
       "duplicate-title": 1,
-      "duplicate-description": 33,
+      "duplicate-description": 32,
       "duplicate-body": 1
     },
-    "noindexPages": 667,
+    "noindexPages": 682,
     "pagesMissingFromSitemap": 0,
-    "noindexPagesCorrectlyExcludedFromSitemap": 667,
-    "pagesWithImages": 996,
-    "pagesBelow250Words": 1026,
+    "noindexPagesCorrectlyExcludedFromSitemap": 682,
+    "pagesWithImages": 981,
+    "pagesBelow250Words": 1021,
     "duplicateTitleGroups": 1,
-    "duplicateDescriptionGroups": 33,
+    "duplicateDescriptionGroups": 32,
     "duplicateBodyGroups": 1
   },
   "issues": [
@@ -652,33 +652,6 @@
     },
     {
       "type": "no-images-review",
-      "url": "/blog/como-escolher-documentos-com-informacoes-financeiras-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-documentos-com-informacoes-financeiras-criterios-para-escolher-a-melhor-solucao/",
-      "words": 148
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-documentos-compartilhados-em-equipe-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-documentos-compartilhados-em-equipe-criterios-para-escolher-a-melhor-solucao/",
-      "words": 150
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-documentos-de-clientes-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-documentos-de-clientes-criterios-para-escolher-a-melhor-solucao/",
-      "words": 148
-    },
-    {
-      "type": "no-images-review",
       "url": "/blog/como-escolher-documentos-de-uso-recorrente-criterios-para-escolher-a-melhor-solucao/"
     },
     {
@@ -729,15 +702,6 @@
     },
     {
       "type": "no-images-review",
-      "url": "/blog/como-escolher-ferramentas-para-uso-em-celular-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-ferramentas-para-uso-em-celular-criterios-para-escolher-a-melhor-solucao/",
-      "words": 150
-    },
-    {
-      "type": "no-images-review",
       "url": "/blog/como-escolher-formatadores-de-texto-criterios-para-escolher-a-melhor-solucao/"
     },
     {
@@ -767,20 +731,6 @@
       "type": "thin-content-review",
       "url": "/blog/como-escolher-geradores-de-qr-code-criterios-para-escolher-a-melhor-solucao/",
       "words": 146
-    },
-    {
-      "type": "description-length",
-      "url": "/blog/como-escolher-imagens-de-portfolio-profissional-criterios-para-escolher-a-melhor-solucao/",
-      "length": 68
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-imagens-de-portfolio-profissional-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-imagens-de-portfolio-profissional-criterios-para-escolher-a-melhor-solucao/",
-      "words": 155
     },
     {
       "type": "no-images-review",
@@ -2975,9 +2925,30 @@
       "url": "/blog/como-melhorar-documentos-com-imagens-incorporadas-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-documentos-com-informacoes-financeiras-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-documentos-com-informacoes-financeiras-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-com-informacoes-financeiras-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-documentos-com-informacoes-financeiras-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-documentos-com-informacoes-financeiras-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-documentos-com-informacoes-financeiras-erros-comuns-e-como-evita-los/",
-      "words": 138
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-documentos-com-informacoes-financeiras-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "missing-description",
@@ -3006,14 +2977,56 @@
       "url": "/blog/como-melhorar-documentos-com-ordem-de-leitura-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-documentos-compartilhados-em-equipe-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-documentos-compartilhados-em-equipe-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-compartilhados-em-equipe-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-documentos-compartilhados-em-equipe-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-documentos-compartilhados-em-equipe-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-documentos-compartilhados-em-equipe-erros-comuns-e-como-evita-los/",
-      "words": 145
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-documentos-compartilhados-em-equipe-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-documentos-de-clientes-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-documentos-de-clientes-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-de-clientes-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-documentos-de-clientes-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-documentos-de-clientes-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-documentos-de-clientes-erros-comuns-e-como-evita-los/",
-      "words": 143
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-documentos-de-clientes-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -3297,9 +3310,30 @@
       "url": "/blog/como-melhorar-ferramentas-para-trabalho-remoto-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-ferramentas-para-uso-em-celular-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-ferramentas-para-uso-em-celular-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-ferramentas-para-uso-em-celular-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-ferramentas-para-uso-em-celular-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-ferramentas-para-uso-em-celular-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-ferramentas-para-uso-em-celular-erros-comuns-e-como-evita-los/",
-      "words": 143
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-ferramentas-para-uso-em-celular-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "missing-description",
@@ -3793,9 +3827,30 @@
       "url": "/blog/como-melhorar-imagens-de-capa-para-redes-sociais-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-imagens-de-portfolio-profissional-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-imagens-de-portfolio-profissional-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-de-portfolio-profissional-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-imagens-de-portfolio-profissional-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-imagens-de-portfolio-profissional-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-imagens-de-portfolio-profissional-erros-comuns-e-como-evita-los/",
-      "words": 149
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-imagens-de-portfolio-profissional-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -6188,9 +6243,30 @@
       "url": "/blog/como-organizar-documentos-com-imagens-incorporadas-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-documentos-com-informacoes-financeiras-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-documentos-com-informacoes-financeiras-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-com-informacoes-financeiras-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-documentos-com-informacoes-financeiras-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-documentos-com-informacoes-financeiras-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-documentos-com-informacoes-financeiras-passo-a-passo/",
-      "words": 141
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-documentos-com-informacoes-financeiras-passo-a-passo/"
     },
     {
       "type": "missing-description",
@@ -6219,14 +6295,56 @@
       "url": "/blog/como-organizar-documentos-com-ordem-de-leitura-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-documentos-compartilhados-em-equipe-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-documentos-compartilhados-em-equipe-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-compartilhados-em-equipe-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-documentos-compartilhados-em-equipe-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-documentos-compartilhados-em-equipe-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-documentos-compartilhados-em-equipe-passo-a-passo/",
-      "words": 146
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-documentos-compartilhados-em-equipe-passo-a-passo/"
+    },
+    {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-documentos-de-clientes-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-documentos-de-clientes-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-de-clientes-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-documentos-de-clientes-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-documentos-de-clientes-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-documentos-de-clientes-passo-a-passo/",
-      "words": 142
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-documentos-de-clientes-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -6510,9 +6628,30 @@
       "url": "/blog/como-organizar-ferramentas-para-trabalho-remoto-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-ferramentas-para-uso-em-celular-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-ferramentas-para-uso-em-celular-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-ferramentas-para-uso-em-celular-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-ferramentas-para-uso-em-celular-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-ferramentas-para-uso-em-celular-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-ferramentas-para-uso-em-celular-passo-a-passo/",
-      "words": 148
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-ferramentas-para-uso-em-celular-passo-a-passo/"
     },
     {
       "type": "missing-description",
@@ -7011,9 +7150,30 @@
       "url": "/blog/como-organizar-imagens-de-capa-para-redes-sociais-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-imagens-de-portfolio-profissional-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-imagens-de-portfolio-profissional-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-de-portfolio-profissional-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-imagens-de-portfolio-profissional-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-imagens-de-portfolio-profissional-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-imagens-de-portfolio-profissional-passo-a-passo/",
-      "words": 146
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-imagens-de-portfolio-profissional-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -9396,9 +9556,30 @@
       "url": "/blog/como-preparar-documentos-com-imagens-incorporadas-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-documentos-com-informacoes-financeiras-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-documentos-com-informacoes-financeiras-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-com-informacoes-financeiras-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-documentos-com-informacoes-financeiras-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-documentos-com-informacoes-financeiras-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-documentos-com-informacoes-financeiras-um-guia-pratico/",
-      "words": 131
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-documentos-com-informacoes-financeiras-um-guia-pratico/"
     },
     {
       "type": "missing-description",
@@ -9427,14 +9608,56 @@
       "url": "/blog/como-preparar-documentos-com-ordem-de-leitura-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-documentos-compartilhados-em-equipe-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-documentos-compartilhados-em-equipe-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-compartilhados-em-equipe-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-documentos-compartilhados-em-equipe-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-documentos-compartilhados-em-equipe-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-documentos-compartilhados-em-equipe-um-guia-pratico/",
-      "words": 136
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-documentos-compartilhados-em-equipe-um-guia-pratico/"
+    },
+    {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-documentos-de-clientes-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-documentos-de-clientes-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-de-clientes-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-documentos-de-clientes-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-documentos-de-clientes-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-documentos-de-clientes-um-guia-pratico/",
-      "words": 127
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-documentos-de-clientes-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -9718,9 +9941,30 @@
       "url": "/blog/como-preparar-ferramentas-para-trabalho-remoto-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-ferramentas-para-uso-em-celular-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-ferramentas-para-uso-em-celular-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-ferramentas-para-uso-em-celular-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-ferramentas-para-uso-em-celular-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-ferramentas-para-uso-em-celular-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-ferramentas-para-uso-em-celular-um-guia-pratico/",
-      "words": 131
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-ferramentas-para-uso-em-celular-um-guia-pratico/"
     },
     {
       "type": "missing-description",
@@ -10219,9 +10463,30 @@
       "url": "/blog/como-preparar-imagens-de-capa-para-redes-sociais-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-imagens-de-portfolio-profissional-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-imagens-de-portfolio-profissional-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-de-portfolio-profissional-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-imagens-de-portfolio-profissional-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-imagens-de-portfolio-profissional-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-imagens-de-portfolio-profissional-um-guia-pratico/",
-      "words": 139
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-imagens-de-portfolio-profissional-um-guia-pratico/"
     },
     {
       "type": "description-length",
@@ -12599,9 +12864,30 @@
       "url": "/blog/como-revisar-documentos-com-imagens-incorporadas-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-documentos-com-informacoes-financeiras-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-documentos-com-informacoes-financeiras-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-com-informacoes-financeiras-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-documentos-com-informacoes-financeiras-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-documentos-com-informacoes-financeiras-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-documentos-com-informacoes-financeiras-checklist-de-qualidade/",
-      "words": 130
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-documentos-com-informacoes-financeiras-checklist-de-qualidade/"
     },
     {
       "type": "missing-description",
@@ -12630,19 +12916,56 @@
       "url": "/blog/como-revisar-documentos-com-ordem-de-leitura-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-documentos-compartilhados-em-equipe-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-documentos-compartilhados-em-equipe-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-compartilhados-em-equipe-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-documentos-compartilhados-em-equipe-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-documentos-compartilhados-em-equipe-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-documentos-compartilhados-em-equipe-checklist-de-qualidade/",
-      "words": 139
+      "words": 0
     },
     {
-      "type": "description-length",
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-documentos-compartilhados-em-equipe-checklist-de-qualidade/"
+    },
+    {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-documentos-de-clientes-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-revisar-documentos-de-clientes-checklist-de-qualidade/",
-      "length": 68
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-de-clientes-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-documentos-de-clientes-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-documentos-de-clientes-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-documentos-de-clientes-checklist-de-qualidade/",
-      "words": 140
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-documentos-de-clientes-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -12921,9 +13244,30 @@
       "url": "/blog/como-revisar-ferramentas-para-trabalho-remoto-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-ferramentas-para-uso-em-celular-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-ferramentas-para-uso-em-celular-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-ferramentas-para-uso-em-celular-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-ferramentas-para-uso-em-celular-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-ferramentas-para-uso-em-celular-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-ferramentas-para-uso-em-celular-checklist-de-qualidade/",
-      "words": 140
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-ferramentas-para-uso-em-celular-checklist-de-qualidade/"
     },
     {
       "type": "missing-description",
@@ -13417,14 +13761,30 @@
       "url": "/blog/como-revisar-imagens-de-capa-para-redes-sociais-checklist-de-qualidade/"
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-revisar-imagens-de-portfolio-profissional-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-revisar-imagens-de-portfolio-profissional-checklist-de-qualidade/",
-      "length": 69
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-de-portfolio-profissional-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-imagens-de-portfolio-profissional-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-imagens-de-portfolio-profissional-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-imagens-de-portfolio-profissional-checklist-de-qualidade/",
-      "words": 147
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-imagens-de-portfolio-profissional-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -14674,7 +15034,10 @@
         "/blog/como-melhorar-documentos-colaborativos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-documentos-com-assinaturas-digitais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-documentos-com-imagens-incorporadas-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-documentos-com-informacoes-financeiras-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-documentos-com-ordem-de-leitura-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-documentos-compartilhados-em-equipe-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-documentos-de-clientes-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-documentos-pdf-acessiveis-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-entrega-de-trabalhos-academicos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-estrutura-de-artigos-longos-erros-comuns-e-como-evita-los/",
@@ -14685,6 +15048,7 @@
         "/blog/como-melhorar-ferramentas-para-criadores-de-conteudo-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-ferramentas-para-pequenos-negocios-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-ferramentas-para-trabalho-remoto-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-ferramentas-para-uso-em-celular-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fluxos-de-aprovacao-de-arquivos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-folhas-de-estilo-css-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fontes-web-em-projetos-erros-comuns-e-como-evita-los/",
@@ -14704,6 +15068,7 @@
         "/blog/como-melhorar-icones-acompanhados-de-texto-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-imagens-acima-da-dobra-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-imagens-de-capa-para-redes-sociais-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-imagens-de-portfolio-profissional-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-legendas-para-redes-sociais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-listas-de-tarefas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-mensagens-profissionais-erros-comuns-e-como-evita-los/",
@@ -14785,7 +15150,10 @@
         "/blog/como-organizar-documentos-colaborativos-passo-a-passo/",
         "/blog/como-organizar-documentos-com-assinaturas-digitais-passo-a-passo/",
         "/blog/como-organizar-documentos-com-imagens-incorporadas-passo-a-passo/",
+        "/blog/como-organizar-documentos-com-informacoes-financeiras-passo-a-passo/",
         "/blog/como-organizar-documentos-com-ordem-de-leitura-passo-a-passo/",
+        "/blog/como-organizar-documentos-compartilhados-em-equipe-passo-a-passo/",
+        "/blog/como-organizar-documentos-de-clientes-passo-a-passo/",
         "/blog/como-organizar-documentos-pdf-acessiveis-passo-a-passo/",
         "/blog/como-organizar-entrega-de-trabalhos-academicos-passo-a-passo/",
         "/blog/como-organizar-estrutura-de-artigos-longos-passo-a-passo/",
@@ -14796,6 +15164,7 @@
         "/blog/como-organizar-ferramentas-para-criadores-de-conteudo-passo-a-passo/",
         "/blog/como-organizar-ferramentas-para-pequenos-negocios-passo-a-passo/",
         "/blog/como-organizar-ferramentas-para-trabalho-remoto-passo-a-passo/",
+        "/blog/como-organizar-ferramentas-para-uso-em-celular-passo-a-passo/",
         "/blog/como-organizar-fluxos-de-aprovacao-de-arquivos-passo-a-passo/",
         "/blog/como-organizar-folhas-de-estilo-css-passo-a-passo/",
         "/blog/como-organizar-fontes-web-em-projetos-passo-a-passo/",
@@ -14815,6 +15184,7 @@
         "/blog/como-organizar-icones-acompanhados-de-texto-passo-a-passo/",
         "/blog/como-organizar-imagens-acima-da-dobra-passo-a-passo/",
         "/blog/como-organizar-imagens-de-capa-para-redes-sociais-passo-a-passo/",
+        "/blog/como-organizar-imagens-de-portfolio-profissional-passo-a-passo/",
         "/blog/como-organizar-legendas-para-redes-sociais-passo-a-passo/",
         "/blog/como-organizar-listas-de-tarefas-passo-a-passo/",
         "/blog/como-organizar-mensagens-profissionais-passo-a-passo/",
@@ -14896,7 +15266,10 @@
         "/blog/como-preparar-documentos-colaborativos-um-guia-pratico/",
         "/blog/como-preparar-documentos-com-assinaturas-digitais-um-guia-pratico/",
         "/blog/como-preparar-documentos-com-imagens-incorporadas-um-guia-pratico/",
+        "/blog/como-preparar-documentos-com-informacoes-financeiras-um-guia-pratico/",
         "/blog/como-preparar-documentos-com-ordem-de-leitura-um-guia-pratico/",
+        "/blog/como-preparar-documentos-compartilhados-em-equipe-um-guia-pratico/",
+        "/blog/como-preparar-documentos-de-clientes-um-guia-pratico/",
         "/blog/como-preparar-documentos-pdf-acessiveis-um-guia-pratico/",
         "/blog/como-preparar-entrega-de-trabalhos-academicos-um-guia-pratico/",
         "/blog/como-preparar-estrutura-de-artigos-longos-um-guia-pratico/",
@@ -14907,6 +15280,7 @@
         "/blog/como-preparar-ferramentas-para-criadores-de-conteudo-um-guia-pratico/",
         "/blog/como-preparar-ferramentas-para-pequenos-negocios-um-guia-pratico/",
         "/blog/como-preparar-ferramentas-para-trabalho-remoto-um-guia-pratico/",
+        "/blog/como-preparar-ferramentas-para-uso-em-celular-um-guia-pratico/",
         "/blog/como-preparar-fluxos-de-aprovacao-de-arquivos-um-guia-pratico/",
         "/blog/como-preparar-folhas-de-estilo-css-um-guia-pratico/",
         "/blog/como-preparar-fontes-web-em-projetos-um-guia-pratico/",
@@ -14926,6 +15300,7 @@
         "/blog/como-preparar-icones-acompanhados-de-texto-um-guia-pratico/",
         "/blog/como-preparar-imagens-acima-da-dobra-um-guia-pratico/",
         "/blog/como-preparar-imagens-de-capa-para-redes-sociais-um-guia-pratico/",
+        "/blog/como-preparar-imagens-de-portfolio-profissional-um-guia-pratico/",
         "/blog/como-preparar-legendas-para-redes-sociais-um-guia-pratico/",
         "/blog/como-preparar-listas-de-tarefas-um-guia-pratico/",
         "/blog/como-preparar-mensagens-profissionais-um-guia-pratico/",
@@ -15007,7 +15382,10 @@
         "/blog/como-revisar-documentos-colaborativos-checklist-de-qualidade/",
         "/blog/como-revisar-documentos-com-assinaturas-digitais-checklist-de-qualidade/",
         "/blog/como-revisar-documentos-com-imagens-incorporadas-checklist-de-qualidade/",
+        "/blog/como-revisar-documentos-com-informacoes-financeiras-checklist-de-qualidade/",
         "/blog/como-revisar-documentos-com-ordem-de-leitura-checklist-de-qualidade/",
+        "/blog/como-revisar-documentos-compartilhados-em-equipe-checklist-de-qualidade/",
+        "/blog/como-revisar-documentos-de-clientes-checklist-de-qualidade/",
         "/blog/como-revisar-documentos-pdf-acessiveis-checklist-de-qualidade/",
         "/blog/como-revisar-entrega-de-trabalhos-academicos-checklist-de-qualidade/",
         "/blog/como-revisar-estrutura-de-artigos-longos-checklist-de-qualidade/",
@@ -15018,6 +15396,7 @@
         "/blog/como-revisar-ferramentas-para-criadores-de-conteudo-checklist-de-qualidade/",
         "/blog/como-revisar-ferramentas-para-pequenos-negocios-checklist-de-qualidade/",
         "/blog/como-revisar-ferramentas-para-trabalho-remoto-checklist-de-qualidade/",
+        "/blog/como-revisar-ferramentas-para-uso-em-celular-checklist-de-qualidade/",
         "/blog/como-revisar-fluxos-de-aprovacao-de-arquivos-checklist-de-qualidade/",
         "/blog/como-revisar-folhas-de-estilo-css-checklist-de-qualidade/",
         "/blog/como-revisar-fontes-web-em-projetos-checklist-de-qualidade/",
@@ -15037,6 +15416,7 @@
         "/blog/como-revisar-icones-acompanhados-de-texto-checklist-de-qualidade/",
         "/blog/como-revisar-imagens-acima-da-dobra-checklist-de-qualidade/",
         "/blog/como-revisar-imagens-de-capa-para-redes-sociais-checklist-de-qualidade/",
+        "/blog/como-revisar-imagens-de-portfolio-profissional-checklist-de-qualidade/",
         "/blog/como-revisar-legendas-para-redes-sociais-checklist-de-qualidade/",
         "/blog/como-revisar-listas-de-tarefas-checklist-de-qualidade/",
         "/blog/como-revisar-mensagens-profissionais-checklist-de-qualidade/",
@@ -15090,13 +15470,6 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-escolher-documentos-compartilhados-em-equipe-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-revisoes-de-documentos-em-equipe-criterios-para-escolher-a-melhor-solucao/"
-      ]
-    },
-    {
-      "type": "duplicate-description",
-      "urls": [
         "/blog/como-escolher-documentos-de-uso-recorrente-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-nomes-de-arquivos-em-equipes-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-pastas-de-referencia-criterios-para-escolher-a-melhor-solucao/"
@@ -15107,15 +15480,6 @@
       "urls": [
         "/blog/como-escolher-documentos-para-impressao-domestica-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-manuais-tecnicos-em-pdf-criterios-para-escolher-a-melhor-solucao/"
-      ]
-    },
-    {
-      "type": "duplicate-description",
-      "urls": [
-        "/blog/como-escolher-ferramentas-para-uso-em-celular-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-privacidade-em-ferramentas-digitais-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-servicos-digitais-sem-cadastro-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-utilitarios-para-estudantes-criterios-para-escolher-a-melhor-solucao/"
       ]
     },
     {
@@ -15165,6 +15529,14 @@
         "/blog/como-escolher-textos-para-documentacao-tecnica-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-textos-para-publicacao-online-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-transcricoes-de-reunioes-criterios-para-escolher-a-melhor-solucao/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
+        "/blog/como-escolher-privacidade-em-ferramentas-digitais-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-servicos-digitais-sem-cadastro-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-utilitarios-para-estudantes-criterios-para-escolher-a-melhor-solucao/"
       ]
     },
     {
@@ -15426,7 +15798,10 @@
         "/blog/como-melhorar-documentos-colaborativos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-documentos-com-assinaturas-digitais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-documentos-com-imagens-incorporadas-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-documentos-com-informacoes-financeiras-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-documentos-com-ordem-de-leitura-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-documentos-compartilhados-em-equipe-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-documentos-de-clientes-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-documentos-pdf-acessiveis-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-entrega-de-trabalhos-academicos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-estrutura-de-artigos-longos-erros-comuns-e-como-evita-los/",
@@ -15437,6 +15812,7 @@
         "/blog/como-melhorar-ferramentas-para-criadores-de-conteudo-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-ferramentas-para-pequenos-negocios-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-ferramentas-para-trabalho-remoto-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-ferramentas-para-uso-em-celular-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fluxos-de-aprovacao-de-arquivos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-folhas-de-estilo-css-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fontes-web-em-projetos-erros-comuns-e-como-evita-los/",
@@ -15456,6 +15832,7 @@
         "/blog/como-melhorar-icones-acompanhados-de-texto-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-imagens-acima-da-dobra-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-imagens-de-capa-para-redes-sociais-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-imagens-de-portfolio-profissional-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-legendas-para-redes-sociais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-listas-de-tarefas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-mensagens-profissionais-erros-comuns-e-como-evita-los/",
@@ -15537,7 +15914,10 @@
         "/blog/como-organizar-documentos-colaborativos-passo-a-passo/",
         "/blog/como-organizar-documentos-com-assinaturas-digitais-passo-a-passo/",
         "/blog/como-organizar-documentos-com-imagens-incorporadas-passo-a-passo/",
+        "/blog/como-organizar-documentos-com-informacoes-financeiras-passo-a-passo/",
         "/blog/como-organizar-documentos-com-ordem-de-leitura-passo-a-passo/",
+        "/blog/como-organizar-documentos-compartilhados-em-equipe-passo-a-passo/",
+        "/blog/como-organizar-documentos-de-clientes-passo-a-passo/",
         "/blog/como-organizar-documentos-pdf-acessiveis-passo-a-passo/",
         "/blog/como-organizar-entrega-de-trabalhos-academicos-passo-a-passo/",
         "/blog/como-organizar-estrutura-de-artigos-longos-passo-a-passo/",
@@ -15548,6 +15928,7 @@
         "/blog/como-organizar-ferramentas-para-criadores-de-conteudo-passo-a-passo/",
         "/blog/como-organizar-ferramentas-para-pequenos-negocios-passo-a-passo/",
         "/blog/como-organizar-ferramentas-para-trabalho-remoto-passo-a-passo/",
+        "/blog/como-organizar-ferramentas-para-uso-em-celular-passo-a-passo/",
         "/blog/como-organizar-fluxos-de-aprovacao-de-arquivos-passo-a-passo/",
         "/blog/como-organizar-folhas-de-estilo-css-passo-a-passo/",
         "/blog/como-organizar-fontes-web-em-projetos-passo-a-passo/",
@@ -15567,6 +15948,7 @@
         "/blog/como-organizar-icones-acompanhados-de-texto-passo-a-passo/",
         "/blog/como-organizar-imagens-acima-da-dobra-passo-a-passo/",
         "/blog/como-organizar-imagens-de-capa-para-redes-sociais-passo-a-passo/",
+        "/blog/como-organizar-imagens-de-portfolio-profissional-passo-a-passo/",
         "/blog/como-organizar-legendas-para-redes-sociais-passo-a-passo/",
         "/blog/como-organizar-listas-de-tarefas-passo-a-passo/",
         "/blog/como-organizar-mensagens-profissionais-passo-a-passo/",
@@ -15648,7 +16030,10 @@
         "/blog/como-preparar-documentos-colaborativos-um-guia-pratico/",
         "/blog/como-preparar-documentos-com-assinaturas-digitais-um-guia-pratico/",
         "/blog/como-preparar-documentos-com-imagens-incorporadas-um-guia-pratico/",
+        "/blog/como-preparar-documentos-com-informacoes-financeiras-um-guia-pratico/",
         "/blog/como-preparar-documentos-com-ordem-de-leitura-um-guia-pratico/",
+        "/blog/como-preparar-documentos-compartilhados-em-equipe-um-guia-pratico/",
+        "/blog/como-preparar-documentos-de-clientes-um-guia-pratico/",
         "/blog/como-preparar-documentos-pdf-acessiveis-um-guia-pratico/",
         "/blog/como-preparar-entrega-de-trabalhos-academicos-um-guia-pratico/",
         "/blog/como-preparar-estrutura-de-artigos-longos-um-guia-pratico/",
@@ -15659,6 +16044,7 @@
         "/blog/como-preparar-ferramentas-para-criadores-de-conteudo-um-guia-pratico/",
         "/blog/como-preparar-ferramentas-para-pequenos-negocios-um-guia-pratico/",
         "/blog/como-preparar-ferramentas-para-trabalho-remoto-um-guia-pratico/",
+        "/blog/como-preparar-ferramentas-para-uso-em-celular-um-guia-pratico/",
         "/blog/como-preparar-fluxos-de-aprovacao-de-arquivos-um-guia-pratico/",
         "/blog/como-preparar-folhas-de-estilo-css-um-guia-pratico/",
         "/blog/como-preparar-fontes-web-em-projetos-um-guia-pratico/",
@@ -15678,6 +16064,7 @@
         "/blog/como-preparar-icones-acompanhados-de-texto-um-guia-pratico/",
         "/blog/como-preparar-imagens-acima-da-dobra-um-guia-pratico/",
         "/blog/como-preparar-imagens-de-capa-para-redes-sociais-um-guia-pratico/",
+        "/blog/como-preparar-imagens-de-portfolio-profissional-um-guia-pratico/",
         "/blog/como-preparar-legendas-para-redes-sociais-um-guia-pratico/",
         "/blog/como-preparar-listas-de-tarefas-um-guia-pratico/",
         "/blog/como-preparar-mensagens-profissionais-um-guia-pratico/",
@@ -15759,7 +16146,10 @@
         "/blog/como-revisar-documentos-colaborativos-checklist-de-qualidade/",
         "/blog/como-revisar-documentos-com-assinaturas-digitais-checklist-de-qualidade/",
         "/blog/como-revisar-documentos-com-imagens-incorporadas-checklist-de-qualidade/",
+        "/blog/como-revisar-documentos-com-informacoes-financeiras-checklist-de-qualidade/",
         "/blog/como-revisar-documentos-com-ordem-de-leitura-checklist-de-qualidade/",
+        "/blog/como-revisar-documentos-compartilhados-em-equipe-checklist-de-qualidade/",
+        "/blog/como-revisar-documentos-de-clientes-checklist-de-qualidade/",
         "/blog/como-revisar-documentos-pdf-acessiveis-checklist-de-qualidade/",
         "/blog/como-revisar-entrega-de-trabalhos-academicos-checklist-de-qualidade/",
         "/blog/como-revisar-estrutura-de-artigos-longos-checklist-de-qualidade/",
@@ -15770,6 +16160,7 @@
         "/blog/como-revisar-ferramentas-para-criadores-de-conteudo-checklist-de-qualidade/",
         "/blog/como-revisar-ferramentas-para-pequenos-negocios-checklist-de-qualidade/",
         "/blog/como-revisar-ferramentas-para-trabalho-remoto-checklist-de-qualidade/",
+        "/blog/como-revisar-ferramentas-para-uso-em-celular-checklist-de-qualidade/",
         "/blog/como-revisar-fluxos-de-aprovacao-de-arquivos-checklist-de-qualidade/",
         "/blog/como-revisar-folhas-de-estilo-css-checklist-de-qualidade/",
         "/blog/como-revisar-fontes-web-em-projetos-checklist-de-qualidade/",
@@ -15789,6 +16180,7 @@
         "/blog/como-revisar-icones-acompanhados-de-texto-checklist-de-qualidade/",
         "/blog/como-revisar-imagens-acima-da-dobra-checklist-de-qualidade/",
         "/blog/como-revisar-imagens-de-capa-para-redes-sociais-checklist-de-qualidade/",
+        "/blog/como-revisar-imagens-de-portfolio-profissional-checklist-de-qualidade/",
         "/blog/como-revisar-legendas-para-redes-sociais-checklist-de-qualidade/",
         "/blog/como-revisar-listas-de-tarefas-checklist-de-qualidade/",
         "/blog/como-revisar-mensagens-profissionais-checklist-de-qualidade/",
@@ -20586,18 +20978,18 @@
     },
     {
       "url": "/blog/como-escolher-documentos-com-informacoes-financeiras-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher documentos com informações financeiras: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher documentos com informações financeiras: critérios para escolher a melhor solução",
-      "description": "Considere o que o destinatário precisa comprovar e como fará a conferência. Uma imagem pode servir para consulta visual enquanto o processo exige um...",
+      "title": "Documentos financeiros: como proteger de verdade | AntroLab",
+      "h1": "Documentos financeiros: como proteger de verdade",
+      "description": "Extratos, notas, contratos e dados bancários pedem acesso mínimo, autenticação forte, cópia segura e descarte certo. Veja o passo a passo.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-com-informacoes-financeiras-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 148,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1105,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 5,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "ad72cbb4"
+      "inSitemap": true,
+      "bodyFingerprint": "26c42a5e"
     },
     {
       "url": "/blog/como-escolher-documentos-com-ordem-de-leitura-criterios-para-escolher-a-melhor-solucao/",
@@ -20616,33 +21008,33 @@
     },
     {
       "url": "/blog/como-escolher-documentos-compartilhados-em-equipe-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher documentos compartilhados em equipe: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher documentos compartilhados em equipe: critérios para escolher a melhor solução",
-      "description": "Compare as opções a partir de três tarefas concretas: consultar, sugerir uma alteração e recuperar uma versão. Use o nível de acesso previsto para cada...",
+      "title": "Documentos compartilhados em equipe sem bagunça | AntroLab",
+      "h1": "Documentos compartilhados em equipe sem bagunça",
+      "description": "Permissões, comentários, sugestões e histórico de versões para a equipe editar o mesmo documento sem criar cópias conflitantes nem expor arquivo.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-compartilhados-em-equipe-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 150,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1237,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 5,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "eed56daa"
+      "inSitemap": true,
+      "bodyFingerprint": "b14edeca"
     },
     {
       "url": "/blog/como-escolher-documentos-de-clientes-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher documentos de clientes: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher documentos de clientes: critérios para escolher a melhor solução",
-      "description": "Prefira convites individuais quando for preciso revogar um acesso específico.",
+      "title": "Documentos de clientes: organizar para achar rápido | AntroLab",
+      "h1": "Documentos de clientes: organizar para achar rápido",
+      "description": "Estrutura de pastas por cliente, padrão de nome com data e controle de acesso para encontrar qualquer documento de cliente em segundos.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-de-clientes-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 148,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1129,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 5,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "fba407d"
+      "inSitemap": true,
+      "bodyFingerprint": "9f89f5bb"
     },
     {
       "url": "/blog/como-escolher-documentos-de-uso-recorrente-criterios-para-escolher-a-melhor-solucao/",
@@ -20871,18 +21263,18 @@
     },
     {
       "url": "/blog/como-escolher-ferramentas-para-uso-em-celular-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher ferramentas para uso em celular: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher ferramentas para uso em celular: critérios para escolher a melhor solução",
-      "description": "Teste a mesma tarefa nas duas opções. Compare os passos até obter um resultado utilizável, inclusive cadastro, recursos pagos, limites e possibilidade de...",
+      "title": "Ferramentas para celular: escolha sem expor dados | AntroLab",
+      "h1": "Ferramentas para celular: escolha sem expor dados",
+      "description": "Como escolher ferramentas e aplicativos para o celular avaliando permissões, privacidade, funcionamento offline e custo real antes de instalar.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-ferramentas-para-uso-em-celular-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 150,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1053,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 5,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "8add2c6d"
+      "inSitemap": true,
+      "bodyFingerprint": "375457b7"
     },
     {
       "url": "/blog/como-escolher-fluxos-de-aprovacao-de-arquivos-criterios-para-escolher-a-melhor-solucao/",
@@ -21216,18 +21608,18 @@
     },
     {
       "url": "/blog/como-escolher-imagens-de-portfolio-profissional-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher imagens de portfólio profissional: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher imagens de portfólio profissional: critérios para escolher a melhor solução",
-      "description": "Prefira um detalhe legível a uma montagem com dezenas de miniaturas.",
+      "title": "Imagens de portfólio profissional: como selecionar | AntroLab",
+      "h1": "Imagens de portfólio profissional: como selecionar",
+      "description": "Como escolher, ordenar e publicar imagens de portfólio que mostram seu melhor trabalho sem virar arquivo infinito nem repetir a mesma cena.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-de-portfolio-profissional-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 155,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1102,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 5,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "87e13eb0"
+      "inSitemap": true,
+      "bodyFingerprint": "f28ad9ad"
     },
     {
       "url": "/blog/como-escolher-imagens-de-produtos-com-fundo-transparente-criterios-para-escolher-a-melhor-solucao/",
@@ -23676,18 +24068,18 @@
     },
     {
       "url": "/blog/como-melhorar-documentos-com-informacoes-financeiras-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar documentos com informações financeiras: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar documentos com informações financeiras: erros comuns e como evitá-los",
-      "description": "Uma coluna oculta continua fazendo parte do arquivo enviado. Se houver divergência, preserve o documento recebido e peça esclarecimento a quem o emitiu.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-documentos-com-informacoes-financeiras-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 138,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-com-informacoes-financeiras-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "13d4207c"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-documentos-com-ordem-de-leitura-erros-comuns-e-como-evita-los/",
@@ -23706,33 +24098,33 @@
     },
     {
       "url": "/blog/como-melhorar-documentos-compartilhados-em-equipe-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar documentos compartilhados em equipe: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar documentos compartilhados em equipe: erros comuns e como evitá-los",
-      "description": "Anexar outra cópia em cada mensagem fragmenta comentários e aprovações.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-documentos-compartilhados-em-equipe-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 145,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-compartilhados-em-equipe-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "a4c64005"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-documentos-de-clientes-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar documentos de clientes: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar documentos de clientes: erros comuns e como evitá-los",
-      "description": "Duplicar uma proposta antiga pode levar comentários de um cliente para outro.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-documentos-de-clientes-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 143,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-de-clientes-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "2acc27ce"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-documentos-de-uso-recorrente-erros-comuns-e-como-evita-los/",
@@ -23961,18 +24353,18 @@
     },
     {
       "url": "/blog/como-melhorar-ferramentas-para-uso-em-celular-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar ferramentas para uso em celular: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar ferramentas para uso em celular: erros comuns e como evitá-los",
-      "description": "Um botão fixo pode ficar escondido atrás do teclado. Quando a função falhar, repita com uma entrada pequena e sem dados pessoais.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-ferramentas-para-uso-em-celular-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 143,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-ferramentas-para-uso-em-celular-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "901c5124"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-fluxos-de-aprovacao-de-arquivos-erros-comuns-e-como-evita-los/",
@@ -24306,18 +24698,18 @@
     },
     {
       "url": "/blog/como-melhorar-imagens-de-portfolio-profissional-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar imagens de portfólio profissional: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar imagens de portfólio profissional: erros comuns e como evitá-los",
-      "description": "Uma imagem sem contexto pode atribuir a você trabalho feito por outra pessoa.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-imagens-de-portfolio-profissional-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 149,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-de-portfolio-profissional-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "89194853"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-imagens-de-produtos-com-fundo-transparente-erros-comuns-e-como-evita-los/",
@@ -26691,18 +27083,18 @@
     },
     {
       "url": "/blog/como-organizar-documentos-com-informacoes-financeiras-passo-a-passo/",
-      "title": "Como organizar documentos com informações financeiras: passo a passo | AntroLab",
-      "h1": "Como organizar documentos com informações financeiras: passo a passo",
-      "description": "Separe o relatório de circulação da planilha de trabalho. Agrupe cada operação com seus documentos de apoio.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-documentos-com-informacoes-financeiras-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 141,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-com-informacoes-financeiras-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "58a7b55e"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-documentos-com-ordem-de-leitura-passo-a-passo/",
@@ -26721,33 +27113,33 @@
     },
     {
       "url": "/blog/como-organizar-documentos-compartilhados-em-equipe-passo-a-passo/",
-      "title": "Como organizar documentos compartilhados em equipe: passo a passo | AntroLab",
-      "h1": "Como organizar documentos compartilhados em equipe: passo a passo",
-      "description": "Registre decisões no documento que a equipe consulta. Agrupe os documentos conforme público e etapa de trabalho.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-documentos-compartilhados-em-equipe-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 146,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-compartilhados-em-equipe-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "ff3a2724"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-documentos-de-clientes-passo-a-passo/",
-      "title": "Como organizar documentos de clientes: passo a passo | AntroLab",
-      "h1": "Como organizar documentos de clientes: passo a passo",
-      "description": "Identifique pastas por projeto e limite o acesso de cada equipe. Agrupe os documentos conforme público e etapa de trabalho.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-documentos-de-clientes-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 142,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-de-clientes-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "19125850"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-documentos-de-uso-recorrente-passo-a-passo/",
@@ -26976,18 +27368,18 @@
     },
     {
       "url": "/blog/como-organizar-ferramentas-para-uso-em-celular-passo-a-passo/",
-      "title": "Como organizar ferramentas para uso em celular: passo a passo | AntroLab",
-      "h1": "Como organizar ferramentas para uso em celular: passo a passo",
-      "description": "Mantenha as ações principais visíveis na tela pequena. Anote onde ficam os dados de entrada e quem guarda os resultados.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-ferramentas-para-uso-em-celular-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 148,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-ferramentas-para-uso-em-celular-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "31d19f3"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-fluxos-de-aprovacao-de-arquivos-passo-a-passo/",
@@ -27321,18 +27713,18 @@
     },
     {
       "url": "/blog/como-organizar-imagens-de-portfolio-profissional-passo-a-passo/",
-      "title": "Como organizar imagens de portfólio profissional: passo a passo | AntroLab",
-      "h1": "Como organizar imagens de portfólio profissional: passo a passo",
-      "description": "Agrupe imagens por projeto e explique sua participação. Identifique o original e derive dele as versões de uso.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-imagens-de-portfolio-profissional-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 146,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-de-portfolio-profissional-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "f5d16f39"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-imagens-de-produtos-com-fundo-transparente-passo-a-passo/",
@@ -29691,18 +30083,18 @@
     },
     {
       "url": "/blog/como-preparar-documentos-com-informacoes-financeiras-um-guia-pratico/",
-      "title": "Como preparar documentos com informações financeiras: um guia prático | AntroLab",
-      "h1": "Como preparar documentos com informações financeiras: um guia prático",
-      "description": "Confira destinatário e período antes de exportar valores. Separe a versão que será apresentada ao destinatário e registre sua origem.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-documentos-com-informacoes-financeiras-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 131,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-com-informacoes-financeiras-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "11fc194e"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-documentos-com-ordem-de-leitura-um-guia-pratico/",
@@ -29721,33 +30113,33 @@
     },
     {
       "url": "/blog/como-preparar-documentos-compartilhados-em-equipe-um-guia-pratico/",
-      "title": "Como preparar documentos compartilhados em equipe: um guia prático | AntroLab",
-      "h1": "Como preparar documentos compartilhados em equipe: um guia prático",
-      "description": "Defina uma cópia oficial e um responsável por aprovar mudanças. Defina quem precisa trabalhar no material e quem apenas o consulta.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-documentos-compartilhados-em-equipe-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 136,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-compartilhados-em-equipe-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "947180e8"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-documentos-de-clientes-um-guia-pratico/",
-      "title": "Como preparar documentos de clientes: um guia prático | AntroLab",
-      "h1": "Como preparar documentos de clientes: um guia prático",
-      "description": "Separe cada cliente antes de importar documentos. Defina quem precisa trabalhar no material e quem apenas o consulta.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-documentos-de-clientes-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 127,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-de-clientes-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "7c65b811"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-documentos-de-uso-recorrente-um-guia-pratico/",
@@ -29976,18 +30368,18 @@
     },
     {
       "url": "/blog/como-preparar-ferramentas-para-uso-em-celular-um-guia-pratico/",
-      "title": "Como preparar ferramentas para uso em celular: um guia prático | AntroLab",
-      "h1": "Como preparar ferramentas para uso em celular: um guia prático",
-      "description": "Abra a ferramenta no aparelho que será usado no dia a dia. Escolha uma tarefa que tenha começo e fim observáveis.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-ferramentas-para-uso-em-celular-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 131,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-ferramentas-para-uso-em-celular-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "3fe996bb"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-fluxos-de-aprovacao-de-arquivos-um-guia-pratico/",
@@ -30321,18 +30713,18 @@
     },
     {
       "url": "/blog/como-preparar-imagens-de-portfolio-profissional-um-guia-pratico/",
-      "title": "Como preparar imagens de portfólio profissional: um guia prático | AntroLab",
-      "h1": "Como preparar imagens de portfólio profissional: um guia prático",
-      "description": "Selecione trabalhos que representem o tipo de projeto desejado. Prepare uma prova com o enquadramento e o tamanho de destino.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-imagens-de-portfolio-profissional-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 139,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-de-portfolio-profissional-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "6ad77880"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-imagens-de-produtos-com-fundo-transparente-um-guia-pratico/",
@@ -32736,18 +33128,18 @@
     },
     {
       "url": "/blog/como-revisar-documentos-com-informacoes-financeiras-checklist-de-qualidade/",
-      "title": "Como revisar documentos com informações financeiras: checklist de qualidade | AntroLab",
-      "h1": "Como revisar documentos com informações financeiras: checklist de qualidade",
-      "description": "Compare os dados com a operação correspondente e confira se a versão final ainda contém as informações necessárias à identificação. Compare o relatório...",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-documentos-com-informacoes-financeiras-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 130,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-com-informacoes-financeiras-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "163c3b08"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-documentos-com-ordem-de-leitura-checklist-de-qualidade/",
@@ -32766,33 +33158,33 @@
     },
     {
       "url": "/blog/como-revisar-documentos-compartilhados-em-equipe-checklist-de-qualidade/",
-      "title": "Como revisar documentos compartilhados em equipe: checklist de qualidade | AntroLab",
-      "h1": "Como revisar documentos compartilhados em equipe: checklist de qualidade",
-      "description": "Abra o link com o nível de acesso de um colaborador. Confira o material com o perfil de um destinatário real.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-documentos-compartilhados-em-equipe-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 139,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-compartilhados-em-equipe-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "c3fbb5cd"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-documentos-de-clientes-checklist-de-qualidade/",
-      "title": "Como revisar documentos de clientes: checklist de qualidade | AntroLab",
-      "h1": "Como revisar documentos de clientes: checklist de qualidade",
-      "description": "Confira se nomes, anexos e destinatários pertencem ao mesmo cliente.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-documentos-de-clientes-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 140,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-de-clientes-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "948c027b"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-documentos-de-uso-recorrente-checklist-de-qualidade/",
@@ -33021,18 +33413,18 @@
     },
     {
       "url": "/blog/como-revisar-ferramentas-para-uso-em-celular-checklist-de-qualidade/",
-      "title": "Como revisar ferramentas para uso em celular: checklist de qualidade | AntroLab",
-      "h1": "Como revisar ferramentas para uso em celular: checklist de qualidade",
-      "description": "Preencha o último campo com o teclado virtual aberto. Use o tipo de conta de quem fará o trabalho.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-ferramentas-para-uso-em-celular-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 140,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-ferramentas-para-uso-em-celular-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "58ce483f"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-fluxos-de-aprovacao-de-arquivos-checklist-de-qualidade/",
@@ -33366,18 +33758,18 @@
     },
     {
       "url": "/blog/como-revisar-imagens-de-portfolio-profissional-checklist-de-qualidade/",
-      "title": "Como revisar imagens de portfólio profissional: checklist de qualidade | AntroLab",
-      "h1": "Como revisar imagens de portfólio profissional: checklist de qualidade",
-      "description": "Confira se cada legenda identifica o problema e o resultado mostrado.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-imagens-de-portfolio-profissional-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 147,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-de-portfolio-profissional-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "aaa0dba1"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-imagens-de-produtos-com-fundo-transparente-checklist-de-qualidade/",

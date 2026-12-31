@@ -1,6 +1,6 @@
 {
   "scanned": 2587,
-  "changed": 115,
+  "changed": 112,
   "articles": [
     {
       "file": "blog/007-first-light-guia-jogo-james-bond/index.html",
@@ -3225,15 +3225,12 @@
     },
     {
       "file": "blog/como-escolher-documentos-com-informacoes-financeiras-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher documentos com informações financeiras: critérios para escolher a melhor solução",
-      "words": 148,
+      "title": "Documentos financeiros: como proteger de verdade",
+      "words": 1105,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-documentos-com-ordem-de-leitura-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3246,27 +3243,21 @@
     },
     {
       "file": "blog/como-escolher-documentos-compartilhados-em-equipe-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher documentos compartilhados em equipe: critérios para escolher a melhor solução",
-      "words": 150,
+      "title": "Documentos compartilhados em equipe sem bagunça",
+      "words": 1237,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-documentos-de-clientes-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher documentos de clientes: critérios para escolher a melhor solução",
-      "words": 148,
+      "title": "Documentos de clientes: organizar para achar rápido",
+      "words": 1129,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-documentos-de-uso-recorrente-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3420,15 +3411,12 @@
     },
     {
       "file": "blog/como-escolher-ferramentas-para-uso-em-celular-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher ferramentas para uso em celular: critérios para escolher a melhor solução",
-      "words": 150,
+      "title": "Ferramentas para celular: escolha sem expor dados",
+      "words": 1053,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-fluxos-de-aprovacao-de-arquivos-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3641,15 +3629,12 @@
     },
     {
       "file": "blog/como-escolher-imagens-de-portfolio-profissional-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher imagens de portfólio profissional: critérios para escolher a melhor solução",
-      "words": 155,
+      "title": "Imagens de portfólio profissional: como selecionar",
+      "words": 1102,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/como-escolher-imagens-de-produtos-com-fundo-transparente-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -5067,15 +5052,7 @@
     },
     {
       "file": "blog/como-melhorar-documentos-com-informacoes-financeiras-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar documentos com informações financeiras: erros comuns e como evitá-los",
-      "words": 138,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-documentos-com-ordem-de-leitura-erros-comuns-e-como-evita-los/index.html",
@@ -5083,27 +5060,11 @@
     },
     {
       "file": "blog/como-melhorar-documentos-compartilhados-em-equipe-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar documentos compartilhados em equipe: erros comuns e como evitá-los",
-      "words": 145,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-documentos-de-clientes-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar documentos de clientes: erros comuns e como evitá-los",
-      "words": 143,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-documentos-de-uso-recorrente-erros-comuns-e-como-evita-los/index.html",
@@ -5207,15 +5168,7 @@
     },
     {
       "file": "blog/como-melhorar-ferramentas-para-uso-em-celular-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar ferramentas para uso em celular: erros comuns e como evitá-los",
-      "words": 143,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-fluxos-de-aprovacao-de-arquivos-erros-comuns-e-como-evita-los/index.html",
@@ -5331,15 +5284,7 @@
     },
     {
       "file": "blog/como-melhorar-imagens-de-portfolio-profissional-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar imagens de portfólio profissional: erros comuns e como evitá-los",
-      "words": 149,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-imagens-de-produtos-com-fundo-transparente-erros-comuns-e-como-evita-los/index.html",
@@ -6588,15 +6533,7 @@
     },
     {
       "file": "blog/como-organizar-documentos-com-informacoes-financeiras-passo-a-passo/index.html",
-      "title": "Como organizar documentos com informações financeiras: passo a passo",
-      "words": 141,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-documentos-com-ordem-de-leitura-passo-a-passo/index.html",
@@ -6604,27 +6541,11 @@
     },
     {
       "file": "blog/como-organizar-documentos-compartilhados-em-equipe-passo-a-passo/index.html",
-      "title": "Como organizar documentos compartilhados em equipe: passo a passo",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-documentos-de-clientes-passo-a-passo/index.html",
-      "title": "Como organizar documentos de clientes: passo a passo",
-      "words": 142,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-documentos-de-uso-recorrente-passo-a-passo/index.html",
@@ -6728,15 +6649,7 @@
     },
     {
       "file": "blog/como-organizar-ferramentas-para-uso-em-celular-passo-a-passo/index.html",
-      "title": "Como organizar ferramentas para uso em celular: passo a passo",
-      "words": 148,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-fluxos-de-aprovacao-de-arquivos-passo-a-passo/index.html",
@@ -6852,15 +6765,7 @@
     },
     {
       "file": "blog/como-organizar-imagens-de-portfolio-profissional-passo-a-passo/index.html",
-      "title": "Como organizar imagens de portfólio profissional: passo a passo",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-imagens-de-produtos-com-fundo-transparente-passo-a-passo/index.html",
@@ -8098,15 +8003,7 @@
     },
     {
       "file": "blog/como-preparar-documentos-com-informacoes-financeiras-um-guia-pratico/index.html",
-      "title": "Como preparar documentos com informações financeiras: um guia prático",
-      "words": 131,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-documentos-com-ordem-de-leitura-um-guia-pratico/index.html",
@@ -8114,27 +8011,11 @@
     },
     {
       "file": "blog/como-preparar-documentos-compartilhados-em-equipe-um-guia-pratico/index.html",
-      "title": "Como preparar documentos compartilhados em equipe: um guia prático",
-      "words": 136,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-documentos-de-clientes-um-guia-pratico/index.html",
-      "title": "Como preparar documentos de clientes: um guia prático",
-      "words": 127,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-documentos-de-uso-recorrente-um-guia-pratico/index.html",
@@ -8238,15 +8119,7 @@
     },
     {
       "file": "blog/como-preparar-ferramentas-para-uso-em-celular-um-guia-pratico/index.html",
-      "title": "Como preparar ferramentas para uso em celular: um guia prático",
-      "words": 131,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-fluxos-de-aprovacao-de-arquivos-um-guia-pratico/index.html",
@@ -8362,15 +8235,7 @@
     },
     {
       "file": "blog/como-preparar-imagens-de-portfolio-profissional-um-guia-pratico/index.html",
-      "title": "Como preparar imagens de portfólio profissional: um guia prático",
-      "words": 139,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-imagens-de-produtos-com-fundo-transparente-um-guia-pratico/index.html",
@@ -9641,15 +9506,7 @@
     },
     {
       "file": "blog/como-revisar-documentos-com-informacoes-financeiras-checklist-de-qualidade/index.html",
-      "title": "Como revisar documentos com informações financeiras: checklist de qualidade",
-      "words": 130,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-documentos-com-ordem-de-leitura-checklist-de-qualidade/index.html",
@@ -9657,27 +9514,11 @@
     },
     {
       "file": "blog/como-revisar-documentos-compartilhados-em-equipe-checklist-de-qualidade/index.html",
-      "title": "Como revisar documentos compartilhados em equipe: checklist de qualidade",
-      "words": 139,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-documentos-de-clientes-checklist-de-qualidade/index.html",
-      "title": "Como revisar documentos de clientes: checklist de qualidade",
-      "words": 140,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-documentos-de-uso-recorrente-checklist-de-qualidade/index.html",
@@ -9781,15 +9622,7 @@
     },
     {
       "file": "blog/como-revisar-ferramentas-para-uso-em-celular-checklist-de-qualidade/index.html",
-      "title": "Como revisar ferramentas para uso em celular: checklist de qualidade",
-      "words": 140,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-fluxos-de-aprovacao-de-arquivos-checklist-de-qualidade/index.html",
@@ -9905,15 +9738,7 @@
     },
     {
       "file": "blog/como-revisar-imagens-de-portfolio-profissional-checklist-de-qualidade/index.html",
-      "title": "Como revisar imagens de portfólio profissional: checklist de qualidade",
-      "words": 147,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-imagens-de-produtos-com-fundo-transparente-checklist-de-qualidade/index.html",
@@ -16199,15 +16024,7 @@
     },
     {
       "file": "en/blog/como-melhorar-documentos-com-informacoes-financeiras-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve documents with financial information: common mistakes and how to avoid them",
-      "words": 116,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-documentos-com-ordem-de-leitura-erros-comuns-e-como-evita-los/index.html",
@@ -16215,27 +16032,11 @@
     },
     {
       "file": "en/blog/como-melhorar-documentos-compartilhados-em-equipe-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve documents shared in a team: common mistakes and how to avoid them",
-      "words": 124,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-documentos-de-clientes-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve client documents: common mistakes and how to avoid them",
-      "words": 117,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-documentos-de-uso-recorrente-erros-comuns-e-como-evita-los/index.html",
@@ -16339,15 +16140,7 @@
     },
     {
       "file": "en/blog/como-melhorar-ferramentas-para-uso-em-celular-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve tools for phone use: common mistakes and how to avoid them",
-      "words": 93,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-fluxos-de-aprovacao-de-arquivos-erros-comuns-e-como-evita-los/index.html",
@@ -16463,15 +16256,7 @@
     },
     {
       "file": "en/blog/como-melhorar-imagens-de-portfolio-profissional-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve professional portfolio images: common mistakes and how to avoid them",
-      "words": 129,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-imagens-de-produtos-com-fundo-transparente-erros-comuns-e-como-evita-los/index.html",
@@ -18835,15 +18620,7 @@
     },
     {
       "file": "es/blog/como-melhorar-documentos-com-informacoes-financeiras-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar documentos con información financiera: errores comunes y cómo evitarlos",
-      "words": 110,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-documentos-com-ordem-de-leitura-erros-comuns-e-como-evita-los/index.html",
@@ -18851,27 +18628,11 @@
     },
     {
       "file": "es/blog/como-melhorar-documentos-compartilhados-em-equipe-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar documentos compartidos en equipo: errores comunes y cómo evitarlos",
-      "words": 115,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-documentos-de-clientes-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar documentos de clientes: errores comunes y cómo evitarlos",
-      "words": 108,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-documentos-de-uso-recorrente-erros-comuns-e-como-evita-los/index.html",
@@ -18975,15 +18736,7 @@
     },
     {
       "file": "es/blog/como-melhorar-ferramentas-para-uso-em-celular-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar herramientas para uso en el móvil: errores comunes y cómo evitarlos",
-      "words": 90,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-fluxos-de-aprovacao-de-arquivos-erros-comuns-e-como-evita-los/index.html",
@@ -19099,15 +18852,7 @@
     },
     {
       "file": "es/blog/como-melhorar-imagens-de-portfolio-profissional-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar imágenes de portafolio profesional: errores comunes y cómo evitarlos",
-      "words": 120,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-imagens-de-produtos-com-fundo-transparente-erros-comuns-e-como-evita-los/index.html",
@@ -21570,15 +21315,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-documentos-com-informacoes-financeiras-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进包含财务信息的文档：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-documentos-com-ordem-de-leitura-erros-comuns-e-como-evita-los/index.html",
@@ -21586,27 +21323,11 @@
     },
     {
       "file": "zh/blog/como-melhorar-documentos-compartilhados-em-equipe-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进在团队中共享的文档：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-documentos-de-clientes-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进客户文档：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-documentos-de-uso-recorrente-erros-comuns-e-como-evita-los/index.html",
@@ -21710,15 +21431,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-ferramentas-para-uso-em-celular-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进面向手机使用的工具：常见错误及如何避免",
-      "words": 17,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-fluxos-de-aprovacao-de-arquivos-erros-comuns-e-como-evita-los/index.html",
@@ -21834,15 +21547,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-imagens-de-portfolio-profissional-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进职业作品集图片：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-imagens-de-produtos-com-fundo-transparente-erros-comuns-e-como-evita-los/index.html",

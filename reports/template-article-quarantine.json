@@ -1,26 +1,11 @@
 {
-  "generatedAt": "2026-12-31T20:25:18.465Z",
+  "generatedAt": "2026-12-31T21:59:23.094Z",
   "rule": "Slug termina em -criterios-para-escolher-a-melhor-solucao, exceto artigos consolidados reescritos com marcador ANTROLAB-CONSOLIDADO e 800+ palavras visiveis",
-  "quarantinedCount": 90,
+  "quarantinedCount": 85,
   "pages": [
     {
       "slug": "como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-documentos-com-informacoes-financeiras-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-documentos-com-informacoes-financeiras-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-documentos-compartilhados-em-equipe-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-documentos-compartilhados-em-equipe-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-documentos-de-clientes-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-documentos-de-clientes-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
@@ -49,11 +34,6 @@
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
-      "slug": "como-escolher-ferramentas-para-uso-em-celular-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-ferramentas-para-uso-em-celular-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
       "slug": "como-escolher-formatadores-de-texto-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-formatadores-de-texto-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
@@ -66,11 +46,6 @@
     {
       "slug": "como-escolher-geradores-de-qr-code-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-geradores-de-qr-code-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-imagens-de-portfolio-profissional-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-imagens-de-portfolio-profissional-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
