@@ -1,6 +1,6 @@
 {
   "scanned": 2587,
-  "changed": 117,
+  "changed": 115,
   "articles": [
     {
       "file": "blog/007-first-light-guia-jogo-james-bond/index.html",
@@ -3614,27 +3614,21 @@
     },
     {
       "file": "blog/como-escolher-icones-acompanhados-de-texto-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher ícones acompanhados de texto: critérios para escolher a melhor solução",
-      "words": 153,
+      "title": "Ícone com texto: quando rotular e como nomear",
+      "words": 1090,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-imagens-acima-da-dobra-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher imagens acima da dobra: critérios para escolher a melhor solução",
-      "words": 154,
+      "title": "Imagem acima da dobra: prioridade sem travar o LCP",
+      "words": 1065,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-imagens-de-capa-para-redes-sociais-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -4062,15 +4056,12 @@
     },
     {
       "file": "blog/como-escolher-paragrafos-para-leitura-em-telas-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher parágrafos para leitura em telas: critérios para escolher a melhor solução",
-      "words": 152,
+      "title": "Parágrafos para leitura em tela: tamanho e espaçamento",
+      "words": 1105,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-pastas-de-estudos-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -4130,15 +4121,12 @@
     },
     {
       "file": "blog/como-escolher-planejamento-de-conteudo-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher planejamento de conteúdo: critérios para escolher a melhor solução",
-      "words": 148,
+      "title": "Planejamento de conteúdo: calendário que você cumpre",
+      "words": 1191,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-planejamento-semanal-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -4327,15 +4315,12 @@
     },
     {
       "file": "blog/como-escolher-qr-codes-em-vitrines-comerciais-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher QR Codes em vitrines comerciais: critérios para escolher a melhor solução",
-      "words": 158,
+      "title": "QR Code em vitrine: tamanho, vidro e chamada certa",
+      "words": 1153,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-qr-codes-para-avaliacoes-de-clientes-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -5334,27 +5319,11 @@
     },
     {
       "file": "blog/como-melhorar-icones-acompanhados-de-texto-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar ícones acompanhados de texto: erros comuns e como evitá-los",
-      "words": 149,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-imagens-acima-da-dobra-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar imagens acima da dobra: erros comuns e como evitá-los",
-      "words": 148,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-imagens-de-capa-para-redes-sociais-erros-comuns-e-como-evita-los/index.html",
@@ -5745,15 +5714,7 @@
     },
     {
       "file": "blog/como-melhorar-paragrafos-para-leitura-em-telas-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar parágrafos para leitura em telas: erros comuns e como evitá-los",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-pastas-de-estudos-erros-comuns-e-como-evita-los/index.html",
@@ -5808,15 +5769,7 @@
     },
     {
       "file": "blog/como-melhorar-planejamento-de-conteudo-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar planejamento de conteúdo: erros comuns e como evitá-los",
-      "words": 142,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-planejamento-semanal-erros-comuns-e-como-evita-los/index.html",
@@ -5948,15 +5901,7 @@
     },
     {
       "file": "blog/como-melhorar-qr-codes-em-vitrines-comerciais-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar QR Codes em vitrines comerciais: erros comuns e como evitá-los",
-      "words": 153,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-qr-codes-para-avaliacoes-de-clientes-erros-comuns-e-como-evita-los/index.html",
@@ -6895,27 +6840,11 @@
     },
     {
       "file": "blog/como-organizar-icones-acompanhados-de-texto-passo-a-passo/index.html",
-      "title": "Como organizar ícones acompanhados de texto: passo a passo",
-      "words": 149,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-imagens-acima-da-dobra-passo-a-passo/index.html",
-      "title": "Como organizar imagens acima da dobra: passo a passo",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-imagens-de-capa-para-redes-sociais-passo-a-passo/index.html",
@@ -7306,15 +7235,7 @@
     },
     {
       "file": "blog/como-organizar-paragrafos-para-leitura-em-telas-passo-a-passo/index.html",
-      "title": "Como organizar parágrafos para leitura em telas: passo a passo",
-      "words": 150,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-pastas-de-estudos-passo-a-passo/index.html",
@@ -7369,15 +7290,7 @@
     },
     {
       "file": "blog/como-organizar-planejamento-de-conteudo-passo-a-passo/index.html",
-      "title": "Como organizar planejamento de conteúdo: passo a passo",
-      "words": 140,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-planejamento-semanal-passo-a-passo/index.html",
@@ -7509,15 +7422,7 @@
     },
     {
       "file": "blog/como-organizar-qr-codes-em-vitrines-comerciais-passo-a-passo/index.html",
-      "title": "Como organizar QR Codes em vitrines comerciais: passo a passo",
-      "words": 149,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-qr-codes-para-avaliacoes-de-clientes-passo-a-passo/index.html",
@@ -8445,27 +8350,11 @@
     },
     {
       "file": "blog/como-preparar-icones-acompanhados-de-texto-um-guia-pratico/index.html",
-      "title": "Como preparar ícones acompanhados de texto: um guia prático",
-      "words": 138,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-imagens-acima-da-dobra-um-guia-pratico/index.html",
-      "title": "Como preparar imagens acima da dobra: um guia prático",
-      "words": 140,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-imagens-de-capa-para-redes-sociais-um-guia-pratico/index.html",
@@ -8856,15 +8745,7 @@
     },
     {
       "file": "blog/como-preparar-paragrafos-para-leitura-em-telas-um-guia-pratico/index.html",
-      "title": "Como preparar parágrafos para leitura em telas: um guia prático",
-      "words": 142,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-pastas-de-estudos-um-guia-pratico/index.html",
@@ -8919,15 +8800,7 @@
     },
     {
       "file": "blog/como-preparar-planejamento-de-conteudo-um-guia-pratico/index.html",
-      "title": "Como preparar planejamento de conteúdo: um guia prático",
-      "words": 132,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-planejamento-semanal-um-guia-pratico/index.html",
@@ -9059,15 +8932,7 @@
     },
     {
       "file": "blog/como-preparar-qr-codes-em-vitrines-comerciais-um-guia-pratico/index.html",
-      "title": "Como preparar QR Codes em vitrines comerciais: um guia prático",
-      "words": 143,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-qr-codes-para-avaliacoes-de-clientes-um-guia-pratico/index.html",
@@ -10028,27 +9893,11 @@
     },
     {
       "file": "blog/como-revisar-icones-acompanhados-de-texto-checklist-de-qualidade/index.html",
-      "title": "Como revisar ícones acompanhados de texto: checklist de qualidade",
-      "words": 150,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-imagens-acima-da-dobra-checklist-de-qualidade/index.html",
-      "title": "Como revisar imagens acima da dobra: checklist de qualidade",
-      "words": 152,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-imagens-de-capa-para-redes-sociais-checklist-de-qualidade/index.html",
@@ -10439,15 +10288,7 @@
     },
     {
       "file": "blog/como-revisar-paragrafos-para-leitura-em-telas-checklist-de-qualidade/index.html",
-      "title": "Como revisar parágrafos para leitura em telas: checklist de qualidade",
-      "words": 151,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-pastas-de-estudos-checklist-de-qualidade/index.html",
@@ -10502,15 +10343,7 @@
     },
     {
       "file": "blog/como-revisar-planejamento-de-conteudo-checklist-de-qualidade/index.html",
-      "title": "Como revisar planejamento de conteúdo: checklist de qualidade",
-      "words": 140,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-planejamento-semanal-checklist-de-qualidade/index.html",
@@ -10642,15 +10475,7 @@
     },
     {
       "file": "blog/como-revisar-qr-codes-em-vitrines-comerciais-checklist-de-qualidade/index.html",
-      "title": "Como revisar QR Codes em vitrines comerciais: checklist de qualidade",
-      "words": 148,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-qr-codes-para-avaliacoes-de-clientes-checklist-de-qualidade/index.html",
@@ -16626,27 +16451,11 @@
     },
     {
       "file": "en/blog/como-melhorar-icones-acompanhados-de-texto-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve icons accompanied by text: common mistakes and how to avoid them",
-      "words": 123,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-imagens-acima-da-dobra-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve above-the-fold images: common mistakes and how to avoid them",
-      "words": 125,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-imagens-de-capa-para-redes-sociais-erros-comuns-e-como-evita-los/index.html",
@@ -19278,27 +19087,11 @@
     },
     {
       "file": "es/blog/como-melhorar-icones-acompanhados-de-texto-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar iconos acompañados de texto: errores comunes y cómo evitarlos",
-      "words": 120,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-imagens-acima-da-dobra-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar imágenes en la primera pantalla: errores comunes y cómo evitarlos",
-      "words": 116,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-imagens-de-capa-para-redes-sociais-erros-comuns-e-como-evita-los/index.html",
@@ -22029,27 +21822,11 @@
     },
     {
       "file": "zh/blog/como-melhorar-icones-acompanhados-de-texto-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进配有文字的图标：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-imagens-acima-da-dobra-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进首屏图片：常见错误及如何避免",
-      "words": 20,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-imagens-de-capa-para-redes-sociais-erros-comuns-e-como-evita-los/index.html",

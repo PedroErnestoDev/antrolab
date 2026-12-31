@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31T18:29:49.613Z",
+  "generatedAt": "2026-12-31T20:25:18.465Z",
   "rule": "Slug termina em -criterios-para-escolher-a-melhor-solucao, exceto artigos consolidados reescritos com marcador ANTROLAB-CONSOLIDADO e 800+ palavras visiveis",
-  "quarantinedCount": 95,
+  "quarantinedCount": 90,
   "pages": [
     {
       "slug": "como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao",
@@ -66,16 +66,6 @@
     {
       "slug": "como-escolher-geradores-de-qr-code-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-geradores-de-qr-code-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-icones-acompanhados-de-texto-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-icones-acompanhados-de-texto-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-imagens-acima-da-dobra-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-imagens-acima-da-dobra-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
@@ -229,11 +219,6 @@
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
-      "slug": "como-escolher-paragrafos-para-leitura-em-telas-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-paragrafos-para-leitura-em-telas-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
       "slug": "como-escolher-pastas-de-estudos-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-pastas-de-estudos-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
@@ -251,11 +236,6 @@
     {
       "slug": "como-escolher-permissoes-de-arquivos-na-nuvem-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-permissoes-de-arquivos-na-nuvem-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-planejamento-de-conteudo-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-planejamento-de-conteudo-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
@@ -291,11 +271,6 @@
     {
       "slug": "como-escolher-qr-codes-em-locais-publicos-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-qr-codes-em-locais-publicos-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-qr-codes-em-vitrines-comerciais-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-qr-codes-em-vitrines-comerciais-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
