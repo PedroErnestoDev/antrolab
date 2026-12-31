@@ -1,26 +1,11 @@
 {
-  "generatedAt": "2026-12-31T13:46:59.535Z",
+  "generatedAt": "2026-12-31T18:29:49.613Z",
   "rule": "Slug termina em -criterios-para-escolher-a-melhor-solucao, exceto artigos consolidados reescritos com marcador ANTROLAB-CONSOLIDADO e 800+ palavras visiveis",
-  "quarantinedCount": 100,
+  "quarantinedCount": 95,
   "pages": [
     {
       "slug": "como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-copias-de-seguranca-pessoais-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-copias-de-seguranca-pessoais-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-documentos-antes-de-compartilhar-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-documentos-antes-de-compartilhar-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-documentos-com-imagens-incorporadas-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-documentos-com-imagens-incorporadas-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
@@ -64,11 +49,6 @@
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
-      "slug": "como-escolher-ferramentas-para-trabalho-remoto-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-ferramentas-para-trabalho-remoto-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
       "slug": "como-escolher-ferramentas-para-uso-em-celular-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-ferramentas-para-uso-em-celular-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
@@ -96,11 +76,6 @@
     {
       "slug": "como-escolher-imagens-acima-da-dobra-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-imagens-acima-da-dobra-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-imagens-de-capa-para-redes-sociais-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-imagens-de-capa-para-redes-sociais-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {

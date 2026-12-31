@@ -1,6 +1,6 @@
 {
   "scanned": 2587,
-  "changed": 121,
+  "changed": 117,
   "articles": [
     {
       "file": "blog/007-first-light-guia-jogo-james-bond/index.html",
@@ -3133,15 +3133,12 @@
     },
     {
       "file": "blog/como-escolher-copias-de-seguranca-pessoais-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher cópias de segurança pessoais: critérios para escolher a melhor solução",
-      "words": 145,
+      "title": "Cópia de segurança pessoal: regra 3-2-1 sem complicar",
+      "words": 1160,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-curriculos-e-cartas-de-apresentacao-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3192,15 +3189,12 @@
     },
     {
       "file": "blog/como-escolher-documentos-antes-de-compartilhar-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher documentos antes de compartilhar: critérios para escolher a melhor solução",
-      "words": 145,
+      "title": "Antes de compartilhar documento: o que limpar",
+      "words": 1144,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-documentos-colaborativos-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3222,15 +3216,12 @@
     },
     {
       "file": "blog/como-escolher-documentos-com-imagens-incorporadas-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher documentos com imagens incorporadas: critérios para escolher a melhor solução",
-      "words": 142,
+      "title": "Documento com imagens: leve sem perder nitidez",
+      "words": 1220,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-documentos-com-informacoes-financeiras-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3420,15 +3411,12 @@
     },
     {
       "file": "blog/como-escolher-ferramentas-para-trabalho-remoto-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher ferramentas para trabalho remoto: critérios para escolher a melhor solução",
-      "words": 153,
+      "title": "Ferramentas de trabalho remoto: kit enxuto por função",
+      "words": 1161,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-ferramentas-para-uso-em-celular-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3650,15 +3638,12 @@
     },
     {
       "file": "blog/como-escolher-imagens-de-capa-para-redes-sociais-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher imagens de capa para redes sociais: critérios para escolher a melhor solução",
-      "words": 150,
+      "title": "Imagem de capa nas redes sociais: tamanhos certos",
+      "words": 1188,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-imagens-de-portfolio-profissional-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -5057,15 +5042,7 @@
     },
     {
       "file": "blog/como-melhorar-copias-de-seguranca-pessoais-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar cópias de segurança pessoais: erros comuns e como evitá-los",
-      "words": 142,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-curriculos-e-cartas-de-apresentacao-erros-comuns-e-como-evita-los/index.html",
@@ -5089,15 +5066,7 @@
     },
     {
       "file": "blog/como-melhorar-documentos-antes-de-compartilhar-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar documentos antes de compartilhar: erros comuns e como evitá-los",
-      "words": 140,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-documentos-colaborativos-erros-comuns-e-como-evita-los/index.html",
@@ -5109,15 +5078,7 @@
     },
     {
       "file": "blog/como-melhorar-documentos-com-imagens-incorporadas-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar documentos com imagens incorporadas: erros comuns e como evitá-los",
-      "words": 139,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-documentos-com-informacoes-financeiras-erros-comuns-e-como-evita-los/index.html",
@@ -5257,15 +5218,7 @@
     },
     {
       "file": "blog/como-melhorar-ferramentas-para-trabalho-remoto-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar ferramentas para trabalho remoto: erros comuns e como evitá-los",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-ferramentas-para-uso-em-celular-erros-comuns-e-como-evita-los/index.html",
@@ -5405,15 +5358,7 @@
     },
     {
       "file": "blog/como-melhorar-imagens-de-capa-para-redes-sociais-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar imagens de capa para redes sociais: erros comuns e como evitá-los",
-      "words": 144,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-imagens-de-portfolio-profissional-erros-comuns-e-como-evita-los/index.html",
@@ -6658,15 +6603,7 @@
     },
     {
       "file": "blog/como-organizar-copias-de-seguranca-pessoais-passo-a-passo/index.html",
-      "title": "Como organizar cópias de segurança pessoais: passo a passo",
-      "words": 142,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-curriculos-e-cartas-de-apresentacao-passo-a-passo/index.html",
@@ -6690,15 +6627,7 @@
     },
     {
       "file": "blog/como-organizar-documentos-antes-de-compartilhar-passo-a-passo/index.html",
-      "title": "Como organizar documentos antes de compartilhar: passo a passo",
-      "words": 140,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-documentos-colaborativos-passo-a-passo/index.html",
@@ -6710,15 +6639,7 @@
     },
     {
       "file": "blog/como-organizar-documentos-com-imagens-incorporadas-passo-a-passo/index.html",
-      "title": "Como organizar documentos com imagens incorporadas: passo a passo",
-      "words": 139,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-documentos-com-informacoes-financeiras-passo-a-passo/index.html",
@@ -6858,15 +6779,7 @@
     },
     {
       "file": "blog/como-organizar-ferramentas-para-trabalho-remoto-passo-a-passo/index.html",
-      "title": "Como organizar ferramentas para trabalho remoto: passo a passo",
-      "words": 149,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-ferramentas-para-uso-em-celular-passo-a-passo/index.html",
@@ -7006,15 +6919,7 @@
     },
     {
       "file": "blog/como-organizar-imagens-de-capa-para-redes-sociais-passo-a-passo/index.html",
-      "title": "Como organizar imagens de capa para redes sociais: passo a passo",
-      "words": 149,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-imagens-de-portfolio-profissional-passo-a-passo/index.html",
@@ -8248,15 +8153,7 @@
     },
     {
       "file": "blog/como-preparar-copias-de-seguranca-pessoais-um-guia-pratico/index.html",
-      "title": "Como preparar cópias de segurança pessoais: um guia prático",
-      "words": 130,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-curriculos-e-cartas-de-apresentacao-um-guia-pratico/index.html",
@@ -8280,15 +8177,7 @@
     },
     {
       "file": "blog/como-preparar-documentos-antes-de-compartilhar-um-guia-pratico/index.html",
-      "title": "Como preparar documentos antes de compartilhar: um guia prático",
-      "words": 130,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-documentos-colaborativos-um-guia-pratico/index.html",
@@ -8300,15 +8189,7 @@
     },
     {
       "file": "blog/como-preparar-documentos-com-imagens-incorporadas-um-guia-pratico/index.html",
-      "title": "Como preparar documentos com imagens incorporadas: um guia prático",
-      "words": 127,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-documentos-com-informacoes-financeiras-um-guia-pratico/index.html",
@@ -8448,15 +8329,7 @@
     },
     {
       "file": "blog/como-preparar-ferramentas-para-trabalho-remoto-um-guia-pratico/index.html",
-      "title": "Como preparar ferramentas para trabalho remoto: um guia prático",
-      "words": 139,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-ferramentas-para-uso-em-celular-um-guia-pratico/index.html",
@@ -8596,15 +8469,7 @@
     },
     {
       "file": "blog/como-preparar-imagens-de-capa-para-redes-sociais-um-guia-pratico/index.html",
-      "title": "Como preparar imagens de capa para redes sociais: um guia prático",
-      "words": 142,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-imagens-de-portfolio-profissional-um-guia-pratico/index.html",
@@ -9871,15 +9736,7 @@
     },
     {
       "file": "blog/como-revisar-copias-de-seguranca-pessoais-checklist-de-qualidade/index.html",
-      "title": "Como revisar cópias de segurança pessoais: checklist de qualidade",
-      "words": 142,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-curriculos-e-cartas-de-apresentacao-checklist-de-qualidade/index.html",
@@ -9903,15 +9760,7 @@
     },
     {
       "file": "blog/como-revisar-documentos-antes-de-compartilhar-checklist-de-qualidade/index.html",
-      "title": "Como revisar documentos antes de compartilhar: checklist de qualidade",
-      "words": 141,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-documentos-colaborativos-checklist-de-qualidade/index.html",
@@ -9923,15 +9772,7 @@
     },
     {
       "file": "blog/como-revisar-documentos-com-imagens-incorporadas-checklist-de-qualidade/index.html",
-      "title": "Como revisar documentos com imagens incorporadas: checklist de qualidade",
-      "words": 136,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-documentos-com-informacoes-financeiras-checklist-de-qualidade/index.html",
@@ -10071,15 +9912,7 @@
     },
     {
       "file": "blog/como-revisar-ferramentas-para-trabalho-remoto-checklist-de-qualidade/index.html",
-      "title": "Como revisar ferramentas para trabalho remoto: checklist de qualidade",
-      "words": 142,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-ferramentas-para-uso-em-celular-checklist-de-qualidade/index.html",
@@ -10219,15 +10052,7 @@
     },
     {
       "file": "blog/como-revisar-imagens-de-capa-para-redes-sociais-checklist-de-qualidade/index.html",
-      "title": "Como revisar imagens de capa para redes sociais: checklist de qualidade",
-      "words": 155,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-imagens-de-portfolio-profissional-checklist-de-qualidade/index.html",
@@ -16509,15 +16334,7 @@
     },
     {
       "file": "en/blog/como-melhorar-copias-de-seguranca-pessoais-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve personal backups: common mistakes and how to avoid them",
-      "words": 96,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-curriculos-e-cartas-de-apresentacao-erros-comuns-e-como-evita-los/index.html",
@@ -16541,15 +16358,7 @@
     },
     {
       "file": "en/blog/como-melhorar-documentos-antes-de-compartilhar-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve documents before sharing: common mistakes and how to avoid them",
-      "words": 122,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-documentos-colaborativos-erros-comuns-e-como-evita-los/index.html",
@@ -16561,15 +16370,7 @@
     },
     {
       "file": "en/blog/como-melhorar-documentos-com-imagens-incorporadas-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve documents with embedded images: common mistakes and how to avoid them",
-      "words": 125,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-documentos-com-informacoes-financeiras-erros-comuns-e-como-evita-los/index.html",
@@ -16709,15 +16510,7 @@
     },
     {
       "file": "en/blog/como-melhorar-ferramentas-para-trabalho-remoto-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve tools for remote work: common mistakes and how to avoid them",
-      "words": 116,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-ferramentas-para-uso-em-celular-erros-comuns-e-como-evita-los/index.html",
@@ -16857,15 +16650,7 @@
     },
     {
       "file": "en/blog/como-melhorar-imagens-de-capa-para-redes-sociais-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve cover images for social media: common mistakes and how to avoid them",
-      "words": 125,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-imagens-de-portfolio-profissional-erros-comuns-e-como-evita-los/index.html",
@@ -19201,15 +18986,7 @@
     },
     {
       "file": "es/blog/como-melhorar-copias-de-seguranca-pessoais-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar las copias de seguridad personales: errores comunes y cómo evitarlos",
-      "words": 83,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-curriculos-e-cartas-de-apresentacao-erros-comuns-e-como-evita-los/index.html",
@@ -19233,15 +19010,7 @@
     },
     {
       "file": "es/blog/como-melhorar-documentos-antes-de-compartilhar-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar documentos antes de compartir: errores comunes y cómo evitarlos",
-      "words": 117,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-documentos-colaborativos-erros-comuns-e-como-evita-los/index.html",
@@ -19253,15 +19022,7 @@
     },
     {
       "file": "es/blog/como-melhorar-documentos-com-imagens-incorporadas-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar documentos con imágenes incorporadas: errores comunes y cómo evitarlos",
-      "words": 112,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-documentos-com-informacoes-financeiras-erros-comuns-e-como-evita-los/index.html",
@@ -19401,15 +19162,7 @@
     },
     {
       "file": "es/blog/como-melhorar-ferramentas-para-trabalho-remoto-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar herramientas para trabajo remoto: errores comunes y cómo evitarlos",
-      "words": 121,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-ferramentas-para-uso-em-celular-erros-comuns-e-como-evita-los/index.html",
@@ -19549,15 +19302,7 @@
     },
     {
       "file": "es/blog/como-melhorar-imagens-de-capa-para-redes-sociais-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar imágenes de portada para redes sociales: errores comunes y cómo evitarlos",
-      "words": 118,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-imagens-de-portfolio-profissional-erros-comuns-e-como-evita-los/index.html",
@@ -21992,15 +21737,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-copias-de-seguranca-pessoais-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进个人备份：常见错误及如何避免",
-      "words": 19,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-curriculos-e-cartas-de-apresentacao-erros-comuns-e-como-evita-los/index.html",
@@ -22024,15 +21761,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-documentos-antes-de-compartilhar-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进分享前的文档：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-documentos-colaborativos-erros-comuns-e-como-evita-los/index.html",
@@ -22044,15 +21773,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-documentos-com-imagens-incorporadas-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进带有嵌入图片的文档：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-documentos-com-informacoes-financeiras-erros-comuns-e-como-evita-los/index.html",
@@ -22192,15 +21913,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-ferramentas-para-trabalho-remoto-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进面向远程办公的工具：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-ferramentas-para-uso-em-celular-erros-comuns-e-como-evita-los/index.html",
@@ -22340,15 +22053,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-imagens-de-capa-para-redes-sociais-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进社交媒体封面图片：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-imagens-de-portfolio-profissional-erros-comuns-e-como-evita-los/index.html",
