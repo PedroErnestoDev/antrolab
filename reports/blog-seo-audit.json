@@ -2,24 +2,24 @@
   "summary": {
     "articlePagesScanned": 1663,
     "issueCounts": {
-      "thin-content-review": 1006,
-      "description-length": 99,
-      "article-content-missing": 524,
-      "no-images-review": 593,
-      "no-internal-blog-links": 524,
-      "missing-description": 436,
-      "canonical-mismatch": 436,
+      "thin-content-review": 1001,
+      "description-length": 93,
+      "article-content-missing": 544,
+      "no-images-review": 608,
+      "no-internal-blog-links": 544,
+      "missing-description": 456,
+      "canonical-mismatch": 456,
       "duplicate-title": 1,
-      "duplicate-description": 30,
+      "duplicate-description": 29,
       "duplicate-body": 1
     },
-    "noindexPages": 727,
+    "noindexPages": 742,
     "pagesMissingFromSitemap": 0,
-    "noindexPagesCorrectlyExcludedFromSitemap": 727,
-    "pagesWithImages": 936,
-    "pagesBelow250Words": 1006,
+    "noindexPagesCorrectlyExcludedFromSitemap": 742,
+    "pagesWithImages": 921,
+    "pagesBelow250Words": 1001,
     "duplicateTitleGroups": 1,
-    "duplicateDescriptionGroups": 30,
+    "duplicateDescriptionGroups": 29,
     "duplicateBodyGroups": 1
   },
   "issues": [
@@ -651,24 +651,6 @@
       "url": "/blog/como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao/"
     },
     {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-documentos-fiscais-digitais-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-documentos-fiscais-digitais-criterios-para-escolher-a-melhor-solucao/",
-      "words": 144
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-documentos-para-impressao-domestica-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-documentos-para-impressao-domestica-criterios-para-escolher-a-melhor-solucao/",
-      "words": 147
-    },
-    {
       "type": "description-length",
       "url": "/blog/como-escolher-documentos-pdf-para-envio-por-e-mail-criterios-para-escolher-a-melhor-solucao/",
       "length": 66
@@ -694,29 +676,6 @@
     {
       "type": "thin-content-review",
       "url": "/blog/como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao/",
-      "words": 149
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-geradores-de-qr-code-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-geradores-de-qr-code-criterios-para-escolher-a-melhor-solucao/",
-      "words": 146
-    },
-    {
-      "type": "description-length",
-      "url": "/blog/como-escolher-imagens-panoramicas-para-paginas-criterios-para-escolher-a-melhor-solucao/",
-      "length": 68
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-imagens-panoramicas-para-paginas-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-imagens-panoramicas-para-paginas-criterios-para-escolher-a-melhor-solucao/",
       "words": 149
     },
     {
@@ -810,15 +769,6 @@
       "type": "thin-content-review",
       "url": "/blog/como-escolher-links-descritivos-em-sites-criterios-para-escolher-a-melhor-solucao/",
       "words": 153
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-links-encurtados-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-links-encurtados-criterios-para-escolher-a-melhor-solucao/",
-      "words": 151
     },
     {
       "type": "no-images-review",
@@ -2926,14 +2876,56 @@
       "url": "/blog/como-melhorar-documentos-digitalizados-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-documentos-fiscais-digitais-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-documentos-fiscais-digitais-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-fiscais-digitais-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-documentos-fiscais-digitais-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-documentos-fiscais-digitais-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-documentos-fiscais-digitais-erros-comuns-e-como-evita-los/",
-      "words": 134
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-documentos-fiscais-digitais-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-documentos-para-impressao-domestica-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-documentos-para-impressao-domestica-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-para-impressao-domestica-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-documentos-para-impressao-domestica-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-documentos-para-impressao-domestica-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-documentos-para-impressao-domestica-erros-comuns-e-como-evita-los/",
-      "words": 146
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-documentos-para-impressao-domestica-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "missing-description",
@@ -3647,9 +3639,30 @@
       "url": "/blog/como-melhorar-fotos-para-paginas-de-servicos-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-geradores-de-qr-code-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-geradores-de-qr-code-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-geradores-de-qr-code-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-geradores-de-qr-code-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-geradores-de-qr-code-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-geradores-de-qr-code-erros-comuns-e-como-evita-los/",
-      "words": 141
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-geradores-de-qr-code-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "missing-description",
@@ -3808,9 +3821,30 @@
       "url": "/blog/como-melhorar-imagens-em-paginas-responsivas-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-imagens-panoramicas-para-paginas-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-imagens-panoramicas-para-paginas-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-panoramicas-para-paginas-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-imagens-panoramicas-para-paginas-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-imagens-panoramicas-para-paginas-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-imagens-panoramicas-para-paginas-erros-comuns-e-como-evita-los/",
-      "words": 143
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-imagens-panoramicas-para-paginas-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "description-length",
@@ -3972,14 +4006,30 @@
       "words": 149
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-links-encurtados-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-melhorar-links-encurtados-erros-comuns-e-como-evita-los/",
-      "length": 67
+      "canonical": "https://antrolab.com.br/blog/como-escolher-links-encurtados-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-links-encurtados-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-links-encurtados-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-links-encurtados-erros-comuns-e-como-evita-los/",
-      "words": 146
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-links-encurtados-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "missing-description",
@@ -6544,19 +6594,56 @@
       "url": "/blog/como-organizar-documentos-digitalizados-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-documentos-fiscais-digitais-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-documentos-fiscais-digitais-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-fiscais-digitais-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-documentos-fiscais-digitais-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-documentos-fiscais-digitais-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-documentos-fiscais-digitais-passo-a-passo/",
-      "words": 135
+      "words": 0
     },
     {
-      "type": "description-length",
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-documentos-fiscais-digitais-passo-a-passo/"
+    },
+    {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-documentos-para-impressao-domestica-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-organizar-documentos-para-impressao-domestica-passo-a-passo/",
-      "length": 65
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-para-impressao-domestica-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-documentos-para-impressao-domestica-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-documentos-para-impressao-domestica-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-documentos-para-impressao-domestica-passo-a-passo/",
-      "words": 143
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-documentos-para-impressao-domestica-passo-a-passo/"
     },
     {
       "type": "missing-description",
@@ -7275,9 +7362,30 @@
       "url": "/blog/como-organizar-fotos-para-paginas-de-servicos-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-geradores-de-qr-code-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-geradores-de-qr-code-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-geradores-de-qr-code-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-geradores-de-qr-code-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-geradores-de-qr-code-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-geradores-de-qr-code-passo-a-passo/",
-      "words": 139
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-geradores-de-qr-code-passo-a-passo/"
     },
     {
       "type": "missing-description",
@@ -7436,9 +7544,30 @@
       "url": "/blog/como-organizar-imagens-em-paginas-responsivas-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-imagens-panoramicas-para-paginas-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-imagens-panoramicas-para-paginas-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-panoramicas-para-paginas-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-imagens-panoramicas-para-paginas-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-imagens-panoramicas-para-paginas-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-imagens-panoramicas-para-paginas-passo-a-passo/",
-      "words": 141
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-imagens-panoramicas-para-paginas-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -7585,9 +7714,30 @@
       "words": 149
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-links-encurtados-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-links-encurtados-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-links-encurtados-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-links-encurtados-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-links-encurtados-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-links-encurtados-passo-a-passo/",
-      "words": 138
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-links-encurtados-passo-a-passo/"
     },
     {
       "type": "missing-description",
@@ -10172,19 +10322,56 @@
       "url": "/blog/como-preparar-documentos-digitalizados-um-guia-pratico/"
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-preparar-documentos-fiscais-digitais-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-preparar-documentos-fiscais-digitais-um-guia-pratico/",
-      "length": 69
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-fiscais-digitais-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-documentos-fiscais-digitais-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-documentos-fiscais-digitais-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-documentos-fiscais-digitais-um-guia-pratico/",
-      "words": 125
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-documentos-fiscais-digitais-um-guia-pratico/"
+    },
+    {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-documentos-para-impressao-domestica-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-documentos-para-impressao-domestica-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-para-impressao-domestica-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-documentos-para-impressao-domestica-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-documentos-para-impressao-domestica-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-documentos-para-impressao-domestica-um-guia-pratico/",
-      "words": 137
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-documentos-para-impressao-domestica-um-guia-pratico/"
     },
     {
       "type": "missing-description",
@@ -10898,14 +11085,30 @@
       "url": "/blog/como-preparar-fotos-para-paginas-de-servicos-um-guia-pratico/"
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-preparar-geradores-de-qr-code-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-preparar-geradores-de-qr-code-um-guia-pratico/",
-      "length": 65
+      "canonical": "https://antrolab.com.br/blog/como-escolher-geradores-de-qr-code-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-geradores-de-qr-code-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-geradores-de-qr-code-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-geradores-de-qr-code-um-guia-pratico/",
-      "words": 133
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-geradores-de-qr-code-um-guia-pratico/"
     },
     {
       "type": "missing-description",
@@ -11064,9 +11267,30 @@
       "url": "/blog/como-preparar-imagens-em-paginas-responsivas-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-imagens-panoramicas-para-paginas-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-imagens-panoramicas-para-paginas-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-panoramicas-para-paginas-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-imagens-panoramicas-para-paginas-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-imagens-panoramicas-para-paginas-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-imagens-panoramicas-para-paginas-um-guia-pratico/",
-      "words": 134
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-imagens-panoramicas-para-paginas-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -11213,9 +11437,30 @@
       "words": 138
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-links-encurtados-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-links-encurtados-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-links-encurtados-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-links-encurtados-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-links-encurtados-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-links-encurtados-um-guia-pratico/",
-      "words": 132
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-links-encurtados-um-guia-pratico/"
     },
     {
       "type": "missing-description",
@@ -13785,14 +14030,56 @@
       "url": "/blog/como-revisar-documentos-digitalizados-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-documentos-fiscais-digitais-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-documentos-fiscais-digitais-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-fiscais-digitais-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-documentos-fiscais-digitais-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-documentos-fiscais-digitais-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-documentos-fiscais-digitais-checklist-de-qualidade/",
-      "words": 128
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-documentos-fiscais-digitais-checklist-de-qualidade/"
+    },
+    {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-documentos-para-impressao-domestica-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-documentos-para-impressao-domestica-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-para-impressao-domestica-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-documentos-para-impressao-domestica-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-documentos-para-impressao-domestica-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-documentos-para-impressao-domestica-checklist-de-qualidade/",
-      "words": 139
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-documentos-para-impressao-domestica-checklist-de-qualidade/"
     },
     {
       "type": "missing-description",
@@ -14506,9 +14793,30 @@
       "url": "/blog/como-revisar-fotos-para-paginas-de-servicos-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-geradores-de-qr-code-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-geradores-de-qr-code-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-geradores-de-qr-code-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-geradores-de-qr-code-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-geradores-de-qr-code-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-geradores-de-qr-code-checklist-de-qualidade/",
-      "words": 136
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-geradores-de-qr-code-checklist-de-qualidade/"
     },
     {
       "type": "missing-description",
@@ -14667,9 +14975,30 @@
       "url": "/blog/como-revisar-imagens-em-paginas-responsivas-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-imagens-panoramicas-para-paginas-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-imagens-panoramicas-para-paginas-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-panoramicas-para-paginas-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-imagens-panoramicas-para-paginas-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-imagens-panoramicas-para-paginas-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-imagens-panoramicas-para-paginas-checklist-de-qualidade/",
-      "words": 143
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-imagens-panoramicas-para-paginas-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -14821,14 +15150,30 @@
       "words": 148
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-revisar-links-encurtados-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-revisar-links-encurtados-checklist-de-qualidade/",
-      "length": 67
+      "canonical": "https://antrolab.com.br/blog/como-escolher-links-encurtados-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-links-encurtados-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-links-encurtados-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-links-encurtados-checklist-de-qualidade/",
-      "words": 136
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-links-encurtados-checklist-de-qualidade/"
     },
     {
       "type": "missing-description",
@@ -16105,6 +16450,8 @@
         "/blog/como-melhorar-documentos-de-clientes-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-documentos-de-uso-recorrente-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-documentos-digitalizados-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-documentos-fiscais-digitais-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-documentos-para-impressao-domestica-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-documentos-pdf-acessiveis-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-entrega-de-trabalhos-academicos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-estrutura-de-artigos-longos-erros-comuns-e-como-evita-los/",
@@ -16133,16 +16480,19 @@
         "/blog/como-melhorar-fotos-para-documentos-academicos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotos-para-marketplaces-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotos-para-paginas-de-servicos-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-geradores-de-qr-code-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-icones-acompanhados-de-texto-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-imagens-acima-da-dobra-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-imagens-de-capa-para-redes-sociais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-imagens-de-portfolio-profissional-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-imagens-de-produtos-com-fundo-transparente-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-imagens-em-paginas-responsivas-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-imagens-panoramicas-para-paginas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-informacoes-em-capturas-de-tela-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-instrucoes-em-ferramentas-online-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-interfaces-para-dispositivos-moveis-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-legendas-para-redes-sociais-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-links-encurtados-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-links-internos-de-um-portal-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-listas-de-tarefas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-mensagens-profissionais-erros-comuns-e-como-evita-los/",
@@ -16236,6 +16586,8 @@
         "/blog/como-organizar-documentos-de-clientes-passo-a-passo/",
         "/blog/como-organizar-documentos-de-uso-recorrente-passo-a-passo/",
         "/blog/como-organizar-documentos-digitalizados-passo-a-passo/",
+        "/blog/como-organizar-documentos-fiscais-digitais-passo-a-passo/",
+        "/blog/como-organizar-documentos-para-impressao-domestica-passo-a-passo/",
         "/blog/como-organizar-documentos-pdf-acessiveis-passo-a-passo/",
         "/blog/como-organizar-entrega-de-trabalhos-academicos-passo-a-passo/",
         "/blog/como-organizar-estrutura-de-artigos-longos-passo-a-passo/",
@@ -16264,16 +16616,19 @@
         "/blog/como-organizar-fotos-para-documentos-academicos-passo-a-passo/",
         "/blog/como-organizar-fotos-para-marketplaces-passo-a-passo/",
         "/blog/como-organizar-fotos-para-paginas-de-servicos-passo-a-passo/",
+        "/blog/como-organizar-geradores-de-qr-code-passo-a-passo/",
         "/blog/como-organizar-icones-acompanhados-de-texto-passo-a-passo/",
         "/blog/como-organizar-imagens-acima-da-dobra-passo-a-passo/",
         "/blog/como-organizar-imagens-de-capa-para-redes-sociais-passo-a-passo/",
         "/blog/como-organizar-imagens-de-portfolio-profissional-passo-a-passo/",
         "/blog/como-organizar-imagens-de-produtos-com-fundo-transparente-passo-a-passo/",
         "/blog/como-organizar-imagens-em-paginas-responsivas-passo-a-passo/",
+        "/blog/como-organizar-imagens-panoramicas-para-paginas-passo-a-passo/",
         "/blog/como-organizar-informacoes-em-capturas-de-tela-passo-a-passo/",
         "/blog/como-organizar-instrucoes-em-ferramentas-online-passo-a-passo/",
         "/blog/como-organizar-interfaces-para-dispositivos-moveis-passo-a-passo/",
         "/blog/como-organizar-legendas-para-redes-sociais-passo-a-passo/",
+        "/blog/como-organizar-links-encurtados-passo-a-passo/",
         "/blog/como-organizar-links-internos-de-um-portal-passo-a-passo/",
         "/blog/como-organizar-listas-de-tarefas-passo-a-passo/",
         "/blog/como-organizar-mensagens-profissionais-passo-a-passo/",
@@ -16367,6 +16722,8 @@
         "/blog/como-preparar-documentos-de-clientes-um-guia-pratico/",
         "/blog/como-preparar-documentos-de-uso-recorrente-um-guia-pratico/",
         "/blog/como-preparar-documentos-digitalizados-um-guia-pratico/",
+        "/blog/como-preparar-documentos-fiscais-digitais-um-guia-pratico/",
+        "/blog/como-preparar-documentos-para-impressao-domestica-um-guia-pratico/",
         "/blog/como-preparar-documentos-pdf-acessiveis-um-guia-pratico/",
         "/blog/como-preparar-entrega-de-trabalhos-academicos-um-guia-pratico/",
         "/blog/como-preparar-estrutura-de-artigos-longos-um-guia-pratico/",
@@ -16395,16 +16752,19 @@
         "/blog/como-preparar-fotos-para-documentos-academicos-um-guia-pratico/",
         "/blog/como-preparar-fotos-para-marketplaces-um-guia-pratico/",
         "/blog/como-preparar-fotos-para-paginas-de-servicos-um-guia-pratico/",
+        "/blog/como-preparar-geradores-de-qr-code-um-guia-pratico/",
         "/blog/como-preparar-icones-acompanhados-de-texto-um-guia-pratico/",
         "/blog/como-preparar-imagens-acima-da-dobra-um-guia-pratico/",
         "/blog/como-preparar-imagens-de-capa-para-redes-sociais-um-guia-pratico/",
         "/blog/como-preparar-imagens-de-portfolio-profissional-um-guia-pratico/",
         "/blog/como-preparar-imagens-de-produtos-com-fundo-transparente-um-guia-pratico/",
         "/blog/como-preparar-imagens-em-paginas-responsivas-um-guia-pratico/",
+        "/blog/como-preparar-imagens-panoramicas-para-paginas-um-guia-pratico/",
         "/blog/como-preparar-informacoes-em-capturas-de-tela-um-guia-pratico/",
         "/blog/como-preparar-instrucoes-em-ferramentas-online-um-guia-pratico/",
         "/blog/como-preparar-interfaces-para-dispositivos-moveis-um-guia-pratico/",
         "/blog/como-preparar-legendas-para-redes-sociais-um-guia-pratico/",
+        "/blog/como-preparar-links-encurtados-um-guia-pratico/",
         "/blog/como-preparar-links-internos-de-um-portal-um-guia-pratico/",
         "/blog/como-preparar-listas-de-tarefas-um-guia-pratico/",
         "/blog/como-preparar-mensagens-profissionais-um-guia-pratico/",
@@ -16498,6 +16858,8 @@
         "/blog/como-revisar-documentos-de-clientes-checklist-de-qualidade/",
         "/blog/como-revisar-documentos-de-uso-recorrente-checklist-de-qualidade/",
         "/blog/como-revisar-documentos-digitalizados-checklist-de-qualidade/",
+        "/blog/como-revisar-documentos-fiscais-digitais-checklist-de-qualidade/",
+        "/blog/como-revisar-documentos-para-impressao-domestica-checklist-de-qualidade/",
         "/blog/como-revisar-documentos-pdf-acessiveis-checklist-de-qualidade/",
         "/blog/como-revisar-entrega-de-trabalhos-academicos-checklist-de-qualidade/",
         "/blog/como-revisar-estrutura-de-artigos-longos-checklist-de-qualidade/",
@@ -16526,16 +16888,19 @@
         "/blog/como-revisar-fotos-para-documentos-academicos-checklist-de-qualidade/",
         "/blog/como-revisar-fotos-para-marketplaces-checklist-de-qualidade/",
         "/blog/como-revisar-fotos-para-paginas-de-servicos-checklist-de-qualidade/",
+        "/blog/como-revisar-geradores-de-qr-code-checklist-de-qualidade/",
         "/blog/como-revisar-icones-acompanhados-de-texto-checklist-de-qualidade/",
         "/blog/como-revisar-imagens-acima-da-dobra-checklist-de-qualidade/",
         "/blog/como-revisar-imagens-de-capa-para-redes-sociais-checklist-de-qualidade/",
         "/blog/como-revisar-imagens-de-portfolio-profissional-checklist-de-qualidade/",
         "/blog/como-revisar-imagens-de-produtos-com-fundo-transparente-checklist-de-qualidade/",
         "/blog/como-revisar-imagens-em-paginas-responsivas-checklist-de-qualidade/",
+        "/blog/como-revisar-imagens-panoramicas-para-paginas-checklist-de-qualidade/",
         "/blog/como-revisar-informacoes-em-capturas-de-tela-checklist-de-qualidade/",
         "/blog/como-revisar-instrucoes-em-ferramentas-online-checklist-de-qualidade/",
         "/blog/como-revisar-interfaces-para-dispositivos-moveis-checklist-de-qualidade/",
         "/blog/como-revisar-legendas-para-redes-sociais-checklist-de-qualidade/",
+        "/blog/como-revisar-links-encurtados-checklist-de-qualidade/",
         "/blog/como-revisar-links-internos-de-um-portal-checklist-de-qualidade/",
         "/blog/como-revisar-listas-de-tarefas-checklist-de-qualidade/",
         "/blog/como-revisar-mensagens-profissionais-checklist-de-qualidade/",
@@ -16595,23 +16960,6 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-escolher-documentos-para-impressao-domestica-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-manuais-tecnicos-em-pdf-criterios-para-escolher-a-melhor-solucao/"
-      ]
-    },
-    {
-      "type": "duplicate-description",
-      "urls": [
-        "/blog/como-escolher-geradores-de-qr-code-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-links-encurtados-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-qr-codes-para-eventos-presenciais-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-qr-codes-para-formularios-online-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-qr-codes-para-redes-wi-fi-criterios-para-escolher-a-melhor-solucao/"
-      ]
-    },
-    {
-      "type": "duplicate-description",
-      "urls": [
         "/blog/como-escolher-mensagens-de-erro-em-formularios-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-navegacao-por-teclado-em-sites-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-textos-alternativos-em-imagens-criterios-para-escolher-a-melhor-solucao/",
@@ -16644,6 +16992,14 @@
         "/blog/como-escolher-privacidade-em-ferramentas-digitais-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-servicos-digitais-sem-cadastro-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-utilitarios-para-estudantes-criterios-para-escolher-a-melhor-solucao/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
+        "/blog/como-escolher-qr-codes-para-eventos-presenciais-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-qr-codes-para-formularios-online-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-qr-codes-para-redes-wi-fi-criterios-para-escolher-a-melhor-solucao/"
       ]
     },
     {
@@ -16911,6 +17267,8 @@
         "/blog/como-melhorar-documentos-de-clientes-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-documentos-de-uso-recorrente-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-documentos-digitalizados-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-documentos-fiscais-digitais-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-documentos-para-impressao-domestica-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-documentos-pdf-acessiveis-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-entrega-de-trabalhos-academicos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-estrutura-de-artigos-longos-erros-comuns-e-como-evita-los/",
@@ -16939,16 +17297,19 @@
         "/blog/como-melhorar-fotos-para-documentos-academicos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotos-para-marketplaces-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotos-para-paginas-de-servicos-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-geradores-de-qr-code-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-icones-acompanhados-de-texto-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-imagens-acima-da-dobra-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-imagens-de-capa-para-redes-sociais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-imagens-de-portfolio-profissional-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-imagens-de-produtos-com-fundo-transparente-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-imagens-em-paginas-responsivas-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-imagens-panoramicas-para-paginas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-informacoes-em-capturas-de-tela-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-instrucoes-em-ferramentas-online-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-interfaces-para-dispositivos-moveis-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-legendas-para-redes-sociais-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-links-encurtados-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-links-internos-de-um-portal-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-listas-de-tarefas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-mensagens-profissionais-erros-comuns-e-como-evita-los/",
@@ -17042,6 +17403,8 @@
         "/blog/como-organizar-documentos-de-clientes-passo-a-passo/",
         "/blog/como-organizar-documentos-de-uso-recorrente-passo-a-passo/",
         "/blog/como-organizar-documentos-digitalizados-passo-a-passo/",
+        "/blog/como-organizar-documentos-fiscais-digitais-passo-a-passo/",
+        "/blog/como-organizar-documentos-para-impressao-domestica-passo-a-passo/",
         "/blog/como-organizar-documentos-pdf-acessiveis-passo-a-passo/",
         "/blog/como-organizar-entrega-de-trabalhos-academicos-passo-a-passo/",
         "/blog/como-organizar-estrutura-de-artigos-longos-passo-a-passo/",
@@ -17070,16 +17433,19 @@
         "/blog/como-organizar-fotos-para-documentos-academicos-passo-a-passo/",
         "/blog/como-organizar-fotos-para-marketplaces-passo-a-passo/",
         "/blog/como-organizar-fotos-para-paginas-de-servicos-passo-a-passo/",
+        "/blog/como-organizar-geradores-de-qr-code-passo-a-passo/",
         "/blog/como-organizar-icones-acompanhados-de-texto-passo-a-passo/",
         "/blog/como-organizar-imagens-acima-da-dobra-passo-a-passo/",
         "/blog/como-organizar-imagens-de-capa-para-redes-sociais-passo-a-passo/",
         "/blog/como-organizar-imagens-de-portfolio-profissional-passo-a-passo/",
         "/blog/como-organizar-imagens-de-produtos-com-fundo-transparente-passo-a-passo/",
         "/blog/como-organizar-imagens-em-paginas-responsivas-passo-a-passo/",
+        "/blog/como-organizar-imagens-panoramicas-para-paginas-passo-a-passo/",
         "/blog/como-organizar-informacoes-em-capturas-de-tela-passo-a-passo/",
         "/blog/como-organizar-instrucoes-em-ferramentas-online-passo-a-passo/",
         "/blog/como-organizar-interfaces-para-dispositivos-moveis-passo-a-passo/",
         "/blog/como-organizar-legendas-para-redes-sociais-passo-a-passo/",
+        "/blog/como-organizar-links-encurtados-passo-a-passo/",
         "/blog/como-organizar-links-internos-de-um-portal-passo-a-passo/",
         "/blog/como-organizar-listas-de-tarefas-passo-a-passo/",
         "/blog/como-organizar-mensagens-profissionais-passo-a-passo/",
@@ -17173,6 +17539,8 @@
         "/blog/como-preparar-documentos-de-clientes-um-guia-pratico/",
         "/blog/como-preparar-documentos-de-uso-recorrente-um-guia-pratico/",
         "/blog/como-preparar-documentos-digitalizados-um-guia-pratico/",
+        "/blog/como-preparar-documentos-fiscais-digitais-um-guia-pratico/",
+        "/blog/como-preparar-documentos-para-impressao-domestica-um-guia-pratico/",
         "/blog/como-preparar-documentos-pdf-acessiveis-um-guia-pratico/",
         "/blog/como-preparar-entrega-de-trabalhos-academicos-um-guia-pratico/",
         "/blog/como-preparar-estrutura-de-artigos-longos-um-guia-pratico/",
@@ -17201,16 +17569,19 @@
         "/blog/como-preparar-fotos-para-documentos-academicos-um-guia-pratico/",
         "/blog/como-preparar-fotos-para-marketplaces-um-guia-pratico/",
         "/blog/como-preparar-fotos-para-paginas-de-servicos-um-guia-pratico/",
+        "/blog/como-preparar-geradores-de-qr-code-um-guia-pratico/",
         "/blog/como-preparar-icones-acompanhados-de-texto-um-guia-pratico/",
         "/blog/como-preparar-imagens-acima-da-dobra-um-guia-pratico/",
         "/blog/como-preparar-imagens-de-capa-para-redes-sociais-um-guia-pratico/",
         "/blog/como-preparar-imagens-de-portfolio-profissional-um-guia-pratico/",
         "/blog/como-preparar-imagens-de-produtos-com-fundo-transparente-um-guia-pratico/",
         "/blog/como-preparar-imagens-em-paginas-responsivas-um-guia-pratico/",
+        "/blog/como-preparar-imagens-panoramicas-para-paginas-um-guia-pratico/",
         "/blog/como-preparar-informacoes-em-capturas-de-tela-um-guia-pratico/",
         "/blog/como-preparar-instrucoes-em-ferramentas-online-um-guia-pratico/",
         "/blog/como-preparar-interfaces-para-dispositivos-moveis-um-guia-pratico/",
         "/blog/como-preparar-legendas-para-redes-sociais-um-guia-pratico/",
+        "/blog/como-preparar-links-encurtados-um-guia-pratico/",
         "/blog/como-preparar-links-internos-de-um-portal-um-guia-pratico/",
         "/blog/como-preparar-listas-de-tarefas-um-guia-pratico/",
         "/blog/como-preparar-mensagens-profissionais-um-guia-pratico/",
@@ -17304,6 +17675,8 @@
         "/blog/como-revisar-documentos-de-clientes-checklist-de-qualidade/",
         "/blog/como-revisar-documentos-de-uso-recorrente-checklist-de-qualidade/",
         "/blog/como-revisar-documentos-digitalizados-checklist-de-qualidade/",
+        "/blog/como-revisar-documentos-fiscais-digitais-checklist-de-qualidade/",
+        "/blog/como-revisar-documentos-para-impressao-domestica-checklist-de-qualidade/",
         "/blog/como-revisar-documentos-pdf-acessiveis-checklist-de-qualidade/",
         "/blog/como-revisar-entrega-de-trabalhos-academicos-checklist-de-qualidade/",
         "/blog/como-revisar-estrutura-de-artigos-longos-checklist-de-qualidade/",
@@ -17332,16 +17705,19 @@
         "/blog/como-revisar-fotos-para-documentos-academicos-checklist-de-qualidade/",
         "/blog/como-revisar-fotos-para-marketplaces-checklist-de-qualidade/",
         "/blog/como-revisar-fotos-para-paginas-de-servicos-checklist-de-qualidade/",
+        "/blog/como-revisar-geradores-de-qr-code-checklist-de-qualidade/",
         "/blog/como-revisar-icones-acompanhados-de-texto-checklist-de-qualidade/",
         "/blog/como-revisar-imagens-acima-da-dobra-checklist-de-qualidade/",
         "/blog/como-revisar-imagens-de-capa-para-redes-sociais-checklist-de-qualidade/",
         "/blog/como-revisar-imagens-de-portfolio-profissional-checklist-de-qualidade/",
         "/blog/como-revisar-imagens-de-produtos-com-fundo-transparente-checklist-de-qualidade/",
         "/blog/como-revisar-imagens-em-paginas-responsivas-checklist-de-qualidade/",
+        "/blog/como-revisar-imagens-panoramicas-para-paginas-checklist-de-qualidade/",
         "/blog/como-revisar-informacoes-em-capturas-de-tela-checklist-de-qualidade/",
         "/blog/como-revisar-instrucoes-em-ferramentas-online-checklist-de-qualidade/",
         "/blog/como-revisar-interfaces-para-dispositivos-moveis-checklist-de-qualidade/",
         "/blog/como-revisar-legendas-para-redes-sociais-checklist-de-qualidade/",
+        "/blog/como-revisar-links-encurtados-checklist-de-qualidade/",
         "/blog/como-revisar-links-internos-de-um-portal-checklist-de-qualidade/",
         "/blog/como-revisar-listas-de-tarefas-checklist-de-qualidade/",
         "/blog/como-revisar-mensagens-profissionais-checklist-de-qualidade/",
@@ -22235,33 +22611,33 @@
     },
     {
       "url": "/blog/como-escolher-documentos-fiscais-digitais-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher documentos fiscais digitais: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher documentos fiscais digitais: critérios para escolher a melhor solução",
-      "description": "Considere quais arquivos serão necessários para consultar a operação depois.",
+      "title": "Documentos fiscais digitais: como guardar XML e DANFE | AntroLab",
+      "h1": "Documentos fiscais digitais: como guardar XML e DANFE",
+      "description": "Entenda o que guardar da NF-e, por quanto tempo, como organizar XML e DANFE, fazer backup e evitar erros que prejudicam garantia, imposto e fiscalização.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-fiscais-digitais-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 144,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1476,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 10,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "93a6659a"
+      "inSitemap": true,
+      "bodyFingerprint": "18191c8e"
     },
     {
       "url": "/blog/como-escolher-documentos-para-impressao-domestica-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher documentos para impressão doméstica: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher documentos para impressão doméstica: critérios para escolher a melhor solução",
-      "description": "Compare dois formatos no aparelho ou suporte de destino. Uma versão pode favorecer a leitura contínua e outra preservar melhor a posição exata de cada...",
+      "title": "Documentos para impressão doméstica: como preparar sem cortar | AntroLab",
+      "h1": "Documentos para impressão doméstica: como preparar sem cortar",
+      "description": "Prepare documentos para impressão doméstica sem cortes: papel A4, escala em 100%, margens, orientação, qualidade, frente e verso e página de teste.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-para-impressao-domestica-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 147,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1339,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 10,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "695bb4a3"
+      "inSitemap": true,
+      "bodyFingerprint": "296959d"
     },
     {
       "url": "/blog/como-escolher-documentos-pdf-acessiveis-criterios-para-escolher-a-melhor-solucao/",
@@ -22715,18 +23091,18 @@
     },
     {
       "url": "/blog/como-escolher-geradores-de-qr-code-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher geradores de QR Code: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher geradores de QR Code: critérios para escolher a melhor solução",
-      "description": "Compare a facilidade de acesso hoje e o custo de corrigir o destino depois da distribuição. Uma peça impressa é mais trabalhosa de substituir que uma...",
+      "title": "Como escolher geradores de QR Code: guia completo | AntroLab",
+      "h1": "Como escolher geradores de QR Code: guia completo",
+      "description": "Compare gerador de QR Code estático e dinâmico, correção de erro, tamanho, privacidade e formatos para imprimir sem erro e sem depender de plano pago.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-geradores-de-qr-code-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 146,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1402,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 10,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "7b05781"
+      "inSitemap": true,
+      "bodyFingerprint": "fcd9a78f"
     },
     {
       "url": "/blog/como-escolher-icones-acompanhados-de-texto-criterios-para-escolher-a-melhor-solucao/",
@@ -22820,18 +23196,18 @@
     },
     {
       "url": "/blog/como-escolher-imagens-panoramicas-para-paginas-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher imagens panorâmicas para páginas: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher imagens panorâmicas para páginas: critérios para escolher a melhor solução",
-      "description": "Considere uma vista parcial quando a imagem inteira perder detalhes.",
+      "title": "Imagens panorâmicas em páginas: como usar sem cortar tudo | AntroLab",
+      "h1": "Imagens panorâmicas em páginas: como usar sem cortar tudo",
+      "description": "Aprenda a usar imagens panorâmicas em páginas web com recorte para celular, srcset, object-fit, formatos leves e alt descritivo, sem virar faixa ilegível.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-panoramicas-para-paginas-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 149,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1414,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 5,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "9e6965ef"
+      "inSitemap": true,
+      "bodyFingerprint": "64791015"
     },
     {
       "url": "/blog/como-escolher-imagens-para-apresentacoes-corporativas-criterios-para-escolher-a-melhor-solucao/",
@@ -23015,18 +23391,18 @@
     },
     {
       "url": "/blog/como-escolher-links-encurtados-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher links encurtados: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher links encurtados: critérios para escolher a melhor solução",
-      "description": "Compare a facilidade de acesso hoje e o custo de corrigir o destino depois da distribuição. Uma peça impressa é mais trabalhosa de substituir que uma...",
+      "title": "Links encurtados: quando usar, riscos e como verificar | AntroLab",
+      "h1": "Links encurtados: quando usar, riscos e como verificar",
+      "description": "Entenda o que é um link encurtado, quando ele ajuda, quais riscos esconde e como verificar o destino antes de clicar ou compartilhar com segurança.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-links-encurtados-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 151,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1461,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 10,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "81f974de"
+      "inSitemap": true,
+      "bodyFingerprint": "ab9b7ebd"
     },
     {
       "url": "/blog/como-escolher-links-internos-de-um-portal-criterios-para-escolher-a-melhor-solucao/",
@@ -25325,33 +25701,33 @@
     },
     {
       "url": "/blog/como-melhorar-documentos-fiscais-digitais-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar documentos fiscais digitais: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar documentos fiscais digitais: erros comuns e como evitá-los",
-      "description": "Uma captura de tela pode omitir dados do arquivo de origem. Se houver divergência, preserve o documento recebido e peça esclarecimento a quem o emitiu.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-documentos-fiscais-digitais-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 134,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-fiscais-digitais-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "3fb82dae"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-documentos-para-impressao-domestica-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar documentos para impressão doméstica: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar documentos para impressão doméstica: erros comuns e como evitá-los",
-      "description": "A opção de ajustar à página pode alterar medidas de moldes e etiquetas.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-documentos-para-impressao-domestica-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 146,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-para-impressao-domestica-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "a015be0d"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-documentos-pdf-acessiveis-erros-comuns-e-como-evita-los/",
@@ -25805,18 +26181,18 @@
     },
     {
       "url": "/blog/como-melhorar-geradores-de-qr-code-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar geradores de QR Code: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar geradores de QR Code: erros comuns e como evitá-los",
-      "description": "Um serviço intermediário pode deixar de redirecionar quando terminar o plano.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-geradores-de-qr-code-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 141,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-geradores-de-qr-code-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "bb61dc39"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-icones-acompanhados-de-texto-erros-comuns-e-como-evita-los/",
@@ -25910,18 +26286,18 @@
     },
     {
       "url": "/blog/como-melhorar-imagens-panoramicas-para-paginas-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar imagens panorâmicas para páginas: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar imagens panorâmicas para páginas: erros comuns e como evitá-los",
-      "description": "Uma panorâmica reduzida à largura da tela pode virar uma faixa indecifrável.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-imagens-panoramicas-para-paginas-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 143,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-panoramicas-para-paginas-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "7771479e"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-imagens-para-apresentacoes-corporativas-erros-comuns-e-como-evita-los/",
@@ -26105,18 +26481,18 @@
     },
     {
       "url": "/blog/como-melhorar-links-encurtados-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar links encurtados: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar links encurtados: erros comuns e como evitá-los",
-      "description": "O encurtamento pode esconder um destino incorreto ou desatualizado.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-links-encurtados-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 146,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-links-encurtados-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "dc762c30"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-links-internos-de-um-portal-erros-comuns-e-como-evita-los/",
@@ -28340,33 +28716,33 @@
     },
     {
       "url": "/blog/como-organizar-documentos-fiscais-digitais-passo-a-passo/",
-      "title": "Como organizar documentos fiscais digitais: passo a passo | AntroLab",
-      "h1": "Como organizar documentos fiscais digitais: passo a passo",
-      "description": "Agrupe por período e emissor com acesso restrito. Agrupe cada operação com seus documentos de apoio.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-documentos-fiscais-digitais-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 135,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-fiscais-digitais-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "ed6d3ec9"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-documentos-para-impressao-domestica-passo-a-passo/",
-      "title": "Como organizar documentos para impressão doméstica: passo a passo | AntroLab",
-      "h1": "Como organizar documentos para impressão doméstica: passo a passo",
-      "description": "Agrupe páginas coloridas e frente e verso conforme a necessidade.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-documentos-para-impressao-domestica-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 143,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-para-impressao-domestica-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "686bd831"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-documentos-pdf-acessiveis-passo-a-passo/",
@@ -28820,18 +29196,18 @@
     },
     {
       "url": "/blog/como-organizar-geradores-de-qr-code-passo-a-passo/",
-      "title": "Como organizar geradores de QR Code: passo a passo | AntroLab",
-      "h1": "Como organizar geradores de QR Code: passo a passo",
-      "description": "Identifique cada código pelo destino e pelo local de uso. Registre o destino, o local de distribuição e quem pode atualizar a informação.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-geradores-de-qr-code-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 139,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-geradores-de-qr-code-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "cae1a6d9"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-icones-acompanhados-de-texto-passo-a-passo/",
@@ -28925,18 +29301,18 @@
     },
     {
       "url": "/blog/como-organizar-imagens-panoramicas-para-paginas-passo-a-passo/",
-      "title": "Como organizar imagens panorâmicas para páginas: passo a passo | AntroLab",
-      "h1": "Como organizar imagens panorâmicas para páginas: passo a passo",
-      "description": "Guarde um corte alternativo para telas estreitas. Identifique o original e derive dele as versões de uso.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-imagens-panoramicas-para-paginas-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 141,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-panoramicas-para-paginas-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "87c9e500"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-imagens-para-apresentacoes-corporativas-passo-a-passo/",
@@ -29120,18 +29496,18 @@
     },
     {
       "url": "/blog/como-organizar-links-encurtados-passo-a-passo/",
-      "title": "Como organizar links encurtados: passo a passo | AntroLab",
-      "h1": "Como organizar links encurtados: passo a passo",
-      "description": "Registre endereço curto, destino e responsável pela campanha. Registre o destino, o local de distribuição e quem pode atualizar a informação.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-links-encurtados-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 138,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-links-encurtados-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "23607d95"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-links-internos-de-um-portal-passo-a-passo/",
@@ -31340,33 +31716,33 @@
     },
     {
       "url": "/blog/como-preparar-documentos-fiscais-digitais-um-guia-pratico/",
-      "title": "Como preparar documentos fiscais digitais: um guia prático | AntroLab",
-      "h1": "Como preparar documentos fiscais digitais: um guia prático",
-      "description": "Identifique o tipo do documento e guarde o arquivo original recebido.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-documentos-fiscais-digitais-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 125,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-fiscais-digitais-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "814cc0b3"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-documentos-para-impressao-domestica-um-guia-pratico/",
-      "title": "Como preparar documentos para impressão doméstica: um guia prático | AntroLab",
-      "h1": "Como preparar documentos para impressão doméstica: um guia prático",
-      "description": "Como preparar documentos para impressão doméstica. Confirme o tamanho de papel carregado na impressora.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-documentos-para-impressao-domestica-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 137,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-para-impressao-domestica-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "2bce19d0"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-documentos-pdf-acessiveis-um-guia-pratico/",
@@ -31820,18 +32196,18 @@
     },
     {
       "url": "/blog/como-preparar-geradores-de-qr-code-um-guia-pratico/",
-      "title": "Como preparar geradores de QR Code: um guia prático | AntroLab",
-      "h1": "Como preparar geradores de QR Code: um guia prático",
-      "description": "Defina se o código vai guardar texto ou apontar para um endereço.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-geradores-de-qr-code-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 133,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-geradores-de-qr-code-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "b0d7885"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-icones-acompanhados-de-texto-um-guia-pratico/",
@@ -31925,18 +32301,18 @@
     },
     {
       "url": "/blog/como-preparar-imagens-panoramicas-para-paginas-um-guia-pratico/",
-      "title": "Como preparar imagens panorâmicas para páginas: um guia prático | AntroLab",
-      "h1": "Como preparar imagens panorâmicas para páginas: um guia prático",
-      "description": "Identifique o ponto de interesse da panorâmica. Prepare uma prova com o enquadramento e o tamanho de destino.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-imagens-panoramicas-para-paginas-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 134,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-panoramicas-para-paginas-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "10ea2b3f"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-imagens-para-apresentacoes-corporativas-um-guia-pratico/",
@@ -32120,18 +32496,18 @@
     },
     {
       "url": "/blog/como-preparar-links-encurtados-um-guia-pratico/",
-      "title": "Como preparar links encurtados: um guia prático | AntroLab",
-      "h1": "Como preparar links encurtados: um guia prático",
-      "description": "Identifique a página final antes de encurtar a URL. Prepare o destino antes de distribuir o código ou link.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-links-encurtados-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 132,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-links-encurtados-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "92705d79"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-links-internos-de-um-portal-um-guia-pratico/",
@@ -34385,33 +34761,33 @@
     },
     {
       "url": "/blog/como-revisar-documentos-fiscais-digitais-checklist-de-qualidade/",
-      "title": "Como revisar documentos fiscais digitais: checklist de qualidade | AntroLab",
-      "h1": "Como revisar documentos fiscais digitais: checklist de qualidade",
-      "description": "Confira os identificadores entre o documento e sua representação visual.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-documentos-fiscais-digitais-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 128,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-fiscais-digitais-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "6d5974f5"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-documentos-para-impressao-domestica-checklist-de-qualidade/",
-      "title": "Como revisar documentos para impressão doméstica: checklist de qualidade | AntroLab",
-      "h1": "Como revisar documentos para impressão doméstica: checklist de qualidade",
-      "description": "Imprima uma página de prova e verifique bordas e orientação. Examine uma página inicial, uma intermediária e a última.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-documentos-para-impressao-domestica-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 139,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-para-impressao-domestica-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "432cad81"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-documentos-pdf-acessiveis-checklist-de-qualidade/",
@@ -34865,18 +35241,18 @@
     },
     {
       "url": "/blog/como-revisar-geradores-de-qr-code-checklist-de-qualidade/",
-      "title": "Como revisar geradores de QR Code: checklist de qualidade | AntroLab",
-      "h1": "Como revisar geradores de QR Code: checklist de qualidade",
-      "description": "Escaneie a versão baixada e confira o endereço completo. Teste a peça pronta em vez de testar só a imagem ou o endereço copiado.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-geradores-de-qr-code-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 136,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-geradores-de-qr-code-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "cd303954"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-icones-acompanhados-de-texto-checklist-de-qualidade/",
@@ -34970,18 +35346,18 @@
     },
     {
       "url": "/blog/como-revisar-imagens-panoramicas-para-paginas-checklist-de-qualidade/",
-      "title": "Como revisar imagens panorâmicas para páginas: checklist de qualidade | AntroLab",
-      "h1": "Como revisar imagens panorâmicas para páginas: checklist de qualidade",
-      "description": "Confira onde o recorte central cai no celular. Examine primeiro a imagem inteira e depois amplie as regiões importantes.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-imagens-panoramicas-para-paginas-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 143,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-panoramicas-para-paginas-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "ee08c11b"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-imagens-para-apresentacoes-corporativas-checklist-de-qualidade/",
@@ -35165,18 +35541,18 @@
     },
     {
       "url": "/blog/como-revisar-links-encurtados-checklist-de-qualidade/",
-      "title": "Como revisar links encurtados: checklist de qualidade | AntroLab",
-      "h1": "Como revisar links encurtados: checklist de qualidade",
-      "description": "Abra o link em uma sessão sem login e acompanhe o redirecionamento.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-links-encurtados-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 136,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-links-encurtados-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "391d2d47"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-links-internos-de-um-portal-checklist-de-qualidade/",

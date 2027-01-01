@@ -1,21 +1,11 @@
 {
-  "generatedAt": "2027-01-01T13:54:39.758Z",
+  "generatedAt": "2027-01-01T17:03:33.572Z",
   "rule": "Slug termina em -criterios-para-escolher-a-melhor-solucao, exceto artigos consolidados reescritos com marcador ANTROLAB-CONSOLIDADO e 800+ palavras visiveis",
-  "quarantinedCount": 70,
+  "quarantinedCount": 65,
   "pages": [
     {
       "slug": "como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-documentos-fiscais-digitais-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-documentos-fiscais-digitais-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-documentos-para-impressao-domestica-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-documentos-para-impressao-domestica-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
@@ -26,16 +16,6 @@
     {
       "slug": "como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-geradores-de-qr-code-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-geradores-de-qr-code-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-imagens-panoramicas-para-paginas-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-imagens-panoramicas-para-paginas-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
@@ -76,11 +56,6 @@
     {
       "slug": "como-escolher-links-descritivos-em-sites-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-links-descritivos-em-sites-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-links-encurtados-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-links-encurtados-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {

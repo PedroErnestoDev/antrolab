@@ -1,6 +1,6 @@
 {
   "scanned": 2587,
-  "changed": 100,
+  "changed": 94,
   "articles": [
     {
       "file": "blog/007-first-light-guia-jogo-james-bond/index.html",
@@ -3279,27 +3279,21 @@
     },
     {
       "file": "blog/como-escolher-documentos-fiscais-digitais-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher documentos fiscais digitais: critérios para escolher a melhor solução",
-      "words": 144,
+      "title": "Documentos fiscais digitais: como guardar XML e DANFE",
+      "words": 1476,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-documentos-para-impressao-domestica-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher documentos para impressão doméstica: critérios para escolher a melhor solução",
-      "words": 147,
+      "title": "Documentos para impressão doméstica: como preparar sem cortar",
+      "words": 1339,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-documentos-pdf-acessiveis-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3581,15 +3575,12 @@
     },
     {
       "file": "blog/como-escolher-geradores-de-qr-code-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher geradores de QR Code: critérios para escolher a melhor solução",
-      "words": 146,
+      "title": "Como escolher geradores de QR Code: guia completo",
+      "words": 1402,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-icones-acompanhados-de-texto-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3647,15 +3638,12 @@
     },
     {
       "file": "blog/como-escolher-imagens-panoramicas-para-paginas-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher imagens panorâmicas para páginas: critérios para escolher a melhor solução",
-      "words": 149,
+      "title": "Imagens panorâmicas em páginas: como usar sem cortar tudo",
+      "words": 1414,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/como-escolher-imagens-para-apresentacoes-corporativas-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3791,15 +3779,12 @@
     },
     {
       "file": "blog/como-escolher-links-encurtados-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher links encurtados: critérios para escolher a melhor solução",
-      "words": 151,
+      "title": "Links encurtados: quando usar, riscos e como verificar",
+      "words": 1461,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-links-internos-de-um-portal-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -5031,27 +5016,11 @@
     },
     {
       "file": "blog/como-melhorar-documentos-fiscais-digitais-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar documentos fiscais digitais: erros comuns e como evitá-los",
-      "words": 134,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-documentos-para-impressao-domestica-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar documentos para impressão doméstica: erros comuns e como evitá-los",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-documentos-pdf-acessiveis-erros-comuns-e-como-evita-los/index.html",
@@ -5191,15 +5160,7 @@
     },
     {
       "file": "blog/como-melhorar-geradores-de-qr-code-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar geradores de QR Code: erros comuns e como evitá-los",
-      "words": 141,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-icones-acompanhados-de-texto-erros-comuns-e-como-evita-los/index.html",
@@ -5227,15 +5188,7 @@
     },
     {
       "file": "blog/como-melhorar-imagens-panoramicas-para-paginas-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar imagens panorâmicas para páginas: erros comuns e como evitá-los",
-      "words": 143,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-imagens-para-apresentacoes-corporativas-erros-comuns-e-como-evita-los/index.html",
@@ -5351,15 +5304,7 @@
     },
     {
       "file": "blog/como-melhorar-links-encurtados-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar links encurtados: erros comuns e como evitá-los",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-links-internos-de-um-portal-erros-comuns-e-como-evita-los/index.html",
@@ -6392,27 +6337,11 @@
     },
     {
       "file": "blog/como-organizar-documentos-fiscais-digitais-passo-a-passo/index.html",
-      "title": "Como organizar documentos fiscais digitais: passo a passo",
-      "words": 135,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-documentos-para-impressao-domestica-passo-a-passo/index.html",
-      "title": "Como organizar documentos para impressão doméstica: passo a passo",
-      "words": 143,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-documentos-pdf-acessiveis-passo-a-passo/index.html",
@@ -6552,15 +6481,7 @@
     },
     {
       "file": "blog/como-organizar-geradores-de-qr-code-passo-a-passo/index.html",
-      "title": "Como organizar geradores de QR Code: passo a passo",
-      "words": 139,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-icones-acompanhados-de-texto-passo-a-passo/index.html",
@@ -6588,15 +6509,7 @@
     },
     {
       "file": "blog/como-organizar-imagens-panoramicas-para-paginas-passo-a-passo/index.html",
-      "title": "Como organizar imagens panorâmicas para páginas: passo a passo",
-      "words": 141,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-imagens-para-apresentacoes-corporativas-passo-a-passo/index.html",
@@ -6712,15 +6625,7 @@
     },
     {
       "file": "blog/como-organizar-links-encurtados-passo-a-passo/index.html",
-      "title": "Como organizar links encurtados: passo a passo",
-      "words": 138,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-links-internos-de-um-portal-passo-a-passo/index.html",
@@ -7742,27 +7647,11 @@
     },
     {
       "file": "blog/como-preparar-documentos-fiscais-digitais-um-guia-pratico/index.html",
-      "title": "Como preparar documentos fiscais digitais: um guia prático",
-      "words": 125,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-documentos-para-impressao-domestica-um-guia-pratico/index.html",
-      "title": "Como preparar documentos para impressão doméstica: um guia prático",
-      "words": 137,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-documentos-pdf-acessiveis-um-guia-pratico/index.html",
@@ -7902,15 +7791,7 @@
     },
     {
       "file": "blog/como-preparar-geradores-de-qr-code-um-guia-pratico/index.html",
-      "title": "Como preparar geradores de QR Code: um guia prático",
-      "words": 133,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-icones-acompanhados-de-texto-um-guia-pratico/index.html",
@@ -7938,15 +7819,7 @@
     },
     {
       "file": "blog/como-preparar-imagens-panoramicas-para-paginas-um-guia-pratico/index.html",
-      "title": "Como preparar imagens panorâmicas para páginas: um guia prático",
-      "words": 134,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-imagens-para-apresentacoes-corporativas-um-guia-pratico/index.html",
@@ -8062,15 +7935,7 @@
     },
     {
       "file": "blog/como-preparar-links-encurtados-um-guia-pratico/index.html",
-      "title": "Como preparar links encurtados: um guia prático",
-      "words": 132,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-links-internos-de-um-portal-um-guia-pratico/index.html",
@@ -9125,27 +8990,11 @@
     },
     {
       "file": "blog/como-revisar-documentos-fiscais-digitais-checklist-de-qualidade/index.html",
-      "title": "Como revisar documentos fiscais digitais: checklist de qualidade",
-      "words": 128,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-documentos-para-impressao-domestica-checklist-de-qualidade/index.html",
-      "title": "Como revisar documentos para impressão doméstica: checklist de qualidade",
-      "words": 139,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-documentos-pdf-acessiveis-checklist-de-qualidade/index.html",
@@ -9285,15 +9134,7 @@
     },
     {
       "file": "blog/como-revisar-geradores-de-qr-code-checklist-de-qualidade/index.html",
-      "title": "Como revisar geradores de QR Code: checklist de qualidade",
-      "words": 136,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-icones-acompanhados-de-texto-checklist-de-qualidade/index.html",
@@ -9321,15 +9162,7 @@
     },
     {
       "file": "blog/como-revisar-imagens-panoramicas-para-paginas-checklist-de-qualidade/index.html",
-      "title": "Como revisar imagens panorâmicas para páginas: checklist de qualidade",
-      "words": 143,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-imagens-para-apresentacoes-corporativas-checklist-de-qualidade/index.html",
@@ -9445,15 +9278,7 @@
     },
     {
       "file": "blog/como-revisar-links-encurtados-checklist-de-qualidade/index.html",
-      "title": "Como revisar links encurtados: checklist de qualidade",
-      "words": 136,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-links-internos-de-um-portal-checklist-de-qualidade/index.html",
@@ -15523,27 +15348,11 @@
     },
     {
       "file": "en/blog/como-melhorar-documentos-fiscais-digitais-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve digital tax documents: common mistakes and how to avoid them",
-      "words": 90,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-documentos-para-impressao-domestica-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve documents for home printing: common mistakes and how to avoid them",
-      "words": 124,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-documentos-pdf-acessiveis-erros-comuns-e-como-evita-los/index.html",
@@ -15683,15 +15492,7 @@
     },
     {
       "file": "en/blog/como-melhorar-geradores-de-qr-code-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve QR Code generators: common mistakes and how to avoid them",
-      "words": 99,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-icones-acompanhados-de-texto-erros-comuns-e-como-evita-los/index.html",
@@ -15719,15 +15520,7 @@
     },
     {
       "file": "en/blog/como-melhorar-imagens-panoramicas-para-paginas-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve panoramic images for pages: common mistakes and how to avoid them",
-      "words": 128,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-imagens-para-apresentacoes-corporativas-erros-comuns-e-como-evita-los/index.html",
@@ -15843,15 +15636,7 @@
     },
     {
       "file": "en/blog/como-melhorar-links-encurtados-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve shortened links: common mistakes and how to avoid them",
-      "words": 96,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-links-internos-de-um-portal-erros-comuns-e-como-evita-los/index.html",
@@ -18047,27 +17832,11 @@
     },
     {
       "file": "es/blog/como-melhorar-documentos-fiscais-digitais-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar documentos fiscales digitales: errores comunes y cómo evitarlos",
-      "words": 85,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-documentos-para-impressao-domestica-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar documentos para impresión doméstica: errores comunes y cómo evitarlos",
-      "words": 116,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-documentos-pdf-acessiveis-erros-comuns-e-como-evita-los/index.html",
@@ -18207,15 +17976,7 @@
     },
     {
       "file": "es/blog/como-melhorar-geradores-de-qr-code-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar generadores de códigos QR: errores comunes y cómo evitarlos",
-      "words": 88,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-icones-acompanhados-de-texto-erros-comuns-e-como-evita-los/index.html",
@@ -18243,15 +18004,7 @@
     },
     {
       "file": "es/blog/como-melhorar-imagens-panoramicas-para-paginas-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar imágenes panorámicas para páginas: errores comunes y cómo evitarlos",
-      "words": 121,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-imagens-para-apresentacoes-corporativas-erros-comuns-e-como-evita-los/index.html",
@@ -18367,15 +18120,7 @@
     },
     {
       "file": "es/blog/como-melhorar-links-encurtados-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar enlaces acortados: errores comunes y cómo evitarlos",
-      "words": 87,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-links-internos-de-um-portal-erros-comuns-e-como-evita-los/index.html",
@@ -20670,27 +20415,11 @@
     },
     {
       "file": "zh/blog/como-melhorar-documentos-fiscais-digitais-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进数字税务文件：常见错误及如何避免",
-      "words": 17,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-documentos-para-impressao-domestica-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进家庭打印文档：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-documentos-pdf-acessiveis-erros-comuns-e-como-evita-los/index.html",
@@ -20830,15 +20559,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-geradores-de-qr-code-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进二维码生成器：常见错误及如何避免",
-      "words": 17,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-icones-acompanhados-de-texto-erros-comuns-e-como-evita-los/index.html",
@@ -20866,15 +20587,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-imagens-panoramicas-para-paginas-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进用于页面的全景图片：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-imagens-para-apresentacoes-corporativas-erros-comuns-e-como-evita-los/index.html",
@@ -20990,15 +20703,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-links-encurtados-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进短链接：常见错误及如何避免",
-      "words": 17,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-links-internos-de-um-portal-erros-comuns-e-como-evita-los/index.html",
