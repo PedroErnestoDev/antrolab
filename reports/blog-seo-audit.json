@@ -2,22 +2,22 @@
   "summary": {
     "articlePagesScanned": 1663,
     "issueCounts": {
-      "thin-content-review": 996,
-      "description-length": 84,
-      "article-content-missing": 564,
-      "no-images-review": 623,
-      "no-internal-blog-links": 564,
-      "missing-description": 476,
-      "canonical-mismatch": 476,
+      "thin-content-review": 991,
+      "description-length": 79,
+      "article-content-missing": 584,
+      "no-images-review": 638,
+      "no-internal-blog-links": 584,
+      "missing-description": 496,
+      "canonical-mismatch": 496,
       "duplicate-title": 1,
       "duplicate-description": 29,
       "duplicate-body": 1
     },
-    "noindexPages": 757,
+    "noindexPages": 772,
     "pagesMissingFromSitemap": 0,
-    "noindexPagesCorrectlyExcludedFromSitemap": 757,
-    "pagesWithImages": 906,
-    "pagesBelow250Words": 996,
+    "noindexPagesCorrectlyExcludedFromSitemap": 772,
+    "pagesWithImages": 891,
+    "pagesBelow250Words": 991,
     "duplicateTitleGroups": 1,
     "duplicateDescriptionGroups": 29,
     "duplicateBodyGroups": 1
@@ -652,20 +652,6 @@
     },
     {
       "type": "description-length",
-      "url": "/blog/como-escolher-documentos-pdf-para-envio-por-e-mail-criterios-para-escolher-a-melhor-solucao/",
-      "length": 66
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-documentos-pdf-para-envio-por-e-mail-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-documentos-pdf-para-envio-por-e-mail-criterios-para-escolher-a-melhor-solucao/",
-      "words": 150
-    },
-    {
-      "type": "description-length",
       "url": "/blog/como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao/",
       "length": 65
     },
@@ -677,15 +663,6 @@
       "type": "thin-content-review",
       "url": "/blog/como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao/",
       "words": 149
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-imagens-para-apresentacoes-corporativas-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-imagens-para-apresentacoes-corporativas-criterios-para-escolher-a-melhor-solucao/",
-      "words": 153
     },
     {
       "type": "no-images-review",
@@ -758,30 +735,12 @@
     },
     {
       "type": "no-images-review",
-      "url": "/blog/como-escolher-links-recebidos-em-mensagens-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-links-recebidos-em-mensagens-criterios-para-escolher-a-melhor-solucao/",
-      "words": 151
-    },
-    {
-      "type": "no-images-review",
       "url": "/blog/como-escolher-manuais-tecnicos-em-pdf-criterios-para-escolher-a-melhor-solucao/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-escolher-manuais-tecnicos-em-pdf-criterios-para-escolher-a-melhor-solucao/",
       "words": 149
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-materiais-de-projetos-encerrados-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-materiais-de-projetos-encerrados-criterios-para-escolher-a-melhor-solucao/",
-      "words": 150
     },
     {
       "type": "no-images-review",
@@ -999,20 +958,6 @@
       "type": "thin-content-review",
       "url": "/blog/como-escolher-recursos-carregados-por-cdn-criterios-para-escolher-a-melhor-solucao/",
       "words": 146
-    },
-    {
-      "type": "description-length",
-      "url": "/blog/como-escolher-redimensionadores-de-imagens-criterios-para-escolher-a-melhor-solucao/",
-      "length": 69
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-redimensionadores-de-imagens-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-redimensionadores-de-imagens-criterios-para-escolher-a-melhor-solucao/",
-      "words": 145
     },
     {
       "type": "no-images-review",
@@ -2894,9 +2839,30 @@
       "url": "/blog/como-melhorar-documentos-pdf-acessiveis-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-documentos-pdf-para-envio-por-e-mail-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-documentos-pdf-para-envio-por-e-mail-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-pdf-para-envio-por-e-mail-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-documentos-pdf-para-envio-por-e-mail-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-documentos-pdf-para-envio-por-e-mail-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-documentos-pdf-para-envio-por-e-mail-erros-comuns-e-como-evita-los/",
-      "words": 145
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-documentos-pdf-para-envio-por-e-mail-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "missing-description",
@@ -3787,14 +3753,30 @@
       "url": "/blog/como-melhorar-imagens-panoramicas-para-paginas-erros-comuns-e-como-evita-los/"
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-imagens-para-apresentacoes-corporativas-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-melhorar-imagens-para-apresentacoes-corporativas-erros-comuns-e-como-evita-los/",
-      "length": 69
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-para-apresentacoes-corporativas-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-imagens-para-apresentacoes-corporativas-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-imagens-para-apresentacoes-corporativas-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-imagens-para-apresentacoes-corporativas-erros-comuns-e-como-evita-los/",
-      "words": 147
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-imagens-para-apresentacoes-corporativas-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -4014,14 +3996,30 @@
       "url": "/blog/como-melhorar-links-internos-de-um-portal-erros-comuns-e-como-evita-los/"
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-links-recebidos-em-mensagens-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-melhorar-links-recebidos-em-mensagens-erros-comuns-e-como-evita-los/",
-      "length": 69
+      "canonical": "https://antrolab.com.br/blog/como-escolher-links-recebidos-em-mensagens-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-links-recebidos-em-mensagens-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-links-recebidos-em-mensagens-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-links-recebidos-em-mensagens-erros-comuns-e-como-evita-los/",
-      "words": 140
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-links-recebidos-em-mensagens-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "missing-description",
@@ -4055,9 +4053,30 @@
       "words": 148
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-materiais-de-projetos-encerrados-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-materiais-de-projetos-encerrados-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-materiais-de-projetos-encerrados-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-materiais-de-projetos-encerrados-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-materiais-de-projetos-encerrados-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-materiais-de-projetos-encerrados-erros-comuns-e-como-evita-los/",
-      "words": 141
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-materiais-de-projetos-encerrados-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -4856,9 +4875,30 @@
       "words": 140
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-redimensionadores-de-imagens-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-redimensionadores-de-imagens-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-redimensionadores-de-imagens-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-redimensionadores-de-imagens-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-redimensionadores-de-imagens-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-redimensionadores-de-imagens-erros-comuns-e-como-evita-los/",
-      "words": 139
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-redimensionadores-de-imagens-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -6707,9 +6747,30 @@
       "url": "/blog/como-organizar-documentos-pdf-acessiveis-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-documentos-pdf-para-envio-por-e-mail-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-documentos-pdf-para-envio-por-e-mail-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-pdf-para-envio-por-e-mail-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-documentos-pdf-para-envio-por-e-mail-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-documentos-pdf-para-envio-por-e-mail-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-documentos-pdf-para-envio-por-e-mail-passo-a-passo/",
-      "words": 151
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-documentos-pdf-para-envio-por-e-mail-passo-a-passo/"
     },
     {
       "type": "missing-description",
@@ -7605,9 +7666,30 @@
       "url": "/blog/como-organizar-imagens-panoramicas-para-paginas-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-imagens-para-apresentacoes-corporativas-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-imagens-para-apresentacoes-corporativas-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-para-apresentacoes-corporativas-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-imagens-para-apresentacoes-corporativas-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-imagens-para-apresentacoes-corporativas-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-imagens-para-apresentacoes-corporativas-passo-a-passo/",
-      "words": 144
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-imagens-para-apresentacoes-corporativas-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -7822,9 +7904,30 @@
       "url": "/blog/como-organizar-links-internos-de-um-portal-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-links-recebidos-em-mensagens-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-links-recebidos-em-mensagens-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-links-recebidos-em-mensagens-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-links-recebidos-em-mensagens-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-links-recebidos-em-mensagens-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-links-recebidos-em-mensagens-passo-a-passo/",
-      "words": 146
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-links-recebidos-em-mensagens-passo-a-passo/"
     },
     {
       "type": "missing-description",
@@ -7863,9 +7966,30 @@
       "words": 146
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-materiais-de-projetos-encerrados-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-materiais-de-projetos-encerrados-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-materiais-de-projetos-encerrados-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-materiais-de-projetos-encerrados-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-materiais-de-projetos-encerrados-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-materiais-de-projetos-encerrados-passo-a-passo/",
-      "words": 146
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-materiais-de-projetos-encerrados-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -8674,9 +8798,30 @@
       "words": 140
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-redimensionadores-de-imagens-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-redimensionadores-de-imagens-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-redimensionadores-de-imagens-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-redimensionadores-de-imagens-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-redimensionadores-de-imagens-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-redimensionadores-de-imagens-passo-a-passo/",
-      "words": 139
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-redimensionadores-de-imagens-passo-a-passo/"
     },
     {
       "type": "description-length",
@@ -10535,9 +10680,30 @@
       "url": "/blog/como-preparar-documentos-pdf-acessiveis-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-documentos-pdf-para-envio-por-e-mail-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-documentos-pdf-para-envio-por-e-mail-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-pdf-para-envio-por-e-mail-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-documentos-pdf-para-envio-por-e-mail-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-documentos-pdf-para-envio-por-e-mail-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-documentos-pdf-para-envio-por-e-mail-um-guia-pratico/",
-      "words": 147
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-documentos-pdf-para-envio-por-e-mail-um-guia-pratico/"
     },
     {
       "type": "missing-description",
@@ -11428,9 +11594,30 @@
       "url": "/blog/como-preparar-imagens-panoramicas-para-paginas-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-imagens-para-apresentacoes-corporativas-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-imagens-para-apresentacoes-corporativas-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-para-apresentacoes-corporativas-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-imagens-para-apresentacoes-corporativas-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-imagens-para-apresentacoes-corporativas-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-imagens-para-apresentacoes-corporativas-um-guia-pratico/",
-      "words": 137
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-imagens-para-apresentacoes-corporativas-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -11645,9 +11832,30 @@
       "url": "/blog/como-preparar-links-internos-de-um-portal-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-links-recebidos-em-mensagens-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-links-recebidos-em-mensagens-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-links-recebidos-em-mensagens-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-links-recebidos-em-mensagens-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-links-recebidos-em-mensagens-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-links-recebidos-em-mensagens-um-guia-pratico/",
-      "words": 140
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-links-recebidos-em-mensagens-um-guia-pratico/"
     },
     {
       "type": "missing-description",
@@ -11681,9 +11889,30 @@
       "words": 140
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-materiais-de-projetos-encerrados-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-materiais-de-projetos-encerrados-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-materiais-de-projetos-encerrados-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-materiais-de-projetos-encerrados-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-materiais-de-projetos-encerrados-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-materiais-de-projetos-encerrados-um-guia-pratico/",
-      "words": 138
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-materiais-de-projetos-encerrados-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -12487,14 +12716,30 @@
       "words": 134
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-preparar-redimensionadores-de-imagens-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-preparar-redimensionadores-de-imagens-um-guia-pratico/",
-      "length": 66
+      "canonical": "https://antrolab.com.br/blog/como-escolher-redimensionadores-de-imagens-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-redimensionadores-de-imagens-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-redimensionadores-de-imagens-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-redimensionadores-de-imagens-um-guia-pratico/",
-      "words": 132
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-redimensionadores-de-imagens-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -14338,9 +14583,30 @@
       "url": "/blog/como-revisar-documentos-pdf-acessiveis-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-documentos-pdf-para-envio-por-e-mail-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-documentos-pdf-para-envio-por-e-mail-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-pdf-para-envio-por-e-mail-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-documentos-pdf-para-envio-por-e-mail-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-documentos-pdf-para-envio-por-e-mail-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-documentos-pdf-para-envio-por-e-mail-checklist-de-qualidade/",
-      "words": 153
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-documentos-pdf-para-envio-por-e-mail-checklist-de-qualidade/"
     },
     {
       "type": "missing-description",
@@ -15231,9 +15497,30 @@
       "url": "/blog/como-revisar-imagens-panoramicas-para-paginas-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-imagens-para-apresentacoes-corporativas-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-imagens-para-apresentacoes-corporativas-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-para-apresentacoes-corporativas-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-imagens-para-apresentacoes-corporativas-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-imagens-para-apresentacoes-corporativas-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-imagens-para-apresentacoes-corporativas-checklist-de-qualidade/",
-      "words": 144
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-imagens-para-apresentacoes-corporativas-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -15453,9 +15740,30 @@
       "url": "/blog/como-revisar-links-internos-de-um-portal-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-links-recebidos-em-mensagens-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-links-recebidos-em-mensagens-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-links-recebidos-em-mensagens-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-links-recebidos-em-mensagens-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-links-recebidos-em-mensagens-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-links-recebidos-em-mensagens-checklist-de-qualidade/",
-      "words": 152
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-links-recebidos-em-mensagens-checklist-de-qualidade/"
     },
     {
       "type": "missing-description",
@@ -15489,9 +15797,30 @@
       "words": 138
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-materiais-de-projetos-encerrados-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-materiais-de-projetos-encerrados-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-materiais-de-projetos-encerrados-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-materiais-de-projetos-encerrados-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-materiais-de-projetos-encerrados-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-materiais-de-projetos-encerrados-checklist-de-qualidade/",
-      "words": 146
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-materiais-de-projetos-encerrados-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -16310,9 +16639,30 @@
       "words": 147
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-redimensionadores-de-imagens-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-redimensionadores-de-imagens-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-redimensionadores-de-imagens-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-redimensionadores-de-imagens-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-redimensionadores-de-imagens-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-redimensionadores-de-imagens-checklist-de-qualidade/",
-      "words": 138
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-redimensionadores-de-imagens-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -16783,6 +17133,7 @@
         "/blog/como-melhorar-documentos-fiscais-digitais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-documentos-para-impressao-domestica-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-documentos-pdf-acessiveis-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-documentos-pdf-para-envio-por-e-mail-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-entrega-de-trabalhos-academicos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-estrutura-de-artigos-longos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/",
@@ -16818,6 +17169,7 @@
         "/blog/como-melhorar-imagens-de-produtos-com-fundo-transparente-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-imagens-em-paginas-responsivas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-imagens-panoramicas-para-paginas-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-imagens-para-apresentacoes-corporativas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-informacoes-em-capturas-de-tela-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-instrucoes-em-ferramentas-online-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-interfaces-para-dispositivos-moveis-erros-comuns-e-como-evita-los/",
@@ -16825,7 +17177,9 @@
         "/blog/como-melhorar-legendas-para-redes-sociais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-links-encurtados-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-links-internos-de-um-portal-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-links-recebidos-em-mensagens-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-listas-de-tarefas-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-materiais-de-projetos-encerrados-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-mensagens-profissionais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-metadados-de-paginas-html-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-organizacao-de-estudos-erros-comuns-e-como-evita-los/",
@@ -16853,6 +17207,7 @@
         "/blog/como-melhorar-qr-codes-para-compartilhar-contatos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-para-documentos-publicos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-rascunhos-de-artigos-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-redimensionadores-de-imagens-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-textos-academicos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-textos-com-caracteres-especiais-erros-comuns-e-como-evita-los/",
         "/blog/como-organizar-anexos-de-remetentes-desconhecidos-passo-a-passo/",
@@ -16924,6 +17279,7 @@
         "/blog/como-organizar-documentos-fiscais-digitais-passo-a-passo/",
         "/blog/como-organizar-documentos-para-impressao-domestica-passo-a-passo/",
         "/blog/como-organizar-documentos-pdf-acessiveis-passo-a-passo/",
+        "/blog/como-organizar-documentos-pdf-para-envio-por-e-mail-passo-a-passo/",
         "/blog/como-organizar-entrega-de-trabalhos-academicos-passo-a-passo/",
         "/blog/como-organizar-estrutura-de-artigos-longos-passo-a-passo/",
         "/blog/como-organizar-estrutura-semantica-de-artigos-passo-a-passo/",
@@ -16959,6 +17315,7 @@
         "/blog/como-organizar-imagens-de-produtos-com-fundo-transparente-passo-a-passo/",
         "/blog/como-organizar-imagens-em-paginas-responsivas-passo-a-passo/",
         "/blog/como-organizar-imagens-panoramicas-para-paginas-passo-a-passo/",
+        "/blog/como-organizar-imagens-para-apresentacoes-corporativas-passo-a-passo/",
         "/blog/como-organizar-informacoes-em-capturas-de-tela-passo-a-passo/",
         "/blog/como-organizar-instrucoes-em-ferramentas-online-passo-a-passo/",
         "/blog/como-organizar-interfaces-para-dispositivos-moveis-passo-a-passo/",
@@ -16966,7 +17323,9 @@
         "/blog/como-organizar-legendas-para-redes-sociais-passo-a-passo/",
         "/blog/como-organizar-links-encurtados-passo-a-passo/",
         "/blog/como-organizar-links-internos-de-um-portal-passo-a-passo/",
+        "/blog/como-organizar-links-recebidos-em-mensagens-passo-a-passo/",
         "/blog/como-organizar-listas-de-tarefas-passo-a-passo/",
+        "/blog/como-organizar-materiais-de-projetos-encerrados-passo-a-passo/",
         "/blog/como-organizar-mensagens-profissionais-passo-a-passo/",
         "/blog/como-organizar-metadados-de-paginas-html-passo-a-passo/",
         "/blog/como-organizar-organizacao-de-estudos-passo-a-passo/",
@@ -16994,6 +17353,7 @@
         "/blog/como-organizar-qr-codes-para-compartilhar-contatos-passo-a-passo/",
         "/blog/como-organizar-qr-codes-para-documentos-publicos-passo-a-passo/",
         "/blog/como-organizar-rascunhos-de-artigos-passo-a-passo/",
+        "/blog/como-organizar-redimensionadores-de-imagens-passo-a-passo/",
         "/blog/como-organizar-textos-academicos-passo-a-passo/",
         "/blog/como-organizar-textos-com-caracteres-especiais-passo-a-passo/",
         "/blog/como-preparar-anexos-de-remetentes-desconhecidos-um-guia-pratico/",
@@ -17065,6 +17425,7 @@
         "/blog/como-preparar-documentos-fiscais-digitais-um-guia-pratico/",
         "/blog/como-preparar-documentos-para-impressao-domestica-um-guia-pratico/",
         "/blog/como-preparar-documentos-pdf-acessiveis-um-guia-pratico/",
+        "/blog/como-preparar-documentos-pdf-para-envio-por-e-mail-um-guia-pratico/",
         "/blog/como-preparar-entrega-de-trabalhos-academicos-um-guia-pratico/",
         "/blog/como-preparar-estrutura-de-artigos-longos-um-guia-pratico/",
         "/blog/como-preparar-estrutura-semantica-de-artigos-um-guia-pratico/",
@@ -17100,6 +17461,7 @@
         "/blog/como-preparar-imagens-de-produtos-com-fundo-transparente-um-guia-pratico/",
         "/blog/como-preparar-imagens-em-paginas-responsivas-um-guia-pratico/",
         "/blog/como-preparar-imagens-panoramicas-para-paginas-um-guia-pratico/",
+        "/blog/como-preparar-imagens-para-apresentacoes-corporativas-um-guia-pratico/",
         "/blog/como-preparar-informacoes-em-capturas-de-tela-um-guia-pratico/",
         "/blog/como-preparar-instrucoes-em-ferramentas-online-um-guia-pratico/",
         "/blog/como-preparar-interfaces-para-dispositivos-moveis-um-guia-pratico/",
@@ -17107,7 +17469,9 @@
         "/blog/como-preparar-legendas-para-redes-sociais-um-guia-pratico/",
         "/blog/como-preparar-links-encurtados-um-guia-pratico/",
         "/blog/como-preparar-links-internos-de-um-portal-um-guia-pratico/",
+        "/blog/como-preparar-links-recebidos-em-mensagens-um-guia-pratico/",
         "/blog/como-preparar-listas-de-tarefas-um-guia-pratico/",
+        "/blog/como-preparar-materiais-de-projetos-encerrados-um-guia-pratico/",
         "/blog/como-preparar-mensagens-profissionais-um-guia-pratico/",
         "/blog/como-preparar-metadados-de-paginas-html-um-guia-pratico/",
         "/blog/como-preparar-organizacao-de-estudos-um-guia-pratico/",
@@ -17135,6 +17499,7 @@
         "/blog/como-preparar-qr-codes-para-compartilhar-contatos-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-para-documentos-publicos-um-guia-pratico/",
         "/blog/como-preparar-rascunhos-de-artigos-um-guia-pratico/",
+        "/blog/como-preparar-redimensionadores-de-imagens-um-guia-pratico/",
         "/blog/como-preparar-textos-academicos-um-guia-pratico/",
         "/blog/como-preparar-textos-com-caracteres-especiais-um-guia-pratico/",
         "/blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/",
@@ -17206,6 +17571,7 @@
         "/blog/como-revisar-documentos-fiscais-digitais-checklist-de-qualidade/",
         "/blog/como-revisar-documentos-para-impressao-domestica-checklist-de-qualidade/",
         "/blog/como-revisar-documentos-pdf-acessiveis-checklist-de-qualidade/",
+        "/blog/como-revisar-documentos-pdf-para-envio-por-e-mail-checklist-de-qualidade/",
         "/blog/como-revisar-entrega-de-trabalhos-academicos-checklist-de-qualidade/",
         "/blog/como-revisar-estrutura-de-artigos-longos-checklist-de-qualidade/",
         "/blog/como-revisar-estrutura-semantica-de-artigos-checklist-de-qualidade/",
@@ -17241,6 +17607,7 @@
         "/blog/como-revisar-imagens-de-produtos-com-fundo-transparente-checklist-de-qualidade/",
         "/blog/como-revisar-imagens-em-paginas-responsivas-checklist-de-qualidade/",
         "/blog/como-revisar-imagens-panoramicas-para-paginas-checklist-de-qualidade/",
+        "/blog/como-revisar-imagens-para-apresentacoes-corporativas-checklist-de-qualidade/",
         "/blog/como-revisar-informacoes-em-capturas-de-tela-checklist-de-qualidade/",
         "/blog/como-revisar-instrucoes-em-ferramentas-online-checklist-de-qualidade/",
         "/blog/como-revisar-interfaces-para-dispositivos-moveis-checklist-de-qualidade/",
@@ -17248,7 +17615,9 @@
         "/blog/como-revisar-legendas-para-redes-sociais-checklist-de-qualidade/",
         "/blog/como-revisar-links-encurtados-checklist-de-qualidade/",
         "/blog/como-revisar-links-internos-de-um-portal-checklist-de-qualidade/",
+        "/blog/como-revisar-links-recebidos-em-mensagens-checklist-de-qualidade/",
         "/blog/como-revisar-listas-de-tarefas-checklist-de-qualidade/",
+        "/blog/como-revisar-materiais-de-projetos-encerrados-checklist-de-qualidade/",
         "/blog/como-revisar-mensagens-profissionais-checklist-de-qualidade/",
         "/blog/como-revisar-metadados-de-paginas-html-checklist-de-qualidade/",
         "/blog/como-revisar-organizacao-de-estudos-checklist-de-qualidade/",
@@ -17276,6 +17645,7 @@
         "/blog/como-revisar-qr-codes-para-compartilhar-contatos-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-para-documentos-publicos-checklist-de-qualidade/",
         "/blog/como-revisar-rascunhos-de-artigos-checklist-de-qualidade/",
+        "/blog/como-revisar-redimensionadores-de-imagens-checklist-de-qualidade/",
         "/blog/como-revisar-textos-academicos-checklist-de-qualidade/",
         "/blog/como-revisar-textos-com-caracteres-especiais-checklist-de-qualidade/"
       ]
@@ -17619,6 +17989,7 @@
         "/blog/como-melhorar-documentos-fiscais-digitais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-documentos-para-impressao-domestica-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-documentos-pdf-acessiveis-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-documentos-pdf-para-envio-por-e-mail-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-entrega-de-trabalhos-academicos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-estrutura-de-artigos-longos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-estrutura-semantica-de-artigos-erros-comuns-e-como-evita-los/",
@@ -17654,6 +18025,7 @@
         "/blog/como-melhorar-imagens-de-produtos-com-fundo-transparente-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-imagens-em-paginas-responsivas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-imagens-panoramicas-para-paginas-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-imagens-para-apresentacoes-corporativas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-informacoes-em-capturas-de-tela-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-instrucoes-em-ferramentas-online-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-interfaces-para-dispositivos-moveis-erros-comuns-e-como-evita-los/",
@@ -17661,7 +18033,9 @@
         "/blog/como-melhorar-legendas-para-redes-sociais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-links-encurtados-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-links-internos-de-um-portal-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-links-recebidos-em-mensagens-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-listas-de-tarefas-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-materiais-de-projetos-encerrados-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-mensagens-profissionais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-metadados-de-paginas-html-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-organizacao-de-estudos-erros-comuns-e-como-evita-los/",
@@ -17689,6 +18063,7 @@
         "/blog/como-melhorar-qr-codes-para-compartilhar-contatos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-para-documentos-publicos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-rascunhos-de-artigos-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-redimensionadores-de-imagens-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-textos-academicos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-textos-com-caracteres-especiais-erros-comuns-e-como-evita-los/",
         "/blog/como-organizar-anexos-de-remetentes-desconhecidos-passo-a-passo/",
@@ -17760,6 +18135,7 @@
         "/blog/como-organizar-documentos-fiscais-digitais-passo-a-passo/",
         "/blog/como-organizar-documentos-para-impressao-domestica-passo-a-passo/",
         "/blog/como-organizar-documentos-pdf-acessiveis-passo-a-passo/",
+        "/blog/como-organizar-documentos-pdf-para-envio-por-e-mail-passo-a-passo/",
         "/blog/como-organizar-entrega-de-trabalhos-academicos-passo-a-passo/",
         "/blog/como-organizar-estrutura-de-artigos-longos-passo-a-passo/",
         "/blog/como-organizar-estrutura-semantica-de-artigos-passo-a-passo/",
@@ -17795,6 +18171,7 @@
         "/blog/como-organizar-imagens-de-produtos-com-fundo-transparente-passo-a-passo/",
         "/blog/como-organizar-imagens-em-paginas-responsivas-passo-a-passo/",
         "/blog/como-organizar-imagens-panoramicas-para-paginas-passo-a-passo/",
+        "/blog/como-organizar-imagens-para-apresentacoes-corporativas-passo-a-passo/",
         "/blog/como-organizar-informacoes-em-capturas-de-tela-passo-a-passo/",
         "/blog/como-organizar-instrucoes-em-ferramentas-online-passo-a-passo/",
         "/blog/como-organizar-interfaces-para-dispositivos-moveis-passo-a-passo/",
@@ -17802,7 +18179,9 @@
         "/blog/como-organizar-legendas-para-redes-sociais-passo-a-passo/",
         "/blog/como-organizar-links-encurtados-passo-a-passo/",
         "/blog/como-organizar-links-internos-de-um-portal-passo-a-passo/",
+        "/blog/como-organizar-links-recebidos-em-mensagens-passo-a-passo/",
         "/blog/como-organizar-listas-de-tarefas-passo-a-passo/",
+        "/blog/como-organizar-materiais-de-projetos-encerrados-passo-a-passo/",
         "/blog/como-organizar-mensagens-profissionais-passo-a-passo/",
         "/blog/como-organizar-metadados-de-paginas-html-passo-a-passo/",
         "/blog/como-organizar-organizacao-de-estudos-passo-a-passo/",
@@ -17830,6 +18209,7 @@
         "/blog/como-organizar-qr-codes-para-compartilhar-contatos-passo-a-passo/",
         "/blog/como-organizar-qr-codes-para-documentos-publicos-passo-a-passo/",
         "/blog/como-organizar-rascunhos-de-artigos-passo-a-passo/",
+        "/blog/como-organizar-redimensionadores-de-imagens-passo-a-passo/",
         "/blog/como-organizar-textos-academicos-passo-a-passo/",
         "/blog/como-organizar-textos-com-caracteres-especiais-passo-a-passo/",
         "/blog/como-preparar-anexos-de-remetentes-desconhecidos-um-guia-pratico/",
@@ -17901,6 +18281,7 @@
         "/blog/como-preparar-documentos-fiscais-digitais-um-guia-pratico/",
         "/blog/como-preparar-documentos-para-impressao-domestica-um-guia-pratico/",
         "/blog/como-preparar-documentos-pdf-acessiveis-um-guia-pratico/",
+        "/blog/como-preparar-documentos-pdf-para-envio-por-e-mail-um-guia-pratico/",
         "/blog/como-preparar-entrega-de-trabalhos-academicos-um-guia-pratico/",
         "/blog/como-preparar-estrutura-de-artigos-longos-um-guia-pratico/",
         "/blog/como-preparar-estrutura-semantica-de-artigos-um-guia-pratico/",
@@ -17936,6 +18317,7 @@
         "/blog/como-preparar-imagens-de-produtos-com-fundo-transparente-um-guia-pratico/",
         "/blog/como-preparar-imagens-em-paginas-responsivas-um-guia-pratico/",
         "/blog/como-preparar-imagens-panoramicas-para-paginas-um-guia-pratico/",
+        "/blog/como-preparar-imagens-para-apresentacoes-corporativas-um-guia-pratico/",
         "/blog/como-preparar-informacoes-em-capturas-de-tela-um-guia-pratico/",
         "/blog/como-preparar-instrucoes-em-ferramentas-online-um-guia-pratico/",
         "/blog/como-preparar-interfaces-para-dispositivos-moveis-um-guia-pratico/",
@@ -17943,7 +18325,9 @@
         "/blog/como-preparar-legendas-para-redes-sociais-um-guia-pratico/",
         "/blog/como-preparar-links-encurtados-um-guia-pratico/",
         "/blog/como-preparar-links-internos-de-um-portal-um-guia-pratico/",
+        "/blog/como-preparar-links-recebidos-em-mensagens-um-guia-pratico/",
         "/blog/como-preparar-listas-de-tarefas-um-guia-pratico/",
+        "/blog/como-preparar-materiais-de-projetos-encerrados-um-guia-pratico/",
         "/blog/como-preparar-mensagens-profissionais-um-guia-pratico/",
         "/blog/como-preparar-metadados-de-paginas-html-um-guia-pratico/",
         "/blog/como-preparar-organizacao-de-estudos-um-guia-pratico/",
@@ -17971,6 +18355,7 @@
         "/blog/como-preparar-qr-codes-para-compartilhar-contatos-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-para-documentos-publicos-um-guia-pratico/",
         "/blog/como-preparar-rascunhos-de-artigos-um-guia-pratico/",
+        "/blog/como-preparar-redimensionadores-de-imagens-um-guia-pratico/",
         "/blog/como-preparar-textos-academicos-um-guia-pratico/",
         "/blog/como-preparar-textos-com-caracteres-especiais-um-guia-pratico/",
         "/blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/",
@@ -18042,6 +18427,7 @@
         "/blog/como-revisar-documentos-fiscais-digitais-checklist-de-qualidade/",
         "/blog/como-revisar-documentos-para-impressao-domestica-checklist-de-qualidade/",
         "/blog/como-revisar-documentos-pdf-acessiveis-checklist-de-qualidade/",
+        "/blog/como-revisar-documentos-pdf-para-envio-por-e-mail-checklist-de-qualidade/",
         "/blog/como-revisar-entrega-de-trabalhos-academicos-checklist-de-qualidade/",
         "/blog/como-revisar-estrutura-de-artigos-longos-checklist-de-qualidade/",
         "/blog/como-revisar-estrutura-semantica-de-artigos-checklist-de-qualidade/",
@@ -18077,6 +18463,7 @@
         "/blog/como-revisar-imagens-de-produtos-com-fundo-transparente-checklist-de-qualidade/",
         "/blog/como-revisar-imagens-em-paginas-responsivas-checklist-de-qualidade/",
         "/blog/como-revisar-imagens-panoramicas-para-paginas-checklist-de-qualidade/",
+        "/blog/como-revisar-imagens-para-apresentacoes-corporativas-checklist-de-qualidade/",
         "/blog/como-revisar-informacoes-em-capturas-de-tela-checklist-de-qualidade/",
         "/blog/como-revisar-instrucoes-em-ferramentas-online-checklist-de-qualidade/",
         "/blog/como-revisar-interfaces-para-dispositivos-moveis-checklist-de-qualidade/",
@@ -18084,7 +18471,9 @@
         "/blog/como-revisar-legendas-para-redes-sociais-checklist-de-qualidade/",
         "/blog/como-revisar-links-encurtados-checklist-de-qualidade/",
         "/blog/como-revisar-links-internos-de-um-portal-checklist-de-qualidade/",
+        "/blog/como-revisar-links-recebidos-em-mensagens-checklist-de-qualidade/",
         "/blog/como-revisar-listas-de-tarefas-checklist-de-qualidade/",
+        "/blog/como-revisar-materiais-de-projetos-encerrados-checklist-de-qualidade/",
         "/blog/como-revisar-mensagens-profissionais-checklist-de-qualidade/",
         "/blog/como-revisar-metadados-de-paginas-html-checklist-de-qualidade/",
         "/blog/como-revisar-organizacao-de-estudos-checklist-de-qualidade/",
@@ -18112,6 +18501,7 @@
         "/blog/como-revisar-qr-codes-para-compartilhar-contatos-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-para-documentos-publicos-checklist-de-qualidade/",
         "/blog/como-revisar-rascunhos-de-artigos-checklist-de-qualidade/",
+        "/blog/como-revisar-redimensionadores-de-imagens-checklist-de-qualidade/",
         "/blog/como-revisar-textos-academicos-checklist-de-qualidade/",
         "/blog/como-revisar-textos-com-caracteres-especiais-checklist-de-qualidade/"
       ]
@@ -23025,18 +23415,18 @@
     },
     {
       "url": "/blog/como-escolher-documentos-pdf-para-envio-por-e-mail-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher documentos PDF para envio por e-mail: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher documentos PDF para envio por e-mail: critérios para escolher a melhor solução",
-      "description": "Use um link restrito quando o PDF ultrapassar o limite do correio.",
+      "title": "PDF por e-mail: tamanho, comprimir e enviar sem erro | AntroLab",
+      "h1": "PDF por e-mail: tamanho, comprimir e enviar sem erro",
+      "description": "Veja como enviar PDF por e-mail sem estourar o limite: confira o tamanho, comprima sem perder qualidade, use link na nuvem e proteja dados pessoais.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-pdf-para-envio-por-e-mail-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 150,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1265,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 12,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "4c7b0c71"
+      "inSitemap": true,
+      "bodyFingerprint": "2a3310e4"
     },
     {
       "url": "/blog/como-escolher-entrega-de-trabalhos-academicos-criterios-para-escolher-a-melhor-solucao/",
@@ -23580,18 +23970,18 @@
     },
     {
       "url": "/blog/como-escolher-imagens-para-apresentacoes-corporativas-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher imagens para apresentações corporativas: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher imagens para apresentações corporativas: critérios para escolher a melhor solução",
-      "description": "Prefira um recorte de detalhe quando o público precisar ler um rótulo.",
+      "title": "Imagens para apresentações: tamanho e qualidade | AntroLab",
+      "h1": "Imagens para apresentações: tamanho e qualidade",
+      "description": "Escolha imagens para apresentações corporativas com resolução certa, licença verificada, texto alternativo, crédito e arquivo leve sem perder legibilidade.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-para-apresentacoes-corporativas-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 153,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1315,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 10,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "7d04bc82"
+      "inSitemap": true,
+      "bodyFingerprint": "8d3e8c40"
     },
     {
       "url": "/blog/como-escolher-imagens-para-blogs-e-portais-criterios-para-escolher-a-melhor-solucao/",
@@ -23790,18 +24180,18 @@
     },
     {
       "url": "/blog/como-escolher-links-recebidos-em-mensagens-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher links recebidos em mensagens: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher links recebidos em mensagens: critérios para escolher a melhor solução",
-      "description": "Se duas formas de obter o material estiverem disponíveis, avalie em qual delas você consegue identificar quem o publicou e verificar o acesso sem usar...",
+      "title": "Link recebido em mensagem é golpe? Como verificar | AntroLab",
+      "h1": "Link recebido em mensagem é golpe? Como verificar",
+      "description": "Recebeu um link por mensagem e ficou em dúvida? Veja os sinais de golpe, como verificar sem clicar e o que fazer se já digitou seus dados.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-links-recebidos-em-mensagens-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 151,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1397,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 9,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "3cb0063d"
+      "inSitemap": true,
+      "bodyFingerprint": "bc19450a"
     },
     {
       "url": "/blog/como-escolher-listas-de-tarefas-criterios-para-escolher-a-melhor-solucao/",
@@ -23835,18 +24225,18 @@
     },
     {
       "url": "/blog/como-escolher-materiais-de-projetos-encerrados-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher materiais de projetos encerrados: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher materiais de projetos encerrados: critérios para escolher a melhor solução",
-      "description": "Guarde os formatos necessários para consulta e para manutenção futura.",
+      "title": "Arquivar projeto encerrado: pacote para reabrir depois | AntroLab",
+      "h1": "Arquivar projeto encerrado: pacote para reabrir depois",
+      "description": "Aprenda a arquivar materiais de projeto encerrado com editáveis, manifesto, regra 3-2-1 e teste de restauração para reabrir sem dor de cabeça.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-materiais-de-projetos-encerrados-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 150,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1388,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 8,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "51e32f9b"
+      "inSitemap": true,
+      "bodyFingerprint": "255274cc"
     },
     {
       "url": "/blog/como-escolher-mensagens-de-erro-em-formularios-criterios-para-escolher-a-melhor-solucao/",
@@ -24600,18 +24990,18 @@
     },
     {
       "url": "/blog/como-escolher-redimensionadores-de-imagens-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher redimensionadores de imagens: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher redimensionadores de imagens: critérios para escolher a melhor solução",
-      "description": "Use recorte quando a proporção precisar mudar sem deformar o assunto.",
+      "title": "Redimensionador de imagens: como escolher sem distorcer | AntroLab",
+      "h1": "Redimensionador de imagens: como escolher sem distorcer",
+      "description": "Aprenda a escolher um redimensionador de imagens, manter a proporção, evitar distorção e decidir quando cortar, comprimir ou processar em lote.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-redimensionadores-de-imagens-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 145,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1484,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 12,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "648fd236"
+      "inSitemap": true,
+      "bodyFingerprint": "c3e2ada2"
     },
     {
       "url": "/blog/como-escolher-relatorios-com-muitas-paginas-criterios-para-escolher-a-melhor-solucao/",
@@ -26115,18 +26505,18 @@
     },
     {
       "url": "/blog/como-melhorar-documentos-pdf-para-envio-por-e-mail-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar documentos PDF para envio por e-mail: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar documentos PDF para envio por e-mail: erros comuns e como evitá-los",
-      "description": "Comprimir várias vezes pode degradar imagens sem resolver o limite de envio.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-documentos-pdf-para-envio-por-e-mail-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 145,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-pdf-para-envio-por-e-mail-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "66851335"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-entrega-de-trabalhos-academicos-erros-comuns-e-como-evita-los/",
@@ -26670,18 +27060,18 @@
     },
     {
       "url": "/blog/como-melhorar-imagens-para-apresentacoes-corporativas-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar imagens para apresentações corporativas: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar imagens para apresentações corporativas: erros comuns e como evitá-los",
-      "description": "Um gráfico legível no notebook pode ficar pequeno demais na projeção.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-imagens-para-apresentacoes-corporativas-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 147,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-para-apresentacoes-corporativas-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "547e8397"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-imagens-para-blogs-e-portais-erros-comuns-e-como-evita-los/",
@@ -26880,18 +27270,18 @@
     },
     {
       "url": "/blog/como-melhorar-links-recebidos-em-mensagens-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar links recebidos em mensagens: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar links recebidos em mensagens: erros comuns e como evitá-los",
-      "description": "Uma mensagem encaminhada pode manter a aparência de um aviso oficial.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-links-recebidos-em-mensagens-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 140,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-links-recebidos-em-mensagens-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "3161a9f0"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-listas-de-tarefas-erros-comuns-e-como-evita-los/",
@@ -26925,18 +27315,18 @@
     },
     {
       "url": "/blog/como-melhorar-materiais-de-projetos-encerrados-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar materiais de projetos encerrados: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar materiais de projetos encerrados: erros comuns e como evitá-los",
-      "description": "Arquivar só o PDF pode impedir uma pequena alteração solicitada depois.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-materiais-de-projetos-encerrados-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 141,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-materiais-de-projetos-encerrados-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "cb421915"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-mensagens-de-erro-em-formularios-erros-comuns-e-como-evita-los/",
@@ -27690,18 +28080,18 @@
     },
     {
       "url": "/blog/como-melhorar-redimensionadores-de-imagens-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar redimensionadores de imagens: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar redimensionadores de imagens: erros comuns e como evitá-los",
-      "description": "Forçar largura e altura incompatíveis pode alongar rostos ou produtos.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-redimensionadores-de-imagens-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 139,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-redimensionadores-de-imagens-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "dd49b86d"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-relatorios-com-muitas-paginas-erros-comuns-e-como-evita-los/",
@@ -29130,18 +29520,18 @@
     },
     {
       "url": "/blog/como-organizar-documentos-pdf-para-envio-por-e-mail-passo-a-passo/",
-      "title": "Como organizar documentos PDF para envio por e-mail: passo a passo | AntroLab",
-      "h1": "Como organizar documentos PDF para envio por e-mail: passo a passo",
-      "description": "Identifique a versão de envio pelo assunto e pela data. Separe entrada e saída em duas pastas.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-documentos-pdf-para-envio-por-e-mail-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 151,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-pdf-para-envio-por-e-mail-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "acd2ba20"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-entrega-de-trabalhos-academicos-passo-a-passo/",
@@ -29685,18 +30075,18 @@
     },
     {
       "url": "/blog/como-organizar-imagens-para-apresentacoes-corporativas-passo-a-passo/",
-      "title": "Como organizar imagens para apresentações corporativas: passo a passo | AntroLab",
-      "h1": "Como organizar imagens para apresentações corporativas: passo a passo",
-      "description": "Organize os arquivos por slide e mantenha a referência da fonte. Identifique o original e derive dele as versões de uso.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-imagens-para-apresentacoes-corporativas-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 144,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-para-apresentacoes-corporativas-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "514ea458"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-imagens-para-blogs-e-portais-passo-a-passo/",
@@ -29895,18 +30285,18 @@
     },
     {
       "url": "/blog/como-organizar-links-recebidos-em-mensagens-passo-a-passo/",
-      "title": "Como organizar links recebidos em mensagens: passo a passo | AntroLab",
-      "h1": "Como organizar links recebidos em mensagens: passo a passo",
-      "description": "Guarde o contato habitual separado da conversa suspeita. Registre a origem junto ao material que decidir guardar.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-links-recebidos-em-mensagens-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 146,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-links-recebidos-em-mensagens-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "a7368cd5"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-listas-de-tarefas-passo-a-passo/",
@@ -29940,18 +30330,18 @@
     },
     {
       "url": "/blog/como-organizar-materiais-de-projetos-encerrados-passo-a-passo/",
-      "title": "Como organizar materiais de projetos encerrados: passo a passo | AntroLab",
-      "h1": "Como organizar materiais de projetos encerrados: passo a passo",
-      "description": "Separe entregas, fontes editáveis e registros de decisão. Use uma referência estável, como projeto, data ou assunto.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-materiais-de-projetos-encerrados-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 146,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-materiais-de-projetos-encerrados-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "8f0ef9a4"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-mensagens-de-erro-em-formularios-passo-a-passo/",
@@ -30705,18 +31095,18 @@
     },
     {
       "url": "/blog/como-organizar-redimensionadores-de-imagens-passo-a-passo/",
-      "title": "Como organizar redimensionadores de imagens: passo a passo | AntroLab",
-      "h1": "Como organizar redimensionadores de imagens: passo a passo",
-      "description": "Guarde o original e identifique os cortes exportados. Identifique o original e derive dele as versões de uso.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-redimensionadores-de-imagens-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 139,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-redimensionadores-de-imagens-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "5ee841ad"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-relatorios-com-muitas-paginas-passo-a-passo/",
@@ -32130,18 +32520,18 @@
     },
     {
       "url": "/blog/como-preparar-documentos-pdf-para-envio-por-e-mail-um-guia-pratico/",
-      "title": "Como preparar documentos PDF para envio por e-mail: um guia prático | AntroLab",
-      "h1": "Como preparar documentos PDF para envio por e-mail: um guia prático",
-      "description": "Confira o limite de anexo do destinatário. Monte uma amostra com um arquivo pequeno e outro próximo do tamanho que pretende usar.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-documentos-pdf-para-envio-por-e-mail-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 147,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-pdf-para-envio-por-e-mail-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "4a43bd41"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-entrega-de-trabalhos-academicos-um-guia-pratico/",
@@ -32685,18 +33075,18 @@
     },
     {
       "url": "/blog/como-preparar-imagens-para-apresentacoes-corporativas-um-guia-pratico/",
-      "title": "Como preparar imagens para apresentações corporativas: um guia prático | AntroLab",
-      "h1": "Como preparar imagens para apresentações corporativas: um guia prático",
-      "description": "Escolha imagens que ajudem a interpretar o dado apresentado. Prepare uma prova com o enquadramento e o tamanho de destino.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-imagens-para-apresentacoes-corporativas-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 137,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-para-apresentacoes-corporativas-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "cf7e3d61"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-imagens-para-blogs-e-portais-um-guia-pratico/",
@@ -32895,18 +33285,18 @@
     },
     {
       "url": "/blog/como-preparar-links-recebidos-em-mensagens-um-guia-pratico/",
-      "title": "Como preparar links recebidos em mensagens: um guia prático | AntroLab",
-      "h1": "Como preparar links recebidos em mensagens: um guia prático",
-      "description": "Considere se a mensagem e o pedido eram esperados. Se a mensagem pede urgência, procure a conversa anterior por conta própria.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-links-recebidos-em-mensagens-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 140,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-links-recebidos-em-mensagens-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "17d27dc1"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-listas-de-tarefas-um-guia-pratico/",
@@ -32940,18 +33330,18 @@
     },
     {
       "url": "/blog/como-preparar-materiais-de-projetos-encerrados-um-guia-pratico/",
-      "title": "Como preparar materiais de projetos encerrados: um guia prático | AntroLab",
-      "h1": "Como preparar materiais de projetos encerrados: um guia prático",
-      "description": "Liste as entregas aprovadas e as dependências para reabri-las. Escolha um conjunto pequeno que represente o acervo.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-materiais-de-projetos-encerrados-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 138,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-materiais-de-projetos-encerrados-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "cc4fce75"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-mensagens-de-erro-em-formularios-um-guia-pratico/",
@@ -33705,18 +34095,18 @@
     },
     {
       "url": "/blog/como-preparar-redimensionadores-de-imagens-um-guia-pratico/",
-      "title": "Como preparar redimensionadores de imagens: um guia prático | AntroLab",
-      "h1": "Como preparar redimensionadores de imagens: um guia prático",
-      "description": "Anote as dimensões exigidas no destino antes de carregar a imagem.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-redimensionadores-de-imagens-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 132,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-redimensionadores-de-imagens-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "c3062938"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-relatorios-com-muitas-paginas-um-guia-pratico/",
@@ -35175,18 +35565,18 @@
     },
     {
       "url": "/blog/como-revisar-documentos-pdf-para-envio-por-e-mail-checklist-de-qualidade/",
-      "title": "Como revisar documentos PDF para envio por e-mail: checklist de qualidade | AntroLab",
-      "h1": "Como revisar documentos PDF para envio por e-mail: checklist de qualidade",
-      "description": "Abra a cópia anexada e leia tabelas e letras pequenas. Reproduza o caminho de quem recebe o material, desde abrir o link ou anexo até usar seu conteúdo.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-documentos-pdf-para-envio-por-e-mail-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 153,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-pdf-para-envio-por-e-mail-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "85cf9f87"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-entrega-de-trabalhos-academicos-checklist-de-qualidade/",
@@ -35730,18 +36120,18 @@
     },
     {
       "url": "/blog/como-revisar-imagens-para-apresentacoes-corporativas-checklist-de-qualidade/",
-      "title": "Como revisar imagens para apresentações corporativas: checklist de qualidade | AntroLab",
-      "h1": "Como revisar imagens para apresentações corporativas: checklist de qualidade",
-      "description": "Veja a apresentação à distância prevista para a última fila. Examine primeiro a imagem inteira e depois amplie as regiões importantes.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-imagens-para-apresentacoes-corporativas-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 144,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-para-apresentacoes-corporativas-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "67dbfbf"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-imagens-para-blogs-e-portais-checklist-de-qualidade/",
@@ -35940,18 +36330,18 @@
     },
     {
       "url": "/blog/como-revisar-links-recebidos-em-mensagens-checklist-de-qualidade/",
-      "title": "Como revisar links recebidos em mensagens: checklist de qualidade | AntroLab",
-      "h1": "Como revisar links recebidos em mensagens: checklist de qualidade",
-      "description": "Leia o domínio completo antes de informar dados. Faça a conferência pelo canal que você já usava antes de receber a mensagem.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-links-recebidos-em-mensagens-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 152,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-links-recebidos-em-mensagens-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "1b5ef27c"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-listas-de-tarefas-checklist-de-qualidade/",
@@ -35985,18 +36375,18 @@
     },
     {
       "url": "/blog/como-revisar-materiais-de-projetos-encerrados-checklist-de-qualidade/",
-      "title": "Como revisar materiais de projetos encerrados: checklist de qualidade | AntroLab",
-      "h1": "Como revisar materiais de projetos encerrados: checklist de qualidade",
-      "description": "Peça a alguém de fora do projeto que encontre a última entrega. Peça a outra pessoa que encontre uma entrega sem indicar a pasta exata.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-materiais-de-projetos-encerrados-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 146,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-materiais-de-projetos-encerrados-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "44f26135"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-mensagens-de-erro-em-formularios-checklist-de-qualidade/",
@@ -36750,18 +37140,18 @@
     },
     {
       "url": "/blog/como-revisar-redimensionadores-de-imagens-checklist-de-qualidade/",
-      "title": "Como revisar redimensionadores de imagens: checklist de qualidade | AntroLab",
-      "h1": "Como revisar redimensionadores de imagens: checklist de qualidade",
-      "description": "Compare proporção e nitidez no tamanho final. Examine primeiro a imagem inteira e depois amplie as regiões importantes.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-redimensionadores-de-imagens-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 138,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-redimensionadores-de-imagens-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "ab32409e"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-relatorios-com-muitas-paginas-checklist-de-qualidade/",

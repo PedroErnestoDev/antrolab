@@ -1,6 +1,6 @@
 {
   "scanned": 2587,
-  "changed": 85,
+  "changed": 80,
   "articles": [
     {
       "file": "blog/007-first-light-guia-jogo-james-bond/index.html",
@@ -3306,15 +3306,12 @@
     },
     {
       "file": "blog/como-escolher-documentos-pdf-para-envio-por-e-mail-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher documentos PDF para envio por e-mail: critérios para escolher a melhor solução",
-      "words": 150,
+      "title": "PDF por e-mail: tamanho, comprimir e enviar sem erro",
+      "words": 1265,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/como-escolher-entrega-de-trabalhos-academicos-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3647,15 +3644,12 @@
     },
     {
       "file": "blog/como-escolher-imagens-para-apresentacoes-corporativas-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher imagens para apresentações corporativas: critérios para escolher a melhor solução",
-      "words": 153,
+      "title": "Imagens para apresentações: tamanho e qualidade",
+      "words": 1315,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-imagens-para-blogs-e-portais-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3794,14 +3788,12 @@
     },
     {
       "file": "blog/como-escolher-links-recebidos-em-mensagens-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher links recebidos em mensagens: critérios para escolher a melhor solução",
-      "words": 151,
+      "title": "Link recebido em mensagem é golpe? Como verificar",
+      "words": 1397,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-listas-de-tarefas-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3826,15 +3818,12 @@
     },
     {
       "file": "blog/como-escolher-materiais-de-projetos-encerrados-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher materiais de projetos encerrados: critérios para escolher a melhor solução",
-      "words": 150,
+      "title": "Arquivar projeto encerrado: pacote para reabrir depois",
+      "words": 1388,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-mensagens-de-erro-em-formularios-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -4360,15 +4349,12 @@
     },
     {
       "file": "blog/como-escolher-redimensionadores-de-imagens-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher redimensionadores de imagens: critérios para escolher a melhor solução",
-      "words": 145,
+      "title": "Redimensionador de imagens: como escolher sem distorcer",
+      "words": 1484,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/como-escolher-relatorios-com-muitas-paginas-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -5013,15 +4999,7 @@
     },
     {
       "file": "blog/como-melhorar-documentos-pdf-para-envio-por-e-mail-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar documentos PDF para envio por e-mail: erros comuns e como evitá-los",
-      "words": 145,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-entrega-de-trabalhos-academicos-erros-comuns-e-como-evita-los/index.html",
@@ -5177,15 +5155,7 @@
     },
     {
       "file": "blog/como-melhorar-imagens-para-apresentacoes-corporativas-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar imagens para apresentações corporativas: erros comuns e como evitá-los",
-      "words": 147,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-imagens-para-blogs-e-portais-erros-comuns-e-como-evita-los/index.html",
@@ -5289,14 +5259,7 @@
     },
     {
       "file": "blog/como-melhorar-links-recebidos-em-mensagens-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar links recebidos em mensagens: erros comuns e como evitá-los",
-      "words": 140,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-listas-de-tarefas-erros-comuns-e-como-evita-los/index.html",
@@ -5316,15 +5279,7 @@
     },
     {
       "file": "blog/como-melhorar-materiais-de-projetos-encerrados-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar materiais de projetos encerrados: erros comuns e como evitá-los",
-      "words": 141,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-mensagens-de-erro-em-formularios-erros-comuns-e-como-evita-los/index.html",
@@ -5711,15 +5666,7 @@
     },
     {
       "file": "blog/como-melhorar-redimensionadores-de-imagens-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar redimensionadores de imagens: erros comuns e como evitá-los",
-      "words": 139,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-relatorios-com-muitas-paginas-erros-comuns-e-como-evita-los/index.html",
@@ -6294,15 +6241,7 @@
     },
     {
       "file": "blog/como-organizar-documentos-pdf-para-envio-por-e-mail-passo-a-passo/index.html",
-      "title": "Como organizar documentos PDF para envio por e-mail: passo a passo",
-      "words": 151,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-entrega-de-trabalhos-academicos-passo-a-passo/index.html",
@@ -6458,15 +6397,7 @@
     },
     {
       "file": "blog/como-organizar-imagens-para-apresentacoes-corporativas-passo-a-passo/index.html",
-      "title": "Como organizar imagens para apresentações corporativas: passo a passo",
-      "words": 144,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-imagens-para-blogs-e-portais-passo-a-passo/index.html",
@@ -6570,14 +6501,7 @@
     },
     {
       "file": "blog/como-organizar-links-recebidos-em-mensagens-passo-a-passo/index.html",
-      "title": "Como organizar links recebidos em mensagens: passo a passo",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-listas-de-tarefas-passo-a-passo/index.html",
@@ -6597,15 +6521,7 @@
     },
     {
       "file": "blog/como-organizar-materiais-de-projetos-encerrados-passo-a-passo/index.html",
-      "title": "Como organizar materiais de projetos encerrados: passo a passo",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-mensagens-de-erro-em-formularios-passo-a-passo/index.html",
@@ -6992,15 +6908,7 @@
     },
     {
       "file": "blog/como-organizar-redimensionadores-de-imagens-passo-a-passo/index.html",
-      "title": "Como organizar redimensionadores de imagens: passo a passo",
-      "words": 139,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-relatorios-com-muitas-paginas-passo-a-passo/index.html",
@@ -7564,15 +7472,7 @@
     },
     {
       "file": "blog/como-preparar-documentos-pdf-para-envio-por-e-mail-um-guia-pratico/index.html",
-      "title": "Como preparar documentos PDF para envio por e-mail: um guia prático",
-      "words": 147,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-entrega-de-trabalhos-academicos-um-guia-pratico/index.html",
@@ -7728,15 +7628,7 @@
     },
     {
       "file": "blog/como-preparar-imagens-para-apresentacoes-corporativas-um-guia-pratico/index.html",
-      "title": "Como preparar imagens para apresentações corporativas: um guia prático",
-      "words": 137,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-imagens-para-blogs-e-portais-um-guia-pratico/index.html",
@@ -7840,14 +7732,7 @@
     },
     {
       "file": "blog/como-preparar-links-recebidos-em-mensagens-um-guia-pratico/index.html",
-      "title": "Como preparar links recebidos em mensagens: um guia prático",
-      "words": 140,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-listas-de-tarefas-um-guia-pratico/index.html",
@@ -7867,15 +7752,7 @@
     },
     {
       "file": "blog/como-preparar-materiais-de-projetos-encerrados-um-guia-pratico/index.html",
-      "title": "Como preparar materiais de projetos encerrados: um guia prático",
-      "words": 138,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-mensagens-de-erro-em-formularios-um-guia-pratico/index.html",
@@ -8262,15 +8139,7 @@
     },
     {
       "file": "blog/como-preparar-redimensionadores-de-imagens-um-guia-pratico/index.html",
-      "title": "Como preparar redimensionadores de imagens: um guia prático",
-      "words": 132,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-relatorios-com-muitas-paginas-um-guia-pratico/index.html",
@@ -8867,15 +8736,7 @@
     },
     {
       "file": "blog/como-revisar-documentos-pdf-para-envio-por-e-mail-checklist-de-qualidade/index.html",
-      "title": "Como revisar documentos PDF para envio por e-mail: checklist de qualidade",
-      "words": 153,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-entrega-de-trabalhos-academicos-checklist-de-qualidade/index.html",
@@ -9031,15 +8892,7 @@
     },
     {
       "file": "blog/como-revisar-imagens-para-apresentacoes-corporativas-checklist-de-qualidade/index.html",
-      "title": "Como revisar imagens para apresentações corporativas: checklist de qualidade",
-      "words": 144,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-imagens-para-blogs-e-portais-checklist-de-qualidade/index.html",
@@ -9143,14 +8996,7 @@
     },
     {
       "file": "blog/como-revisar-links-recebidos-em-mensagens-checklist-de-qualidade/index.html",
-      "title": "Como revisar links recebidos em mensagens: checklist de qualidade",
-      "words": 152,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-listas-de-tarefas-checklist-de-qualidade/index.html",
@@ -9170,15 +9016,7 @@
     },
     {
       "file": "blog/como-revisar-materiais-de-projetos-encerrados-checklist-de-qualidade/index.html",
-      "title": "Como revisar materiais de projetos encerrados: checklist de qualidade",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-mensagens-de-erro-em-formularios-checklist-de-qualidade/index.html",
@@ -9565,15 +9403,7 @@
     },
     {
       "file": "blog/como-revisar-redimensionadores-de-imagens-checklist-de-qualidade/index.html",
-      "title": "Como revisar redimensionadores de imagens: checklist de qualidade",
-      "words": 138,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-relatorios-com-muitas-paginas-checklist-de-qualidade/index.html",
@@ -15185,15 +15015,7 @@
     },
     {
       "file": "en/blog/como-melhorar-documentos-pdf-para-envio-por-e-mail-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve PDF documents for sending by email: common mistakes and how to avoid them",
-      "words": 123,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-entrega-de-trabalhos-academicos-erros-comuns-e-como-evita-los/index.html",
@@ -15349,15 +15171,7 @@
     },
     {
       "file": "en/blog/como-melhorar-imagens-para-apresentacoes-corporativas-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve images for corporate presentations: common mistakes and how to avoid them",
-      "words": 130,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-imagens-para-blogs-e-portais-erros-comuns-e-como-evita-los/index.html",
@@ -15461,14 +15275,7 @@
     },
     {
       "file": "en/blog/como-melhorar-links-recebidos-em-mensagens-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve links received in messages: common mistakes and how to avoid them",
-      "words": 129,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-listas-de-tarefas-erros-comuns-e-como-evita-los/index.html",
@@ -15488,15 +15295,7 @@
     },
     {
       "file": "en/blog/como-melhorar-materiais-de-projetos-encerrados-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve materials from closed projects: common mistakes and how to avoid them",
-      "words": 118,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-mensagens-de-erro-em-formularios-erros-comuns-e-como-evita-los/index.html",
@@ -17653,15 +17452,7 @@
     },
     {
       "file": "es/blog/como-melhorar-documentos-pdf-para-envio-por-e-mail-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar documentos PDF para envío por correo electrónico: errores comunes y cómo evitarlos",
-      "words": 114,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-entrega-de-trabalhos-academicos-erros-comuns-e-como-evita-los/index.html",
@@ -17817,15 +17608,7 @@
     },
     {
       "file": "es/blog/como-melhorar-imagens-para-apresentacoes-corporativas-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar imágenes para presentaciones corporativas: errores comunes y cómo evitarlos",
-      "words": 123,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-imagens-para-blogs-e-portais-erros-comuns-e-como-evita-los/index.html",
@@ -17929,14 +17712,7 @@
     },
     {
       "file": "es/blog/como-melhorar-links-recebidos-em-mensagens-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar enlaces recibidos en mensajes: errores comunes y cómo evitarlos",
-      "words": 116,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-listas-de-tarefas-erros-comuns-e-como-evita-los/index.html",
@@ -17956,15 +17732,7 @@
     },
     {
       "file": "es/blog/como-melhorar-materiais-de-projetos-encerrados-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar materiales de proyectos cerrados: errores comunes y cómo evitarlos",
-      "words": 109,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-mensagens-de-erro-em-formularios-erros-comuns-e-como-evita-los/index.html",
@@ -20220,15 +19988,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-documentos-pdf-para-envio-por-e-mail-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进通过电子邮件发送的 PDF 文档：常见错误及如何避免",
-      "words": 24,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-entrega-de-trabalhos-academicos-erros-comuns-e-como-evita-los/index.html",
@@ -20384,15 +20144,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-imagens-para-apresentacoes-corporativas-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进用于企业演示的图片：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-imagens-para-blogs-e-portais-erros-comuns-e-como-evita-los/index.html",
@@ -20496,14 +20248,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-links-recebidos-em-mensagens-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进消息中收到的链接：常见错误及如何避免",
-      "words": 21,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-listas-de-tarefas-erros-comuns-e-como-evita-los/index.html",
@@ -20523,15 +20268,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-materiais-de-projetos-encerrados-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进已结束项目的资料：常见错误及如何避免",
-      "words": 20,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-mensagens-de-erro-em-formularios-erros-comuns-e-como-evita-los/index.html",
