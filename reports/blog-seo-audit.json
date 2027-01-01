@@ -2,24 +2,24 @@
   "summary": {
     "articlePagesScanned": 1663,
     "issueCounts": {
-      "thin-content-review": 1016,
-      "description-length": 106,
-      "article-content-missing": 484,
-      "no-images-review": 563,
-      "no-internal-blog-links": 484,
-      "missing-description": 396,
-      "canonical-mismatch": 396,
+      "thin-content-review": 1011,
+      "description-length": 103,
+      "article-content-missing": 504,
+      "no-images-review": 578,
+      "no-internal-blog-links": 504,
+      "missing-description": 416,
+      "canonical-mismatch": 416,
       "duplicate-title": 1,
-      "duplicate-description": 32,
+      "duplicate-description": 31,
       "duplicate-body": 1
     },
-    "noindexPages": 697,
+    "noindexPages": 712,
     "pagesMissingFromSitemap": 0,
-    "noindexPagesCorrectlyExcludedFromSitemap": 697,
-    "pagesWithImages": 966,
-    "pagesBelow250Words": 1016,
+    "noindexPagesCorrectlyExcludedFromSitemap": 712,
+    "pagesWithImages": 951,
+    "pagesBelow250Words": 1011,
     "duplicateTitleGroups": 1,
-    "duplicateDescriptionGroups": 32,
+    "duplicateDescriptionGroups": 31,
     "duplicateBodyGroups": 1
   },
   "issues": [
@@ -652,24 +652,6 @@
     },
     {
       "type": "no-images-review",
-      "url": "/blog/como-escolher-documentos-de-uso-recorrente-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-documentos-de-uso-recorrente-criterios-para-escolher-a-melhor-solucao/",
-      "words": 149
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-documentos-digitalizados-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-documentos-digitalizados-criterios-para-escolher-a-melhor-solucao/",
-      "words": 147
-    },
-    {
-      "type": "no-images-review",
       "url": "/blog/como-escolher-documentos-fiscais-digitais-criterios-para-escolher-a-melhor-solucao/"
     },
     {
@@ -701,15 +683,6 @@
       "words": 150
     },
     {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-formatadores-de-texto-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-formatadores-de-texto-criterios-para-escolher-a-melhor-solucao/",
-      "words": 147
-    },
-    {
       "type": "description-length",
       "url": "/blog/como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao/",
       "length": 65
@@ -731,15 +704,6 @@
       "type": "thin-content-review",
       "url": "/blog/como-escolher-geradores-de-qr-code-criterios-para-escolher-a-melhor-solucao/",
       "words": 146
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-imagens-de-produtos-com-fundo-transparente-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-imagens-de-produtos-com-fundo-transparente-criterios-para-escolher-a-melhor-solucao/",
-      "words": 149
     },
     {
       "type": "description-length",
@@ -818,20 +782,6 @@
       "type": "thin-content-review",
       "url": "/blog/como-escolher-imagens-para-newsletters-criterios-para-escolher-a-melhor-solucao/",
       "words": 158
-    },
-    {
-      "type": "description-length",
-      "url": "/blog/como-escolher-informacoes-em-capturas-de-tela-criterios-para-escolher-a-melhor-solucao/",
-      "length": 69
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-informacoes-em-capturas-de-tela-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-informacoes-em-capturas-de-tela-criterios-para-escolher-a-melhor-solucao/",
-      "words": 149
     },
     {
       "type": "no-images-review",
@@ -2974,19 +2924,56 @@
       "url": "/blog/como-melhorar-documentos-de-clientes-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-documentos-de-uso-recorrente-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-documentos-de-uso-recorrente-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-de-uso-recorrente-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-documentos-de-uso-recorrente-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-documentos-de-uso-recorrente-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-documentos-de-uso-recorrente-erros-comuns-e-como-evita-los/",
-      "words": 140
+      "words": 0
     },
     {
-      "type": "description-length",
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-documentos-de-uso-recorrente-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-documentos-digitalizados-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-melhorar-documentos-digitalizados-erros-comuns-e-como-evita-los/",
-      "length": 66
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-digitalizados-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-documentos-digitalizados-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-documentos-digitalizados-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-documentos-digitalizados-erros-comuns-e-como-evita-los/",
-      "words": 144
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-documentos-digitalizados-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -3359,9 +3346,30 @@
       "url": "/blog/como-melhorar-fontes-web-em-projetos-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-formatadores-de-texto-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-formatadores-de-texto-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formatadores-de-texto-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-formatadores-de-texto-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-formatadores-de-texto-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-formatadores-de-texto-erros-comuns-e-como-evita-los/",
-      "words": 138
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-formatadores-de-texto-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "missing-description",
@@ -3798,9 +3806,30 @@
       "url": "/blog/como-melhorar-imagens-de-portfolio-profissional-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-imagens-de-produtos-com-fundo-transparente-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-imagens-de-produtos-com-fundo-transparente-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-de-produtos-com-fundo-transparente-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-imagens-de-produtos-com-fundo-transparente-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-imagens-de-produtos-com-fundo-transparente-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-imagens-de-produtos-com-fundo-transparente-erros-comuns-e-como-evita-los/",
-      "words": 143
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-imagens-de-produtos-com-fundo-transparente-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "missing-description",
@@ -3874,9 +3903,30 @@
       "words": 150
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-informacoes-em-capturas-de-tela-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-informacoes-em-capturas-de-tela-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-informacoes-em-capturas-de-tela-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-informacoes-em-capturas-de-tela-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-informacoes-em-capturas-de-tela-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-informacoes-em-capturas-de-tela-erros-comuns-e-como-evita-los/",
-      "words": 146
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-informacoes-em-capturas-de-tela-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "missing-description",
@@ -6397,14 +6447,56 @@
       "url": "/blog/como-organizar-documentos-de-clientes-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-documentos-de-uso-recorrente-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-documentos-de-uso-recorrente-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-de-uso-recorrente-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-documentos-de-uso-recorrente-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-documentos-de-uso-recorrente-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-documentos-de-uso-recorrente-passo-a-passo/",
-      "words": 146
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-documentos-de-uso-recorrente-passo-a-passo/"
+    },
+    {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-documentos-digitalizados-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-documentos-digitalizados-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-digitalizados-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-documentos-digitalizados-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-documentos-digitalizados-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-documentos-digitalizados-passo-a-passo/",
-      "words": 138
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-documentos-digitalizados-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -6782,9 +6874,30 @@
       "url": "/blog/como-organizar-fontes-web-em-projetos-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-formatadores-de-texto-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-formatadores-de-texto-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formatadores-de-texto-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-formatadores-de-texto-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-formatadores-de-texto-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-formatadores-de-texto-passo-a-passo/",
-      "words": 138
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-formatadores-de-texto-passo-a-passo/"
     },
     {
       "type": "missing-description",
@@ -7226,9 +7339,30 @@
       "url": "/blog/como-organizar-imagens-de-portfolio-profissional-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-imagens-de-produtos-com-fundo-transparente-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-imagens-de-produtos-com-fundo-transparente-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-de-produtos-com-fundo-transparente-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-imagens-de-produtos-com-fundo-transparente-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-imagens-de-produtos-com-fundo-transparente-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-imagens-de-produtos-com-fundo-transparente-passo-a-passo/",
-      "words": 146
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-imagens-de-produtos-com-fundo-transparente-passo-a-passo/"
     },
     {
       "type": "missing-description",
@@ -7292,9 +7426,30 @@
       "words": 147
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-informacoes-em-capturas-de-tela-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-informacoes-em-capturas-de-tela-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-informacoes-em-capturas-de-tela-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-informacoes-em-capturas-de-tela-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-informacoes-em-capturas-de-tela-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-informacoes-em-capturas-de-tela-passo-a-passo/",
-      "words": 147
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-informacoes-em-capturas-de-tela-passo-a-passo/"
     },
     {
       "type": "missing-description",
@@ -9815,14 +9970,56 @@
       "url": "/blog/como-preparar-documentos-de-clientes-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-documentos-de-uso-recorrente-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-documentos-de-uso-recorrente-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-de-uso-recorrente-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-documentos-de-uso-recorrente-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-documentos-de-uso-recorrente-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-documentos-de-uso-recorrente-um-guia-pratico/",
-      "words": 131
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-documentos-de-uso-recorrente-um-guia-pratico/"
+    },
+    {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-documentos-digitalizados-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-documentos-digitalizados-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-digitalizados-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-documentos-digitalizados-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-documentos-digitalizados-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-documentos-digitalizados-um-guia-pratico/",
-      "words": 125
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-documentos-digitalizados-um-guia-pratico/"
     },
     {
       "type": "description-length",
@@ -10200,9 +10397,30 @@
       "url": "/blog/como-preparar-fontes-web-em-projetos-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-formatadores-de-texto-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-formatadores-de-texto-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formatadores-de-texto-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-formatadores-de-texto-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-formatadores-de-texto-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-formatadores-de-texto-um-guia-pratico/",
-      "words": 130
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-formatadores-de-texto-um-guia-pratico/"
     },
     {
       "type": "missing-description",
@@ -10644,14 +10862,30 @@
       "url": "/blog/como-preparar-imagens-de-portfolio-profissional-um-guia-pratico/"
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-preparar-imagens-de-produtos-com-fundo-transparente-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-preparar-imagens-de-produtos-com-fundo-transparente-um-guia-pratico/",
-      "length": 66
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-de-produtos-com-fundo-transparente-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-imagens-de-produtos-com-fundo-transparente-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-imagens-de-produtos-com-fundo-transparente-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-imagens-de-produtos-com-fundo-transparente-um-guia-pratico/",
-      "words": 139
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-imagens-de-produtos-com-fundo-transparente-um-guia-pratico/"
     },
     {
       "type": "missing-description",
@@ -10715,9 +10949,30 @@
       "words": 137
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-informacoes-em-capturas-de-tela-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-informacoes-em-capturas-de-tela-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-informacoes-em-capturas-de-tela-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-informacoes-em-capturas-de-tela-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-informacoes-em-capturas-de-tela-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-informacoes-em-capturas-de-tela-um-guia-pratico/",
-      "words": 135
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-informacoes-em-capturas-de-tela-um-guia-pratico/"
     },
     {
       "type": "missing-description",
@@ -13223,14 +13478,56 @@
       "url": "/blog/como-revisar-documentos-de-clientes-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-documentos-de-uso-recorrente-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-documentos-de-uso-recorrente-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-de-uso-recorrente-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-documentos-de-uso-recorrente-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-documentos-de-uso-recorrente-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-documentos-de-uso-recorrente-checklist-de-qualidade/",
-      "words": 140
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-documentos-de-uso-recorrente-checklist-de-qualidade/"
+    },
+    {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-documentos-digitalizados-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-documentos-digitalizados-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-digitalizados-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-documentos-digitalizados-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-documentos-digitalizados-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-documentos-digitalizados-checklist-de-qualidade/",
-      "words": 137
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-documentos-digitalizados-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -13603,9 +13900,30 @@
       "url": "/blog/como-revisar-fontes-web-em-projetos-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-formatadores-de-texto-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-formatadores-de-texto-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formatadores-de-texto-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-formatadores-de-texto-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-formatadores-de-texto-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-formatadores-de-texto-checklist-de-qualidade/",
-      "words": 137
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-formatadores-de-texto-checklist-de-qualidade/"
     },
     {
       "type": "missing-description",
@@ -14042,9 +14360,30 @@
       "url": "/blog/como-revisar-imagens-de-portfolio-profissional-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-imagens-de-produtos-com-fundo-transparente-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-imagens-de-produtos-com-fundo-transparente-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-de-produtos-com-fundo-transparente-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-imagens-de-produtos-com-fundo-transparente-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-imagens-de-produtos-com-fundo-transparente-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-imagens-de-produtos-com-fundo-transparente-checklist-de-qualidade/",
-      "words": 144
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-imagens-de-produtos-com-fundo-transparente-checklist-de-qualidade/"
     },
     {
       "type": "missing-description",
@@ -14113,9 +14452,30 @@
       "words": 146
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-informacoes-em-capturas-de-tela-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-informacoes-em-capturas-de-tela-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-informacoes-em-capturas-de-tela-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-informacoes-em-capturas-de-tela-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-informacoes-em-capturas-de-tela-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-informacoes-em-capturas-de-tela-checklist-de-qualidade/",
-      "words": 150
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-informacoes-em-capturas-de-tela-checklist-de-qualidade/"
     },
     {
       "type": "missing-description",
@@ -15388,6 +15748,8 @@
         "/blog/como-melhorar-documentos-com-ordem-de-leitura-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-documentos-compartilhados-em-equipe-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-documentos-de-clientes-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-documentos-de-uso-recorrente-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-documentos-digitalizados-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-documentos-pdf-acessiveis-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-entrega-de-trabalhos-academicos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-estrutura-de-artigos-longos-erros-comuns-e-como-evita-los/",
@@ -15402,6 +15764,7 @@
         "/blog/como-melhorar-fluxos-de-aprovacao-de-arquivos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-folhas-de-estilo-css-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fontes-web-em-projetos-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-formatadores-de-texto-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-formularios-acessiveis-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-formularios-com-limite-de-caracteres-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-formularios-para-leitores-de-tela-erros-comuns-e-como-evita-los/",
@@ -15419,7 +15782,9 @@
         "/blog/como-melhorar-imagens-acima-da-dobra-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-imagens-de-capa-para-redes-sociais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-imagens-de-portfolio-profissional-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-imagens-de-produtos-com-fundo-transparente-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-imagens-em-paginas-responsivas-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-informacoes-em-capturas-de-tela-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-instrucoes-em-ferramentas-online-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-legendas-para-redes-sociais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-listas-de-tarefas-erros-comuns-e-como-evita-los/",
@@ -15509,6 +15874,8 @@
         "/blog/como-organizar-documentos-com-ordem-de-leitura-passo-a-passo/",
         "/blog/como-organizar-documentos-compartilhados-em-equipe-passo-a-passo/",
         "/blog/como-organizar-documentos-de-clientes-passo-a-passo/",
+        "/blog/como-organizar-documentos-de-uso-recorrente-passo-a-passo/",
+        "/blog/como-organizar-documentos-digitalizados-passo-a-passo/",
         "/blog/como-organizar-documentos-pdf-acessiveis-passo-a-passo/",
         "/blog/como-organizar-entrega-de-trabalhos-academicos-passo-a-passo/",
         "/blog/como-organizar-estrutura-de-artigos-longos-passo-a-passo/",
@@ -15523,6 +15890,7 @@
         "/blog/como-organizar-fluxos-de-aprovacao-de-arquivos-passo-a-passo/",
         "/blog/como-organizar-folhas-de-estilo-css-passo-a-passo/",
         "/blog/como-organizar-fontes-web-em-projetos-passo-a-passo/",
+        "/blog/como-organizar-formatadores-de-texto-passo-a-passo/",
         "/blog/como-organizar-formularios-acessiveis-passo-a-passo/",
         "/blog/como-organizar-formularios-com-limite-de-caracteres-passo-a-passo/",
         "/blog/como-organizar-formularios-para-leitores-de-tela-passo-a-passo/",
@@ -15540,7 +15908,9 @@
         "/blog/como-organizar-imagens-acima-da-dobra-passo-a-passo/",
         "/blog/como-organizar-imagens-de-capa-para-redes-sociais-passo-a-passo/",
         "/blog/como-organizar-imagens-de-portfolio-profissional-passo-a-passo/",
+        "/blog/como-organizar-imagens-de-produtos-com-fundo-transparente-passo-a-passo/",
         "/blog/como-organizar-imagens-em-paginas-responsivas-passo-a-passo/",
+        "/blog/como-organizar-informacoes-em-capturas-de-tela-passo-a-passo/",
         "/blog/como-organizar-instrucoes-em-ferramentas-online-passo-a-passo/",
         "/blog/como-organizar-legendas-para-redes-sociais-passo-a-passo/",
         "/blog/como-organizar-listas-de-tarefas-passo-a-passo/",
@@ -15630,6 +16000,8 @@
         "/blog/como-preparar-documentos-com-ordem-de-leitura-um-guia-pratico/",
         "/blog/como-preparar-documentos-compartilhados-em-equipe-um-guia-pratico/",
         "/blog/como-preparar-documentos-de-clientes-um-guia-pratico/",
+        "/blog/como-preparar-documentos-de-uso-recorrente-um-guia-pratico/",
+        "/blog/como-preparar-documentos-digitalizados-um-guia-pratico/",
         "/blog/como-preparar-documentos-pdf-acessiveis-um-guia-pratico/",
         "/blog/como-preparar-entrega-de-trabalhos-academicos-um-guia-pratico/",
         "/blog/como-preparar-estrutura-de-artigos-longos-um-guia-pratico/",
@@ -15644,6 +16016,7 @@
         "/blog/como-preparar-fluxos-de-aprovacao-de-arquivos-um-guia-pratico/",
         "/blog/como-preparar-folhas-de-estilo-css-um-guia-pratico/",
         "/blog/como-preparar-fontes-web-em-projetos-um-guia-pratico/",
+        "/blog/como-preparar-formatadores-de-texto-um-guia-pratico/",
         "/blog/como-preparar-formularios-acessiveis-um-guia-pratico/",
         "/blog/como-preparar-formularios-com-limite-de-caracteres-um-guia-pratico/",
         "/blog/como-preparar-formularios-para-leitores-de-tela-um-guia-pratico/",
@@ -15661,7 +16034,9 @@
         "/blog/como-preparar-imagens-acima-da-dobra-um-guia-pratico/",
         "/blog/como-preparar-imagens-de-capa-para-redes-sociais-um-guia-pratico/",
         "/blog/como-preparar-imagens-de-portfolio-profissional-um-guia-pratico/",
+        "/blog/como-preparar-imagens-de-produtos-com-fundo-transparente-um-guia-pratico/",
         "/blog/como-preparar-imagens-em-paginas-responsivas-um-guia-pratico/",
+        "/blog/como-preparar-informacoes-em-capturas-de-tela-um-guia-pratico/",
         "/blog/como-preparar-instrucoes-em-ferramentas-online-um-guia-pratico/",
         "/blog/como-preparar-legendas-para-redes-sociais-um-guia-pratico/",
         "/blog/como-preparar-listas-de-tarefas-um-guia-pratico/",
@@ -15751,6 +16126,8 @@
         "/blog/como-revisar-documentos-com-ordem-de-leitura-checklist-de-qualidade/",
         "/blog/como-revisar-documentos-compartilhados-em-equipe-checklist-de-qualidade/",
         "/blog/como-revisar-documentos-de-clientes-checklist-de-qualidade/",
+        "/blog/como-revisar-documentos-de-uso-recorrente-checklist-de-qualidade/",
+        "/blog/como-revisar-documentos-digitalizados-checklist-de-qualidade/",
         "/blog/como-revisar-documentos-pdf-acessiveis-checklist-de-qualidade/",
         "/blog/como-revisar-entrega-de-trabalhos-academicos-checklist-de-qualidade/",
         "/blog/como-revisar-estrutura-de-artigos-longos-checklist-de-qualidade/",
@@ -15765,6 +16142,7 @@
         "/blog/como-revisar-fluxos-de-aprovacao-de-arquivos-checklist-de-qualidade/",
         "/blog/como-revisar-folhas-de-estilo-css-checklist-de-qualidade/",
         "/blog/como-revisar-fontes-web-em-projetos-checklist-de-qualidade/",
+        "/blog/como-revisar-formatadores-de-texto-checklist-de-qualidade/",
         "/blog/como-revisar-formularios-acessiveis-checklist-de-qualidade/",
         "/blog/como-revisar-formularios-com-limite-de-caracteres-checklist-de-qualidade/",
         "/blog/como-revisar-formularios-para-leitores-de-tela-checklist-de-qualidade/",
@@ -15782,7 +16160,9 @@
         "/blog/como-revisar-imagens-acima-da-dobra-checklist-de-qualidade/",
         "/blog/como-revisar-imagens-de-capa-para-redes-sociais-checklist-de-qualidade/",
         "/blog/como-revisar-imagens-de-portfolio-profissional-checklist-de-qualidade/",
+        "/blog/como-revisar-imagens-de-produtos-com-fundo-transparente-checklist-de-qualidade/",
         "/blog/como-revisar-imagens-em-paginas-responsivas-checklist-de-qualidade/",
+        "/blog/como-revisar-informacoes-em-capturas-de-tela-checklist-de-qualidade/",
         "/blog/como-revisar-instrucoes-em-ferramentas-online-checklist-de-qualidade/",
         "/blog/como-revisar-legendas-para-redes-sociais-checklist-de-qualidade/",
         "/blog/como-revisar-listas-de-tarefas-checklist-de-qualidade/",
@@ -15840,23 +16220,8 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-escolher-documentos-de-uso-recorrente-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-nomes-de-arquivos-em-equipes-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-pastas-de-referencia-criterios-para-escolher-a-melhor-solucao/"
-      ]
-    },
-    {
-      "type": "duplicate-description",
-      "urls": [
         "/blog/como-escolher-documentos-para-impressao-domestica-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-manuais-tecnicos-em-pdf-criterios-para-escolher-a-melhor-solucao/"
-      ]
-    },
-    {
-      "type": "duplicate-description",
-      "urls": [
-        "/blog/como-escolher-formatadores-de-texto-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-textos-copiados-de-pdfs-criterios-para-escolher-a-melhor-solucao/"
       ]
     },
     {
@@ -15883,6 +16248,13 @@
         "/blog/como-escolher-navegacao-por-teclado-em-sites-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-textos-alternativos-em-imagens-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-titulos-e-hierarquia-de-paginas-criterios-para-escolher-a-melhor-solucao/"
+      ]
+    },
+    {
+      "type": "duplicate-description",
+      "urls": [
+        "/blog/como-escolher-nomes-de-arquivos-em-equipes-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-pastas-de-referencia-criterios-para-escolher-a-melhor-solucao/"
       ]
     },
     {
@@ -16170,6 +16542,8 @@
         "/blog/como-melhorar-documentos-com-ordem-de-leitura-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-documentos-compartilhados-em-equipe-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-documentos-de-clientes-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-documentos-de-uso-recorrente-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-documentos-digitalizados-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-documentos-pdf-acessiveis-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-entrega-de-trabalhos-academicos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-estrutura-de-artigos-longos-erros-comuns-e-como-evita-los/",
@@ -16184,6 +16558,7 @@
         "/blog/como-melhorar-fluxos-de-aprovacao-de-arquivos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-folhas-de-estilo-css-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fontes-web-em-projetos-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-formatadores-de-texto-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-formularios-acessiveis-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-formularios-com-limite-de-caracteres-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-formularios-para-leitores-de-tela-erros-comuns-e-como-evita-los/",
@@ -16201,7 +16576,9 @@
         "/blog/como-melhorar-imagens-acima-da-dobra-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-imagens-de-capa-para-redes-sociais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-imagens-de-portfolio-profissional-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-imagens-de-produtos-com-fundo-transparente-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-imagens-em-paginas-responsivas-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-informacoes-em-capturas-de-tela-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-instrucoes-em-ferramentas-online-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-legendas-para-redes-sociais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-listas-de-tarefas-erros-comuns-e-como-evita-los/",
@@ -16291,6 +16668,8 @@
         "/blog/como-organizar-documentos-com-ordem-de-leitura-passo-a-passo/",
         "/blog/como-organizar-documentos-compartilhados-em-equipe-passo-a-passo/",
         "/blog/como-organizar-documentos-de-clientes-passo-a-passo/",
+        "/blog/como-organizar-documentos-de-uso-recorrente-passo-a-passo/",
+        "/blog/como-organizar-documentos-digitalizados-passo-a-passo/",
         "/blog/como-organizar-documentos-pdf-acessiveis-passo-a-passo/",
         "/blog/como-organizar-entrega-de-trabalhos-academicos-passo-a-passo/",
         "/blog/como-organizar-estrutura-de-artigos-longos-passo-a-passo/",
@@ -16305,6 +16684,7 @@
         "/blog/como-organizar-fluxos-de-aprovacao-de-arquivos-passo-a-passo/",
         "/blog/como-organizar-folhas-de-estilo-css-passo-a-passo/",
         "/blog/como-organizar-fontes-web-em-projetos-passo-a-passo/",
+        "/blog/como-organizar-formatadores-de-texto-passo-a-passo/",
         "/blog/como-organizar-formularios-acessiveis-passo-a-passo/",
         "/blog/como-organizar-formularios-com-limite-de-caracteres-passo-a-passo/",
         "/blog/como-organizar-formularios-para-leitores-de-tela-passo-a-passo/",
@@ -16322,7 +16702,9 @@
         "/blog/como-organizar-imagens-acima-da-dobra-passo-a-passo/",
         "/blog/como-organizar-imagens-de-capa-para-redes-sociais-passo-a-passo/",
         "/blog/como-organizar-imagens-de-portfolio-profissional-passo-a-passo/",
+        "/blog/como-organizar-imagens-de-produtos-com-fundo-transparente-passo-a-passo/",
         "/blog/como-organizar-imagens-em-paginas-responsivas-passo-a-passo/",
+        "/blog/como-organizar-informacoes-em-capturas-de-tela-passo-a-passo/",
         "/blog/como-organizar-instrucoes-em-ferramentas-online-passo-a-passo/",
         "/blog/como-organizar-legendas-para-redes-sociais-passo-a-passo/",
         "/blog/como-organizar-listas-de-tarefas-passo-a-passo/",
@@ -16412,6 +16794,8 @@
         "/blog/como-preparar-documentos-com-ordem-de-leitura-um-guia-pratico/",
         "/blog/como-preparar-documentos-compartilhados-em-equipe-um-guia-pratico/",
         "/blog/como-preparar-documentos-de-clientes-um-guia-pratico/",
+        "/blog/como-preparar-documentos-de-uso-recorrente-um-guia-pratico/",
+        "/blog/como-preparar-documentos-digitalizados-um-guia-pratico/",
         "/blog/como-preparar-documentos-pdf-acessiveis-um-guia-pratico/",
         "/blog/como-preparar-entrega-de-trabalhos-academicos-um-guia-pratico/",
         "/blog/como-preparar-estrutura-de-artigos-longos-um-guia-pratico/",
@@ -16426,6 +16810,7 @@
         "/blog/como-preparar-fluxos-de-aprovacao-de-arquivos-um-guia-pratico/",
         "/blog/como-preparar-folhas-de-estilo-css-um-guia-pratico/",
         "/blog/como-preparar-fontes-web-em-projetos-um-guia-pratico/",
+        "/blog/como-preparar-formatadores-de-texto-um-guia-pratico/",
         "/blog/como-preparar-formularios-acessiveis-um-guia-pratico/",
         "/blog/como-preparar-formularios-com-limite-de-caracteres-um-guia-pratico/",
         "/blog/como-preparar-formularios-para-leitores-de-tela-um-guia-pratico/",
@@ -16443,7 +16828,9 @@
         "/blog/como-preparar-imagens-acima-da-dobra-um-guia-pratico/",
         "/blog/como-preparar-imagens-de-capa-para-redes-sociais-um-guia-pratico/",
         "/blog/como-preparar-imagens-de-portfolio-profissional-um-guia-pratico/",
+        "/blog/como-preparar-imagens-de-produtos-com-fundo-transparente-um-guia-pratico/",
         "/blog/como-preparar-imagens-em-paginas-responsivas-um-guia-pratico/",
+        "/blog/como-preparar-informacoes-em-capturas-de-tela-um-guia-pratico/",
         "/blog/como-preparar-instrucoes-em-ferramentas-online-um-guia-pratico/",
         "/blog/como-preparar-legendas-para-redes-sociais-um-guia-pratico/",
         "/blog/como-preparar-listas-de-tarefas-um-guia-pratico/",
@@ -16533,6 +16920,8 @@
         "/blog/como-revisar-documentos-com-ordem-de-leitura-checklist-de-qualidade/",
         "/blog/como-revisar-documentos-compartilhados-em-equipe-checklist-de-qualidade/",
         "/blog/como-revisar-documentos-de-clientes-checklist-de-qualidade/",
+        "/blog/como-revisar-documentos-de-uso-recorrente-checklist-de-qualidade/",
+        "/blog/como-revisar-documentos-digitalizados-checklist-de-qualidade/",
         "/blog/como-revisar-documentos-pdf-acessiveis-checklist-de-qualidade/",
         "/blog/como-revisar-entrega-de-trabalhos-academicos-checklist-de-qualidade/",
         "/blog/como-revisar-estrutura-de-artigos-longos-checklist-de-qualidade/",
@@ -16547,6 +16936,7 @@
         "/blog/como-revisar-fluxos-de-aprovacao-de-arquivos-checklist-de-qualidade/",
         "/blog/como-revisar-folhas-de-estilo-css-checklist-de-qualidade/",
         "/blog/como-revisar-fontes-web-em-projetos-checklist-de-qualidade/",
+        "/blog/como-revisar-formatadores-de-texto-checklist-de-qualidade/",
         "/blog/como-revisar-formularios-acessiveis-checklist-de-qualidade/",
         "/blog/como-revisar-formularios-com-limite-de-caracteres-checklist-de-qualidade/",
         "/blog/como-revisar-formularios-para-leitores-de-tela-checklist-de-qualidade/",
@@ -16564,7 +16954,9 @@
         "/blog/como-revisar-imagens-acima-da-dobra-checklist-de-qualidade/",
         "/blog/como-revisar-imagens-de-capa-para-redes-sociais-checklist-de-qualidade/",
         "/blog/como-revisar-imagens-de-portfolio-profissional-checklist-de-qualidade/",
+        "/blog/como-revisar-imagens-de-produtos-com-fundo-transparente-checklist-de-qualidade/",
         "/blog/como-revisar-imagens-em-paginas-responsivas-checklist-de-qualidade/",
+        "/blog/como-revisar-informacoes-em-capturas-de-tela-checklist-de-qualidade/",
         "/blog/como-revisar-instrucoes-em-ferramentas-online-checklist-de-qualidade/",
         "/blog/como-revisar-legendas-para-redes-sociais-checklist-de-qualidade/",
         "/blog/como-revisar-listas-de-tarefas-checklist-de-qualidade/",
@@ -21426,33 +21818,33 @@
     },
     {
       "url": "/blog/como-escolher-documentos-de-uso-recorrente-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher documentos de uso recorrente: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher documentos de uso recorrente: critérios para escolher a melhor solução",
-      "description": "Teste a estrutura com duas buscas reais. Cronometre quanto demora para localizar o item certo e confira se o nome é suficiente para distingui-lo de uma...",
+      "title": "Documentos de uso recorrente: como organizar sem bagunça | AntroLab",
+      "h1": "Documentos de uso recorrente: como organizar sem bagunça",
+      "description": "Organize documentos de uso recorrente com modelos, versão-mestra, nomes com data, acesso rápido, revisão periódica e backup para achar tudo em segundos.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-de-uso-recorrente-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 149,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1447,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 5,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "933d3b32"
+      "inSitemap": true,
+      "bodyFingerprint": "6e4cfb85"
     },
     {
       "url": "/blog/como-escolher-documentos-digitalizados-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher documentos digitalizados: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher documentos digitalizados: critérios para escolher a melhor solução",
-      "description": "Use reconhecimento de texto quando a pessoa precisar pesquisar o conteúdo.",
+      "title": "Documentos digitalizados: como organizar sem perder nada | AntroLab",
+      "h1": "Documentos digitalizados: como organizar sem perder nada",
+      "description": "Digitalize documentos em PDF pesquisável com OCR, 300 dpi, nomeação clara, pastas, backup e cuidados de privacidade. Guia prático com checklist e erros comuns.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-digitalizados-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 147,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1478,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 5,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "d73e8476"
+      "inSitemap": true,
+      "bodyFingerprint": "5c48d95b"
     },
     {
       "url": "/blog/como-escolher-documentos-fiscais-digitais-criterios-para-escolher-a-melhor-solucao/",
@@ -21711,18 +22103,18 @@
     },
     {
       "url": "/blog/como-escolher-formatadores-de-texto-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher formatadores de texto: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher formatadores de texto: critérios para escolher a melhor solução",
-      "description": "Compare a saída no aplicativo em que o texto será usado. Observe sinais, quebras e palavras próximas ao limite, pois esses detalhes podem mudar a...",
+      "title": "Formatadores de texto online: como escolher e usar bem | AntroLab",
+      "h1": "Formatadores de texto online: como escolher e usar bem",
+      "description": "Veja o que formatadores de texto fazem, como limpar espaços e caixa sem perder conteúdo e quando evitar colar texto sensível em sites online.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-formatadores-de-texto-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 147,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1412,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 5,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "70f7eabf"
+      "inSitemap": true,
+      "bodyFingerprint": "98ab7e1"
     },
     {
       "url": "/blog/como-escolher-formularios-acessiveis-criterios-para-escolher-a-melhor-solucao/",
@@ -22011,18 +22403,18 @@
     },
     {
       "url": "/blog/como-escolher-imagens-de-produtos-com-fundo-transparente-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher imagens de produtos com fundo transparente: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher imagens de produtos com fundo transparente: critérios para escolher a melhor solução",
-      "description": "Compare os candidatos lado a lado no tamanho de publicação. Verifique se o detalhe que motivou a escolha da foto sobrevive ao corte e à redução. Considere...",
+      "title": "Imagens de produtos com fundo transparente: guia | AntroLab",
+      "h1": "Imagens de produtos com fundo transparente: guia",
+      "description": "Aprenda quando usar fundo transparente ou branco em foto de produto, como recortar sem halo, escolher PNG ou WebP e exportar no tamanho certo para vender.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-de-produtos-com-fundo-transparente-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 149,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1232,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 5,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "f7f135d"
+      "inSitemap": true,
+      "bodyFingerprint": "c15ebc4b"
     },
     {
       "url": "/blog/como-escolher-imagens-em-paginas-responsivas-criterios-para-escolher-a-melhor-solucao/",
@@ -22146,18 +22538,18 @@
     },
     {
       "url": "/blog/como-escolher-informacoes-em-capturas-de-tela-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher informações em capturas de tela: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher informações em capturas de tela: critérios para escolher a melhor solução",
-      "description": "Prefira um exemplo fictício quando a tela contiver dados de clientes.",
+      "title": "Captura de tela: o que revisar antes de compartilhar | AntroLab",
+      "h1": "Captura de tela: o que revisar antes de compartilhar",
+      "description": "Veja o que pode vazar numa captura de tela, como recortar e cobrir dados de forma irreversível e o checklist antes de enviar para suporte ou trabalho.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-informacoes-em-capturas-de-tela-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 149,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1494,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 5,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "33939258"
+      "inSitemap": true,
+      "bodyFingerprint": "1fb54a65"
     },
     {
       "url": "/blog/como-escolher-instrucoes-em-ferramentas-online-criterios-para-escolher-a-melhor-solucao/",
@@ -24516,33 +24908,33 @@
     },
     {
       "url": "/blog/como-melhorar-documentos-de-uso-recorrente-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar documentos de uso recorrente: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar documentos de uso recorrente: erros comuns e como evitá-los",
-      "description": "Salvar por cima do modelo pode espalhar dados antigos nas próximas entregas.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-documentos-de-uso-recorrente-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 140,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-de-uso-recorrente-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "5f9b02e2"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-documentos-digitalizados-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar documentos digitalizados: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar documentos digitalizados: erros comuns e como evitá-los",
-      "description": "Uma página bem fotografada pode continuar impossível de pesquisar.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-documentos-digitalizados-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 144,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-digitalizados-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "4d8ad504"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-documentos-fiscais-digitais-erros-comuns-e-como-evita-los/",
@@ -24801,18 +25193,18 @@
     },
     {
       "url": "/blog/como-melhorar-formatadores-de-texto-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar formatadores de texto: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar formatadores de texto: erros comuns e como evitá-los",
-      "description": "Remover toda a formatação pode unir parágrafos que precisam permanecer separados.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-formatadores-de-texto-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 138,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formatadores-de-texto-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "74bd633f"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-formularios-acessiveis-erros-comuns-e-como-evita-los/",
@@ -25101,18 +25493,18 @@
     },
     {
       "url": "/blog/como-melhorar-imagens-de-produtos-com-fundo-transparente-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar imagens de produtos com fundo transparente: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar imagens de produtos com fundo transparente: erros comuns e como evitá-los",
-      "description": "Converter para JPEG elimina a transparência. Volte ao original quando as bordas ou os detalhes parecerem degradados.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-imagens-de-produtos-com-fundo-transparente-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 143,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-de-produtos-com-fundo-transparente-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "8279dfc4"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-imagens-em-paginas-responsivas-erros-comuns-e-como-evita-los/",
@@ -25236,18 +25628,18 @@
     },
     {
       "url": "/blog/como-melhorar-informacoes-em-capturas-de-tela-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar informações em capturas de tela: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar informações em capturas de tela: erros comuns e como evitá-los",
-      "description": "Desfocar um único campo pode deixar o mesmo dado visível em outra parte da tela.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-informacoes-em-capturas-de-tela-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 146,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-informacoes-em-capturas-de-tela-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "b7319e42"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-instrucoes-em-ferramentas-online-erros-comuns-e-como-evita-los/",
@@ -27531,33 +27923,33 @@
     },
     {
       "url": "/blog/como-organizar-documentos-de-uso-recorrente-passo-a-passo/",
-      "title": "Como organizar documentos de uso recorrente: passo a passo | AntroLab",
-      "h1": "Como organizar documentos de uso recorrente: passo a passo",
-      "description": "Guarde o modelo limpo separado das cópias preenchidas. Use uma referência estável, como projeto, data ou assunto.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-documentos-de-uso-recorrente-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 146,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-de-uso-recorrente-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "fe2cbbc9"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-documentos-digitalizados-passo-a-passo/",
-      "title": "Como organizar documentos digitalizados: passo a passo | AntroLab",
-      "h1": "Como organizar documentos digitalizados: passo a passo",
-      "description": "Numere as páginas na ordem física do documento. Separe o material de referência do arquivo de circulação.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-documentos-digitalizados-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 138,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-digitalizados-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "66698805"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-documentos-fiscais-digitais-passo-a-passo/",
@@ -27816,18 +28208,18 @@
     },
     {
       "url": "/blog/como-organizar-formatadores-de-texto-passo-a-passo/",
-      "title": "Como organizar formatadores de texto: passo a passo | AntroLab",
-      "h1": "Como organizar formatadores de texto: passo a passo",
-      "description": "Separe texto corrido de código e tabelas. Separe as partes que obedecem a regras diferentes, como texto corrido, citações e blocos com espaçamento intencional.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-formatadores-de-texto-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 138,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formatadores-de-texto-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "97d1f394"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-formularios-acessiveis-passo-a-passo/",
@@ -28116,18 +28508,18 @@
     },
     {
       "url": "/blog/como-organizar-imagens-de-produtos-com-fundo-transparente-passo-a-passo/",
-      "title": "Como organizar imagens de produtos com fundo transparente: passo a passo | AntroLab",
-      "h1": "Como organizar imagens de produtos com fundo transparente: passo a passo",
-      "description": "Guarde o arquivo com transparência separado da cópia com fundo aplicado.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-imagens-de-produtos-com-fundo-transparente-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 146,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-de-produtos-com-fundo-transparente-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "653faef"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-imagens-em-paginas-responsivas-passo-a-passo/",
@@ -28251,18 +28643,18 @@
     },
     {
       "url": "/blog/como-organizar-informacoes-em-capturas-de-tela-passo-a-passo/",
-      "title": "Como organizar informações em capturas de tela: passo a passo | AntroLab",
-      "h1": "Como organizar informações em capturas de tela: passo a passo",
-      "description": "Separe a captura original da cópia que será publicada. Separe o material de referência do arquivo de circulação.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-informacoes-em-capturas-de-tela-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 147,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-informacoes-em-capturas-de-tela-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "14654c78"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-instrucoes-em-ferramentas-online-passo-a-passo/",
@@ -30531,33 +30923,33 @@
     },
     {
       "url": "/blog/como-preparar-documentos-de-uso-recorrente-um-guia-pratico/",
-      "title": "Como preparar documentos de uso recorrente: um guia prático | AntroLab",
-      "h1": "Como preparar documentos de uso recorrente: um guia prático",
-      "description": "Identifique os campos que mudam a cada uso. Escolha um conjunto pequeno que represente o acervo.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-documentos-de-uso-recorrente-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 131,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-de-uso-recorrente-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "68bd0f3d"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-documentos-digitalizados-um-guia-pratico/",
-      "title": "Como preparar documentos digitalizados: um guia prático | AntroLab",
-      "h1": "Como preparar documentos digitalizados: um guia prático",
-      "description": "Confira se todas as páginas estão presentes antes da captura. Trabalhe em uma cópia e identifique quais informações devem permanecer disponíveis no resultado.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-documentos-digitalizados-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 125,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-digitalizados-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "eb402702"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-documentos-fiscais-digitais-um-guia-pratico/",
@@ -30816,18 +31208,18 @@
     },
     {
       "url": "/blog/como-preparar-formatadores-de-texto-um-guia-pratico/",
-      "title": "Como preparar formatadores de texto: um guia prático | AntroLab",
-      "h1": "Como preparar formatadores de texto: um guia prático",
-      "description": "Monte uma amostra que inclua um nome acentuado, uma lista e uma quebra de parágrafo. Preserve o original para comparar o que mudou. Separe uma lista...",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-formatadores-de-texto-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 130,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formatadores-de-texto-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "16dc9f75"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-formularios-acessiveis-um-guia-pratico/",
@@ -31116,18 +31508,18 @@
     },
     {
       "url": "/blog/como-preparar-imagens-de-produtos-com-fundo-transparente-um-guia-pratico/",
-      "title": "Como preparar imagens de produtos com fundo transparente: um guia prático | AntroLab",
-      "h1": "Como preparar imagens de produtos com fundo transparente: um guia prático",
-      "description": "Recorte o produto preservando detalhes finos e sombras relevantes.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-imagens-de-produtos-com-fundo-transparente-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 139,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-de-produtos-com-fundo-transparente-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "6f3ddc1c"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-imagens-em-paginas-responsivas-um-guia-pratico/",
@@ -31251,18 +31643,18 @@
     },
     {
       "url": "/blog/como-preparar-informacoes-em-capturas-de-tela-um-guia-pratico/",
-      "title": "Como preparar informações em capturas de tela: um guia prático | AntroLab",
-      "h1": "Como preparar informações em capturas de tela: um guia prático",
-      "description": "Capture apenas a área necessária para ilustrar o problema. Trabalhe em uma cópia e identifique quais informações devem permanecer disponíveis no resultado.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-informacoes-em-capturas-de-tela-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 135,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-informacoes-em-capturas-de-tela-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "34d0564e"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-instrucoes-em-ferramentas-online-um-guia-pratico/",
@@ -33576,33 +33968,33 @@
     },
     {
       "url": "/blog/como-revisar-documentos-de-uso-recorrente-checklist-de-qualidade/",
-      "title": "Como revisar documentos de uso recorrente: checklist de qualidade | AntroLab",
-      "h1": "Como revisar documentos de uso recorrente: checklist de qualidade",
-      "description": "Preencha uma cópia com dados fictícios e procure resíduos da edição anterior.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-documentos-de-uso-recorrente-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 140,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-de-uso-recorrente-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "41b5db3b"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-documentos-digitalizados-checklist-de-qualidade/",
-      "title": "Como revisar documentos digitalizados: checklist de qualidade | AntroLab",
-      "h1": "Como revisar documentos digitalizados: checklist de qualidade",
-      "description": "Compare números e nomes reconhecidos com a imagem original. Reabra o arquivo que será entregue em outro aplicativo compatível.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-documentos-digitalizados-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 137,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-documentos-digitalizados-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "c876a2f4"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-documentos-fiscais-digitais-checklist-de-qualidade/",
@@ -33861,18 +34253,18 @@
     },
     {
       "url": "/blog/como-revisar-formatadores-de-texto-checklist-de-qualidade/",
-      "title": "Como revisar formatadores de texto: checklist de qualidade | AntroLab",
-      "h1": "Como revisar formatadores de texto: checklist de qualidade",
-      "description": "Cole a saída no editor de destino e confira as quebras. Cole o resultado em um editor simples e confira o começo, o fim e um trecho com sinais especiais.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-formatadores-de-texto-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 137,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formatadores-de-texto-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "67ae06f0"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-formularios-acessiveis-checklist-de-qualidade/",
@@ -34161,18 +34553,18 @@
     },
     {
       "url": "/blog/como-revisar-imagens-de-produtos-com-fundo-transparente-checklist-de-qualidade/",
-      "title": "Como revisar imagens de produtos com fundo transparente: checklist de qualidade | AntroLab",
-      "h1": "Como revisar imagens de produtos com fundo transparente: checklist de qualidade",
-      "description": "Observe as bordas sobre fundos claros e escuros. Examine primeiro a imagem inteira e depois amplie as regiões importantes.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-imagens-de-produtos-com-fundo-transparente-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 144,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-de-produtos-com-fundo-transparente-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "2a4bba47"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-imagens-em-paginas-responsivas-checklist-de-qualidade/",
@@ -34296,18 +34688,18 @@
     },
     {
       "url": "/blog/como-revisar-informacoes-em-capturas-de-tela-checklist-de-qualidade/",
-      "title": "Como revisar informações em capturas de tela: checklist de qualidade | AntroLab",
-      "h1": "Como revisar informações em capturas de tela: checklist de qualidade",
-      "description": "Amplie a imagem e confira abas, notificações e nomes no fundo. Reabra o arquivo que será entregue em outro aplicativo compatível.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-informacoes-em-capturas-de-tela-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 150,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-informacoes-em-capturas-de-tela-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "4d89198b"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-instrucoes-em-ferramentas-online-checklist-de-qualidade/",

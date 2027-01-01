@@ -1,6 +1,6 @@
 {
   "scanned": 2587,
-  "changed": 107,
+  "changed": 104,
   "articles": [
     {
       "file": "blog/007-first-light-guia-jogo-james-bond/index.html",
@@ -3261,27 +3261,21 @@
     },
     {
       "file": "blog/como-escolher-documentos-de-uso-recorrente-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher documentos de uso recorrente: critérios para escolher a melhor solução",
-      "words": 149,
+      "title": "Documentos de uso recorrente: como organizar sem bagunça",
+      "words": 1447,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-documentos-digitalizados-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher documentos digitalizados: critérios para escolher a melhor solução",
-      "words": 147,
+      "title": "Documentos digitalizados: como organizar sem perder nada",
+      "words": 1478,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-documentos-fiscais-digitais-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3447,15 +3441,12 @@
     },
     {
       "file": "blog/como-escolher-formatadores-de-texto-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher formatadores de texto: critérios para escolher a melhor solução",
-      "words": 147,
+      "title": "Formatadores de texto online: como escolher e usar bem",
+      "words": 1412,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-formularios-acessiveis-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3638,15 +3629,12 @@
     },
     {
       "file": "blog/como-escolher-imagens-de-produtos-com-fundo-transparente-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher imagens de produtos com fundo transparente: critérios para escolher a melhor solução",
-      "words": 149,
+      "title": "Imagens de produtos com fundo transparente: guia",
+      "words": 1232,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-imagens-em-paginas-responsivas-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3743,15 +3731,12 @@
     },
     {
       "file": "blog/como-escolher-informacoes-em-capturas-de-tela-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher informações em capturas de tela: critérios para escolher a melhor solução",
-      "words": 149,
+      "title": "Captura de tela: o que revisar antes de compartilhar",
+      "words": 1494,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/como-escolher-instrucoes-em-ferramentas-online-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -5053,27 +5038,11 @@
     },
     {
       "file": "blog/como-melhorar-documentos-de-uso-recorrente-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar documentos de uso recorrente: erros comuns e como evitá-los",
-      "words": 140,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-documentos-digitalizados-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar documentos digitalizados: erros comuns e como evitá-los",
-      "words": 144,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-documentos-fiscais-digitais-erros-comuns-e-como-evita-los/index.html",
@@ -5169,15 +5138,7 @@
     },
     {
       "file": "blog/como-melhorar-formatadores-de-texto-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar formatadores de texto: erros comuns e como evitá-los",
-      "words": 138,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-formularios-acessiveis-erros-comuns-e-como-evita-los/index.html",
@@ -5273,15 +5234,7 @@
     },
     {
       "file": "blog/como-melhorar-imagens-de-produtos-com-fundo-transparente-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar imagens de produtos com fundo transparente: erros comuns e como evitá-los",
-      "words": 143,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-imagens-em-paginas-responsivas-erros-comuns-e-como-evita-los/index.html",
@@ -5373,15 +5326,7 @@
     },
     {
       "file": "blog/como-melhorar-informacoes-em-capturas-de-tela-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar informações em capturas de tela: erros comuns e como evitá-los",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-instrucoes-em-ferramentas-online-erros-comuns-e-como-evita-los/index.html",
@@ -6494,27 +6439,11 @@
     },
     {
       "file": "blog/como-organizar-documentos-de-uso-recorrente-passo-a-passo/index.html",
-      "title": "Como organizar documentos de uso recorrente: passo a passo",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-documentos-digitalizados-passo-a-passo/index.html",
-      "title": "Como organizar documentos digitalizados: passo a passo",
-      "words": 138,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-documentos-fiscais-digitais-passo-a-passo/index.html",
@@ -6610,15 +6539,7 @@
     },
     {
       "file": "blog/como-organizar-formatadores-de-texto-passo-a-passo/index.html",
-      "title": "Como organizar formatadores de texto: passo a passo",
-      "words": 138,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-formularios-acessiveis-passo-a-passo/index.html",
@@ -6714,15 +6635,7 @@
     },
     {
       "file": "blog/como-organizar-imagens-de-produtos-com-fundo-transparente-passo-a-passo/index.html",
-      "title": "Como organizar imagens de produtos com fundo transparente: passo a passo",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-imagens-em-paginas-responsivas-passo-a-passo/index.html",
@@ -6814,15 +6727,7 @@
     },
     {
       "file": "blog/como-organizar-informacoes-em-capturas-de-tela-passo-a-passo/index.html",
-      "title": "Como organizar informações em capturas de tela: passo a passo",
-      "words": 147,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-instrucoes-em-ferramentas-online-passo-a-passo/index.html",
@@ -7924,27 +7829,11 @@
     },
     {
       "file": "blog/como-preparar-documentos-de-uso-recorrente-um-guia-pratico/index.html",
-      "title": "Como preparar documentos de uso recorrente: um guia prático",
-      "words": 131,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-documentos-digitalizados-um-guia-pratico/index.html",
-      "title": "Como preparar documentos digitalizados: um guia prático",
-      "words": 125,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-documentos-fiscais-digitais-um-guia-pratico/index.html",
@@ -8040,15 +7929,7 @@
     },
     {
       "file": "blog/como-preparar-formatadores-de-texto-um-guia-pratico/index.html",
-      "title": "Como preparar formatadores de texto: um guia prático",
-      "words": 130,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-formularios-acessiveis-um-guia-pratico/index.html",
@@ -8144,15 +8025,7 @@
     },
     {
       "file": "blog/como-preparar-imagens-de-produtos-com-fundo-transparente-um-guia-pratico/index.html",
-      "title": "Como preparar imagens de produtos com fundo transparente: um guia prático",
-      "words": 139,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-imagens-em-paginas-responsivas-um-guia-pratico/index.html",
@@ -8244,15 +8117,7 @@
     },
     {
       "file": "blog/como-preparar-informacoes-em-capturas-de-tela-um-guia-pratico/index.html",
-      "title": "Como preparar informações em capturas de tela: um guia prático",
-      "words": 135,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-instrucoes-em-ferramentas-online-um-guia-pratico/index.html",
@@ -9387,27 +9252,11 @@
     },
     {
       "file": "blog/como-revisar-documentos-de-uso-recorrente-checklist-de-qualidade/index.html",
-      "title": "Como revisar documentos de uso recorrente: checklist de qualidade",
-      "words": 140,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-documentos-digitalizados-checklist-de-qualidade/index.html",
-      "title": "Como revisar documentos digitalizados: checklist de qualidade",
-      "words": 137,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-documentos-fiscais-digitais-checklist-de-qualidade/index.html",
@@ -9503,15 +9352,7 @@
     },
     {
       "file": "blog/como-revisar-formatadores-de-texto-checklist-de-qualidade/index.html",
-      "title": "Como revisar formatadores de texto: checklist de qualidade",
-      "words": 137,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-formularios-acessiveis-checklist-de-qualidade/index.html",
@@ -9607,15 +9448,7 @@
     },
     {
       "file": "blog/como-revisar-imagens-de-produtos-com-fundo-transparente-checklist-de-qualidade/index.html",
-      "title": "Como revisar imagens de produtos com fundo transparente: checklist de qualidade",
-      "words": 144,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-imagens-em-paginas-responsivas-checklist-de-qualidade/index.html",
@@ -9707,15 +9540,7 @@
     },
     {
       "file": "blog/como-revisar-informacoes-em-capturas-de-tela-checklist-de-qualidade/index.html",
-      "title": "Como revisar informações em capturas de tela: checklist de qualidade",
-      "words": 150,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-instrucoes-em-ferramentas-online-checklist-de-qualidade/index.html",
@@ -15865,27 +15690,11 @@
     },
     {
       "file": "en/blog/como-melhorar-documentos-de-uso-recorrente-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve recurring-use documents: common mistakes and how to avoid them",
-      "words": 115,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-documentos-digitalizados-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve scanned documents: common mistakes and how to avoid them",
-      "words": 125,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-documentos-fiscais-digitais-erros-comuns-e-como-evita-los/index.html",
@@ -15981,15 +15790,7 @@
     },
     {
       "file": "en/blog/como-melhorar-formatadores-de-texto-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve text formatters: common mistakes and how to avoid them",
-      "words": 112,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-formularios-acessiveis-erros-comuns-e-como-evita-los/index.html",
@@ -16085,15 +15886,7 @@
     },
     {
       "file": "en/blog/como-melhorar-imagens-de-produtos-com-fundo-transparente-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve product images with a transparent background: common mistakes and how to avoid them",
-      "words": 126,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-imagens-em-paginas-responsivas-erros-comuns-e-como-evita-los/index.html",
@@ -16185,15 +15978,7 @@
     },
     {
       "file": "en/blog/como-melhorar-informacoes-em-capturas-de-tela-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve information in screenshots: common mistakes and how to avoid them",
-      "words": 123,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-instrucoes-em-ferramentas-online-erros-comuns-e-como-evita-los/index.html",
@@ -18445,27 +18230,11 @@
     },
     {
       "file": "es/blog/como-melhorar-documentos-de-uso-recorrente-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar documentos de uso recurrente: errores comunes y cómo evitarlos",
-      "words": 112,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-documentos-digitalizados-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar documentos digitalizados: errores comunes y cómo evitarlos",
-      "words": 114,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-documentos-fiscais-digitais-erros-comuns-e-como-evita-los/index.html",
@@ -18561,15 +18330,7 @@
     },
     {
       "file": "es/blog/como-melhorar-formatadores-de-texto-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar formateadores de texto: errores comunes y cómo evitarlos",
-      "words": 109,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-formularios-acessiveis-erros-comuns-e-como-evita-los/index.html",
@@ -18665,15 +18426,7 @@
     },
     {
       "file": "es/blog/como-melhorar-imagens-de-produtos-com-fundo-transparente-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar imágenes de productos con fondo transparente: errores comunes y cómo evitarlos",
-      "words": 118,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-imagens-em-paginas-responsivas-erros-comuns-e-como-evita-los/index.html",
@@ -18765,15 +18518,7 @@
     },
     {
       "file": "es/blog/como-melhorar-informacoes-em-capturas-de-tela-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar información en capturas de pantalla: errores comunes y cómo evitarlos",
-      "words": 115,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-instrucoes-em-ferramentas-online-erros-comuns-e-como-evita-los/index.html",
@@ -21124,27 +20869,11 @@
     },
     {
       "file": "zh/blog/como-melhorar-documentos-de-uso-recorrente-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进经常使用的文档：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-documentos-digitalizados-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进扫描文档：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-documentos-fiscais-digitais-erros-comuns-e-como-evita-los/index.html",
@@ -21240,15 +20969,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-formatadores-de-texto-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进文本格式化工具：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-formularios-acessiveis-erros-comuns-e-como-evita-los/index.html",
@@ -21344,15 +21065,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-imagens-de-produtos-com-fundo-transparente-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进带有透明背景的产品图片：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-imagens-em-paginas-responsivas-erros-comuns-e-como-evita-los/index.html",
@@ -21444,15 +21157,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-informacoes-em-capturas-de-tela-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进屏幕截图中的信息：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-instrucoes-em-ferramentas-online-erros-comuns-e-como-evita-los/index.html",
