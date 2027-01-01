@@ -1,6 +1,6 @@
 {
   "scanned": 2587,
-  "changed": 104,
+  "changed": 100,
   "articles": [
     {
       "file": "blog/007-first-light-guia-jogo-james-bond/index.html",
@@ -3749,15 +3749,12 @@
     },
     {
       "file": "blog/como-escolher-interfaces-para-dispositivos-moveis-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher interfaces para dispositivos móveis: critérios para escolher a melhor solução",
-      "words": 153,
+      "title": "Interfaces móveis: como escolher sem errar",
+      "words": 1283,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-legendas-em-materiais-audiovisuais-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3806,15 +3803,12 @@
     },
     {
       "file": "blog/como-escolher-links-internos-de-um-portal-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher links internos de um portal: critérios para escolher a melhor solução",
-      "words": 150,
+      "title": "Links internos: como organizar um portal sem órfãs",
+      "words": 1487,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-links-recebidos-em-mensagens-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -4115,15 +4109,12 @@
     },
     {
       "file": "blog/como-escolher-preparacao-de-apresentacoes-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher preparação de apresentações: critérios para escolher a melhor solução",
-      "words": 147,
+      "title": "Como preparar apresentações: roteiro, slides e ensaio",
+      "words": 1402,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/como-escolher-privacidade-em-ferramentas-digitais-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -4294,15 +4285,12 @@
     },
     {
       "file": "blog/como-escolher-qr-codes-para-compartilhar-contatos-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher QR Codes para compartilhar contatos: critérios para escolher a melhor solução",
-      "words": 157,
+      "title": "QR Code para compartilhar contatos: vCard sem erro",
+      "words": 1482,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-qr-codes-para-documentos-publicos-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -4531,15 +4519,12 @@
     },
     {
       "file": "blog/como-escolher-textos-academicos-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher textos acadêmicos: critérios para escolher a melhor solução",
-      "words": 151,
+      "title": "Textos acadêmicos: estrutura, citações e revisão",
+      "words": 1363,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-textos-alternativos-em-imagens-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -5334,15 +5319,7 @@
     },
     {
       "file": "blog/como-melhorar-interfaces-para-dispositivos-moveis-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar interfaces para dispositivos móveis: erros comuns e como evitá-los",
-      "words": 147,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-legendas-em-materiais-audiovisuais-erros-comuns-e-como-evita-los/index.html",
@@ -5386,15 +5363,7 @@
     },
     {
       "file": "blog/como-melhorar-links-internos-de-um-portal-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar links internos de um portal: erros comuns e como evitá-los",
-      "words": 142,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-links-recebidos-em-mensagens-erros-comuns-e-como-evita-los/index.html",
@@ -5648,15 +5617,7 @@
     },
     {
       "file": "blog/como-melhorar-preparacao-de-apresentacoes-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar preparação de apresentações: erros comuns e como evitá-los",
-      "words": 141,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-privacidade-em-ferramentas-digitais-erros-comuns-e-como-evita-los/index.html",
@@ -5760,15 +5721,7 @@
     },
     {
       "file": "blog/como-melhorar-qr-codes-para-compartilhar-contatos-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar QR Codes para compartilhar contatos: erros comuns e como evitá-los",
-      "words": 152,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-qr-codes-para-documentos-publicos-erros-comuns-e-como-evita-los/index.html",
@@ -6003,15 +5956,7 @@
     },
     {
       "file": "blog/como-melhorar-textos-academicos-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar textos acadêmicos: erros comuns e como evitá-los",
-      "words": 145,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-textos-alternativos-em-imagens-erros-comuns-e-como-evita-los/index.html",
@@ -6735,15 +6680,7 @@
     },
     {
       "file": "blog/como-organizar-interfaces-para-dispositivos-moveis-passo-a-passo/index.html",
-      "title": "Como organizar interfaces para dispositivos móveis: passo a passo",
-      "words": 145,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-legendas-em-materiais-audiovisuais-passo-a-passo/index.html",
@@ -6787,15 +6724,7 @@
     },
     {
       "file": "blog/como-organizar-links-internos-de-um-portal-passo-a-passo/index.html",
-      "title": "Como organizar links internos de um portal: passo a passo",
-      "words": 147,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-links-recebidos-em-mensagens-passo-a-passo/index.html",
@@ -7049,15 +6978,7 @@
     },
     {
       "file": "blog/como-organizar-preparacao-de-apresentacoes-passo-a-passo/index.html",
-      "title": "Como organizar preparação de apresentações: passo a passo",
-      "words": 139,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-privacidade-em-ferramentas-digitais-passo-a-passo/index.html",
@@ -7161,15 +7082,7 @@
     },
     {
       "file": "blog/como-organizar-qr-codes-para-compartilhar-contatos-passo-a-passo/index.html",
-      "title": "Como organizar QR Codes para compartilhar contatos: passo a passo",
-      "words": 148,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-qr-codes-para-documentos-publicos-passo-a-passo/index.html",
@@ -7393,15 +7306,7 @@
     },
     {
       "file": "blog/como-organizar-textos-academicos-passo-a-passo/index.html",
-      "title": "Como organizar textos acadêmicos: passo a passo",
-      "words": 139,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-textos-alternativos-em-imagens-passo-a-passo/index.html",
@@ -8125,15 +8030,7 @@
     },
     {
       "file": "blog/como-preparar-interfaces-para-dispositivos-moveis-um-guia-pratico/index.html",
-      "title": "Como preparar interfaces para dispositivos móveis: um guia prático",
-      "words": 139,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-legendas-em-materiais-audiovisuais-um-guia-pratico/index.html",
@@ -8177,15 +8074,7 @@
     },
     {
       "file": "blog/como-preparar-links-internos-de-um-portal-um-guia-pratico/index.html",
-      "title": "Como preparar links internos de um portal: um guia prático",
-      "words": 138,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-links-recebidos-em-mensagens-um-guia-pratico/index.html",
@@ -8439,15 +8328,7 @@
     },
     {
       "file": "blog/como-preparar-preparacao-de-apresentacoes-um-guia-pratico/index.html",
-      "title": "Como preparar preparação de apresentações: um guia prático",
-      "words": 131,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-privacidade-em-ferramentas-digitais-um-guia-pratico/index.html",
@@ -8551,15 +8432,7 @@
     },
     {
       "file": "blog/como-preparar-qr-codes-para-compartilhar-contatos-um-guia-pratico/index.html",
-      "title": "Como preparar QR Codes para compartilhar contatos: um guia prático",
-      "words": 142,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-qr-codes-para-documentos-publicos-um-guia-pratico/index.html",
@@ -8783,15 +8656,7 @@
     },
     {
       "file": "blog/como-preparar-textos-academicos-um-guia-pratico/index.html",
-      "title": "Como preparar textos acadêmicos: um guia prático",
-      "words": 130,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-textos-alternativos-em-imagens-um-guia-pratico/index.html",
@@ -9548,15 +9413,7 @@
     },
     {
       "file": "blog/como-revisar-interfaces-para-dispositivos-moveis-checklist-de-qualidade/index.html",
-      "title": "Como revisar interfaces para dispositivos móveis: checklist de qualidade",
-      "words": 152,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-legendas-em-materiais-audiovisuais-checklist-de-qualidade/index.html",
@@ -9600,15 +9457,7 @@
     },
     {
       "file": "blog/como-revisar-links-internos-de-um-portal-checklist-de-qualidade/index.html",
-      "title": "Como revisar links internos de um portal: checklist de qualidade",
-      "words": 151,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-links-recebidos-em-mensagens-checklist-de-qualidade/index.html",
@@ -9862,15 +9711,7 @@
     },
     {
       "file": "blog/como-revisar-preparacao-de-apresentacoes-checklist-de-qualidade/index.html",
-      "title": "Como revisar preparação de apresentações: checklist de qualidade",
-      "words": 136,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-privacidade-em-ferramentas-digitais-checklist-de-qualidade/index.html",
@@ -9974,15 +9815,7 @@
     },
     {
       "file": "blog/como-revisar-qr-codes-para-compartilhar-contatos-checklist-de-qualidade/index.html",
-      "title": "Como revisar QR Codes para compartilhar contatos: checklist de qualidade",
-      "words": 144,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-qr-codes-para-documentos-publicos-checklist-de-qualidade/index.html",
@@ -10207,15 +10040,7 @@
     },
     {
       "file": "blog/como-revisar-textos-academicos-checklist-de-qualidade/index.html",
-      "title": "Como revisar textos acadêmicos: checklist de qualidade",
-      "words": 139,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-textos-alternativos-em-imagens-checklist-de-qualidade/index.html",
@@ -15986,15 +15811,7 @@
     },
     {
       "file": "en/blog/como-melhorar-interfaces-para-dispositivos-moveis-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve interfaces for mobile devices: common mistakes and how to avoid them",
-      "words": 126,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-legendas-em-materiais-audiovisuais-erros-comuns-e-como-evita-los/index.html",
@@ -16038,15 +15855,7 @@
     },
     {
       "file": "en/blog/como-melhorar-links-internos-de-um-portal-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve internal links of a portal: common mistakes and how to avoid them",
-      "words": 123,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-links-recebidos-em-mensagens-erros-comuns-e-como-evita-los/index.html",
@@ -18526,15 +18335,7 @@
     },
     {
       "file": "es/blog/como-melhorar-interfaces-para-dispositivos-moveis-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar interfaces para dispositivos móviles: errores comunes y cómo evitarlos",
-      "words": 121,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-legendas-em-materiais-audiovisuais-erros-comuns-e-como-evita-los/index.html",
@@ -18578,15 +18379,7 @@
     },
     {
       "file": "es/blog/como-melhorar-links-internos-de-um-portal-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar enlaces internos de un portal: errores comunes y cómo evitarlos",
-      "words": 116,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-links-recebidos-em-mensagens-erros-comuns-e-como-evita-los/index.html",
@@ -21165,15 +20958,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-interfaces-para-dispositivos-moveis-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进移动设备界面：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-legendas-em-materiais-audiovisuais-erros-comuns-e-como-evita-los/index.html",
@@ -21217,15 +21002,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-links-internos-de-um-portal-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进门户网站的内部链接：常见错误及如何避免",
-      "words": 20,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-links-recebidos-em-mensagens-erros-comuns-e-como-evita-los/index.html",

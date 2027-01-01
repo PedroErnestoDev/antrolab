@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-01T11:03:36.449Z",
+  "generatedAt": "2027-01-01T13:54:39.758Z",
   "rule": "Slug termina em -criterios-para-escolher-a-melhor-solucao, exceto artigos consolidados reescritos com marcador ANTROLAB-CONSOLIDADO e 800+ palavras visiveis",
-  "quarantinedCount": 75,
+  "quarantinedCount": 70,
   "pages": [
     {
       "slug": "como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao",
@@ -69,11 +69,6 @@
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
-      "slug": "como-escolher-interfaces-para-dispositivos-moveis-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-interfaces-para-dispositivos-moveis-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
       "slug": "como-escolher-legendas-em-materiais-audiovisuais-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-legendas-em-materiais-audiovisuais-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
@@ -86,11 +81,6 @@
     {
       "slug": "como-escolher-links-encurtados-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-links-encurtados-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-links-internos-de-um-portal-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-links-internos-de-um-portal-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
@@ -184,11 +174,6 @@
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
-      "slug": "como-escolher-preparacao-de-apresentacoes-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-preparacao-de-apresentacoes-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
       "slug": "como-escolher-privacidade-em-ferramentas-digitais-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-privacidade-em-ferramentas-digitais-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
@@ -206,11 +191,6 @@
     {
       "slug": "como-escolher-qr-codes-em-locais-publicos-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-qr-codes-em-locais-publicos-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-qr-codes-para-compartilhar-contatos-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-qr-codes-para-compartilhar-contatos-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
@@ -301,11 +281,6 @@
     {
       "slug": "como-escolher-tarefas-repetitivas-no-escritorio-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-tarefas-repetitivas-no-escritorio-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-textos-academicos-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-textos-academicos-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
