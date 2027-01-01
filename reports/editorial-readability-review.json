@@ -1,6 +1,6 @@
 {
   "scanned": 2587,
-  "changed": 94,
+  "changed": 85,
   "articles": [
     {
       "file": "blog/007-first-light-guia-jogo-james-bond/index.html",
@@ -3746,15 +3746,12 @@
     },
     {
       "file": "blog/como-escolher-legendas-em-materiais-audiovisuais-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher legendas em materiais audiovisuais: critérios para escolher a melhor solução",
-      "words": 152,
+      "title": "Legendas acessíveis em vídeos: como escolher e revisar",
+      "words": 1464,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/como-escolher-legendas-para-redes-sociais-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3862,15 +3859,12 @@
     },
     {
       "file": "blog/como-escolher-metadados-de-paginas-html-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher metadados de páginas HTML: critérios para escolher a melhor solução",
-      "words": 152,
+      "title": "Metadados de páginas HTML: guia completo do head",
+      "words": 1361,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/como-escolher-metadados-em-fotografias-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -4115,15 +4109,12 @@
     },
     {
       "file": "blog/como-escolher-processos-de-atendimento-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher processos de atendimento: critérios para escolher a melhor solução",
-      "words": 149,
+      "title": "Processo de atendimento ao cliente: etapas e modelo",
+      "words": 1466,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-propostas-comerciais-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -4279,15 +4270,12 @@
     },
     {
       "file": "blog/como-escolher-qr-codes-para-documentos-publicos-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher QR Codes para documentos públicos: critérios para escolher a melhor solução",
-      "words": 153,
+      "title": "QR Code em documento público: como verificar",
+      "words": 1463,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/como-escolher-qr-codes-para-eventos-presenciais-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -4525,15 +4513,12 @@
     },
     {
       "file": "blog/como-escolher-textos-com-caracteres-especiais-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher textos com caracteres especiais: critérios para escolher a melhor solução",
-      "words": 148,
+      "title": "Textos com caracteres especiais: Unicode e UTF-8",
+      "words": 1454,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-textos-copiados-de-pdfs-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -5276,15 +5261,7 @@
     },
     {
       "file": "blog/como-melhorar-legendas-em-materiais-audiovisuais-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar legendas em materiais audiovisuais: erros comuns e como evitá-los",
-      "words": 144,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-legendas-para-redes-sociais-erros-comuns-e-como-evita-los/index.html",
@@ -5367,15 +5344,7 @@
     },
     {
       "file": "blog/como-melhorar-metadados-de-paginas-html-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar metadados de páginas HTML: erros comuns e como evitá-los",
-      "words": 144,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-metadados-em-fotografias-erros-comuns-e-como-evita-los/index.html",
@@ -5578,15 +5547,7 @@
     },
     {
       "file": "blog/como-melhorar-processos-de-atendimento-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar processos de atendimento: erros comuns e como evitá-los",
-      "words": 143,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-propostas-comerciais-erros-comuns-e-como-evita-los/index.html",
@@ -5670,15 +5631,7 @@
     },
     {
       "file": "blog/como-melhorar-qr-codes-para-documentos-publicos-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar QR Codes para documentos públicos: erros comuns e como evitá-los",
-      "words": 148,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-qr-codes-para-eventos-presenciais-erros-comuns-e-como-evita-los/index.html",
@@ -5917,15 +5870,7 @@
     },
     {
       "file": "blog/como-melhorar-textos-com-caracteres-especiais-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar textos com caracteres especiais: erros comuns e como evitá-los",
-      "words": 139,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-textos-copiados-de-pdfs-erros-comuns-e-como-evita-los/index.html",
@@ -6597,15 +6542,7 @@
     },
     {
       "file": "blog/como-organizar-legendas-em-materiais-audiovisuais-passo-a-passo/index.html",
-      "title": "Como organizar legendas em materiais audiovisuais: passo a passo",
-      "words": 145,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-legendas-para-redes-sociais-passo-a-passo/index.html",
@@ -6688,15 +6625,7 @@
     },
     {
       "file": "blog/como-organizar-metadados-de-paginas-html-passo-a-passo/index.html",
-      "title": "Como organizar metadados de páginas HTML: passo a passo",
-      "words": 143,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-metadados-em-fotografias-passo-a-passo/index.html",
@@ -6899,15 +6828,7 @@
     },
     {
       "file": "blog/como-organizar-processos-de-atendimento-passo-a-passo/index.html",
-      "title": "Como organizar processos de atendimento: passo a passo",
-      "words": 141,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-propostas-comerciais-passo-a-passo/index.html",
@@ -6991,15 +6912,7 @@
     },
     {
       "file": "blog/como-organizar-qr-codes-para-documentos-publicos-passo-a-passo/index.html",
-      "title": "Como organizar QR Codes para documentos públicos: passo a passo",
-      "words": 144,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-qr-codes-para-eventos-presenciais-passo-a-passo/index.html",
@@ -7227,15 +7140,7 @@
     },
     {
       "file": "blog/como-organizar-textos-com-caracteres-especiais-passo-a-passo/index.html",
-      "title": "Como organizar textos com caracteres especiais: passo a passo",
-      "words": 141,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-textos-copiados-de-pdfs-passo-a-passo/index.html",
@@ -7907,15 +7812,7 @@
     },
     {
       "file": "blog/como-preparar-legendas-em-materiais-audiovisuais-um-guia-pratico/index.html",
-      "title": "Como preparar legendas em materiais audiovisuais: um guia prático",
-      "words": 136,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-legendas-para-redes-sociais-um-guia-pratico/index.html",
@@ -7998,15 +7895,7 @@
     },
     {
       "file": "blog/como-preparar-metadados-de-paginas-html-um-guia-pratico/index.html",
-      "title": "Como preparar metadados de páginas HTML: um guia prático",
-      "words": 134,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-metadados-em-fotografias-um-guia-pratico/index.html",
@@ -8209,15 +8098,7 @@
     },
     {
       "file": "blog/como-preparar-processos-de-atendimento-um-guia-pratico/index.html",
-      "title": "Como preparar processos de atendimento: um guia prático",
-      "words": 133,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-propostas-comerciais-um-guia-pratico/index.html",
@@ -8301,15 +8182,7 @@
     },
     {
       "file": "blog/como-preparar-qr-codes-para-documentos-publicos-um-guia-pratico/index.html",
-      "title": "Como preparar QR Codes para documentos públicos: um guia prático",
-      "words": 138,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-qr-codes-para-eventos-presenciais-um-guia-pratico/index.html",
@@ -8537,15 +8410,7 @@
     },
     {
       "file": "blog/como-preparar-textos-com-caracteres-especiais-um-guia-pratico/index.html",
-      "title": "Como preparar textos com caracteres especiais: um guia prático",
-      "words": 133,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-textos-copiados-de-pdfs-um-guia-pratico/index.html",
@@ -9250,15 +9115,7 @@
     },
     {
       "file": "blog/como-revisar-legendas-em-materiais-audiovisuais-checklist-de-qualidade/index.html",
-      "title": "Como revisar legendas em materiais audiovisuais: checklist de qualidade",
-      "words": 148,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-legendas-para-redes-sociais-checklist-de-qualidade/index.html",
@@ -9341,15 +9198,7 @@
     },
     {
       "file": "blog/como-revisar-metadados-de-paginas-html-checklist-de-qualidade/index.html",
-      "title": "Como revisar metadados de páginas HTML: checklist de qualidade",
-      "words": 145,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-metadados-em-fotografias-checklist-de-qualidade/index.html",
@@ -9552,15 +9401,7 @@
     },
     {
       "file": "blog/como-revisar-processos-de-atendimento-checklist-de-qualidade/index.html",
-      "title": "Como revisar processos de atendimento: checklist de qualidade",
-      "words": 139,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-propostas-comerciais-checklist-de-qualidade/index.html",
@@ -9644,15 +9485,7 @@
     },
     {
       "file": "blog/como-revisar-qr-codes-para-documentos-publicos-checklist-de-qualidade/index.html",
-      "title": "Como revisar QR Codes para documentos públicos: checklist de qualidade",
-      "words": 142,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-qr-codes-para-eventos-presenciais-checklist-de-qualidade/index.html",
@@ -9881,15 +9714,7 @@
     },
     {
       "file": "blog/como-revisar-textos-com-caracteres-especiais-checklist-de-qualidade/index.html",
-      "title": "Como revisar textos com caracteres especiais: checklist de qualidade",
-      "words": 139,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-textos-copiados-de-pdfs-checklist-de-qualidade/index.html",
@@ -15608,15 +15433,7 @@
     },
     {
       "file": "en/blog/como-melhorar-legendas-em-materiais-audiovisuais-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve captions in audiovisual materials: common mistakes and how to avoid them",
-      "words": 93,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-legendas-para-redes-sociais-erros-comuns-e-como-evita-los/index.html",
@@ -15699,15 +15516,7 @@
     },
     {
       "file": "en/blog/como-melhorar-metadados-de-paginas-html-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve HTML page metadata: common mistakes and how to avoid them",
-      "words": 102,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-metadados-em-fotografias-erros-comuns-e-como-evita-los/index.html",
@@ -18092,15 +17901,7 @@
     },
     {
       "file": "es/blog/como-melhorar-legendas-em-materiais-audiovisuais-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar subtítulos en materiales audiovisuales: errores comunes y cómo evitarlos",
-      "words": 87,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-legendas-para-redes-sociais-erros-comuns-e-como-evita-los/index.html",
@@ -18183,15 +17984,7 @@
     },
     {
       "file": "es/blog/como-melhorar-metadados-de-paginas-html-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar metadatos de páginas HTML: errores comunes y cómo evitarlos",
-      "words": 92,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-metadados-em-fotografias-erros-comuns-e-como-evita-los/index.html",
@@ -20675,15 +20468,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-legendas-em-materiais-audiovisuais-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进视听材料中的字幕：常见错误及如何避免",
-      "words": 17,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-legendas-para-redes-sociais-erros-comuns-e-como-evita-los/index.html",
@@ -20766,15 +20551,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-metadados-de-paginas-html-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进HTML 页面元数据：常见错误及如何避免",
-      "words": 17,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-metadados-em-fotografias-erros-comuns-e-como-evita-los/index.html",
