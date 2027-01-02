@@ -1,6 +1,6 @@
 {
   "scanned": 2587,
-  "changed": 74,
+  "changed": 69,
   "articles": [
     {
       "file": "blog/007-first-light-guia-jogo-james-bond/index.html",
@@ -2426,8 +2426,8 @@
       "title": "CES 2027 começa em 4 dias: datas, keynotes e horários",
       "words": 1351,
       "duplicatesRemoved": 0,
-      "paragraphsSplit": 1,
-      "changed": true,
+      "paragraphsSplit": 0,
+      "changed": false,
       "flags": []
     },
     {
@@ -3848,15 +3848,12 @@
     },
     {
       "file": "blog/como-escolher-metadados-em-fotografias-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher metadados em fotografias: critérios para escolher a melhor solução",
-      "words": 147,
+      "title": "Metadados em fotografias: o que a foto revela e como limpar",
+      "words": 1391,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-navegacao-por-teclado-em-sites-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3869,15 +3866,12 @@
     },
     {
       "file": "blog/como-escolher-nomes-de-arquivos-em-equipes-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher nomes de arquivos em equipes: critérios para escolher a melhor solução",
-      "words": 152,
+      "title": "Nomes de arquivos em equipes: padrão simples que todo mundo segue",
+      "words": 1210,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-organizacao-de-estudos-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -4364,15 +4358,12 @@
     },
     {
       "file": "blog/como-escolher-revisoes-de-documentos-em-equipe-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher revisões de documentos em equipe: critérios para escolher a melhor solução",
-      "words": 144,
+      "title": "Revisões de documentos em equipe: comentários e sugestões sem caos",
+      "words": 1157,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-rotinas-administrativas-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -4412,15 +4403,12 @@
     },
     {
       "file": "blog/como-escolher-servicos-de-compartilhamento-de-arquivos-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher serviços de compartilhamento de arquivos: critérios para escolher a melhor solução",
-      "words": 151,
+      "title": "Serviços de compartilhamento de arquivos: como escolher e usar",
+      "words": 1269,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-servicos-digitais-sem-cadastro-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -4499,15 +4487,12 @@
     },
     {
       "file": "blog/como-escolher-textos-longos-para-revisao-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher textos longos para revisão: critérios para escolher a melhor solução",
-      "words": 146,
+      "title": "Textos longos para revisão: método em camadas que não cansa",
+      "words": 1166,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-textos-para-documentacao-tecnica-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -5258,15 +5243,7 @@
     },
     {
       "file": "blog/como-melhorar-metadados-em-fotografias-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar metadados em fotografias: erros comuns e como evitá-los",
-      "words": 141,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-navegacao-por-teclado-em-sites-erros-comuns-e-como-evita-los/index.html",
@@ -5274,15 +5251,7 @@
     },
     {
       "file": "blog/como-melhorar-nomes-de-arquivos-em-equipes-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar nomes de arquivos em equipes: erros comuns e como evitá-los",
-      "words": 143,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-organizacao-de-estudos-erros-comuns-e-como-evita-los/index.html",
@@ -5625,15 +5594,7 @@
     },
     {
       "file": "blog/como-melhorar-revisoes-de-documentos-em-equipe-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar revisões de documentos em equipe: erros comuns e como evitá-los",
-      "words": 139,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-rotinas-administrativas-erros-comuns-e-como-evita-los/index.html",
@@ -5673,15 +5634,7 @@
     },
     {
       "file": "blog/como-melhorar-servicos-de-compartilhamento-de-arquivos-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar serviços de compartilhamento de arquivos: erros comuns e como evitá-los",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-servicos-digitais-sem-cadastro-erros-comuns-e-como-evita-los/index.html",
@@ -5756,15 +5709,7 @@
     },
     {
       "file": "blog/como-melhorar-textos-longos-para-revisao-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar textos longos para revisão: erros comuns e como evitá-los",
-      "words": 140,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-textos-para-documentacao-tecnica-erros-comuns-e-como-evita-los/index.html",
@@ -6444,15 +6389,7 @@
     },
     {
       "file": "blog/como-organizar-metadados-em-fotografias-passo-a-passo/index.html",
-      "title": "Como organizar metadados em fotografias: passo a passo",
-      "words": 138,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-navegacao-por-teclado-em-sites-passo-a-passo/index.html",
@@ -6460,15 +6397,7 @@
     },
     {
       "file": "blog/como-organizar-nomes-de-arquivos-em-equipes-passo-a-passo/index.html",
-      "title": "Como organizar nomes de arquivos em equipes: passo a passo",
-      "words": 151,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-organizacao-de-estudos-passo-a-passo/index.html",
@@ -6811,15 +6740,7 @@
     },
     {
       "file": "blog/como-organizar-revisoes-de-documentos-em-equipe-passo-a-passo/index.html",
-      "title": "Como organizar revisões de documentos em equipe: passo a passo",
-      "words": 143,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-rotinas-administrativas-passo-a-passo/index.html",
@@ -6859,15 +6780,7 @@
     },
     {
       "file": "blog/como-organizar-servicos-de-compartilhamento-de-arquivos-passo-a-passo/index.html",
-      "title": "Como organizar serviços de compartilhamento de arquivos: passo a passo",
-      "words": 149,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-servicos-digitais-sem-cadastro-passo-a-passo/index.html",
@@ -6931,15 +6844,7 @@
     },
     {
       "file": "blog/como-organizar-textos-longos-para-revisao-passo-a-passo/index.html",
-      "title": "Como organizar textos longos para revisão: passo a passo",
-      "words": 140,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-textos-para-documentacao-tecnica-passo-a-passo/index.html",
@@ -7619,15 +7524,7 @@
     },
     {
       "file": "blog/como-preparar-metadados-em-fotografias-um-guia-pratico/index.html",
-      "title": "Como preparar metadados em fotografias: um guia prático",
-      "words": 131,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-navegacao-por-teclado-em-sites-um-guia-pratico/index.html",
@@ -7635,15 +7532,7 @@
     },
     {
       "file": "blog/como-preparar-nomes-de-arquivos-em-equipes-um-guia-pratico/index.html",
-      "title": "Como preparar nomes de arquivos em equipes: um guia prático",
-      "words": 143,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-organizacao-de-estudos-um-guia-pratico/index.html",
@@ -7986,15 +7875,7 @@
     },
     {
       "file": "blog/como-preparar-revisoes-de-documentos-em-equipe-um-guia-pratico/index.html",
-      "title": "Como preparar revisões de documentos em equipe: um guia prático",
-      "words": 133,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-rotinas-administrativas-um-guia-pratico/index.html",
@@ -8034,15 +7915,7 @@
     },
     {
       "file": "blog/como-preparar-servicos-de-compartilhamento-de-arquivos-um-guia-pratico/index.html",
-      "title": "Como preparar serviços de compartilhamento de arquivos: um guia prático",
-      "words": 145,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-servicos-digitais-sem-cadastro-um-guia-pratico/index.html",
@@ -8106,15 +7979,7 @@
     },
     {
       "file": "blog/como-preparar-textos-longos-para-revisao-um-guia-pratico/index.html",
-      "title": "Como preparar textos longos para revisão: um guia prático",
-      "words": 132,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-textos-para-documentacao-tecnica-um-guia-pratico/index.html",
@@ -8827,15 +8692,7 @@
     },
     {
       "file": "blog/como-revisar-metadados-em-fotografias-checklist-de-qualidade/index.html",
-      "title": "Como revisar metadados em fotografias: checklist de qualidade",
-      "words": 139,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-navegacao-por-teclado-em-sites-checklist-de-qualidade/index.html",
@@ -8843,15 +8700,7 @@
     },
     {
       "file": "blog/como-revisar-nomes-de-arquivos-em-equipes-checklist-de-qualidade/index.html",
-      "title": "Como revisar nomes de arquivos em equipes: checklist de qualidade",
-      "words": 145,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-organizacao-de-estudos-checklist-de-qualidade/index.html",
@@ -9195,15 +9044,7 @@
     },
     {
       "file": "blog/como-revisar-revisoes-de-documentos-em-equipe-checklist-de-qualidade/index.html",
-      "title": "Como revisar revisões de documentos em equipe: checklist de qualidade",
-      "words": 147,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-rotinas-administrativas-checklist-de-qualidade/index.html",
@@ -9243,15 +9084,7 @@
     },
     {
       "file": "blog/como-revisar-servicos-de-compartilhamento-de-arquivos-checklist-de-qualidade/index.html",
-      "title": "Como revisar serviços de compartilhamento de arquivos: checklist de qualidade",
-      "words": 145,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-servicos-digitais-sem-cadastro-checklist-de-qualidade/index.html",
@@ -9315,15 +9148,7 @@
     },
     {
       "file": "blog/como-revisar-textos-longos-para-revisao-checklist-de-qualidade/index.html",
-      "title": "Como revisar textos longos para revisão: checklist de qualidade",
-      "words": 136,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-textos-para-documentacao-tecnica-checklist-de-qualidade/index.html",
@@ -15050,15 +14875,7 @@
     },
     {
       "file": "en/blog/como-melhorar-metadados-em-fotografias-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve metadata in photographs: common mistakes and how to avoid them",
-      "words": 102,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-navegacao-por-teclado-em-sites-erros-comuns-e-como-evita-los/index.html",
@@ -15066,15 +14883,7 @@
     },
     {
       "file": "en/blog/como-melhorar-nomes-de-arquivos-em-equipes-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve file names in teams: common mistakes and how to avoid them",
-      "words": 103,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-organizacao-de-estudos-erros-comuns-e-como-evita-los/index.html",
@@ -17455,15 +17264,7 @@
     },
     {
       "file": "es/blog/como-melhorar-metadados-em-fotografias-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar metadatos en fotografías: errores comunes y cómo evitarlos",
-      "words": 90,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-navegacao-por-teclado-em-sites-erros-comuns-e-como-evita-los/index.html",
@@ -17471,15 +17272,7 @@
     },
     {
       "file": "es/blog/como-melhorar-nomes-de-arquivos-em-equipes-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar nombres de archivos en equipos: errores comunes y cómo evitarlos",
-      "words": 93,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-organizacao-de-estudos-erros-comuns-e-como-evita-los/index.html",
@@ -19959,15 +19752,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-metadados-em-fotografias-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进照片中的元数据：常见错误及如何避免",
-      "words": 17,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-navegacao-por-teclado-em-sites-erros-comuns-e-como-evita-los/index.html",
@@ -19975,15 +19760,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-nomes-de-arquivos-em-equipes-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进团队中的文件名：常见错误及如何避免",
-      "words": 19,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-organizacao-de-estudos-erros-comuns-e-como-evita-los/index.html",

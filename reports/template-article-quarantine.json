@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-02T12:11:12.956Z",
+  "generatedAt": "2027-01-02T15:45:51.553Z",
   "rule": "Slug termina em -criterios-para-escolher-a-melhor-solucao, exceto artigos consolidados reescritos com marcador ANTROLAB-CONSOLIDADO e 800+ palavras visiveis",
-  "quarantinedCount": 48,
+  "quarantinedCount": 43,
   "pages": [
     {
       "slug": "como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao",
@@ -36,16 +36,6 @@
     {
       "slug": "como-escolher-mensagens-de-erro-em-formularios-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-mensagens-de-erro-em-formularios-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-metadados-em-fotografias-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-metadados-em-fotografias-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-nomes-de-arquivos-em-equipes-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-nomes-de-arquivos-em-equipes-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
@@ -144,11 +134,6 @@
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
-      "slug": "como-escolher-revisoes-de-documentos-em-equipe-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-revisoes-de-documentos-em-equipe-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
       "slug": "como-escolher-rotinas-administrativas-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-rotinas-administrativas-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
@@ -161,11 +146,6 @@
     {
       "slug": "como-escolher-senhas-de-documentos-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-senhas-de-documentos-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-servicos-de-compartilhamento-de-arquivos-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-servicos-de-compartilhamento-de-arquivos-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {
@@ -186,11 +166,6 @@
     {
       "slug": "como-escolher-textos-alternativos-em-imagens-criterios-para-escolher-a-melhor-solucao",
       "url": "/blog/como-escolher-textos-alternativos-em-imagens-criterios-para-escolher-a-melhor-solucao/",
-      "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
-    },
-    {
-      "slug": "como-escolher-textos-longos-para-revisao-criterios-para-escolher-a-melhor-solucao",
-      "url": "/blog/como-escolher-textos-longos-para-revisao-criterios-para-escolher-a-melhor-solucao/",
       "reason": "Padrao editorial repetitivo; aguarda revisao e reescrita original."
     },
     {

@@ -2,24 +2,24 @@
   "summary": {
     "articlePagesScanned": 1663,
     "issueCounts": {
-      "thin-content-review": 984,
-      "description-length": 72,
-      "article-content-missing": 612,
-      "no-images-review": 659,
-      "no-internal-blog-links": 612,
-      "missing-description": 524,
-      "canonical-mismatch": 524,
+      "thin-content-review": 979,
+      "description-length": 68,
+      "article-content-missing": 632,
+      "no-images-review": 674,
+      "no-internal-blog-links": 632,
+      "missing-description": 544,
+      "canonical-mismatch": 544,
       "duplicate-title": 2,
-      "duplicate-description": 28,
+      "duplicate-description": 27,
       "duplicate-body": 1
     },
-    "noindexPages": 793,
+    "noindexPages": 808,
     "pagesMissingFromSitemap": 0,
-    "noindexPagesCorrectlyExcludedFromSitemap": 793,
-    "pagesWithImages": 870,
-    "pagesBelow250Words": 984,
+    "noindexPagesCorrectlyExcludedFromSitemap": 808,
+    "pagesWithImages": 855,
+    "pagesBelow250Words": 979,
     "duplicateTitleGroups": 2,
-    "duplicateDescriptionGroups": 28,
+    "duplicateDescriptionGroups": 27,
     "duplicateBodyGroups": 1
   },
   "issues": [
@@ -716,24 +716,6 @@
     },
     {
       "type": "no-images-review",
-      "url": "/blog/como-escolher-metadados-em-fotografias-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-metadados-em-fotografias-criterios-para-escolher-a-melhor-solucao/",
-      "words": 147
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-nomes-de-arquivos-em-equipes-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-nomes-de-arquivos-em-equipes-criterios-para-escolher-a-melhor-solucao/",
-      "words": 152
-    },
-    {
-      "type": "no-images-review",
       "url": "/blog/como-escolher-paginas-com-linguagem-simples-criterios-para-escolher-a-melhor-solucao/"
     },
     {
@@ -914,15 +896,6 @@
       "words": 150
     },
     {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-revisoes-de-documentos-em-equipe-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-revisoes-de-documentos-em-equipe-criterios-para-escolher-a-melhor-solucao/",
-      "words": 144
-    },
-    {
       "type": "description-length",
       "url": "/blog/como-escolher-rotinas-administrativas-criterios-para-escolher-a-melhor-solucao/",
       "length": 67
@@ -958,15 +931,6 @@
       "type": "thin-content-review",
       "url": "/blog/como-escolher-senhas-de-documentos-criterios-para-escolher-a-melhor-solucao/",
       "words": 153
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-servicos-de-compartilhamento-de-arquivos-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-servicos-de-compartilhamento-de-arquivos-criterios-para-escolher-a-melhor-solucao/",
-      "words": 151
     },
     {
       "type": "no-images-review",
@@ -1008,15 +972,6 @@
       "type": "thin-content-review",
       "url": "/blog/como-escolher-textos-alternativos-em-imagens-criterios-para-escolher-a-melhor-solucao/",
       "words": 156
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-textos-longos-para-revisao-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-textos-longos-para-revisao-criterios-para-escolher-a-melhor-solucao/",
-      "words": 146
     },
     {
       "type": "no-images-review",
@@ -4126,9 +4081,30 @@
       "url": "/blog/como-melhorar-metadados-de-paginas-html-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-metadados-em-fotografias-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-metadados-em-fotografias-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-metadados-em-fotografias-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-metadados-em-fotografias-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-metadados-em-fotografias-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-metadados-em-fotografias-erros-comuns-e-como-evita-los/",
-      "words": 141
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-metadados-em-fotografias-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "missing-description",
@@ -4157,9 +4133,30 @@
       "url": "/blog/como-melhorar-navegacao-por-teclado-em-sites-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-nomes-de-arquivos-em-equipes-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-nomes-de-arquivos-em-equipes-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-nomes-de-arquivos-em-equipes-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-nomes-de-arquivos-em-equipes-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-nomes-de-arquivos-em-equipes-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-nomes-de-arquivos-em-equipes-erros-comuns-e-como-evita-los/",
-      "words": 143
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-nomes-de-arquivos-em-equipes-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "missing-description",
@@ -4964,9 +4961,30 @@
       "url": "/blog/como-melhorar-reunioes-remotas-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-revisoes-de-documentos-em-equipe-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-revisoes-de-documentos-em-equipe-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-revisoes-de-documentos-em-equipe-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-revisoes-de-documentos-em-equipe-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-revisoes-de-documentos-em-equipe-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-revisoes-de-documentos-em-equipe-erros-comuns-e-como-evita-los/",
-      "words": 139
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-revisoes-de-documentos-em-equipe-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -4984,14 +5002,30 @@
       "words": 150
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-servicos-de-compartilhamento-de-arquivos-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-melhorar-servicos-de-compartilhamento-de-arquivos-erros-comuns-e-como-evita-los/",
-      "length": 67
+      "canonical": "https://antrolab.com.br/blog/como-escolher-servicos-de-compartilhamento-de-arquivos-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-servicos-de-compartilhamento-de-arquivos-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-servicos-de-compartilhamento-de-arquivos-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-servicos-de-compartilhamento-de-arquivos-erros-comuns-e-como-evita-los/",
-      "words": 146
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-servicos-de-compartilhamento-de-arquivos-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -5097,9 +5131,30 @@
       "url": "/blog/como-melhorar-textos-copiados-de-pdfs-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-textos-longos-para-revisao-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-textos-longos-para-revisao-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-textos-longos-para-revisao-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-textos-longos-para-revisao-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-textos-longos-para-revisao-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-textos-longos-para-revisao-erros-comuns-e-como-evita-los/",
-      "words": 140
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-textos-longos-para-revisao-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -8181,14 +8236,30 @@
       "url": "/blog/como-organizar-metadados-de-paginas-html-passo-a-passo/"
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-organizar-metadados-em-fotografias-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-organizar-metadados-em-fotografias-passo-a-passo/",
-      "length": 66
+      "canonical": "https://antrolab.com.br/blog/como-escolher-metadados-em-fotografias-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-metadados-em-fotografias-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-metadados-em-fotografias-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-metadados-em-fotografias-passo-a-passo/",
-      "words": 138
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-metadados-em-fotografias-passo-a-passo/"
     },
     {
       "type": "missing-description",
@@ -8217,14 +8288,30 @@
       "url": "/blog/como-organizar-navegacao-por-teclado-em-sites-passo-a-passo/"
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-organizar-nomes-de-arquivos-em-equipes-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-organizar-nomes-de-arquivos-em-equipes-passo-a-passo/",
-      "length": 69
+      "canonical": "https://antrolab.com.br/blog/como-escolher-nomes-de-arquivos-em-equipes-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-nomes-de-arquivos-em-equipes-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-nomes-de-arquivos-em-equipes-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-nomes-de-arquivos-em-equipes-passo-a-passo/",
-      "words": 151
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-nomes-de-arquivos-em-equipes-passo-a-passo/"
     },
     {
       "type": "missing-description",
@@ -9029,9 +9116,30 @@
       "url": "/blog/como-organizar-reunioes-remotas-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-revisoes-de-documentos-em-equipe-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-revisoes-de-documentos-em-equipe-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-revisoes-de-documentos-em-equipe-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-revisoes-de-documentos-em-equipe-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-revisoes-de-documentos-em-equipe-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-revisoes-de-documentos-em-equipe-passo-a-passo/",
-      "words": 143
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-revisoes-de-documentos-em-equipe-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -9049,9 +9157,30 @@
       "words": 146
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-servicos-de-compartilhamento-de-arquivos-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-servicos-de-compartilhamento-de-arquivos-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-servicos-de-compartilhamento-de-arquivos-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-servicos-de-compartilhamento-de-arquivos-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-servicos-de-compartilhamento-de-arquivos-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-servicos-de-compartilhamento-de-arquivos-passo-a-passo/",
-      "words": 149
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-servicos-de-compartilhamento-de-arquivos-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -9157,14 +9286,30 @@
       "url": "/blog/como-organizar-textos-copiados-de-pdfs-passo-a-passo/"
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-organizar-textos-longos-para-revisao-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-organizar-textos-longos-para-revisao-passo-a-passo/",
-      "length": 65
+      "canonical": "https://antrolab.com.br/blog/como-escolher-textos-longos-para-revisao-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-textos-longos-para-revisao-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-textos-longos-para-revisao-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-textos-longos-para-revisao-passo-a-passo/",
-      "words": 140
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-textos-longos-para-revisao-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -12246,9 +12391,30 @@
       "url": "/blog/como-preparar-metadados-de-paginas-html-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-metadados-em-fotografias-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-metadados-em-fotografias-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-metadados-em-fotografias-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-metadados-em-fotografias-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-metadados-em-fotografias-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-metadados-em-fotografias-um-guia-pratico/",
-      "words": 131
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-metadados-em-fotografias-um-guia-pratico/"
     },
     {
       "type": "missing-description",
@@ -12277,9 +12443,30 @@
       "url": "/blog/como-preparar-navegacao-por-teclado-em-sites-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-nomes-de-arquivos-em-equipes-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-nomes-de-arquivos-em-equipes-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-nomes-de-arquivos-em-equipes-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-nomes-de-arquivos-em-equipes-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-nomes-de-arquivos-em-equipes-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-nomes-de-arquivos-em-equipes-um-guia-pratico/",
-      "words": 143
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-nomes-de-arquivos-em-equipes-um-guia-pratico/"
     },
     {
       "type": "missing-description",
@@ -13089,9 +13276,30 @@
       "url": "/blog/como-preparar-reunioes-remotas-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-revisoes-de-documentos-em-equipe-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-revisoes-de-documentos-em-equipe-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-revisoes-de-documentos-em-equipe-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-revisoes-de-documentos-em-equipe-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-revisoes-de-documentos-em-equipe-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-revisoes-de-documentos-em-equipe-um-guia-pratico/",
-      "words": 133
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-revisoes-de-documentos-em-equipe-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -13114,9 +13322,30 @@
       "words": 133
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-servicos-de-compartilhamento-de-arquivos-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-servicos-de-compartilhamento-de-arquivos-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-servicos-de-compartilhamento-de-arquivos-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-servicos-de-compartilhamento-de-arquivos-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-servicos-de-compartilhamento-de-arquivos-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-servicos-de-compartilhamento-de-arquivos-um-guia-pratico/",
-      "words": 145
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-servicos-de-compartilhamento-de-arquivos-um-guia-pratico/"
     },
     {
       "type": "description-length",
@@ -13222,9 +13451,30 @@
       "url": "/blog/como-preparar-textos-copiados-de-pdfs-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-textos-longos-para-revisao-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-textos-longos-para-revisao-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-textos-longos-para-revisao-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-textos-longos-para-revisao-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-textos-longos-para-revisao-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-textos-longos-para-revisao-um-guia-pratico/",
-      "words": 132
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-textos-longos-para-revisao-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -16301,9 +16551,30 @@
       "url": "/blog/como-revisar-metadados-de-paginas-html-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-metadados-em-fotografias-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-metadados-em-fotografias-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-metadados-em-fotografias-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-metadados-em-fotografias-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-metadados-em-fotografias-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-metadados-em-fotografias-checklist-de-qualidade/",
-      "words": 139
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-metadados-em-fotografias-checklist-de-qualidade/"
     },
     {
       "type": "missing-description",
@@ -16332,9 +16603,30 @@
       "url": "/blog/como-revisar-navegacao-por-teclado-em-sites-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-nomes-de-arquivos-em-equipes-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-nomes-de-arquivos-em-equipes-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-nomes-de-arquivos-em-equipes-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-nomes-de-arquivos-em-equipes-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-nomes-de-arquivos-em-equipes-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-nomes-de-arquivos-em-equipes-checklist-de-qualidade/",
-      "words": 145
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-nomes-de-arquivos-em-equipes-checklist-de-qualidade/"
     },
     {
       "type": "missing-description",
@@ -17154,9 +17446,30 @@
       "url": "/blog/como-revisar-reunioes-remotas-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-revisoes-de-documentos-em-equipe-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-revisoes-de-documentos-em-equipe-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-revisoes-de-documentos-em-equipe-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-revisoes-de-documentos-em-equipe-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-revisoes-de-documentos-em-equipe-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-revisoes-de-documentos-em-equipe-checklist-de-qualidade/",
-      "words": 147
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-revisoes-de-documentos-em-equipe-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -17184,9 +17497,30 @@
       "words": 147
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-servicos-de-compartilhamento-de-arquivos-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-servicos-de-compartilhamento-de-arquivos-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-servicos-de-compartilhamento-de-arquivos-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-servicos-de-compartilhamento-de-arquivos-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-servicos-de-compartilhamento-de-arquivos-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-servicos-de-compartilhamento-de-arquivos-checklist-de-qualidade/",
-      "words": 145
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-servicos-de-compartilhamento-de-arquivos-checklist-de-qualidade/"
     },
     {
       "type": "description-length",
@@ -17292,9 +17626,30 @@
       "url": "/blog/como-revisar-textos-copiados-de-pdfs-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-textos-longos-para-revisao-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-textos-longos-para-revisao-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-textos-longos-para-revisao-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-textos-longos-para-revisao-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-textos-longos-para-revisao-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-textos-longos-para-revisao-checklist-de-qualidade/",
-      "words": 136
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-textos-longos-para-revisao-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -17675,7 +18030,9 @@
         "/blog/como-melhorar-materiais-de-projetos-encerrados-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-mensagens-profissionais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-metadados-de-paginas-html-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-metadados-em-fotografias-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-navegacao-por-teclado-em-sites-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-nomes-de-arquivos-em-equipes-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-organizacao-de-estudos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-padronizacao-de-processos-erros-comuns-e-como-evita-los/",
@@ -17704,9 +18061,12 @@
         "/blog/como-melhorar-rascunhos-de-artigos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-redimensionadores-de-imagens-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-reunioes-remotas-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-revisoes-de-documentos-em-equipe-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-servicos-de-compartilhamento-de-arquivos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-textos-academicos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-textos-com-caracteres-especiais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-textos-copiados-de-pdfs-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-textos-longos-para-revisao-erros-comuns-e-como-evita-los/",
         "/blog/como-organizar-anexos-de-remetentes-desconhecidos-passo-a-passo/",
         "/blog/como-organizar-anexos-para-envio-passo-a-passo/",
         "/blog/como-organizar-aplicativos-web-gratuitos-passo-a-passo/",
@@ -17828,7 +18188,9 @@
         "/blog/como-organizar-materiais-de-projetos-encerrados-passo-a-passo/",
         "/blog/como-organizar-mensagens-profissionais-passo-a-passo/",
         "/blog/como-organizar-metadados-de-paginas-html-passo-a-passo/",
+        "/blog/como-organizar-metadados-em-fotografias-passo-a-passo/",
         "/blog/como-organizar-navegacao-por-teclado-em-sites-passo-a-passo/",
+        "/blog/como-organizar-nomes-de-arquivos-em-equipes-passo-a-passo/",
         "/blog/como-organizar-organizacao-de-estudos-passo-a-passo/",
         "/blog/como-organizar-organizacao-de-projetos-pessoais-passo-a-passo/",
         "/blog/como-organizar-padronizacao-de-processos-passo-a-passo/",
@@ -17857,9 +18219,12 @@
         "/blog/como-organizar-rascunhos-de-artigos-passo-a-passo/",
         "/blog/como-organizar-redimensionadores-de-imagens-passo-a-passo/",
         "/blog/como-organizar-reunioes-remotas-passo-a-passo/",
+        "/blog/como-organizar-revisoes-de-documentos-em-equipe-passo-a-passo/",
+        "/blog/como-organizar-servicos-de-compartilhamento-de-arquivos-passo-a-passo/",
         "/blog/como-organizar-textos-academicos-passo-a-passo/",
         "/blog/como-organizar-textos-com-caracteres-especiais-passo-a-passo/",
         "/blog/como-organizar-textos-copiados-de-pdfs-passo-a-passo/",
+        "/blog/como-organizar-textos-longos-para-revisao-passo-a-passo/",
         "/blog/como-preparar-anexos-de-remetentes-desconhecidos-um-guia-pratico/",
         "/blog/como-preparar-anexos-para-envio-um-guia-pratico/",
         "/blog/como-preparar-aplicativos-web-gratuitos-um-guia-pratico/",
@@ -17981,7 +18346,9 @@
         "/blog/como-preparar-materiais-de-projetos-encerrados-um-guia-pratico/",
         "/blog/como-preparar-mensagens-profissionais-um-guia-pratico/",
         "/blog/como-preparar-metadados-de-paginas-html-um-guia-pratico/",
+        "/blog/como-preparar-metadados-em-fotografias-um-guia-pratico/",
         "/blog/como-preparar-navegacao-por-teclado-em-sites-um-guia-pratico/",
+        "/blog/como-preparar-nomes-de-arquivos-em-equipes-um-guia-pratico/",
         "/blog/como-preparar-organizacao-de-estudos-um-guia-pratico/",
         "/blog/como-preparar-organizacao-de-projetos-pessoais-um-guia-pratico/",
         "/blog/como-preparar-padronizacao-de-processos-um-guia-pratico/",
@@ -18010,9 +18377,12 @@
         "/blog/como-preparar-rascunhos-de-artigos-um-guia-pratico/",
         "/blog/como-preparar-redimensionadores-de-imagens-um-guia-pratico/",
         "/blog/como-preparar-reunioes-remotas-um-guia-pratico/",
+        "/blog/como-preparar-revisoes-de-documentos-em-equipe-um-guia-pratico/",
+        "/blog/como-preparar-servicos-de-compartilhamento-de-arquivos-um-guia-pratico/",
         "/blog/como-preparar-textos-academicos-um-guia-pratico/",
         "/blog/como-preparar-textos-com-caracteres-especiais-um-guia-pratico/",
         "/blog/como-preparar-textos-copiados-de-pdfs-um-guia-pratico/",
+        "/blog/como-preparar-textos-longos-para-revisao-um-guia-pratico/",
         "/blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/",
         "/blog/como-revisar-anexos-para-envio-checklist-de-qualidade/",
         "/blog/como-revisar-aplicativos-web-gratuitos-checklist-de-qualidade/",
@@ -18134,7 +18504,9 @@
         "/blog/como-revisar-materiais-de-projetos-encerrados-checklist-de-qualidade/",
         "/blog/como-revisar-mensagens-profissionais-checklist-de-qualidade/",
         "/blog/como-revisar-metadados-de-paginas-html-checklist-de-qualidade/",
+        "/blog/como-revisar-metadados-em-fotografias-checklist-de-qualidade/",
         "/blog/como-revisar-navegacao-por-teclado-em-sites-checklist-de-qualidade/",
+        "/blog/como-revisar-nomes-de-arquivos-em-equipes-checklist-de-qualidade/",
         "/blog/como-revisar-organizacao-de-estudos-checklist-de-qualidade/",
         "/blog/como-revisar-organizacao-de-projetos-pessoais-checklist-de-qualidade/",
         "/blog/como-revisar-padronizacao-de-processos-checklist-de-qualidade/",
@@ -18163,9 +18535,12 @@
         "/blog/como-revisar-rascunhos-de-artigos-checklist-de-qualidade/",
         "/blog/como-revisar-redimensionadores-de-imagens-checklist-de-qualidade/",
         "/blog/como-revisar-reunioes-remotas-checklist-de-qualidade/",
+        "/blog/como-revisar-revisoes-de-documentos-em-equipe-checklist-de-qualidade/",
+        "/blog/como-revisar-servicos-de-compartilhamento-de-arquivos-checklist-de-qualidade/",
         "/blog/como-revisar-textos-academicos-checklist-de-qualidade/",
         "/blog/como-revisar-textos-com-caracteres-especiais-checklist-de-qualidade/",
-        "/blog/como-revisar-textos-copiados-de-pdfs-checklist-de-qualidade/"
+        "/blog/como-revisar-textos-copiados-de-pdfs-checklist-de-qualidade/",
+        "/blog/como-revisar-textos-longos-para-revisao-checklist-de-qualidade/"
       ]
     },
     {
@@ -18213,17 +18588,9 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-escolher-nomes-de-arquivos-em-equipes-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-pastas-de-referencia-criterios-para-escolher-a-melhor-solucao/"
-      ]
-    },
-    {
-      "type": "duplicate-description",
-      "urls": [
         "/blog/como-escolher-paginas-de-categoria-de-um-blog-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-paginas-de-documentacao-tecnica-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-paginas-de-erro-uteis-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-textos-longos-para-revisao-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-textos-para-documentacao-tecnica-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-textos-para-publicacao-online-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-transcricoes-de-reunioes-criterios-para-escolher-a-melhor-solucao/"
@@ -18557,7 +18924,9 @@
         "/blog/como-melhorar-materiais-de-projetos-encerrados-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-mensagens-profissionais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-metadados-de-paginas-html-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-metadados-em-fotografias-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-navegacao-por-teclado-em-sites-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-nomes-de-arquivos-em-equipes-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-organizacao-de-estudos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-padronizacao-de-processos-erros-comuns-e-como-evita-los/",
@@ -18586,9 +18955,12 @@
         "/blog/como-melhorar-rascunhos-de-artigos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-redimensionadores-de-imagens-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-reunioes-remotas-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-revisoes-de-documentos-em-equipe-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-servicos-de-compartilhamento-de-arquivos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-textos-academicos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-textos-com-caracteres-especiais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-textos-copiados-de-pdfs-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-textos-longos-para-revisao-erros-comuns-e-como-evita-los/",
         "/blog/como-organizar-anexos-de-remetentes-desconhecidos-passo-a-passo/",
         "/blog/como-organizar-anexos-para-envio-passo-a-passo/",
         "/blog/como-organizar-aplicativos-web-gratuitos-passo-a-passo/",
@@ -18710,7 +19082,9 @@
         "/blog/como-organizar-materiais-de-projetos-encerrados-passo-a-passo/",
         "/blog/como-organizar-mensagens-profissionais-passo-a-passo/",
         "/blog/como-organizar-metadados-de-paginas-html-passo-a-passo/",
+        "/blog/como-organizar-metadados-em-fotografias-passo-a-passo/",
         "/blog/como-organizar-navegacao-por-teclado-em-sites-passo-a-passo/",
+        "/blog/como-organizar-nomes-de-arquivos-em-equipes-passo-a-passo/",
         "/blog/como-organizar-organizacao-de-estudos-passo-a-passo/",
         "/blog/como-organizar-organizacao-de-projetos-pessoais-passo-a-passo/",
         "/blog/como-organizar-padronizacao-de-processos-passo-a-passo/",
@@ -18739,9 +19113,12 @@
         "/blog/como-organizar-rascunhos-de-artigos-passo-a-passo/",
         "/blog/como-organizar-redimensionadores-de-imagens-passo-a-passo/",
         "/blog/como-organizar-reunioes-remotas-passo-a-passo/",
+        "/blog/como-organizar-revisoes-de-documentos-em-equipe-passo-a-passo/",
+        "/blog/como-organizar-servicos-de-compartilhamento-de-arquivos-passo-a-passo/",
         "/blog/como-organizar-textos-academicos-passo-a-passo/",
         "/blog/como-organizar-textos-com-caracteres-especiais-passo-a-passo/",
         "/blog/como-organizar-textos-copiados-de-pdfs-passo-a-passo/",
+        "/blog/como-organizar-textos-longos-para-revisao-passo-a-passo/",
         "/blog/como-preparar-anexos-de-remetentes-desconhecidos-um-guia-pratico/",
         "/blog/como-preparar-anexos-para-envio-um-guia-pratico/",
         "/blog/como-preparar-aplicativos-web-gratuitos-um-guia-pratico/",
@@ -18863,7 +19240,9 @@
         "/blog/como-preparar-materiais-de-projetos-encerrados-um-guia-pratico/",
         "/blog/como-preparar-mensagens-profissionais-um-guia-pratico/",
         "/blog/como-preparar-metadados-de-paginas-html-um-guia-pratico/",
+        "/blog/como-preparar-metadados-em-fotografias-um-guia-pratico/",
         "/blog/como-preparar-navegacao-por-teclado-em-sites-um-guia-pratico/",
+        "/blog/como-preparar-nomes-de-arquivos-em-equipes-um-guia-pratico/",
         "/blog/como-preparar-organizacao-de-estudos-um-guia-pratico/",
         "/blog/como-preparar-organizacao-de-projetos-pessoais-um-guia-pratico/",
         "/blog/como-preparar-padronizacao-de-processos-um-guia-pratico/",
@@ -18892,9 +19271,12 @@
         "/blog/como-preparar-rascunhos-de-artigos-um-guia-pratico/",
         "/blog/como-preparar-redimensionadores-de-imagens-um-guia-pratico/",
         "/blog/como-preparar-reunioes-remotas-um-guia-pratico/",
+        "/blog/como-preparar-revisoes-de-documentos-em-equipe-um-guia-pratico/",
+        "/blog/como-preparar-servicos-de-compartilhamento-de-arquivos-um-guia-pratico/",
         "/blog/como-preparar-textos-academicos-um-guia-pratico/",
         "/blog/como-preparar-textos-com-caracteres-especiais-um-guia-pratico/",
         "/blog/como-preparar-textos-copiados-de-pdfs-um-guia-pratico/",
+        "/blog/como-preparar-textos-longos-para-revisao-um-guia-pratico/",
         "/blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/",
         "/blog/como-revisar-anexos-para-envio-checklist-de-qualidade/",
         "/blog/como-revisar-aplicativos-web-gratuitos-checklist-de-qualidade/",
@@ -19016,7 +19398,9 @@
         "/blog/como-revisar-materiais-de-projetos-encerrados-checklist-de-qualidade/",
         "/blog/como-revisar-mensagens-profissionais-checklist-de-qualidade/",
         "/blog/como-revisar-metadados-de-paginas-html-checklist-de-qualidade/",
+        "/blog/como-revisar-metadados-em-fotografias-checklist-de-qualidade/",
         "/blog/como-revisar-navegacao-por-teclado-em-sites-checklist-de-qualidade/",
+        "/blog/como-revisar-nomes-de-arquivos-em-equipes-checklist-de-qualidade/",
         "/blog/como-revisar-organizacao-de-estudos-checklist-de-qualidade/",
         "/blog/como-revisar-organizacao-de-projetos-pessoais-checklist-de-qualidade/",
         "/blog/como-revisar-padronizacao-de-processos-checklist-de-qualidade/",
@@ -19045,9 +19429,12 @@
         "/blog/como-revisar-rascunhos-de-artigos-checklist-de-qualidade/",
         "/blog/como-revisar-redimensionadores-de-imagens-checklist-de-qualidade/",
         "/blog/como-revisar-reunioes-remotas-checklist-de-qualidade/",
+        "/blog/como-revisar-revisoes-de-documentos-em-equipe-checklist-de-qualidade/",
+        "/blog/como-revisar-servicos-de-compartilhamento-de-arquivos-checklist-de-qualidade/",
         "/blog/como-revisar-textos-academicos-checklist-de-qualidade/",
         "/blog/como-revisar-textos-com-caracteres-especiais-checklist-de-qualidade/",
-        "/blog/como-revisar-textos-copiados-de-pdfs-checklist-de-qualidade/"
+        "/blog/como-revisar-textos-copiados-de-pdfs-checklist-de-qualidade/",
+        "/blog/como-revisar-textos-longos-para-revisao-checklist-de-qualidade/"
       ]
     }
   ],
@@ -24829,18 +25216,18 @@
     },
     {
       "url": "/blog/como-escolher-metadados-em-fotografias-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher metadados em fotografias: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher metadados em fotografias: critérios para escolher a melhor solução",
-      "description": "Escolha um formato de exportação que mantenha os créditos necessários.",
+      "title": "Metadados em fotografias: o que a foto revela e como limpar | AntroLab",
+      "h1": "Metadados em fotografias: o que a foto revela e como limpar",
+      "description": "Metadados de foto podem guardar localização, data e aparelho. Veja como conferir o EXIF, remover o que é sensível e compartilhar sem entregar sua rotina.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-metadados-em-fotografias-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 147,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1391,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "ddb2df7"
+      "inSitemap": true,
+      "bodyFingerprint": "8691a86"
     },
     {
       "url": "/blog/como-escolher-navegacao-por-teclado-em-sites-criterios-para-escolher-a-melhor-solucao/",
@@ -24859,18 +25246,18 @@
     },
     {
       "url": "/blog/como-escolher-nomes-de-arquivos-em-equipes-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher nomes de arquivos em equipes: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher nomes de arquivos em equipes: critérios para escolher a melhor solução",
-      "description": "Teste a estrutura com duas buscas reais. Cronometre quanto demora para localizar o item certo e confira se o nome é suficiente para distingui-lo de uma...",
+      "title": "Nomes de arquivos em equipes: padrão simples que todo mundo segue | AntroLab",
+      "h1": "Nomes de arquivos em equipes: padrão simples que todo mundo segue",
+      "description": "Um padrão de nomes com data, projeto e versão acaba com final-final2. Veja o modelo, exemplos por tipo de arquivo e como implantar sem renomear tudo.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-nomes-de-arquivos-em-equipes-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 152,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1210,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "146b9f68"
+      "inSitemap": true,
+      "bodyFingerprint": "8374649b"
     },
     {
       "url": "/blog/como-escolher-organizacao-de-estudos-criterios-para-escolher-a-melhor-solucao/",
@@ -25579,18 +25966,18 @@
     },
     {
       "url": "/blog/como-escolher-revisoes-de-documentos-em-equipe-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher revisões de documentos em equipe: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher revisões de documentos em equipe: critérios para escolher a melhor solução",
-      "description": "Compare as opções a partir de três tarefas concretas: consultar, sugerir uma alteração e recuperar uma versão. Use o nível de acesso previsto para cada...",
+      "title": "Revisões de documentos em equipe: comentários e sugestões sem caos | AntroLab",
+      "h1": "Revisões de documentos em equipe: comentários e sugestões sem caos",
+      "description": "Revisar em equipe sem virar guerra de versões: papéis, comentários, sugestões, prazos e fechamento limpo no Google Docs e no Word, passo a passo.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-revisoes-de-documentos-em-equipe-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 144,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1157,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "d78996b3"
+      "inSitemap": true,
+      "bodyFingerprint": "ae71c73c"
     },
     {
       "url": "/blog/como-escolher-rotinas-administrativas-criterios-para-escolher-a-melhor-solucao/",
@@ -25639,18 +26026,18 @@
     },
     {
       "url": "/blog/como-escolher-servicos-de-compartilhamento-de-arquivos-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher serviços de compartilhamento de arquivos: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher serviços de compartilhamento de arquivos: critérios para escolher a melhor solução",
-      "description": "Compare as alternativas com o mesmo arquivo. Anote o tamanho final, o tempo de espera e quais elementos do original continuam disponíveis depois de baixar...",
+      "title": "Serviços de compartilhamento de arquivos: como escolher e usar | AntroLab",
+      "h1": "Serviços de compartilhamento de arquivos: como escolher e usar",
+      "description": "Drive, OneDrive e Dropbox compartilham de jeitos diferentes. Compare permissões, links, senha e expiração e escolha o serviço certo para cada envio.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-servicos-de-compartilhamento-de-arquivos-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 151,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1269,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "3566b488"
+      "inSitemap": true,
+      "bodyFingerprint": "7f7a8ea4"
     },
     {
       "url": "/blog/como-escolher-servicos-digitais-sem-cadastro-criterios-para-escolher-a-melhor-solucao/",
@@ -25759,18 +26146,18 @@
     },
     {
       "url": "/blog/como-escolher-textos-longos-para-revisao-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher textos longos para revisão: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher textos longos para revisão: critérios para escolher a melhor solução",
-      "description": "Compare duas redações dando a um leitor a mesma tarefa. Veja em qual versão ele encontra a resposta e consegue explicar o passo seguinte com menos...",
+      "title": "Textos longos para revisão: método em camadas que não cansa | AntroLab",
+      "h1": "Textos longos para revisão: método em camadas que não cansa",
+      "description": "Revisar texto longo sem se perder: método em camadas da estrutura à ortografia, leitura em voz alta, checklist final e erros que mais escapam.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-textos-longos-para-revisao-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 146,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1166,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "66250775"
+      "inSitemap": true,
+      "bodyFingerprint": "61d15ffb"
     },
     {
       "url": "/blog/como-escolher-textos-para-documentacao-tecnica-criterios-para-escolher-a-melhor-solucao/",
@@ -27919,18 +28306,18 @@
     },
     {
       "url": "/blog/como-melhorar-metadados-em-fotografias-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar metadados em fotografias: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar metadados em fotografias: erros comuns e como evitá-los",
-      "description": "Um editor pode remover o crédito junto com a localização. Volte ao original quando as bordas ou os detalhes parecerem degradados.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-metadados-em-fotografias-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 141,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-metadados-em-fotografias-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "896de19a"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-navegacao-por-teclado-em-sites-erros-comuns-e-como-evita-los/",
@@ -27949,18 +28336,18 @@
     },
     {
       "url": "/blog/como-melhorar-nomes-de-arquivos-em-equipes-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar nomes de arquivos em equipes: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar nomes de arquivos em equipes: erros comuns e como evitá-los",
-      "description": "Iniciais conhecidas por uma equipe podem ser incompreensíveis para outra.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-nomes-de-arquivos-em-equipes-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 143,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-nomes-de-arquivos-em-equipes-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "73715064"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-organizacao-de-estudos-erros-comuns-e-como-evita-los/",
@@ -28669,18 +29056,18 @@
     },
     {
       "url": "/blog/como-melhorar-revisoes-de-documentos-em-equipe-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar revisões de documentos em equipe: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar revisões de documentos em equipe: erros comuns e como evitá-los",
-      "description": "Resolver um comentário sem aplicar a alteração pode deixar a pendência invisível.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-revisoes-de-documentos-em-equipe-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 139,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-revisoes-de-documentos-em-equipe-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "8a705b50"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-rotinas-administrativas-erros-comuns-e-como-evita-los/",
@@ -28729,18 +29116,18 @@
     },
     {
       "url": "/blog/como-melhorar-servicos-de-compartilhamento-de-arquivos-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar serviços de compartilhamento de arquivos: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar serviços de compartilhamento de arquivos: erros comuns e como evitá-los",
-      "description": "Um link temporário pode expirar antes da segunda rodada de revisão.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-servicos-de-compartilhamento-de-arquivos-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 146,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-servicos-de-compartilhamento-de-arquivos-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "a12c17fa"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-servicos-digitais-sem-cadastro-erros-comuns-e-como-evita-los/",
@@ -28864,18 +29251,18 @@
     },
     {
       "url": "/blog/como-melhorar-textos-longos-para-revisao-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar textos longos para revisão: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar textos longos para revisão: erros comuns e como evitá-los",
-      "description": "Uma substituição global pode alterar citações ou nomes próprios. Quando houver dúvida, peça que a pessoa indique a frase em que se perdeu.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-textos-longos-para-revisao-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 140,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-textos-longos-para-revisao-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "b850cdf2"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-textos-para-documentacao-tecnica-erros-comuns-e-como-evita-los/",
@@ -30934,18 +31321,18 @@
     },
     {
       "url": "/blog/como-organizar-metadados-em-fotografias-passo-a-passo/",
-      "title": "Como organizar metadados em fotografias: passo a passo | AntroLab",
-      "h1": "Como organizar metadados em fotografias: passo a passo",
-      "description": "Preserve o original e edite os metadados na cópia de distribuição.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-metadados-em-fotografias-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 138,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-metadados-em-fotografias-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "3be3d641"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-navegacao-por-teclado-em-sites-passo-a-passo/",
@@ -30964,18 +31351,18 @@
     },
     {
       "url": "/blog/como-organizar-nomes-de-arquivos-em-equipes-passo-a-passo/",
-      "title": "Como organizar nomes de arquivos em equipes: passo a passo | AntroLab",
-      "h1": "Como organizar nomes de arquivos em equipes: passo a passo",
-      "description": "Use uma ordem constante para que arquivos relacionados fiquem juntos.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-nomes-de-arquivos-em-equipes-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 151,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-nomes-de-arquivos-em-equipes-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "b278711d"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-organizacao-de-estudos-passo-a-passo/",
@@ -31684,18 +32071,18 @@
     },
     {
       "url": "/blog/como-organizar-revisoes-de-documentos-em-equipe-passo-a-passo/",
-      "title": "Como organizar revisões de documentos em equipe: passo a passo | AntroLab",
-      "h1": "Como organizar revisões de documentos em equipe: passo a passo",
-      "description": "Centralize sugestões e registre quais já foram resolvidas. Agrupe os documentos conforme público e etapa de trabalho.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-revisoes-de-documentos-em-equipe-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 143,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-revisoes-de-documentos-em-equipe-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "5f00ab43"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-rotinas-administrativas-passo-a-passo/",
@@ -31744,18 +32131,18 @@
     },
     {
       "url": "/blog/como-organizar-servicos-de-compartilhamento-de-arquivos-passo-a-passo/",
-      "title": "Como organizar serviços de compartilhamento de arquivos: passo a passo | AntroLab",
-      "h1": "Como organizar serviços de compartilhamento de arquivos: passo a passo",
-      "description": "Registre destinatários, prazo do link e responsável pelo envio. Separe entrada e saída em duas pastas.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-servicos-de-compartilhamento-de-arquivos-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 149,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-servicos-de-compartilhamento-de-arquivos-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "46392792"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-servicos-digitais-sem-cadastro-passo-a-passo/",
@@ -31864,18 +32251,18 @@
     },
     {
       "url": "/blog/como-organizar-textos-longos-para-revisao-passo-a-passo/",
-      "title": "Como organizar textos longos para revisão: passo a passo | AntroLab",
-      "h1": "Como organizar textos longos para revisão: passo a passo",
-      "description": "Divida por seções e registre dúvidas que afetam vários capítulos.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-textos-longos-para-revisao-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 140,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-textos-longos-para-revisao-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "6ddf1d17"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-textos-para-documentacao-tecnica-passo-a-passo/",
@@ -33934,18 +34321,18 @@
     },
     {
       "url": "/blog/como-preparar-metadados-em-fotografias-um-guia-pratico/",
-      "title": "Como preparar metadados em fotografias: um guia prático | AntroLab",
-      "h1": "Como preparar metadados em fotografias: um guia prático",
-      "description": "Decida quais dados de autoria, data e localização devem acompanhar a foto.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-metadados-em-fotografias-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 131,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-metadados-em-fotografias-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "1e42547e"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-navegacao-por-teclado-em-sites-um-guia-pratico/",
@@ -33964,18 +34351,18 @@
     },
     {
       "url": "/blog/como-preparar-nomes-de-arquivos-em-equipes-um-guia-pratico/",
-      "title": "Como preparar nomes de arquivos em equipes: um guia prático | AntroLab",
-      "h1": "Como preparar nomes de arquivos em equipes: um guia prático",
-      "description": "Combine os elementos necessários no nome, como projeto, data e versão.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-nomes-de-arquivos-em-equipes-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 143,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-nomes-de-arquivos-em-equipes-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "a1cdf3d0"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-organizacao-de-estudos-um-guia-pratico/",
@@ -34684,18 +35071,18 @@
     },
     {
       "url": "/blog/como-preparar-revisoes-de-documentos-em-equipe-um-guia-pratico/",
-      "title": "Como preparar revisões de documentos em equipe: um guia prático | AntroLab",
-      "h1": "Como preparar revisões de documentos em equipe: um guia prático",
-      "description": "Defina o foco de cada rodada de revisão. Defina quem precisa trabalhar no material e quem apenas o consulta.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-revisoes-de-documentos-em-equipe-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 133,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-revisoes-de-documentos-em-equipe-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "3826cd39"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-rotinas-administrativas-um-guia-pratico/",
@@ -34744,18 +35131,18 @@
     },
     {
       "url": "/blog/como-preparar-servicos-de-compartilhamento-de-arquivos-um-guia-pratico/",
-      "title": "Como preparar serviços de compartilhamento de arquivos: um guia prático | AntroLab",
-      "h1": "Como preparar serviços de compartilhamento de arquivos: um guia prático",
-      "description": "Conheça o tamanho e a quantidade de arquivos a enviar. Monte uma amostra com um arquivo pequeno e outro próximo do tamanho que pretende usar.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-servicos-de-compartilhamento-de-arquivos-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 145,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-servicos-de-compartilhamento-de-arquivos-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "d0c723a9"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-servicos-digitais-sem-cadastro-um-guia-pratico/",
@@ -34864,18 +35251,18 @@
     },
     {
       "url": "/blog/como-preparar-textos-longos-para-revisao-um-guia-pratico/",
-      "title": "Como preparar textos longos para revisão: um guia prático | AntroLab",
-      "h1": "Como preparar textos longos para revisão: um guia prático",
-      "description": "Defina se a rodada trata de estrutura, fatos ou redação. Comece por uma pergunta concreta do público.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-textos-longos-para-revisao-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 132,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-textos-longos-para-revisao-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "aa8bdbab"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-textos-para-documentacao-tecnica-um-guia-pratico/",
@@ -36979,18 +37366,18 @@
     },
     {
       "url": "/blog/como-revisar-metadados-em-fotografias-checklist-de-qualidade/",
-      "title": "Como revisar metadados em fotografias: checklist de qualidade | AntroLab",
-      "h1": "Como revisar metadados em fotografias: checklist de qualidade",
-      "description": "Reabra o arquivo exportado e examine suas propriedades. Examine primeiro a imagem inteira e depois amplie as regiões importantes.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-metadados-em-fotografias-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 139,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-metadados-em-fotografias-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "86a30fd2"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-navegacao-por-teclado-em-sites-checklist-de-qualidade/",
@@ -37009,18 +37396,18 @@
     },
     {
       "url": "/blog/como-revisar-nomes-de-arquivos-em-equipes-checklist-de-qualidade/",
-      "title": "Como revisar nomes de arquivos em equipes: checklist de qualidade | AntroLab",
-      "h1": "Como revisar nomes de arquivos em equipes: checklist de qualidade",
-      "description": "Tente identificar um arquivo fora da pasta original. Peça a outra pessoa que encontre uma entrega sem indicar a pasta exata.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-nomes-de-arquivos-em-equipes-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 145,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-nomes-de-arquivos-em-equipes-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "f0b5d864"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-organizacao-de-estudos-checklist-de-qualidade/",
@@ -37729,18 +38116,18 @@
     },
     {
       "url": "/blog/como-revisar-revisoes-de-documentos-em-equipe-checklist-de-qualidade/",
-      "title": "Como revisar revisões de documentos em equipe: checklist de qualidade | AntroLab",
-      "h1": "Como revisar revisões de documentos em equipe: checklist de qualidade",
-      "description": "Compare a versão aprovada com as decisões registradas. Confira o material com o perfil de um destinatário real.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-revisoes-de-documentos-em-equipe-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 147,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-revisoes-de-documentos-em-equipe-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "21fdbb93"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-rotinas-administrativas-checklist-de-qualidade/",
@@ -37789,18 +38176,18 @@
     },
     {
       "url": "/blog/como-revisar-servicos-de-compartilhamento-de-arquivos-checklist-de-qualidade/",
-      "title": "Como revisar serviços de compartilhamento de arquivos: checklist de qualidade | AntroLab",
-      "h1": "Como revisar serviços de compartilhamento de arquivos: checklist de qualidade",
-      "description": "Teste o link com o mesmo perfil de acesso do destinatário. Reproduza o caminho de quem recebe o material, desde abrir o link ou anexo até usar seu conteúdo.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-servicos-de-compartilhamento-de-arquivos-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 145,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-servicos-de-compartilhamento-de-arquivos-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "b5a0409c"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-servicos-digitais-sem-cadastro-checklist-de-qualidade/",
@@ -37909,18 +38296,18 @@
     },
     {
       "url": "/blog/como-revisar-textos-longos-para-revisao-checklist-de-qualidade/",
-      "title": "Como revisar textos longos para revisão: checklist de qualidade | AntroLab",
-      "h1": "Como revisar textos longos para revisão: checklist de qualidade",
-      "description": "Leia as transições entre as partes revisadas separadamente. Leia o resultado como alguém que chega sem o histórico da equipe.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-textos-longos-para-revisao-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 136,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-textos-longos-para-revisao-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "7fcd1b16"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-textos-para-documentacao-tecnica-checklist-de-qualidade/",
