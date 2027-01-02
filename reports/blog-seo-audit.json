@@ -2,24 +2,24 @@
   "summary": {
     "articlePagesScanned": 1663,
     "issueCounts": {
-      "thin-content-review": 979,
-      "description-length": 68,
-      "article-content-missing": 632,
-      "no-images-review": 674,
-      "no-internal-blog-links": 632,
-      "missing-description": 544,
-      "canonical-mismatch": 544,
+      "thin-content-review": 974,
+      "description-length": 65,
+      "article-content-missing": 652,
+      "no-images-review": 689,
+      "no-internal-blog-links": 652,
+      "missing-description": 564,
+      "canonical-mismatch": 564,
       "duplicate-title": 2,
-      "duplicate-description": 27,
+      "duplicate-description": 26,
       "duplicate-body": 1
     },
-    "noindexPages": 808,
+    "noindexPages": 823,
     "pagesMissingFromSitemap": 0,
-    "noindexPagesCorrectlyExcludedFromSitemap": 808,
-    "pagesWithImages": 855,
-    "pagesBelow250Words": 979,
+    "noindexPagesCorrectlyExcludedFromSitemap": 823,
+    "pagesWithImages": 840,
+    "pagesBelow250Words": 974,
     "duplicateTitleGroups": 2,
-    "duplicateDescriptionGroups": 27,
+    "duplicateDescriptionGroups": 26,
     "duplicateBodyGroups": 1
   },
   "issues": [
@@ -651,15 +651,6 @@
       "url": "/blog/como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao/"
     },
     {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-imagens-para-campanhas-de-e-mail-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-imagens-para-campanhas-de-e-mail-criterios-para-escolher-a-melhor-solucao/",
-      "words": 155
-    },
-    {
       "type": "description-length",
       "url": "/blog/como-escolher-imagens-para-cardapios-digitais-criterios-para-escolher-a-melhor-solucao/",
       "length": 68
@@ -698,39 +689,12 @@
     },
     {
       "type": "no-images-review",
-      "url": "/blog/como-escolher-manuais-tecnicos-em-pdf-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-manuais-tecnicos-em-pdf-criterios-para-escolher-a-melhor-solucao/",
-      "words": 149
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-mensagens-de-erro-em-formularios-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-mensagens-de-erro-em-formularios-criterios-para-escolher-a-melhor-solucao/",
-      "words": 148
-    },
-    {
-      "type": "no-images-review",
       "url": "/blog/como-escolher-paginas-com-linguagem-simples-criterios-para-escolher-a-melhor-solucao/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-escolher-paginas-com-linguagem-simples-criterios-para-escolher-a-melhor-solucao/",
       "words": 158
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-paginas-de-categoria-de-um-blog-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-paginas-de-categoria-de-um-blog-criterios-para-escolher-a-melhor-solucao/",
-      "words": 150
     },
     {
       "type": "no-images-review",
@@ -835,15 +799,6 @@
       "type": "thin-content-review",
       "url": "/blog/como-escolher-qr-codes-em-locais-publicos-criterios-para-escolher-a-melhor-solucao/",
       "words": 154
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-qr-codes-para-formularios-online-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-qr-codes-para-formularios-online-criterios-para-escolher-a-melhor-solucao/",
-      "words": 157
     },
     {
       "type": "no-images-review",
@@ -3708,9 +3663,30 @@
       "url": "/blog/como-melhorar-imagens-para-blogs-e-portais-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-imagens-para-campanhas-de-e-mail-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-imagens-para-campanhas-de-e-mail-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-para-campanhas-de-e-mail-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-imagens-para-campanhas-de-e-mail-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-imagens-para-campanhas-de-e-mail-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-imagens-para-campanhas-de-e-mail-erros-comuns-e-como-evita-los/",
-      "words": 147
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-imagens-para-campanhas-de-e-mail-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -3993,9 +3969,30 @@
       "url": "/blog/como-melhorar-listas-de-tarefas-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-manuais-tecnicos-em-pdf-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-manuais-tecnicos-em-pdf-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-manuais-tecnicos-em-pdf-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-manuais-tecnicos-em-pdf-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-manuais-tecnicos-em-pdf-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-manuais-tecnicos-em-pdf-erros-comuns-e-como-evita-los/",
-      "words": 148
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-manuais-tecnicos-em-pdf-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "missing-description",
@@ -4024,9 +4021,30 @@
       "url": "/blog/como-melhorar-materiais-de-projetos-encerrados-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-mensagens-de-erro-em-formularios-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-mensagens-de-erro-em-formularios-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-mensagens-de-erro-em-formularios-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-mensagens-de-erro-em-formularios-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-mensagens-de-erro-em-formularios-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-mensagens-de-erro-em-formularios-erros-comuns-e-como-evita-los/",
-      "words": 144
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-mensagens-de-erro-em-formularios-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "missing-description",
@@ -4233,9 +4251,30 @@
       "words": 152
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-paginas-de-categoria-de-um-blog-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-paginas-de-categoria-de-um-blog-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-paginas-de-categoria-de-um-blog-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-paginas-de-categoria-de-um-blog-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-paginas-de-categoria-de-um-blog-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-paginas-de-categoria-de-um-blog-erros-comuns-e-como-evita-los/",
-      "words": 144
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-paginas-de-categoria-de-um-blog-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -4848,9 +4887,30 @@
       "url": "/blog/como-melhorar-qr-codes-para-eventos-presenciais-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-qr-codes-para-formularios-online-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-qr-codes-para-formularios-online-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-para-formularios-online-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-qr-codes-para-formularios-online-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-qr-codes-para-formularios-online-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-qr-codes-para-formularios-online-erros-comuns-e-como-evita-los/",
-      "words": 152
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-qr-codes-para-formularios-online-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "description-length",
@@ -7863,9 +7923,30 @@
       "url": "/blog/como-organizar-imagens-para-blogs-e-portais-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-imagens-para-campanhas-de-e-mail-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-imagens-para-campanhas-de-e-mail-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-para-campanhas-de-e-mail-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-imagens-para-campanhas-de-e-mail-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-imagens-para-campanhas-de-e-mail-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-imagens-para-campanhas-de-e-mail-passo-a-passo/",
-      "words": 147
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-imagens-para-campanhas-de-e-mail-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -8143,14 +8224,30 @@
       "url": "/blog/como-organizar-listas-de-tarefas-passo-a-passo/"
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-organizar-manuais-tecnicos-em-pdf-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-organizar-manuais-tecnicos-em-pdf-passo-a-passo/",
-      "length": 65
+      "canonical": "https://antrolab.com.br/blog/como-escolher-manuais-tecnicos-em-pdf-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-manuais-tecnicos-em-pdf-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-manuais-tecnicos-em-pdf-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-manuais-tecnicos-em-pdf-passo-a-passo/",
-      "words": 146
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-manuais-tecnicos-em-pdf-passo-a-passo/"
     },
     {
       "type": "missing-description",
@@ -8179,9 +8276,30 @@
       "url": "/blog/como-organizar-materiais-de-projetos-encerrados-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-mensagens-de-erro-em-formularios-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-mensagens-de-erro-em-formularios-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-mensagens-de-erro-em-formularios-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-mensagens-de-erro-em-formularios-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-mensagens-de-erro-em-formularios-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-mensagens-de-erro-em-formularios-passo-a-passo/",
-      "words": 146
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-mensagens-de-erro-em-formularios-passo-a-passo/"
     },
     {
       "type": "missing-description",
@@ -8388,9 +8506,30 @@
       "words": 149
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-paginas-de-categoria-de-um-blog-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-paginas-de-categoria-de-um-blog-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-paginas-de-categoria-de-um-blog-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-paginas-de-categoria-de-um-blog-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-paginas-de-categoria-de-um-blog-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-paginas-de-categoria-de-um-blog-passo-a-passo/",
-      "words": 148
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-paginas-de-categoria-de-um-blog-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -8998,9 +9137,30 @@
       "url": "/blog/como-organizar-qr-codes-para-eventos-presenciais-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-qr-codes-para-formularios-online-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-qr-codes-para-formularios-online-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-para-formularios-online-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-qr-codes-para-formularios-online-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-qr-codes-para-formularios-online-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-qr-codes-para-formularios-online-passo-a-passo/",
-      "words": 148
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-qr-codes-para-formularios-online-passo-a-passo/"
     },
     {
       "type": "description-length",
@@ -12023,9 +12183,30 @@
       "url": "/blog/como-preparar-imagens-para-blogs-e-portais-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-imagens-para-campanhas-de-e-mail-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-imagens-para-campanhas-de-e-mail-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-para-campanhas-de-e-mail-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-imagens-para-campanhas-de-e-mail-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-imagens-para-campanhas-de-e-mail-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-imagens-para-campanhas-de-e-mail-um-guia-pratico/",
-      "words": 138
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-imagens-para-campanhas-de-e-mail-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -12303,9 +12484,30 @@
       "url": "/blog/como-preparar-listas-de-tarefas-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-manuais-tecnicos-em-pdf-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-manuais-tecnicos-em-pdf-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-manuais-tecnicos-em-pdf-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-manuais-tecnicos-em-pdf-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-manuais-tecnicos-em-pdf-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-manuais-tecnicos-em-pdf-um-guia-pratico/",
-      "words": 140
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-manuais-tecnicos-em-pdf-um-guia-pratico/"
     },
     {
       "type": "missing-description",
@@ -12334,9 +12536,30 @@
       "url": "/blog/como-preparar-materiais-de-projetos-encerrados-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-mensagens-de-erro-em-formularios-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-mensagens-de-erro-em-formularios-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-mensagens-de-erro-em-formularios-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-mensagens-de-erro-em-formularios-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-mensagens-de-erro-em-formularios-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-mensagens-de-erro-em-formularios-um-guia-pratico/",
-      "words": 135
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-mensagens-de-erro-em-formularios-um-guia-pratico/"
     },
     {
       "type": "missing-description",
@@ -12543,9 +12766,30 @@
       "words": 141
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-paginas-de-categoria-de-um-blog-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-paginas-de-categoria-de-um-blog-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-paginas-de-categoria-de-um-blog-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-paginas-de-categoria-de-um-blog-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-paginas-de-categoria-de-um-blog-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-paginas-de-categoria-de-um-blog-um-guia-pratico/",
-      "words": 140
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-paginas-de-categoria-de-um-blog-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -13163,9 +13407,30 @@
       "url": "/blog/como-preparar-qr-codes-para-eventos-presenciais-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-qr-codes-para-formularios-online-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-qr-codes-para-formularios-online-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-para-formularios-online-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-qr-codes-para-formularios-online-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-qr-codes-para-formularios-online-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-qr-codes-para-formularios-online-um-guia-pratico/",
-      "words": 142
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-qr-codes-para-formularios-online-um-guia-pratico/"
     },
     {
       "type": "description-length",
@@ -16178,14 +16443,30 @@
       "url": "/blog/como-revisar-imagens-para-blogs-e-portais-checklist-de-qualidade/"
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-revisar-imagens-para-campanhas-de-e-mail-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-revisar-imagens-para-campanhas-de-e-mail-checklist-de-qualidade/",
-      "length": 65
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-para-campanhas-de-e-mail-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-imagens-para-campanhas-de-e-mail-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-imagens-para-campanhas-de-e-mail-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-imagens-para-campanhas-de-e-mail-checklist-de-qualidade/",
-      "words": 147
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-imagens-para-campanhas-de-e-mail-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -16463,9 +16744,30 @@
       "url": "/blog/como-revisar-listas-de-tarefas-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-manuais-tecnicos-em-pdf-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-manuais-tecnicos-em-pdf-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-manuais-tecnicos-em-pdf-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-manuais-tecnicos-em-pdf-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-manuais-tecnicos-em-pdf-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-manuais-tecnicos-em-pdf-checklist-de-qualidade/",
-      "words": 138
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-manuais-tecnicos-em-pdf-checklist-de-qualidade/"
     },
     {
       "type": "missing-description",
@@ -16494,9 +16796,30 @@
       "url": "/blog/como-revisar-materiais-de-projetos-encerrados-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-mensagens-de-erro-em-formularios-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-mensagens-de-erro-em-formularios-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-mensagens-de-erro-em-formularios-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-mensagens-de-erro-em-formularios-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-mensagens-de-erro-em-formularios-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-mensagens-de-erro-em-formularios-checklist-de-qualidade/",
-      "words": 145
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-mensagens-de-erro-em-formularios-checklist-de-qualidade/"
     },
     {
       "type": "missing-description",
@@ -16703,14 +17026,30 @@
       "words": 150
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-revisar-paginas-de-categoria-de-um-blog-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-revisar-paginas-de-categoria-de-um-blog-checklist-de-qualidade/",
-      "length": 68
+      "canonical": "https://antrolab.com.br/blog/como-escolher-paginas-de-categoria-de-um-blog-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-paginas-de-categoria-de-um-blog-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-paginas-de-categoria-de-um-blog-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-paginas-de-categoria-de-um-blog-checklist-de-qualidade/",
-      "words": 142
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-paginas-de-categoria-de-um-blog-checklist-de-qualidade/"
     },
     {
       "type": "description-length",
@@ -17333,9 +17672,30 @@
       "url": "/blog/como-revisar-qr-codes-para-eventos-presenciais-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-qr-codes-para-formularios-online-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-qr-codes-para-formularios-online-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-para-formularios-online-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-qr-codes-para-formularios-online-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-qr-codes-para-formularios-online-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-qr-codes-para-formularios-online-checklist-de-qualidade/",
-      "words": 147
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-qr-codes-para-formularios-online-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -18017,6 +18377,7 @@
         "/blog/como-melhorar-imagens-panoramicas-para-paginas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-imagens-para-apresentacoes-corporativas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-imagens-para-blogs-e-portais-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-imagens-para-campanhas-de-e-mail-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-informacoes-em-capturas-de-tela-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-instrucoes-em-ferramentas-online-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-interfaces-para-dispositivos-moveis-erros-comuns-e-como-evita-los/",
@@ -18027,7 +18388,9 @@
         "/blog/como-melhorar-links-internos-de-um-portal-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-links-recebidos-em-mensagens-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-listas-de-tarefas-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-manuais-tecnicos-em-pdf-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-materiais-de-projetos-encerrados-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-mensagens-de-erro-em-formularios-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-mensagens-profissionais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-metadados-de-paginas-html-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-metadados-em-fotografias-erros-comuns-e-como-evita-los/",
@@ -18036,6 +18399,7 @@
         "/blog/como-melhorar-organizacao-de-estudos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-padronizacao-de-processos-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-paginas-de-categoria-de-um-blog-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-paragrafos-para-leitura-em-telas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-pesquisa-e-coleta-de-informacoes-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-planejamento-de-conteudo-erros-comuns-e-como-evita-los/",
@@ -18058,6 +18422,7 @@
         "/blog/como-melhorar-qr-codes-para-compartilhar-contatos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-para-documentos-publicos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-para-eventos-presenciais-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-qr-codes-para-formularios-online-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-rascunhos-de-artigos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-redimensionadores-de-imagens-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-reunioes-remotas-erros-comuns-e-como-evita-los/",
@@ -18175,6 +18540,7 @@
         "/blog/como-organizar-imagens-panoramicas-para-paginas-passo-a-passo/",
         "/blog/como-organizar-imagens-para-apresentacoes-corporativas-passo-a-passo/",
         "/blog/como-organizar-imagens-para-blogs-e-portais-passo-a-passo/",
+        "/blog/como-organizar-imagens-para-campanhas-de-e-mail-passo-a-passo/",
         "/blog/como-organizar-informacoes-em-capturas-de-tela-passo-a-passo/",
         "/blog/como-organizar-instrucoes-em-ferramentas-online-passo-a-passo/",
         "/blog/como-organizar-interfaces-para-dispositivos-moveis-passo-a-passo/",
@@ -18185,7 +18551,9 @@
         "/blog/como-organizar-links-internos-de-um-portal-passo-a-passo/",
         "/blog/como-organizar-links-recebidos-em-mensagens-passo-a-passo/",
         "/blog/como-organizar-listas-de-tarefas-passo-a-passo/",
+        "/blog/como-organizar-manuais-tecnicos-em-pdf-passo-a-passo/",
         "/blog/como-organizar-materiais-de-projetos-encerrados-passo-a-passo/",
+        "/blog/como-organizar-mensagens-de-erro-em-formularios-passo-a-passo/",
         "/blog/como-organizar-mensagens-profissionais-passo-a-passo/",
         "/blog/como-organizar-metadados-de-paginas-html-passo-a-passo/",
         "/blog/como-organizar-metadados-em-fotografias-passo-a-passo/",
@@ -18194,6 +18562,7 @@
         "/blog/como-organizar-organizacao-de-estudos-passo-a-passo/",
         "/blog/como-organizar-organizacao-de-projetos-pessoais-passo-a-passo/",
         "/blog/como-organizar-padronizacao-de-processos-passo-a-passo/",
+        "/blog/como-organizar-paginas-de-categoria-de-um-blog-passo-a-passo/",
         "/blog/como-organizar-paragrafos-para-leitura-em-telas-passo-a-passo/",
         "/blog/como-organizar-pesquisa-e-coleta-de-informacoes-passo-a-passo/",
         "/blog/como-organizar-planejamento-de-conteudo-passo-a-passo/",
@@ -18216,6 +18585,7 @@
         "/blog/como-organizar-qr-codes-para-compartilhar-contatos-passo-a-passo/",
         "/blog/como-organizar-qr-codes-para-documentos-publicos-passo-a-passo/",
         "/blog/como-organizar-qr-codes-para-eventos-presenciais-passo-a-passo/",
+        "/blog/como-organizar-qr-codes-para-formularios-online-passo-a-passo/",
         "/blog/como-organizar-rascunhos-de-artigos-passo-a-passo/",
         "/blog/como-organizar-redimensionadores-de-imagens-passo-a-passo/",
         "/blog/como-organizar-reunioes-remotas-passo-a-passo/",
@@ -18333,6 +18703,7 @@
         "/blog/como-preparar-imagens-panoramicas-para-paginas-um-guia-pratico/",
         "/blog/como-preparar-imagens-para-apresentacoes-corporativas-um-guia-pratico/",
         "/blog/como-preparar-imagens-para-blogs-e-portais-um-guia-pratico/",
+        "/blog/como-preparar-imagens-para-campanhas-de-e-mail-um-guia-pratico/",
         "/blog/como-preparar-informacoes-em-capturas-de-tela-um-guia-pratico/",
         "/blog/como-preparar-instrucoes-em-ferramentas-online-um-guia-pratico/",
         "/blog/como-preparar-interfaces-para-dispositivos-moveis-um-guia-pratico/",
@@ -18343,7 +18714,9 @@
         "/blog/como-preparar-links-internos-de-um-portal-um-guia-pratico/",
         "/blog/como-preparar-links-recebidos-em-mensagens-um-guia-pratico/",
         "/blog/como-preparar-listas-de-tarefas-um-guia-pratico/",
+        "/blog/como-preparar-manuais-tecnicos-em-pdf-um-guia-pratico/",
         "/blog/como-preparar-materiais-de-projetos-encerrados-um-guia-pratico/",
+        "/blog/como-preparar-mensagens-de-erro-em-formularios-um-guia-pratico/",
         "/blog/como-preparar-mensagens-profissionais-um-guia-pratico/",
         "/blog/como-preparar-metadados-de-paginas-html-um-guia-pratico/",
         "/blog/como-preparar-metadados-em-fotografias-um-guia-pratico/",
@@ -18352,6 +18725,7 @@
         "/blog/como-preparar-organizacao-de-estudos-um-guia-pratico/",
         "/blog/como-preparar-organizacao-de-projetos-pessoais-um-guia-pratico/",
         "/blog/como-preparar-padronizacao-de-processos-um-guia-pratico/",
+        "/blog/como-preparar-paginas-de-categoria-de-um-blog-um-guia-pratico/",
         "/blog/como-preparar-paragrafos-para-leitura-em-telas-um-guia-pratico/",
         "/blog/como-preparar-pesquisa-e-coleta-de-informacoes-um-guia-pratico/",
         "/blog/como-preparar-planejamento-de-conteudo-um-guia-pratico/",
@@ -18374,6 +18748,7 @@
         "/blog/como-preparar-qr-codes-para-compartilhar-contatos-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-para-documentos-publicos-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-para-eventos-presenciais-um-guia-pratico/",
+        "/blog/como-preparar-qr-codes-para-formularios-online-um-guia-pratico/",
         "/blog/como-preparar-rascunhos-de-artigos-um-guia-pratico/",
         "/blog/como-preparar-redimensionadores-de-imagens-um-guia-pratico/",
         "/blog/como-preparar-reunioes-remotas-um-guia-pratico/",
@@ -18491,6 +18866,7 @@
         "/blog/como-revisar-imagens-panoramicas-para-paginas-checklist-de-qualidade/",
         "/blog/como-revisar-imagens-para-apresentacoes-corporativas-checklist-de-qualidade/",
         "/blog/como-revisar-imagens-para-blogs-e-portais-checklist-de-qualidade/",
+        "/blog/como-revisar-imagens-para-campanhas-de-e-mail-checklist-de-qualidade/",
         "/blog/como-revisar-informacoes-em-capturas-de-tela-checklist-de-qualidade/",
         "/blog/como-revisar-instrucoes-em-ferramentas-online-checklist-de-qualidade/",
         "/blog/como-revisar-interfaces-para-dispositivos-moveis-checklist-de-qualidade/",
@@ -18501,7 +18877,9 @@
         "/blog/como-revisar-links-internos-de-um-portal-checklist-de-qualidade/",
         "/blog/como-revisar-links-recebidos-em-mensagens-checklist-de-qualidade/",
         "/blog/como-revisar-listas-de-tarefas-checklist-de-qualidade/",
+        "/blog/como-revisar-manuais-tecnicos-em-pdf-checklist-de-qualidade/",
         "/blog/como-revisar-materiais-de-projetos-encerrados-checklist-de-qualidade/",
+        "/blog/como-revisar-mensagens-de-erro-em-formularios-checklist-de-qualidade/",
         "/blog/como-revisar-mensagens-profissionais-checklist-de-qualidade/",
         "/blog/como-revisar-metadados-de-paginas-html-checklist-de-qualidade/",
         "/blog/como-revisar-metadados-em-fotografias-checklist-de-qualidade/",
@@ -18510,6 +18888,7 @@
         "/blog/como-revisar-organizacao-de-estudos-checklist-de-qualidade/",
         "/blog/como-revisar-organizacao-de-projetos-pessoais-checklist-de-qualidade/",
         "/blog/como-revisar-padronizacao-de-processos-checklist-de-qualidade/",
+        "/blog/como-revisar-paginas-de-categoria-de-um-blog-checklist-de-qualidade/",
         "/blog/como-revisar-paragrafos-para-leitura-em-telas-checklist-de-qualidade/",
         "/blog/como-revisar-pesquisa-e-coleta-de-informacoes-checklist-de-qualidade/",
         "/blog/como-revisar-planejamento-de-conteudo-checklist-de-qualidade/",
@@ -18532,6 +18911,7 @@
         "/blog/como-revisar-qr-codes-para-compartilhar-contatos-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-para-documentos-publicos-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-para-eventos-presenciais-checklist-de-qualidade/",
+        "/blog/como-revisar-qr-codes-para-formularios-online-checklist-de-qualidade/",
         "/blog/como-revisar-rascunhos-de-artigos-checklist-de-qualidade/",
         "/blog/como-revisar-redimensionadores-de-imagens-checklist-de-qualidade/",
         "/blog/como-revisar-reunioes-remotas-checklist-de-qualidade/",
@@ -18580,15 +18960,6 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-escolher-mensagens-de-erro-em-formularios-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-textos-alternativos-em-imagens-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-titulos-e-hierarquia-de-paginas-criterios-para-escolher-a-melhor-solucao/"
-      ]
-    },
-    {
-      "type": "duplicate-description",
-      "urls": [
-        "/blog/como-escolher-paginas-de-categoria-de-um-blog-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-paginas-de-documentacao-tecnica-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-paginas-de-erro-uteis-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-textos-para-documentacao-tecnica-criterios-para-escolher-a-melhor-solucao/",
@@ -18607,8 +18978,8 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-escolher-qr-codes-para-formularios-online-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-qr-codes-para-redes-wi-fi-criterios-para-escolher-a-melhor-solucao/"
+        "/blog/como-escolher-textos-alternativos-em-imagens-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-titulos-e-hierarquia-de-paginas-criterios-para-escolher-a-melhor-solucao/"
       ]
     },
     {
@@ -18911,6 +19282,7 @@
         "/blog/como-melhorar-imagens-panoramicas-para-paginas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-imagens-para-apresentacoes-corporativas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-imagens-para-blogs-e-portais-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-imagens-para-campanhas-de-e-mail-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-informacoes-em-capturas-de-tela-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-instrucoes-em-ferramentas-online-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-interfaces-para-dispositivos-moveis-erros-comuns-e-como-evita-los/",
@@ -18921,7 +19293,9 @@
         "/blog/como-melhorar-links-internos-de-um-portal-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-links-recebidos-em-mensagens-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-listas-de-tarefas-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-manuais-tecnicos-em-pdf-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-materiais-de-projetos-encerrados-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-mensagens-de-erro-em-formularios-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-mensagens-profissionais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-metadados-de-paginas-html-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-metadados-em-fotografias-erros-comuns-e-como-evita-los/",
@@ -18930,6 +19304,7 @@
         "/blog/como-melhorar-organizacao-de-estudos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-padronizacao-de-processos-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-paginas-de-categoria-de-um-blog-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-paragrafos-para-leitura-em-telas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-pesquisa-e-coleta-de-informacoes-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-planejamento-de-conteudo-erros-comuns-e-como-evita-los/",
@@ -18952,6 +19327,7 @@
         "/blog/como-melhorar-qr-codes-para-compartilhar-contatos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-para-documentos-publicos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-para-eventos-presenciais-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-qr-codes-para-formularios-online-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-rascunhos-de-artigos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-redimensionadores-de-imagens-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-reunioes-remotas-erros-comuns-e-como-evita-los/",
@@ -19069,6 +19445,7 @@
         "/blog/como-organizar-imagens-panoramicas-para-paginas-passo-a-passo/",
         "/blog/como-organizar-imagens-para-apresentacoes-corporativas-passo-a-passo/",
         "/blog/como-organizar-imagens-para-blogs-e-portais-passo-a-passo/",
+        "/blog/como-organizar-imagens-para-campanhas-de-e-mail-passo-a-passo/",
         "/blog/como-organizar-informacoes-em-capturas-de-tela-passo-a-passo/",
         "/blog/como-organizar-instrucoes-em-ferramentas-online-passo-a-passo/",
         "/blog/como-organizar-interfaces-para-dispositivos-moveis-passo-a-passo/",
@@ -19079,7 +19456,9 @@
         "/blog/como-organizar-links-internos-de-um-portal-passo-a-passo/",
         "/blog/como-organizar-links-recebidos-em-mensagens-passo-a-passo/",
         "/blog/como-organizar-listas-de-tarefas-passo-a-passo/",
+        "/blog/como-organizar-manuais-tecnicos-em-pdf-passo-a-passo/",
         "/blog/como-organizar-materiais-de-projetos-encerrados-passo-a-passo/",
+        "/blog/como-organizar-mensagens-de-erro-em-formularios-passo-a-passo/",
         "/blog/como-organizar-mensagens-profissionais-passo-a-passo/",
         "/blog/como-organizar-metadados-de-paginas-html-passo-a-passo/",
         "/blog/como-organizar-metadados-em-fotografias-passo-a-passo/",
@@ -19088,6 +19467,7 @@
         "/blog/como-organizar-organizacao-de-estudos-passo-a-passo/",
         "/blog/como-organizar-organizacao-de-projetos-pessoais-passo-a-passo/",
         "/blog/como-organizar-padronizacao-de-processos-passo-a-passo/",
+        "/blog/como-organizar-paginas-de-categoria-de-um-blog-passo-a-passo/",
         "/blog/como-organizar-paragrafos-para-leitura-em-telas-passo-a-passo/",
         "/blog/como-organizar-pesquisa-e-coleta-de-informacoes-passo-a-passo/",
         "/blog/como-organizar-planejamento-de-conteudo-passo-a-passo/",
@@ -19110,6 +19490,7 @@
         "/blog/como-organizar-qr-codes-para-compartilhar-contatos-passo-a-passo/",
         "/blog/como-organizar-qr-codes-para-documentos-publicos-passo-a-passo/",
         "/blog/como-organizar-qr-codes-para-eventos-presenciais-passo-a-passo/",
+        "/blog/como-organizar-qr-codes-para-formularios-online-passo-a-passo/",
         "/blog/como-organizar-rascunhos-de-artigos-passo-a-passo/",
         "/blog/como-organizar-redimensionadores-de-imagens-passo-a-passo/",
         "/blog/como-organizar-reunioes-remotas-passo-a-passo/",
@@ -19227,6 +19608,7 @@
         "/blog/como-preparar-imagens-panoramicas-para-paginas-um-guia-pratico/",
         "/blog/como-preparar-imagens-para-apresentacoes-corporativas-um-guia-pratico/",
         "/blog/como-preparar-imagens-para-blogs-e-portais-um-guia-pratico/",
+        "/blog/como-preparar-imagens-para-campanhas-de-e-mail-um-guia-pratico/",
         "/blog/como-preparar-informacoes-em-capturas-de-tela-um-guia-pratico/",
         "/blog/como-preparar-instrucoes-em-ferramentas-online-um-guia-pratico/",
         "/blog/como-preparar-interfaces-para-dispositivos-moveis-um-guia-pratico/",
@@ -19237,7 +19619,9 @@
         "/blog/como-preparar-links-internos-de-um-portal-um-guia-pratico/",
         "/blog/como-preparar-links-recebidos-em-mensagens-um-guia-pratico/",
         "/blog/como-preparar-listas-de-tarefas-um-guia-pratico/",
+        "/blog/como-preparar-manuais-tecnicos-em-pdf-um-guia-pratico/",
         "/blog/como-preparar-materiais-de-projetos-encerrados-um-guia-pratico/",
+        "/blog/como-preparar-mensagens-de-erro-em-formularios-um-guia-pratico/",
         "/blog/como-preparar-mensagens-profissionais-um-guia-pratico/",
         "/blog/como-preparar-metadados-de-paginas-html-um-guia-pratico/",
         "/blog/como-preparar-metadados-em-fotografias-um-guia-pratico/",
@@ -19246,6 +19630,7 @@
         "/blog/como-preparar-organizacao-de-estudos-um-guia-pratico/",
         "/blog/como-preparar-organizacao-de-projetos-pessoais-um-guia-pratico/",
         "/blog/como-preparar-padronizacao-de-processos-um-guia-pratico/",
+        "/blog/como-preparar-paginas-de-categoria-de-um-blog-um-guia-pratico/",
         "/blog/como-preparar-paragrafos-para-leitura-em-telas-um-guia-pratico/",
         "/blog/como-preparar-pesquisa-e-coleta-de-informacoes-um-guia-pratico/",
         "/blog/como-preparar-planejamento-de-conteudo-um-guia-pratico/",
@@ -19268,6 +19653,7 @@
         "/blog/como-preparar-qr-codes-para-compartilhar-contatos-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-para-documentos-publicos-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-para-eventos-presenciais-um-guia-pratico/",
+        "/blog/como-preparar-qr-codes-para-formularios-online-um-guia-pratico/",
         "/blog/como-preparar-rascunhos-de-artigos-um-guia-pratico/",
         "/blog/como-preparar-redimensionadores-de-imagens-um-guia-pratico/",
         "/blog/como-preparar-reunioes-remotas-um-guia-pratico/",
@@ -19385,6 +19771,7 @@
         "/blog/como-revisar-imagens-panoramicas-para-paginas-checklist-de-qualidade/",
         "/blog/como-revisar-imagens-para-apresentacoes-corporativas-checklist-de-qualidade/",
         "/blog/como-revisar-imagens-para-blogs-e-portais-checklist-de-qualidade/",
+        "/blog/como-revisar-imagens-para-campanhas-de-e-mail-checklist-de-qualidade/",
         "/blog/como-revisar-informacoes-em-capturas-de-tela-checklist-de-qualidade/",
         "/blog/como-revisar-instrucoes-em-ferramentas-online-checklist-de-qualidade/",
         "/blog/como-revisar-interfaces-para-dispositivos-moveis-checklist-de-qualidade/",
@@ -19395,7 +19782,9 @@
         "/blog/como-revisar-links-internos-de-um-portal-checklist-de-qualidade/",
         "/blog/como-revisar-links-recebidos-em-mensagens-checklist-de-qualidade/",
         "/blog/como-revisar-listas-de-tarefas-checklist-de-qualidade/",
+        "/blog/como-revisar-manuais-tecnicos-em-pdf-checklist-de-qualidade/",
         "/blog/como-revisar-materiais-de-projetos-encerrados-checklist-de-qualidade/",
+        "/blog/como-revisar-mensagens-de-erro-em-formularios-checklist-de-qualidade/",
         "/blog/como-revisar-mensagens-profissionais-checklist-de-qualidade/",
         "/blog/como-revisar-metadados-de-paginas-html-checklist-de-qualidade/",
         "/blog/como-revisar-metadados-em-fotografias-checklist-de-qualidade/",
@@ -19404,6 +19793,7 @@
         "/blog/como-revisar-organizacao-de-estudos-checklist-de-qualidade/",
         "/blog/como-revisar-organizacao-de-projetos-pessoais-checklist-de-qualidade/",
         "/blog/como-revisar-padronizacao-de-processos-checklist-de-qualidade/",
+        "/blog/como-revisar-paginas-de-categoria-de-um-blog-checklist-de-qualidade/",
         "/blog/como-revisar-paragrafos-para-leitura-em-telas-checklist-de-qualidade/",
         "/blog/como-revisar-pesquisa-e-coleta-de-informacoes-checklist-de-qualidade/",
         "/blog/como-revisar-planejamento-de-conteudo-checklist-de-qualidade/",
@@ -19426,6 +19816,7 @@
         "/blog/como-revisar-qr-codes-para-compartilhar-contatos-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-para-documentos-publicos-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-para-eventos-presenciais-checklist-de-qualidade/",
+        "/blog/como-revisar-qr-codes-para-formularios-online-checklist-de-qualidade/",
         "/blog/como-revisar-rascunhos-de-artigos-checklist-de-qualidade/",
         "/blog/como-revisar-redimensionadores-de-imagens-checklist-de-qualidade/",
         "/blog/como-revisar-reunioes-remotas-checklist-de-qualidade/",
@@ -24931,18 +25322,18 @@
     },
     {
       "url": "/blog/como-escolher-imagens-para-campanhas-de-e-mail-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher imagens para campanhas de e-mail: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher imagens para campanhas de e-mail: critérios para escolher a melhor solução",
-      "description": "Compare as opções no próprio canal de leitura. Observe se o público entende a mensagem com imagens bloqueadas, em tela pequena ou sem o contexto da página...",
+      "title": "Imagens para campanhas de e-mail: formato, peso e alt | AntroLab",
+      "h1": "Imagens para campanhas de e-mail: formato, peso e alt",
+      "description": "Formatos que funcionam no e-mail, largura, peso, texto alternativo, bloqueio de imagens e modo escuro para a campanha abrir bem em qualquer caixa.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-para-campanhas-de-e-mail-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 155,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1505,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "d5d2795f"
+      "inSitemap": true,
+      "bodyFingerprint": "63a1391f"
     },
     {
       "url": "/blog/como-escolher-imagens-para-cardapios-digitais-criterios-para-escolher-a-melhor-solucao/",
@@ -25141,18 +25532,18 @@
     },
     {
       "url": "/blog/como-escolher-manuais-tecnicos-em-pdf-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher manuais técnicos em PDF: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher manuais técnicos em PDF: critérios para escolher a melhor solução",
-      "description": "Compare dois formatos no aparelho ou suporte de destino. Uma versão pode favorecer a leitura contínua e outra preservar melhor a posição exata de cada...",
+      "title": "Manual técnico em PDF: como organizar, buscar e arquivar | AntroLab",
+      "h1": "Manual técnico em PDF: como organizar, buscar e arquivar",
+      "description": "Manual técnico em PDF bom tem texto pesquisável, marcadores, versão clara e tamanho leve. Veja como preparar, conferir o OCR e arquivar sem perder nada.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-manuais-tecnicos-em-pdf-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 149,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1574,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "4d8681a"
+      "inSitemap": true,
+      "bodyFingerprint": "857c1ed6"
     },
     {
       "url": "/blog/como-escolher-materiais-de-projetos-encerrados-criterios-para-escolher-a-melhor-solucao/",
@@ -25171,18 +25562,18 @@
     },
     {
       "url": "/blog/como-escolher-mensagens-de-erro-em-formularios-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher mensagens de erro em formulários: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher mensagens de erro em formulários: critérios para escolher a melhor solução",
-      "description": "Compare duas versões executando a tarefa com teclado, texto ampliado ou outra forma de acesso relevante para o público. Observe onde se perde o contexto....",
+      "title": "Mensagens de erro em formulários: como escrever e mostrar | AntroLab",
+      "h1": "Mensagens de erro em formulários: como escrever e mostrar",
+      "description": "Mensagem de erro boa diz o campo, o problema e como corrigir, em texto e perto do campo. Veja padrões acessíveis, exemplos e um checklist prático.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-mensagens-de-erro-em-formularios-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 148,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1496,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "4e54b268"
+      "inSitemap": true,
+      "bodyFingerprint": "75749c36"
     },
     {
       "url": "/blog/como-escolher-mensagens-profissionais-criterios-para-escolher-a-melhor-solucao/",
@@ -25321,18 +25712,18 @@
     },
     {
       "url": "/blog/como-escolher-paginas-de-categoria-de-um-blog-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher páginas de categoria de um blog: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher páginas de categoria de um blog: critérios para escolher a melhor solução",
-      "description": "Compare duas redações dando a um leitor a mesma tarefa. Veja em qual versão ele encontra a resposta e consegue explicar o passo seguinte com menos...",
+      "title": "Páginas de categoria de blog: como organizar sem virar lixo | AntroLab",
+      "h1": "Páginas de categoria de blog: como organizar sem virar lixo",
+      "description": "Categoria boa é hub de leitura, não lista automática vazia. Veja quantas criar, o que escrever em cada página, links internos, paginação e SEO.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-paginas-de-categoria-de-um-blog-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 150,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1506,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "d6289130"
+      "inSitemap": true,
+      "bodyFingerprint": "a413f861"
     },
     {
       "url": "/blog/como-escolher-paginas-de-documentacao-tecnica-criterios-para-escolher-a-melhor-solucao/",
@@ -25831,18 +26222,18 @@
     },
     {
       "url": "/blog/como-escolher-qr-codes-para-formularios-online-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher QR Codes para formulários online: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher QR Codes para formulários online: critérios para escolher a melhor solução",
-      "description": "Compare a facilidade de acesso hoje e o custo de corrigir o destino depois da distribuição. Uma peça impressa é mais trabalhosa de substituir que uma...",
+      "title": "QR Code para formulário online: como criar sem expirar | AntroLab",
+      "h1": "QR Code para formulário online: como criar sem expirar",
+      "description": "QR Code para formulário online precisa abrir o link certo por meses. Veja estático ou dinâmico, tamanho, teste e erros que travam as respostas.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-para-formularios-online-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 157,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1564,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "e251c648"
+      "inSitemap": true,
+      "bodyFingerprint": "423daca5"
     },
     {
       "url": "/blog/como-escolher-qr-codes-para-manuais-de-produtos-criterios-para-escolher-a-melhor-solucao/",
@@ -28021,18 +28412,18 @@
     },
     {
       "url": "/blog/como-melhorar-imagens-para-campanhas-de-e-mail-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar imagens para campanhas de e-mail: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar imagens para campanhas de e-mail: erros comuns e como evitá-los",
-      "description": "Se o desconto estiver somente na imagem, parte do público pode não vê-lo.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-imagens-para-campanhas-de-e-mail-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 147,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-para-campanhas-de-e-mail-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "2e2b084b"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-imagens-para-cardapios-digitais-erros-comuns-e-como-evita-los/",
@@ -28231,18 +28622,18 @@
     },
     {
       "url": "/blog/como-melhorar-manuais-tecnicos-em-pdf-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar manuais técnicos em PDF: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar manuais técnicos em PDF: erros comuns e como evitá-los",
-      "description": "Localize primeiro a diferença entre o documento editável e o que foi entregue. Se o defeito surgir na exportação, ajuste as opções e gere uma nova cópia a...",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-manuais-tecnicos-em-pdf-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 148,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-manuais-tecnicos-em-pdf-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "26c1e7e2"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-materiais-de-projetos-encerrados-erros-comuns-e-como-evita-los/",
@@ -28261,18 +28652,18 @@
     },
     {
       "url": "/blog/como-melhorar-mensagens-de-erro-em-formularios-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar mensagens de erro em formulários: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar mensagens de erro em formulários: erros comuns e como evitá-los",
-      "description": "Quando a pessoa não consegue continuar, identifique a etapa exata: encontrar o elemento, entender a instrução ou acionar o controle. Corrija esse ponto e...",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-mensagens-de-erro-em-formularios-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 144,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-mensagens-de-erro-em-formularios-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "117dbc23"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-mensagens-profissionais-erros-comuns-e-como-evita-los/",
@@ -28411,18 +28802,18 @@
     },
     {
       "url": "/blog/como-melhorar-paginas-de-categoria-de-um-blog-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar páginas de categoria de um blog: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar páginas de categoria de um blog: erros comuns e como evitá-los",
-      "description": "Uma categoria com nome amplo demais pode virar uma segunda página inicial.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-paginas-de-categoria-de-um-blog-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 144,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-paginas-de-categoria-de-um-blog-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "56383d4d"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-paginas-de-documentacao-tecnica-erros-comuns-e-como-evita-los/",
@@ -28921,18 +29312,18 @@
     },
     {
       "url": "/blog/como-melhorar-qr-codes-para-formularios-online-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar QR Codes para formulários online: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar QR Codes para formulários online: erros comuns e como evitá-los",
-      "description": "Um link de edição pode funcionar para o autor e bloquear os respondentes.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-qr-codes-para-formularios-online-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 152,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-para-formularios-online-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "f740cff2"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-qr-codes-para-manuais-de-produtos-erros-comuns-e-como-evita-los/",
@@ -31036,18 +31427,18 @@
     },
     {
       "url": "/blog/como-organizar-imagens-para-campanhas-de-e-mail-passo-a-passo/",
-      "title": "Como organizar imagens para campanhas de e-mail: passo a passo | AntroLab",
-      "h1": "Como organizar imagens para campanhas de e-mail: passo a passo",
-      "description": "Separe imagens por campanha e variante de envio. Mantenha uma relação entre o conteúdo, o público e a versão publicada.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-imagens-para-campanhas-de-e-mail-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 147,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-para-campanhas-de-e-mail-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "25cc50e2"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-imagens-para-cardapios-digitais-passo-a-passo/",
@@ -31246,18 +31637,18 @@
     },
     {
       "url": "/blog/como-organizar-manuais-tecnicos-em-pdf-passo-a-passo/",
-      "title": "Como organizar manuais técnicos em PDF: passo a passo | AntroLab",
-      "h1": "Como organizar manuais técnicos em PDF: passo a passo",
-      "description": "Crie marcadores para instalação, operação e solução de problemas.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-manuais-tecnicos-em-pdf-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 146,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-manuais-tecnicos-em-pdf-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "4b0cb136"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-materiais-de-projetos-encerrados-passo-a-passo/",
@@ -31276,18 +31667,18 @@
     },
     {
       "url": "/blog/como-organizar-mensagens-de-erro-em-formularios-passo-a-passo/",
-      "title": "Como organizar mensagens de erro em formulários: passo a passo | AntroLab",
-      "h1": "Como organizar mensagens de erro em formulários: passo a passo",
-      "description": "Associe cada aviso ao campo que precisa de correção. Mantenha a mesma ação com o mesmo nome ao longo do percurso.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-mensagens-de-erro-em-formularios-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 146,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-mensagens-de-erro-em-formularios-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "35b7b566"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-mensagens-profissionais-passo-a-passo/",
@@ -31426,18 +31817,18 @@
     },
     {
       "url": "/blog/como-organizar-paginas-de-categoria-de-um-blog-passo-a-passo/",
-      "title": "Como organizar páginas de categoria de um blog: passo a passo | AntroLab",
-      "h1": "Como organizar páginas de categoria de um blog: passo a passo",
-      "description": "Agrupe artigos por dúvidas que o leitor reconhece. Separe o contexto da ação esperada.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-paginas-de-categoria-de-um-blog-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 148,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-paginas-de-categoria-de-um-blog-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "6cd26633"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-paginas-de-documentacao-tecnica-passo-a-passo/",
@@ -31936,18 +32327,18 @@
     },
     {
       "url": "/blog/como-organizar-qr-codes-para-formularios-online-passo-a-passo/",
-      "title": "Como organizar QR Codes para formulários online: passo a passo | AntroLab",
-      "h1": "Como organizar QR Codes para formulários online: passo a passo",
-      "description": "Separe o endereço de edição do link destinado ao público. Registre o destino, o local de distribuição e quem pode atualizar a informação.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-qr-codes-para-formularios-online-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 148,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-para-formularios-online-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "f51e34f5"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-qr-codes-para-manuais-de-produtos-passo-a-passo/",
@@ -34036,18 +34427,18 @@
     },
     {
       "url": "/blog/como-preparar-imagens-para-campanhas-de-e-mail-um-guia-pratico/",
-      "title": "Como preparar imagens para campanhas de e-mail: um guia prático | AntroLab",
-      "h1": "Como preparar imagens para campanhas de e-mail: um guia prático",
-      "description": "Escreva a oferta e o prazo também em texto no e-mail. Escolha uma mensagem principal e prepare uma prévia com os dados reais de publicação.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-imagens-para-campanhas-de-e-mail-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 138,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-para-campanhas-de-e-mail-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "b698dfb4"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-imagens-para-cardapios-digitais-um-guia-pratico/",
@@ -34246,18 +34637,18 @@
     },
     {
       "url": "/blog/como-preparar-manuais-tecnicos-em-pdf-um-guia-pratico/",
-      "title": "Como preparar manuais técnicos em PDF: um guia prático | AntroLab",
-      "h1": "Como preparar manuais técnicos em PDF: um guia prático",
-      "description": "Identifique o modelo e a revisão do equipamento na abertura do manual.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-manuais-tecnicos-em-pdf-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 140,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-manuais-tecnicos-em-pdf-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "3a2200f9"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-materiais-de-projetos-encerrados-um-guia-pratico/",
@@ -34276,18 +34667,18 @@
     },
     {
       "url": "/blog/como-preparar-mensagens-de-erro-em-formularios-um-guia-pratico/",
-      "title": "Como preparar mensagens de erro em formulários: um guia prático | AntroLab",
-      "h1": "Como preparar mensagens de erro em formulários: um guia prático",
-      "description": "Identifique a regra que o valor informado deixou de cumprir. Escolha uma tarefa completa, por exemplo localizar uma instrução e acionar seu controle.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-mensagens-de-erro-em-formularios-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 135,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-mensagens-de-erro-em-formularios-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "630619e3"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-mensagens-profissionais-um-guia-pratico/",
@@ -34426,18 +34817,18 @@
     },
     {
       "url": "/blog/como-preparar-paginas-de-categoria-de-um-blog-um-guia-pratico/",
-      "title": "Como preparar páginas de categoria de um blog: um guia prático | AntroLab",
-      "h1": "Como preparar páginas de categoria de um blog: um guia prático",
-      "description": "Defina o que diferencia a categoria das demais. Comece por uma pergunta concreta do público.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-paginas-de-categoria-de-um-blog-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 140,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-paginas-de-categoria-de-um-blog-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "bfca5055"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-paginas-de-documentacao-tecnica-um-guia-pratico/",
@@ -34936,18 +35327,18 @@
     },
     {
       "url": "/blog/como-preparar-qr-codes-para-formularios-online-um-guia-pratico/",
-      "title": "Como preparar QR Codes para formulários online: um guia prático | AntroLab",
-      "h1": "Como preparar QR Codes para formulários online: um guia prático",
-      "description": "Prepare o destino antes de distribuir o código ou link. Percorra a ação até o fim com as mesmas permissões de quem vai receber o material. Separe a tela...",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-qr-codes-para-formularios-online-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 142,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-para-formularios-online-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "488be085"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-qr-codes-para-manuais-de-produtos-um-guia-pratico/",
@@ -37081,18 +37472,18 @@
     },
     {
       "url": "/blog/como-revisar-imagens-para-campanhas-de-e-mail-checklist-de-qualidade/",
-      "title": "Como revisar imagens para campanhas de e-mail: checklist de qualidade | AntroLab",
-      "h1": "Como revisar imagens para campanhas de e-mail: checklist de qualidade",
-      "description": "Abra o e-mail com imagens bloqueadas e localize a ação principal.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-imagens-para-campanhas-de-e-mail-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 147,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-para-campanhas-de-e-mail-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "6f69ae54"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-imagens-para-cardapios-digitais-checklist-de-qualidade/",
@@ -37291,18 +37682,18 @@
     },
     {
       "url": "/blog/como-revisar-manuais-tecnicos-em-pdf-checklist-de-qualidade/",
-      "title": "Como revisar manuais técnicos em PDF: checklist de qualidade | AntroLab",
-      "h1": "Como revisar manuais técnicos em PDF: checklist de qualidade",
-      "description": "Abra pelo sumário a instrução referente a um modelo específico. Examine uma página inicial, uma intermediária e a última.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-manuais-tecnicos-em-pdf-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 138,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-manuais-tecnicos-em-pdf-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "a8f18c82"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-materiais-de-projetos-encerrados-checklist-de-qualidade/",
@@ -37321,18 +37712,18 @@
     },
     {
       "url": "/blog/como-revisar-mensagens-de-erro-em-formularios-checklist-de-qualidade/",
-      "title": "Como revisar mensagens de erro em formulários: checklist de qualidade | AntroLab",
-      "h1": "Como revisar mensagens de erro em formulários: checklist de qualidade",
-      "description": "Envie um valor incorreto e corrija sem perder os outros campos. Comece fora do componente e tente entrar, agir e sair.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-mensagens-de-erro-em-formularios-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 145,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-mensagens-de-erro-em-formularios-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "4186758b"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-mensagens-profissionais-checklist-de-qualidade/",
@@ -37471,18 +37862,18 @@
     },
     {
       "url": "/blog/como-revisar-paginas-de-categoria-de-um-blog-checklist-de-qualidade/",
-      "title": "Como revisar páginas de categoria de um blog: checklist de qualidade | AntroLab",
-      "h1": "Como revisar páginas de categoria de um blog: checklist de qualidade",
-      "description": "Verifique se os primeiros artigos realmente representam a categoria.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-paginas-de-categoria-de-um-blog-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 142,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-paginas-de-categoria-de-um-blog-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "32c60516"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-paginas-de-documentacao-tecnica-checklist-de-qualidade/",
@@ -37981,18 +38372,18 @@
     },
     {
       "url": "/blog/como-revisar-qr-codes-para-formularios-online-checklist-de-qualidade/",
-      "title": "Como revisar QR Codes para formulários online: checklist de qualidade | AntroLab",
-      "h1": "Como revisar QR Codes para formulários online: checklist de qualidade",
-      "description": "Faça um envio de teste pelo celular e confirme o recebimento. Teste a peça pronta em vez de testar só a imagem ou o endereço copiado.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-qr-codes-para-formularios-online-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 147,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-para-formularios-online-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "c3aa542"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-qr-codes-para-manuais-de-produtos-checklist-de-qualidade/",
@@ -39481,18 +39872,18 @@
     },
     {
       "url": "/blog/fortnite-winterfest-2026-comeca-hoje-14-presentes-gratis/",
-      "title": "Fortnite Winterfest 2026 começa hoje: 14 presentes grátis, duas skins e até quando vai | AntroLab",
-      "h1": "Fortnite Winterfest 2026 começa hoje: 14 presentes grátis, duas skins e até quando vai",
-      "description": "O Winterfest 2026 do Fortnite começou hoje, 17 de dezembro de 2026 , e fica no ar até 8 de janeiro de 2027 . É o evento de fim de ano da Epic Games...",
+      "title": "Fortnite Winterfest 2026 até 8/1: 14 presentes grátis | AntroLab",
+      "h1": "Fortnite Winterfest 2026 até 8/1: 14 presentes grátis",
+      "description": "O Winterfest 2026 do Fortnite vai até 8 de janeiro de 2027, com 14 presentes grátis e duas skins na cabana do Crackshot. Veja o que pegar antes do fim.",
       "canonical": "https://antrolab.com.br/blog/fortnite-winterfest-2026-comeca-hoje-14-presentes-gratis/",
       "robots": "index,follow,max-image-preview:large",
-      "words": 846,
+      "words": 866,
       "images": 1,
       "missingAlt": 0,
       "internalBlogLinks": 5,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "ea40e55c"
+      "bodyFingerprint": "92432885"
     },
     {
       "url": "/blog/fortune-seller-gratis-epic-games-store-ate-hoje-13h/",
@@ -41371,18 +41762,18 @@
     },
     {
       "url": "/blog/minecraft-snowball-showdown-hoje-capas-gratis-deep-freeze/",
-      "title": "Minecraft Snowball Showdown hoje: capas grátis até 2/1 | AntroLab",
-      "h1": "Minecraft Snowball Showdown hoje: capas grátis até 2/1",
-      "description": "Minecraft Snowball Showdown abriu hoje, 26 de dezembro, no Bedrock e vai até 2 de janeiro de 2027. Veja como entrar, pegar as capas e o que é o Deep Freeze.",
+      "title": "Minecraft Snowball Showdown: último dia para pegar as capas | AntroLab",
+      "h1": "Minecraft Snowball Showdown: último dia para pegar as capas",
+      "description": "Hoje, 2 de janeiro de 2027, é o último dia do Minecraft Snowball Showdown no Bedrock: termina às 4h59 de 3/1 em Brasília. Veja como pegar as capas grátis.",
       "canonical": "https://antrolab.com.br/blog/minecraft-snowball-showdown-hoje-capas-gratis-deep-freeze/",
       "robots": "index,follow,max-image-preview:large",
-      "words": 1634,
+      "words": 1736,
       "images": 1,
       "missingAlt": 0,
       "internalBlogLinks": 6,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "b681fea1"
+      "bodyFingerprint": "9102b4a5"
     },
     {
       "url": "/blog/modelos-documentos-retrabalho/",
@@ -42526,18 +42917,18 @@
     },
     {
       "url": "/blog/promocao-fim-de-ano-steam-2026-comeca-hoje-horario/",
-      "title": "Promoção de Fim de Ano da Steam 2026 começa hoje às 15h: até quando vai e como aproveitar | AntroLab",
-      "h1": "Promoção de Fim de Ano da Steam 2026 começa hoje às 15h: até quando vai e como aproveitar",
-      "description": "A Promoção de Fim de Ano da Steam 2026 — a famosa Winter Sale — começa hoje, quinta-feira, 17 de dezembro, às 15h no horário de Brasília (10h no...",
+      "title": "Promoção de Fim de Ano da Steam: reta final até 4/1 às 15h | AntroLab",
+      "h1": "Promoção de Fim de Ano da Steam: reta final até 4/1 às 15h",
+      "description": "A Promoção de Fim de Ano da Steam entra na reta final: votação dos Prêmios Steam fecha hoje, 2/1, às 15h de Brasília, e os descontos vão até 4/1 às 15h.",
       "canonical": "https://antrolab.com.br/blog/promocao-fim-de-ano-steam-2026-comeca-hoje-horario/",
       "robots": "index,follow,max-image-preview:large",
-      "words": 780,
+      "words": 809,
       "images": 1,
       "missingAlt": 0,
       "internalBlogLinks": 5,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "fc49f54e"
+      "bodyFingerprint": "a33b2416"
     },
     {
       "url": "/blog/proteger-arquivo-env-segredos-git/",
@@ -43141,18 +43532,18 @@
     },
     {
       "url": "/blog/roblox-giftsplosion-2026-hoje-22h-como-pegar-presentes-gratis/",
-      "title": "Roblox Giftsplosion: abertura final hoje, 31/12, às 14h | AntroLab",
-      "h1": "Roblox Giftsplosion: abertura final hoje, 31/12, às 14h",
-      "description": "A abertura final do Roblox Giftsplosion é hoje, 31 de dezembro, às 14h de Brasília. Embrulhe o último presente antes dela e veja como pegar os itens grátis.",
+      "title": "Roblox Giftsplosion acabou: abertura final foi em 31/12 | AntroLab",
+      "h1": "Roblox Giftsplosion acabou: abertura final foi em 31/12",
+      "description": "O Roblox Giftsplosion 2026 terminou: a abertura final foi em 31 de dezembro, às 14h de Brasília. Veja o que aconteceu e o que ainda pode esperar na conta.",
       "canonical": "https://antrolab.com.br/blog/roblox-giftsplosion-2026-hoje-22h-como-pegar-presentes-gratis/",
       "robots": "index,follow,max-image-preview:large",
-      "words": 1120,
+      "words": 1217,
       "images": 1,
       "missingAlt": 0,
       "internalBlogLinks": 5,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "76909012"
+      "bodyFingerprint": "20157c86"
     },
     {
       "url": "/blog/rog-xbox-ally-x-vs-legion-go-2/",

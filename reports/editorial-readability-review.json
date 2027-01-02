@@ -1,6 +1,6 @@
 {
   "scanned": 2587,
-  "changed": 69,
+  "changed": 66,
   "articles": [
     {
       "file": "blog/007-first-light-guia-jogo-james-bond/index.html",
@@ -3659,15 +3659,12 @@
     },
     {
       "file": "blog/como-escolher-imagens-para-campanhas-de-e-mail-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher imagens para campanhas de e-mail: critérios para escolher a melhor solução",
-      "words": 155,
+      "title": "Imagens para campanhas de e-mail: formato, peso e alt",
+      "words": 1505,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-imagens-para-cardapios-digitais-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3797,15 +3794,12 @@
     },
     {
       "file": "blog/como-escolher-manuais-tecnicos-em-pdf-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher manuais técnicos em PDF: critérios para escolher a melhor solução",
-      "words": 149,
+      "title": "Manual técnico em PDF: como organizar, buscar e arquivar",
+      "words": 1574,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-materiais-de-projetos-encerrados-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3818,15 +3812,12 @@
     },
     {
       "file": "blog/como-escolher-mensagens-de-erro-em-formularios-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher mensagens de erro em formulários: critérios para escolher a melhor solução",
-      "words": 148,
+      "title": "Mensagens de erro em formulários: como escrever e mostrar",
+      "words": 1496,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-mensagens-profissionais-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3916,15 +3907,12 @@
     },
     {
       "file": "blog/como-escolher-paginas-de-categoria-de-um-blog-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher páginas de categoria de um blog: critérios para escolher a melhor solução",
-      "words": 150,
+      "title": "Páginas de categoria de blog: como organizar sem virar lixo",
+      "words": 1506,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-paginas-de-documentacao-tecnica-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -4259,15 +4247,12 @@
     },
     {
       "file": "blog/como-escolher-qr-codes-para-formularios-online-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher QR Codes para formulários online: critérios para escolher a melhor solução",
-      "words": 157,
+      "title": "QR Code para formulário online: como criar sem expirar",
+      "words": 1564,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-qr-codes-para-manuais-de-produtos-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -5119,15 +5104,7 @@
     },
     {
       "file": "blog/como-melhorar-imagens-para-campanhas-de-e-mail-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar imagens para campanhas de e-mail: erros comuns e como evitá-los",
-      "words": 147,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-imagens-para-cardapios-digitais-erros-comuns-e-como-evita-los/index.html",
@@ -5207,15 +5184,7 @@
     },
     {
       "file": "blog/como-melhorar-manuais-tecnicos-em-pdf-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar manuais técnicos em PDF: erros comuns e como evitá-los",
-      "words": 148,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-materiais-de-projetos-encerrados-erros-comuns-e-como-evita-los/index.html",
@@ -5223,15 +5192,7 @@
     },
     {
       "file": "blog/como-melhorar-mensagens-de-erro-em-formularios-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar mensagens de erro em formulários: erros comuns e como evitá-los",
-      "words": 144,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-mensagens-profissionais-erros-comuns-e-como-evita-los/index.html",
@@ -5279,15 +5240,7 @@
     },
     {
       "file": "blog/como-melhorar-paginas-de-categoria-de-um-blog-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar páginas de categoria de um blog: erros comuns e como evitá-los",
-      "words": 144,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-paginas-de-documentacao-tecnica-erros-comuns-e-como-evita-los/index.html",
@@ -5510,15 +5463,7 @@
     },
     {
       "file": "blog/como-melhorar-qr-codes-para-formularios-online-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar QR Codes para formulários online: erros comuns e como evitá-los",
-      "words": 152,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-qr-codes-para-manuais-de-produtos-erros-comuns-e-como-evita-los/index.html",
@@ -6265,15 +6210,7 @@
     },
     {
       "file": "blog/como-organizar-imagens-para-campanhas-de-e-mail-passo-a-passo/index.html",
-      "title": "Como organizar imagens para campanhas de e-mail: passo a passo",
-      "words": 147,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-imagens-para-cardapios-digitais-passo-a-passo/index.html",
@@ -6353,15 +6290,7 @@
     },
     {
       "file": "blog/como-organizar-manuais-tecnicos-em-pdf-passo-a-passo/index.html",
-      "title": "Como organizar manuais técnicos em PDF: passo a passo",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-materiais-de-projetos-encerrados-passo-a-passo/index.html",
@@ -6369,15 +6298,7 @@
     },
     {
       "file": "blog/como-organizar-mensagens-de-erro-em-formularios-passo-a-passo/index.html",
-      "title": "Como organizar mensagens de erro em formulários: passo a passo",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-mensagens-profissionais-passo-a-passo/index.html",
@@ -6425,15 +6346,7 @@
     },
     {
       "file": "blog/como-organizar-paginas-de-categoria-de-um-blog-passo-a-passo/index.html",
-      "title": "Como organizar páginas de categoria de um blog: passo a passo",
-      "words": 148,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-paginas-de-documentacao-tecnica-passo-a-passo/index.html",
@@ -6656,15 +6569,7 @@
     },
     {
       "file": "blog/como-organizar-qr-codes-para-formularios-online-passo-a-passo/index.html",
-      "title": "Como organizar QR Codes para formulários online: passo a passo",
-      "words": 148,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-qr-codes-para-manuais-de-produtos-passo-a-passo/index.html",
@@ -7400,15 +7305,7 @@
     },
     {
       "file": "blog/como-preparar-imagens-para-campanhas-de-e-mail-um-guia-pratico/index.html",
-      "title": "Como preparar imagens para campanhas de e-mail: um guia prático",
-      "words": 138,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-imagens-para-cardapios-digitais-um-guia-pratico/index.html",
@@ -7488,15 +7385,7 @@
     },
     {
       "file": "blog/como-preparar-manuais-tecnicos-em-pdf-um-guia-pratico/index.html",
-      "title": "Como preparar manuais técnicos em PDF: um guia prático",
-      "words": 140,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-materiais-de-projetos-encerrados-um-guia-pratico/index.html",
@@ -7504,15 +7393,7 @@
     },
     {
       "file": "blog/como-preparar-mensagens-de-erro-em-formularios-um-guia-pratico/index.html",
-      "title": "Como preparar mensagens de erro em formulários: um guia prático",
-      "words": 135,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-mensagens-profissionais-um-guia-pratico/index.html",
@@ -7560,15 +7441,7 @@
     },
     {
       "file": "blog/como-preparar-paginas-de-categoria-de-um-blog-um-guia-pratico/index.html",
-      "title": "Como preparar páginas de categoria de um blog: um guia prático",
-      "words": 140,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-paginas-de-documentacao-tecnica-um-guia-pratico/index.html",
@@ -7791,15 +7664,7 @@
     },
     {
       "file": "blog/como-preparar-qr-codes-para-formularios-online-um-guia-pratico/index.html",
-      "title": "Como preparar QR Codes para formulários online: um guia prático",
-      "words": 142,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-qr-codes-para-manuais-de-produtos-um-guia-pratico/index.html",
@@ -8568,15 +8433,7 @@
     },
     {
       "file": "blog/como-revisar-imagens-para-campanhas-de-e-mail-checklist-de-qualidade/index.html",
-      "title": "Como revisar imagens para campanhas de e-mail: checklist de qualidade",
-      "words": 147,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-imagens-para-cardapios-digitais-checklist-de-qualidade/index.html",
@@ -8656,15 +8513,7 @@
     },
     {
       "file": "blog/como-revisar-manuais-tecnicos-em-pdf-checklist-de-qualidade/index.html",
-      "title": "Como revisar manuais técnicos em PDF: checklist de qualidade",
-      "words": 138,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-materiais-de-projetos-encerrados-checklist-de-qualidade/index.html",
@@ -8672,15 +8521,7 @@
     },
     {
       "file": "blog/como-revisar-mensagens-de-erro-em-formularios-checklist-de-qualidade/index.html",
-      "title": "Como revisar mensagens de erro em formulários: checklist de qualidade",
-      "words": 145,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-mensagens-profissionais-checklist-de-qualidade/index.html",
@@ -8728,15 +8569,7 @@
     },
     {
       "file": "blog/como-revisar-paginas-de-categoria-de-um-blog-checklist-de-qualidade/index.html",
-      "title": "Como revisar páginas de categoria de um blog: checklist de qualidade",
-      "words": 142,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-paginas-de-documentacao-tecnica-checklist-de-qualidade/index.html",
@@ -8959,15 +8792,7 @@
     },
     {
       "file": "blog/como-revisar-qr-codes-para-formularios-online-checklist-de-qualidade/index.html",
-      "title": "Como revisar QR Codes para formulários online: checklist de qualidade",
-      "words": 147,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-qr-codes-para-manuais-de-produtos-checklist-de-qualidade/index.html",
@@ -10024,14 +9849,12 @@
     },
     {
       "file": "blog/fortnite-winterfest-2026-comeca-hoje-14-presentes-gratis/index.html",
-      "title": "Fortnite Winterfest 2026 começa hoje: 14 presentes grátis, duas skins e até quando vai",
-      "words": 846,
+      "title": "Fortnite Winterfest 2026 até 8/1: 14 presentes grátis",
+      "words": 866,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/fortune-seller-gratis-epic-games-store-ate-hoje-13h/index.html",
@@ -11343,8 +11166,8 @@
     },
     {
       "file": "blog/minecraft-snowball-showdown-hoje-capas-gratis-deep-freeze/index.html",
-      "title": "Minecraft Snowball Showdown hoje: capas grátis até 2/1",
-      "words": 1634,
+      "title": "Minecraft Snowball Showdown: último dia para pegar as capas",
+      "words": 1736,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -12178,14 +12001,12 @@
     },
     {
       "file": "blog/promocao-fim-de-ano-steam-2026-comeca-hoje-horario/index.html",
-      "title": "Promoção de Fim de Ano da Steam 2026 começa hoje às 15h: até quando vai e como aproveitar",
-      "words": 780,
+      "title": "Promoção de Fim de Ano da Steam: reta final até 4/1 às 15h",
+      "words": 809,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/proteger-arquivo-env-segredos-git/index.html",
@@ -12626,8 +12447,8 @@
     },
     {
       "file": "blog/roblox-giftsplosion-2026-hoje-22h-como-pegar-presentes-gratis/index.html",
-      "title": "Roblox Giftsplosion: abertura final hoje, 31/12, às 14h",
-      "words": 1120,
+      "title": "Roblox Giftsplosion acabou: abertura final foi em 31/12",
+      "words": 1217,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -14751,15 +14572,7 @@
     },
     {
       "file": "en/blog/como-melhorar-imagens-para-campanhas-de-e-mail-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve images for email campaigns: common mistakes and how to avoid them",
-      "words": 125,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-imagens-para-cardapios-digitais-erros-comuns-e-como-evita-los/index.html",
@@ -14839,15 +14652,7 @@
     },
     {
       "file": "en/blog/como-melhorar-manuais-tecnicos-em-pdf-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve technical manuals in PDF: common mistakes and how to avoid them",
-      "words": 127,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-materiais-de-projetos-encerrados-erros-comuns-e-como-evita-los/index.html",
@@ -14855,15 +14660,7 @@
     },
     {
       "file": "en/blog/como-melhorar-mensagens-de-erro-em-formularios-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve error messages in forms: common mistakes and how to avoid them",
-      "words": 124,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-mensagens-profissionais-erros-comuns-e-como-evita-los/index.html",
@@ -17140,15 +16937,7 @@
     },
     {
       "file": "es/blog/como-melhorar-imagens-para-campanhas-de-e-mail-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar imágenes para campañas de correo electrónico: errores comunes y cómo evitarlos",
-      "words": 120,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-imagens-para-cardapios-digitais-erros-comuns-e-como-evita-los/index.html",
@@ -17228,15 +17017,7 @@
     },
     {
       "file": "es/blog/como-melhorar-manuais-tecnicos-em-pdf-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar manuales técnicos en PDF: errores comunes y cómo evitarlos",
-      "words": 117,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-materiais-de-projetos-encerrados-erros-comuns-e-como-evita-los/index.html",
@@ -17244,15 +17025,7 @@
     },
     {
       "file": "es/blog/como-melhorar-mensagens-de-erro-em-formularios-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar mensajes de error en formularios: errores comunes y cómo evitarlos",
-      "words": 115,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-mensagens-profissionais-erros-comuns-e-como-evita-los/index.html",
@@ -19628,15 +19401,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-imagens-para-campanhas-de-e-mail-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进用于电子邮件营销活动的图片：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-imagens-para-cardapios-digitais-erros-comuns-e-como-evita-los/index.html",
@@ -19716,15 +19481,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-manuais-tecnicos-em-pdf-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进PDF 技术手册：常见错误及如何避免",
-      "words": 24,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-materiais-de-projetos-encerrados-erros-comuns-e-como-evita-los/index.html",
@@ -19732,15 +19489,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-mensagens-de-erro-em-formularios-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进表单中的错误消息：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-mensagens-profissionais-erros-comuns-e-como-evita-los/index.html",
