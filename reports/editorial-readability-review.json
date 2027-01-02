@@ -1,6 +1,6 @@
 {
   "scanned": 2587,
-  "changed": 80,
+  "changed": 74,
   "articles": [
     {
       "file": "blog/007-first-light-guia-jogo-james-bond/index.html",
@@ -2423,11 +2423,11 @@
     },
     {
       "file": "blog/ces-2027-data-local-o-que-esperar/index.html",
-      "title": "CES 2027: data, local e o que esperar da maior feira de tecnologia",
-      "words": 704,
+      "title": "CES 2027 começa em 4 dias: datas, keynotes e horários",
+      "words": 1351,
       "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
+      "paragraphsSplit": 1,
+      "changed": true,
       "flags": []
     },
     {
@@ -3468,15 +3468,12 @@
     },
     {
       "file": "blog/como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher formulários preenchíveis: critérios para escolher a melhor solução",
-      "words": 149,
+      "title": "Formulário preenchível em PDF: campos e acessibilidade",
+      "words": 1327,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/como-escolher-fotografias-antigas-digitalizadas-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3653,15 +3650,12 @@
     },
     {
       "file": "blog/como-escolher-imagens-para-blogs-e-portais-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher imagens para blogs e portais: critérios para escolher a melhor solução",
-      "words": 156,
+      "title": "Imagens para blog: tamanho, formato e alt certo",
+      "words": 1334,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-imagens-para-campanhas-de-e-mail-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3758,15 +3752,12 @@
     },
     {
       "file": "blog/como-escolher-links-descritivos-em-sites-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher links descritivos em sites: critérios para escolher a melhor solução",
-      "words": 153,
+      "title": "Link descritivo: texto que explica o destino",
+      "words": 1184,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "changed": false,
+      "flags": []
     },
     {
       "file": "blog/como-escolher-links-encurtados-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -3869,15 +3860,12 @@
     },
     {
       "file": "blog/como-escolher-navegacao-por-teclado-em-sites-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher navegação por teclado em sites: critérios para escolher a melhor solução",
-      "words": 154,
+      "title": "Navegação por teclado: foco visível e ordem lógica",
+      "words": 1217,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-nomes-de-arquivos-em-equipes-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -4268,15 +4256,12 @@
     },
     {
       "file": "blog/como-escolher-qr-codes-para-eventos-presenciais-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher QR Codes para eventos presenciais: critérios para escolher a melhor solução",
-      "words": 157,
+      "title": "QR Code em evento presencial: uso, tamanho e teste",
+      "words": 1204,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-qr-codes-para-formularios-online-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -4370,15 +4355,12 @@
     },
     {
       "file": "blog/como-escolher-reunioes-remotas-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher reuniões remotas: critérios para escolher a melhor solução",
-      "words": 144,
+      "title": "Reunião remota produtiva: pauta, papéis e registro",
+      "words": 1173,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-revisoes-de-documentos-em-equipe-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -4508,15 +4490,12 @@
     },
     {
       "file": "blog/como-escolher-textos-copiados-de-pdfs-criterios-para-escolher-a-melhor-solucao/index.html",
-      "title": "Como escolher textos copiados de PDFs: critérios para escolher a melhor solução",
-      "words": 147,
+      "title": "Texto copiado de PDF quebrado: como arrumar",
+      "words": 1189,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "flags": []
     },
     {
       "file": "blog/como-escolher-textos-longos-para-revisao-criterios-para-escolher-a-melhor-solucao/index.html",
@@ -5071,15 +5050,7 @@
     },
     {
       "file": "blog/como-melhorar-formularios-preenchiveis-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar formulários preenchíveis: erros comuns e como evitá-los",
-      "words": 148,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/index.html",
@@ -5159,15 +5130,7 @@
     },
     {
       "file": "blog/como-melhorar-imagens-para-blogs-e-portais-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar imagens para blogs e portais: erros comuns e como evitá-los",
-      "words": 150,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-imagens-para-campanhas-de-e-mail-erros-comuns-e-como-evita-los/index.html",
@@ -5239,15 +5202,7 @@
     },
     {
       "file": "blog/como-melhorar-links-descritivos-em-sites-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar links descritivos em sites: erros comuns e como evitá-los",
-      "words": 149,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-links-encurtados-erros-comuns-e-como-evita-los/index.html",
@@ -5315,15 +5270,7 @@
     },
     {
       "file": "blog/como-melhorar-navegacao-por-teclado-em-sites-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar navegação por teclado em sites: erros comuns e como evitá-los",
-      "words": 150,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-nomes-de-arquivos-em-equipes-erros-comuns-e-como-evita-los/index.html",
@@ -5590,15 +5537,7 @@
     },
     {
       "file": "blog/como-melhorar-qr-codes-para-eventos-presenciais-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar QR Codes para eventos presenciais: erros comuns e como evitá-los",
-      "words": 152,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-qr-codes-para-formularios-online-erros-comuns-e-como-evita-los/index.html",
@@ -5682,15 +5621,7 @@
     },
     {
       "file": "blog/como-melhorar-reunioes-remotas-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar reuniões remotas: erros comuns e como evitá-los",
-      "words": 144,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-revisoes-de-documentos-em-equipe-erros-comuns-e-como-evita-los/index.html",
@@ -5821,15 +5752,7 @@
     },
     {
       "file": "blog/como-melhorar-textos-copiados-de-pdfs-erros-comuns-e-como-evita-los/index.html",
-      "title": "Como melhorar textos copiados de PDFs: erros comuns e como evitá-los",
-      "words": 138,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-melhorar-textos-longos-para-revisao-erros-comuns-e-como-evita-los/index.html",
@@ -6313,15 +6236,7 @@
     },
     {
       "file": "blog/como-organizar-formularios-preenchiveis-passo-a-passo/index.html",
-      "title": "Como organizar formulários preenchíveis: passo a passo",
-      "words": 139,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-fotografias-antigas-digitalizadas-passo-a-passo/index.html",
@@ -6401,15 +6316,7 @@
     },
     {
       "file": "blog/como-organizar-imagens-para-blogs-e-portais-passo-a-passo/index.html",
-      "title": "Como organizar imagens para blogs e portais: passo a passo",
-      "words": 150,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-imagens-para-campanhas-de-e-mail-passo-a-passo/index.html",
@@ -6481,15 +6388,7 @@
     },
     {
       "file": "blog/como-organizar-links-descritivos-em-sites-passo-a-passo/index.html",
-      "title": "Como organizar links descritivos em sites: passo a passo",
-      "words": 149,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-links-encurtados-passo-a-passo/index.html",
@@ -6557,15 +6456,7 @@
     },
     {
       "file": "blog/como-organizar-navegacao-por-teclado-em-sites-passo-a-passo/index.html",
-      "title": "Como organizar navegação por teclado em sites: passo a passo",
-      "words": 152,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-nomes-de-arquivos-em-equipes-passo-a-passo/index.html",
@@ -6832,15 +6723,7 @@
     },
     {
       "file": "blog/como-organizar-qr-codes-para-eventos-presenciais-passo-a-passo/index.html",
-      "title": "Como organizar QR Codes para eventos presenciais: passo a passo",
-      "words": 148,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-qr-codes-para-formularios-online-passo-a-passo/index.html",
@@ -6924,15 +6807,7 @@
     },
     {
       "file": "blog/como-organizar-reunioes-remotas-passo-a-passo/index.html",
-      "title": "Como organizar reuniões remotas: passo a passo",
-      "words": 135,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-revisoes-de-documentos-em-equipe-passo-a-passo/index.html",
@@ -7052,15 +6927,7 @@
     },
     {
       "file": "blog/como-organizar-textos-copiados-de-pdfs-passo-a-passo/index.html",
-      "title": "Como organizar textos copiados de PDFs: passo a passo",
-      "words": 141,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-organizar-textos-longos-para-revisao-passo-a-passo/index.html",
@@ -7544,15 +7411,7 @@
     },
     {
       "file": "blog/como-preparar-formularios-preenchiveis-um-guia-pratico/index.html",
-      "title": "Como preparar formulários preenchíveis: um guia prático",
-      "words": 133,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-fotografias-antigas-digitalizadas-um-guia-pratico/index.html",
@@ -7632,15 +7491,7 @@
     },
     {
       "file": "blog/como-preparar-imagens-para-blogs-e-portais-um-guia-pratico/index.html",
-      "title": "Como preparar imagens para blogs e portais: um guia prático",
-      "words": 143,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-imagens-para-campanhas-de-e-mail-um-guia-pratico/index.html",
@@ -7712,15 +7563,7 @@
     },
     {
       "file": "blog/como-preparar-links-descritivos-em-sites-um-guia-pratico/index.html",
-      "title": "Como preparar links descritivos em sites: um guia prático",
-      "words": 138,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-links-encurtados-um-guia-pratico/index.html",
@@ -7788,15 +7631,7 @@
     },
     {
       "file": "blog/como-preparar-navegacao-por-teclado-em-sites-um-guia-pratico/index.html",
-      "title": "Como preparar navegação por teclado em sites: um guia prático",
-      "words": 141,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-nomes-de-arquivos-em-equipes-um-guia-pratico/index.html",
@@ -8063,15 +7898,7 @@
     },
     {
       "file": "blog/como-preparar-qr-codes-para-eventos-presenciais-um-guia-pratico/index.html",
-      "title": "Como preparar QR Codes para eventos presenciais: um guia prático",
-      "words": 142,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-qr-codes-para-formularios-online-um-guia-pratico/index.html",
@@ -8155,15 +7982,7 @@
     },
     {
       "file": "blog/como-preparar-reunioes-remotas-um-guia-pratico/index.html",
-      "title": "Como preparar reuniões remotas: um guia prático",
-      "words": 131,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-revisoes-de-documentos-em-equipe-um-guia-pratico/index.html",
@@ -8283,15 +8102,7 @@
     },
     {
       "file": "blog/como-preparar-textos-copiados-de-pdfs-um-guia-pratico/index.html",
-      "title": "Como preparar textos copiados de PDFs: um guia prático",
-      "words": 133,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-preparar-textos-longos-para-revisao-um-guia-pratico/index.html",
@@ -8808,15 +8619,7 @@
     },
     {
       "file": "blog/como-revisar-formularios-preenchiveis-checklist-de-qualidade/index.html",
-      "title": "Como revisar formulários preenchíveis: checklist de qualidade",
-      "words": 143,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-fotografias-antigas-digitalizadas-checklist-de-qualidade/index.html",
@@ -8896,15 +8699,7 @@
     },
     {
       "file": "blog/como-revisar-imagens-para-blogs-e-portais-checklist-de-qualidade/index.html",
-      "title": "Como revisar imagens para blogs e portais: checklist de qualidade",
-      "words": 147,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-imagens-para-campanhas-de-e-mail-checklist-de-qualidade/index.html",
@@ -8976,15 +8771,7 @@
     },
     {
       "file": "blog/como-revisar-links-descritivos-em-sites-checklist-de-qualidade/index.html",
-      "title": "Como revisar links descritivos em sites: checklist de qualidade",
-      "words": 148,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-links-encurtados-checklist-de-qualidade/index.html",
@@ -9052,15 +8839,7 @@
     },
     {
       "file": "blog/como-revisar-navegacao-por-teclado-em-sites-checklist-de-qualidade/index.html",
-      "title": "Como revisar navegação por teclado em sites: checklist de qualidade",
-      "words": 150,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-nomes-de-arquivos-em-equipes-checklist-de-qualidade/index.html",
@@ -9327,15 +9106,7 @@
     },
     {
       "file": "blog/como-revisar-qr-codes-para-eventos-presenciais-checklist-de-qualidade/index.html",
-      "title": "Como revisar QR Codes para eventos presenciais: checklist de qualidade",
-      "words": 146,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-qr-codes-para-formularios-online-checklist-de-qualidade/index.html",
@@ -9420,15 +9191,7 @@
     },
     {
       "file": "blog/como-revisar-reunioes-remotas-checklist-de-qualidade/index.html",
-      "title": "Como revisar reuniões remotas: checklist de qualidade",
-      "words": 133,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-revisoes-de-documentos-em-equipe-checklist-de-qualidade/index.html",
@@ -9548,15 +9311,7 @@
     },
     {
       "file": "blog/como-revisar-textos-copiados-de-pdfs-checklist-de-qualidade/index.html",
-      "title": "Como revisar textos copiados de PDFs: checklist de qualidade",
-      "words": 139,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": true,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "blog/como-revisar-textos-longos-para-revisao-checklist-de-qualidade/index.html",
@@ -11450,8 +11205,8 @@
     },
     {
       "file": "blog/lancamentos-de-jogos-janeiro-2027-calendario/index.html",
-      "title": "Lançamentos de jogos em janeiro de 2027: calendário completo por data",
-      "words": 1299,
+      "title": "Lançamentos de jogos em janeiro de 2027: calendário",
+      "words": 1482,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -11470,8 +11225,8 @@
     },
     {
       "file": "blog/league-of-legends-temporada-2027-ranqueada-relampago-guia/index.html",
-      "title": "League of Legends 2027: Ranqueada Relâmpago em 6 de janeiro",
-      "words": 1612,
+      "title": "LoL 2027: Ranqueada Relâmpago, patch 27.01 e reset",
+      "words": 1310,
       "duplicatesRemoved": 0,
       "paragraphsSplit": 0,
       "changed": false,
@@ -15087,15 +14842,7 @@
     },
     {
       "file": "en/blog/como-melhorar-formularios-preenchiveis-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve fillable forms: common mistakes and how to avoid them",
-      "words": 99,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/index.html",
@@ -15175,15 +14922,7 @@
     },
     {
       "file": "en/blog/como-melhorar-imagens-para-blogs-e-portais-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve images for blogs and portals: common mistakes and how to avoid them",
-      "words": 124,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-imagens-para-campanhas-de-e-mail-erros-comuns-e-como-evita-los/index.html",
@@ -15255,15 +14994,7 @@
     },
     {
       "file": "en/blog/como-melhorar-links-descritivos-em-sites-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve descriptive links on websites: common mistakes and how to avoid them",
-      "words": 123,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-links-encurtados-erros-comuns-e-como-evita-los/index.html",
@@ -15331,15 +15062,7 @@
     },
     {
       "file": "en/blog/como-melhorar-navegacao-por-teclado-em-sites-erros-comuns-e-como-evita-los/index.html",
-      "title": "How to improve keyboard navigation on websites: common mistakes and how to avoid them",
-      "words": 120,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "en/blog/como-melhorar-nomes-de-arquivos-em-equipes-erros-comuns-e-como-evita-los/index.html",
@@ -17524,15 +17247,7 @@
     },
     {
       "file": "es/blog/como-melhorar-formularios-preenchiveis-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar formularios rellenables: errores comunes y cómo evitarlos",
-      "words": 94,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/index.html",
@@ -17612,15 +17327,7 @@
     },
     {
       "file": "es/blog/como-melhorar-imagens-para-blogs-e-portais-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar imágenes para blogs y portales: errores comunes y cómo evitarlos",
-      "words": 118,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-imagens-para-campanhas-de-e-mail-erros-comuns-e-como-evita-los/index.html",
@@ -17692,15 +17399,7 @@
     },
     {
       "file": "es/blog/como-melhorar-links-descritivos-em-sites-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar enlaces descriptivos en sitios web: errores comunes y cómo evitarlos",
-      "words": 118,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-links-encurtados-erros-comuns-e-como-evita-los/index.html",
@@ -17768,15 +17467,7 @@
     },
     {
       "file": "es/blog/como-melhorar-navegacao-por-teclado-em-sites-erros-comuns-e-como-evita-los/index.html",
-      "title": "Cómo mejorar navegación por teclado en sitios web: errores comunes y cómo evitarlos",
-      "words": 114,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "es/blog/como-melhorar-nomes-de-arquivos-em-equipes-erros-comuns-e-como-evita-los/index.html",
@@ -20060,15 +19751,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-formularios-preenchiveis-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进可填写表单：常见错误及如何避免",
-      "words": 21,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/index.html",
@@ -20148,15 +19831,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-imagens-para-blogs-e-portais-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进用于博客和门户网站的图片：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-imagens-para-campanhas-de-e-mail-erros-comuns-e-como-evita-los/index.html",
@@ -20228,15 +19903,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-links-descritivos-em-sites-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进网站上的描述性链接：常见错误及如何避免",
-      "words": 18,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-links-encurtados-erros-comuns-e-como-evita-los/index.html",
@@ -20304,15 +19971,7 @@
     },
     {
       "file": "zh/blog/como-melhorar-navegacao-por-teclado-em-sites-erros-comuns-e-como-evita-los/index.html",
-      "title": "如何改进网站上的键盘导航：常见错误及如何避免",
-      "words": 21,
-      "duplicatesRemoved": 0,
-      "paragraphsSplit": 0,
-      "changed": false,
-      "flags": [
-        "short-content",
-        "no-external-reference"
-      ]
+      "status": "no-article"
     },
     {
       "file": "zh/blog/como-melhorar-nomes-de-arquivos-em-equipes-erros-comuns-e-como-evita-los/index.html",

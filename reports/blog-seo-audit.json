@@ -2,24 +2,24 @@
   "summary": {
     "articlePagesScanned": 1663,
     "issueCounts": {
-      "thin-content-review": 991,
-      "description-length": 79,
-      "article-content-missing": 584,
-      "no-images-review": 638,
-      "no-internal-blog-links": 584,
-      "missing-description": 496,
-      "canonical-mismatch": 496,
-      "duplicate-title": 1,
-      "duplicate-description": 29,
+      "thin-content-review": 984,
+      "description-length": 72,
+      "article-content-missing": 612,
+      "no-images-review": 659,
+      "no-internal-blog-links": 612,
+      "missing-description": 524,
+      "canonical-mismatch": 524,
+      "duplicate-title": 2,
+      "duplicate-description": 28,
       "duplicate-body": 1
     },
-    "noindexPages": 772,
+    "noindexPages": 793,
     "pagesMissingFromSitemap": 0,
-    "noindexPagesCorrectlyExcludedFromSitemap": 772,
-    "pagesWithImages": 891,
-    "pagesBelow250Words": 991,
-    "duplicateTitleGroups": 1,
-    "duplicateDescriptionGroups": 29,
+    "noindexPagesCorrectlyExcludedFromSitemap": 793,
+    "pagesWithImages": 870,
+    "pagesBelow250Words": 984,
+    "duplicateTitleGroups": 2,
+    "duplicateDescriptionGroups": 28,
     "duplicateBodyGroups": 1
   },
   "issues": [
@@ -651,29 +651,6 @@
       "url": "/blog/como-escolher-anexos-de-remetentes-desconhecidos-criterios-para-escolher-a-melhor-solucao/"
     },
     {
-      "type": "description-length",
-      "url": "/blog/como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao/",
-      "length": 65
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao/",
-      "words": 149
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-imagens-para-blogs-e-portais-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-imagens-para-blogs-e-portais-criterios-para-escolher-a-melhor-solucao/",
-      "words": 156
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/como-escolher-imagens-para-campanhas-de-e-mail-criterios-para-escolher-a-melhor-solucao/"
     },
@@ -720,20 +697,6 @@
       "words": 158
     },
     {
-      "type": "description-length",
-      "url": "/blog/como-escolher-links-descritivos-em-sites-criterios-para-escolher-a-melhor-solucao/",
-      "length": 67
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-links-descritivos-em-sites-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-links-descritivos-em-sites-criterios-para-escolher-a-melhor-solucao/",
-      "words": 153
-    },
-    {
       "type": "no-images-review",
       "url": "/blog/como-escolher-manuais-tecnicos-em-pdf-criterios-para-escolher-a-melhor-solucao/"
     },
@@ -759,15 +722,6 @@
       "type": "thin-content-review",
       "url": "/blog/como-escolher-metadados-em-fotografias-criterios-para-escolher-a-melhor-solucao/",
       "words": 147
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-navegacao-por-teclado-em-sites-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-navegacao-por-teclado-em-sites-criterios-para-escolher-a-melhor-solucao/",
-      "words": 154
     },
     {
       "type": "no-images-review",
@@ -902,15 +856,6 @@
     },
     {
       "type": "no-images-review",
-      "url": "/blog/como-escolher-qr-codes-para-eventos-presenciais-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-qr-codes-para-eventos-presenciais-criterios-para-escolher-a-melhor-solucao/",
-      "words": 157
-    },
-    {
-      "type": "no-images-review",
       "url": "/blog/como-escolher-qr-codes-para-formularios-online-criterios-para-escolher-a-melhor-solucao/"
     },
     {
@@ -967,15 +912,6 @@
       "type": "thin-content-review",
       "url": "/blog/como-escolher-relatorios-com-muitas-paginas-criterios-para-escolher-a-melhor-solucao/",
       "words": 150
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-reunioes-remotas-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-reunioes-remotas-criterios-para-escolher-a-melhor-solucao/",
-      "words": 144
     },
     {
       "type": "no-images-review",
@@ -1072,15 +1008,6 @@
       "type": "thin-content-review",
       "url": "/blog/como-escolher-textos-alternativos-em-imagens-criterios-para-escolher-a-melhor-solucao/",
       "words": 156
-    },
-    {
-      "type": "no-images-review",
-      "url": "/blog/como-escolher-textos-copiados-de-pdfs-criterios-para-escolher-a-melhor-solucao/"
-    },
-    {
-      "type": "thin-content-review",
-      "url": "/blog/como-escolher-textos-copiados-de-pdfs-criterios-para-escolher-a-melhor-solucao/",
-      "words": 147
     },
     {
       "type": "no-images-review",
@@ -3298,9 +3225,30 @@
       "url": "/blog/como-melhorar-formularios-para-leitores-de-tela-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-formularios-preenchiveis-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-formularios-preenchiveis-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-formularios-preenchiveis-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-formularios-preenchiveis-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-formularios-preenchiveis-erros-comuns-e-como-evita-los/",
-      "words": 148
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-formularios-preenchiveis-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "article-content-missing",
@@ -3779,9 +3727,30 @@
       "url": "/blog/como-melhorar-imagens-para-apresentacoes-corporativas-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-imagens-para-blogs-e-portais-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-imagens-para-blogs-e-portais-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-para-blogs-e-portais-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-imagens-para-blogs-e-portais-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-imagens-para-blogs-e-portais-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-imagens-para-blogs-e-portais-erros-comuns-e-como-evita-los/",
-      "words": 150
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-imagens-para-blogs-e-portais-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -3939,9 +3908,30 @@
       "url": "/blog/como-melhorar-legendas-para-redes-sociais-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-links-descritivos-em-sites-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-links-descritivos-em-sites-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-links-descritivos-em-sites-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-links-descritivos-em-sites-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-links-descritivos-em-sites-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-links-descritivos-em-sites-erros-comuns-e-como-evita-los/",
-      "words": 149
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-links-descritivos-em-sites-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "missing-description",
@@ -4141,9 +4131,30 @@
       "words": 141
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-navegacao-por-teclado-em-sites-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-navegacao-por-teclado-em-sites-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-navegacao-por-teclado-em-sites-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-navegacao-por-teclado-em-sites-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-navegacao-por-teclado-em-sites-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-navegacao-por-teclado-em-sites-erros-comuns-e-como-evita-los/",
-      "words": 150
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-navegacao-por-teclado-em-sites-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -4814,9 +4825,30 @@
       "url": "/blog/como-melhorar-qr-codes-para-documentos-publicos-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-qr-codes-para-eventos-presenciais-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-qr-codes-para-eventos-presenciais-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-para-eventos-presenciais-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-qr-codes-para-eventos-presenciais-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-qr-codes-para-eventos-presenciais-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-qr-codes-para-eventos-presenciais-erros-comuns-e-como-evita-los/",
-      "words": 152
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-qr-codes-para-eventos-presenciais-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -4906,9 +4938,30 @@
       "words": 149
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-reunioes-remotas-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-reunioes-remotas-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-reunioes-remotas-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-reunioes-remotas-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-reunioes-remotas-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-reunioes-remotas-erros-comuns-e-como-evita-los/",
-      "words": 144
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-reunioes-remotas-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -5018,9 +5071,30 @@
       "url": "/blog/como-melhorar-textos-com-caracteres-especiais-erros-comuns-e-como-evita-los/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-melhorar-textos-copiados-de-pdfs-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-melhorar-textos-copiados-de-pdfs-erros-comuns-e-como-evita-los/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-textos-copiados-de-pdfs-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-melhorar-textos-copiados-de-pdfs-erros-comuns-e-como-evita-los/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-melhorar-textos-copiados-de-pdfs-erros-comuns-e-como-evita-los/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-melhorar-textos-copiados-de-pdfs-erros-comuns-e-como-evita-los/",
-      "words": 138
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-melhorar-textos-copiados-de-pdfs-erros-comuns-e-como-evita-los/"
     },
     {
       "type": "thin-content-review",
@@ -7206,14 +7280,30 @@
       "url": "/blog/como-organizar-formularios-para-leitores-de-tela-passo-a-passo/"
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-organizar-formularios-preenchiveis-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-organizar-formularios-preenchiveis-passo-a-passo/",
-      "length": 67
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-formularios-preenchiveis-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-formularios-preenchiveis-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-formularios-preenchiveis-passo-a-passo/",
-      "words": 139
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-formularios-preenchiveis-passo-a-passo/"
     },
     {
       "type": "article-content-missing",
@@ -7692,9 +7782,30 @@
       "url": "/blog/como-organizar-imagens-para-apresentacoes-corporativas-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-imagens-para-blogs-e-portais-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-imagens-para-blogs-e-portais-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-para-blogs-e-portais-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-imagens-para-blogs-e-portais-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-imagens-para-blogs-e-portais-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-imagens-para-blogs-e-portais-passo-a-passo/",
-      "words": 150
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-imagens-para-blogs-e-portais-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -7847,9 +7958,30 @@
       "url": "/blog/como-organizar-legendas-para-redes-sociais-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-links-descritivos-em-sites-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-links-descritivos-em-sites-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-links-descritivos-em-sites-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-links-descritivos-em-sites-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-links-descritivos-em-sites-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-links-descritivos-em-sites-passo-a-passo/",
-      "words": 149
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-links-descritivos-em-sites-passo-a-passo/"
     },
     {
       "type": "missing-description",
@@ -8059,9 +8191,30 @@
       "words": 138
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-navegacao-por-teclado-em-sites-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-navegacao-por-teclado-em-sites-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-navegacao-por-teclado-em-sites-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-navegacao-por-teclado-em-sites-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-navegacao-por-teclado-em-sites-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-navegacao-por-teclado-em-sites-passo-a-passo/",
-      "words": 152
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-navegacao-por-teclado-em-sites-passo-a-passo/"
     },
     {
       "type": "description-length",
@@ -8732,14 +8885,30 @@
       "url": "/blog/como-organizar-qr-codes-para-documentos-publicos-passo-a-passo/"
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-organizar-qr-codes-para-eventos-presenciais-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-organizar-qr-codes-para-eventos-presenciais-passo-a-passo/",
-      "length": 69
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-para-eventos-presenciais-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-qr-codes-para-eventos-presenciais-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-qr-codes-para-eventos-presenciais-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-qr-codes-para-eventos-presenciais-passo-a-passo/",
-      "words": 148
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-qr-codes-para-eventos-presenciais-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -8834,9 +9003,30 @@
       "words": 146
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-reunioes-remotas-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-reunioes-remotas-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-reunioes-remotas-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-reunioes-remotas-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-reunioes-remotas-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-reunioes-remotas-passo-a-passo/",
-      "words": 135
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-reunioes-remotas-passo-a-passo/"
     },
     {
       "type": "thin-content-review",
@@ -8941,9 +9131,30 @@
       "url": "/blog/como-organizar-textos-com-caracteres-especiais-passo-a-passo/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-organizar-textos-copiados-de-pdfs-passo-a-passo/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-organizar-textos-copiados-de-pdfs-passo-a-passo/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-textos-copiados-de-pdfs-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-organizar-textos-copiados-de-pdfs-passo-a-passo/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-organizar-textos-copiados-de-pdfs-passo-a-passo/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-organizar-textos-copiados-de-pdfs-passo-a-passo/",
-      "words": 141
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-organizar-textos-copiados-de-pdfs-passo-a-passo/"
     },
     {
       "type": "description-length",
@@ -11139,9 +11350,30 @@
       "url": "/blog/como-preparar-formularios-para-leitores-de-tela-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-formularios-preenchiveis-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-formularios-preenchiveis-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-formularios-preenchiveis-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-formularios-preenchiveis-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-formularios-preenchiveis-um-guia-pratico/",
-      "words": 133
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-formularios-preenchiveis-um-guia-pratico/"
     },
     {
       "type": "article-content-missing",
@@ -11620,9 +11852,30 @@
       "url": "/blog/como-preparar-imagens-para-apresentacoes-corporativas-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-imagens-para-blogs-e-portais-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-imagens-para-blogs-e-portais-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-para-blogs-e-portais-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-imagens-para-blogs-e-portais-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-imagens-para-blogs-e-portais-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-imagens-para-blogs-e-portais-um-guia-pratico/",
-      "words": 143
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-imagens-para-blogs-e-portais-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -11775,9 +12028,30 @@
       "url": "/blog/como-preparar-legendas-para-redes-sociais-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-links-descritivos-em-sites-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-links-descritivos-em-sites-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-links-descritivos-em-sites-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-links-descritivos-em-sites-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-links-descritivos-em-sites-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-links-descritivos-em-sites-um-guia-pratico/",
-      "words": 138
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-links-descritivos-em-sites-um-guia-pratico/"
     },
     {
       "type": "missing-description",
@@ -11977,9 +12251,30 @@
       "words": 131
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-navegacao-por-teclado-em-sites-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-navegacao-por-teclado-em-sites-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-navegacao-por-teclado-em-sites-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-navegacao-por-teclado-em-sites-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-navegacao-por-teclado-em-sites-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-navegacao-por-teclado-em-sites-um-guia-pratico/",
-      "words": 141
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-navegacao-por-teclado-em-sites-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -12655,9 +12950,30 @@
       "url": "/blog/como-preparar-qr-codes-para-documentos-publicos-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-qr-codes-para-eventos-presenciais-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-qr-codes-para-eventos-presenciais-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-para-eventos-presenciais-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-qr-codes-para-eventos-presenciais-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-qr-codes-para-eventos-presenciais-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-qr-codes-para-eventos-presenciais-um-guia-pratico/",
-      "words": 142
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-qr-codes-para-eventos-presenciais-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -12747,9 +13063,30 @@
       "words": 140
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-reunioes-remotas-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-reunioes-remotas-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-reunioes-remotas-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-reunioes-remotas-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-reunioes-remotas-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-reunioes-remotas-um-guia-pratico/",
-      "words": 131
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-reunioes-remotas-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -12859,9 +13196,30 @@
       "url": "/blog/como-preparar-textos-com-caracteres-especiais-um-guia-pratico/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-preparar-textos-copiados-de-pdfs-um-guia-pratico/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-preparar-textos-copiados-de-pdfs-um-guia-pratico/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-textos-copiados-de-pdfs-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-preparar-textos-copiados-de-pdfs-um-guia-pratico/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-preparar-textos-copiados-de-pdfs-um-guia-pratico/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-preparar-textos-copiados-de-pdfs-um-guia-pratico/",
-      "words": 133
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-preparar-textos-copiados-de-pdfs-um-guia-pratico/"
     },
     {
       "type": "thin-content-review",
@@ -15042,9 +15400,30 @@
       "url": "/blog/como-revisar-formularios-para-leitores-de-tela-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-formularios-preenchiveis-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-formularios-preenchiveis-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-formularios-preenchiveis-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-formularios-preenchiveis-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-formularios-preenchiveis-checklist-de-qualidade/",
-      "words": 143
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-formularios-preenchiveis-checklist-de-qualidade/"
     },
     {
       "type": "article-content-missing",
@@ -15523,9 +15902,30 @@
       "url": "/blog/como-revisar-imagens-para-apresentacoes-corporativas-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-imagens-para-blogs-e-portais-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-imagens-para-blogs-e-portais-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-para-blogs-e-portais-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-imagens-para-blogs-e-portais-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-imagens-para-blogs-e-portais-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-imagens-para-blogs-e-portais-checklist-de-qualidade/",
-      "words": 147
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-imagens-para-blogs-e-portais-checklist-de-qualidade/"
     },
     {
       "type": "description-length",
@@ -15683,9 +16083,30 @@
       "url": "/blog/como-revisar-legendas-para-redes-sociais-checklist-de-qualidade/"
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-links-descritivos-em-sites-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-links-descritivos-em-sites-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-links-descritivos-em-sites-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-links-descritivos-em-sites-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-links-descritivos-em-sites-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-links-descritivos-em-sites-checklist-de-qualidade/",
-      "words": 148
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-links-descritivos-em-sites-checklist-de-qualidade/"
     },
     {
       "type": "missing-description",
@@ -15885,9 +16306,30 @@
       "words": 139
     },
     {
+      "type": "missing-description",
+      "url": "/blog/como-revisar-navegacao-por-teclado-em-sites-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
+      "url": "/blog/como-revisar-navegacao-por-teclado-em-sites-checklist-de-qualidade/",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-navegacao-por-teclado-em-sites-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-navegacao-por-teclado-em-sites-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-navegacao-por-teclado-em-sites-checklist-de-qualidade/"
+    },
+    {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-navegacao-por-teclado-em-sites-checklist-de-qualidade/",
-      "words": 150
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-navegacao-por-teclado-em-sites-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -16573,14 +17015,30 @@
       "url": "/blog/como-revisar-qr-codes-para-documentos-publicos-checklist-de-qualidade/"
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-revisar-qr-codes-para-eventos-presenciais-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-revisar-qr-codes-para-eventos-presenciais-checklist-de-qualidade/",
-      "length": 66
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-para-eventos-presenciais-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-qr-codes-para-eventos-presenciais-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-qr-codes-para-eventos-presenciais-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-qr-codes-para-eventos-presenciais-checklist-de-qualidade/",
-      "words": 146
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-qr-codes-para-eventos-presenciais-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -16670,14 +17128,30 @@
       "words": 220
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-revisar-reunioes-remotas-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-revisar-reunioes-remotas-checklist-de-qualidade/",
-      "length": 67
+      "canonical": "https://antrolab.com.br/blog/como-escolher-reunioes-remotas-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-reunioes-remotas-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-reunioes-remotas-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-reunioes-remotas-checklist-de-qualidade/",
-      "words": 133
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-reunioes-remotas-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -16792,14 +17266,30 @@
       "url": "/blog/como-revisar-textos-com-caracteres-especiais-checklist-de-qualidade/"
     },
     {
-      "type": "description-length",
+      "type": "missing-description",
+      "url": "/blog/como-revisar-textos-copiados-de-pdfs-checklist-de-qualidade/"
+    },
+    {
+      "type": "canonical-mismatch",
       "url": "/blog/como-revisar-textos-copiados-de-pdfs-checklist-de-qualidade/",
-      "length": 68
+      "canonical": "https://antrolab.com.br/blog/como-escolher-textos-copiados-de-pdfs-criterios-para-escolher-a-melhor-solucao/"
+    },
+    {
+      "type": "article-content-missing",
+      "url": "/blog/como-revisar-textos-copiados-de-pdfs-checklist-de-qualidade/"
+    },
+    {
+      "type": "no-images-review",
+      "url": "/blog/como-revisar-textos-copiados-de-pdfs-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
       "url": "/blog/como-revisar-textos-copiados-de-pdfs-checklist-de-qualidade/",
-      "words": 139
+      "words": 0
+    },
+    {
+      "type": "no-internal-blog-links",
+      "url": "/blog/como-revisar-textos-copiados-de-pdfs-checklist-de-qualidade/"
     },
     {
       "type": "thin-content-review",
@@ -17151,6 +17641,7 @@
         "/blog/como-melhorar-formularios-acessiveis-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-formularios-com-limite-de-caracteres-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-formularios-para-leitores-de-tela-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-formularios-preenchiveis-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-de-eventos-para-compartilhar-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-de-imoveis-para-anuncios-erros-comuns-e-como-evita-los/",
@@ -17170,11 +17661,13 @@
         "/blog/como-melhorar-imagens-em-paginas-responsivas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-imagens-panoramicas-para-paginas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-imagens-para-apresentacoes-corporativas-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-imagens-para-blogs-e-portais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-informacoes-em-capturas-de-tela-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-instrucoes-em-ferramentas-online-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-interfaces-para-dispositivos-moveis-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-legendas-em-materiais-audiovisuais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-legendas-para-redes-sociais-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-links-descritivos-em-sites-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-links-encurtados-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-links-internos-de-um-portal-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-links-recebidos-em-mensagens-erros-comuns-e-como-evita-los/",
@@ -17182,6 +17675,7 @@
         "/blog/como-melhorar-materiais-de-projetos-encerrados-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-mensagens-profissionais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-metadados-de-paginas-html-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-navegacao-por-teclado-em-sites-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-organizacao-de-estudos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-padronizacao-de-processos-erros-comuns-e-como-evita-los/",
@@ -17206,10 +17700,13 @@
         "/blog/como-melhorar-qr-codes-para-avaliacoes-de-clientes-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-para-compartilhar-contatos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-para-documentos-publicos-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-qr-codes-para-eventos-presenciais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-rascunhos-de-artigos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-redimensionadores-de-imagens-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-reunioes-remotas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-textos-academicos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-textos-com-caracteres-especiais-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-textos-copiados-de-pdfs-erros-comuns-e-como-evita-los/",
         "/blog/como-organizar-anexos-de-remetentes-desconhecidos-passo-a-passo/",
         "/blog/como-organizar-anexos-para-envio-passo-a-passo/",
         "/blog/como-organizar-aplicativos-web-gratuitos-passo-a-passo/",
@@ -17297,6 +17794,7 @@
         "/blog/como-organizar-formularios-acessiveis-passo-a-passo/",
         "/blog/como-organizar-formularios-com-limite-de-caracteres-passo-a-passo/",
         "/blog/como-organizar-formularios-para-leitores-de-tela-passo-a-passo/",
+        "/blog/como-organizar-formularios-preenchiveis-passo-a-passo/",
         "/blog/como-organizar-fotografias-antigas-digitalizadas-passo-a-passo/",
         "/blog/como-organizar-fotografias-de-eventos-para-compartilhar-passo-a-passo/",
         "/blog/como-organizar-fotografias-de-imoveis-para-anuncios-passo-a-passo/",
@@ -17316,11 +17814,13 @@
         "/blog/como-organizar-imagens-em-paginas-responsivas-passo-a-passo/",
         "/blog/como-organizar-imagens-panoramicas-para-paginas-passo-a-passo/",
         "/blog/como-organizar-imagens-para-apresentacoes-corporativas-passo-a-passo/",
+        "/blog/como-organizar-imagens-para-blogs-e-portais-passo-a-passo/",
         "/blog/como-organizar-informacoes-em-capturas-de-tela-passo-a-passo/",
         "/blog/como-organizar-instrucoes-em-ferramentas-online-passo-a-passo/",
         "/blog/como-organizar-interfaces-para-dispositivos-moveis-passo-a-passo/",
         "/blog/como-organizar-legendas-em-materiais-audiovisuais-passo-a-passo/",
         "/blog/como-organizar-legendas-para-redes-sociais-passo-a-passo/",
+        "/blog/como-organizar-links-descritivos-em-sites-passo-a-passo/",
         "/blog/como-organizar-links-encurtados-passo-a-passo/",
         "/blog/como-organizar-links-internos-de-um-portal-passo-a-passo/",
         "/blog/como-organizar-links-recebidos-em-mensagens-passo-a-passo/",
@@ -17328,6 +17828,7 @@
         "/blog/como-organizar-materiais-de-projetos-encerrados-passo-a-passo/",
         "/blog/como-organizar-mensagens-profissionais-passo-a-passo/",
         "/blog/como-organizar-metadados-de-paginas-html-passo-a-passo/",
+        "/blog/como-organizar-navegacao-por-teclado-em-sites-passo-a-passo/",
         "/blog/como-organizar-organizacao-de-estudos-passo-a-passo/",
         "/blog/como-organizar-organizacao-de-projetos-pessoais-passo-a-passo/",
         "/blog/como-organizar-padronizacao-de-processos-passo-a-passo/",
@@ -17352,10 +17853,13 @@
         "/blog/como-organizar-qr-codes-para-avaliacoes-de-clientes-passo-a-passo/",
         "/blog/como-organizar-qr-codes-para-compartilhar-contatos-passo-a-passo/",
         "/blog/como-organizar-qr-codes-para-documentos-publicos-passo-a-passo/",
+        "/blog/como-organizar-qr-codes-para-eventos-presenciais-passo-a-passo/",
         "/blog/como-organizar-rascunhos-de-artigos-passo-a-passo/",
         "/blog/como-organizar-redimensionadores-de-imagens-passo-a-passo/",
+        "/blog/como-organizar-reunioes-remotas-passo-a-passo/",
         "/blog/como-organizar-textos-academicos-passo-a-passo/",
         "/blog/como-organizar-textos-com-caracteres-especiais-passo-a-passo/",
+        "/blog/como-organizar-textos-copiados-de-pdfs-passo-a-passo/",
         "/blog/como-preparar-anexos-de-remetentes-desconhecidos-um-guia-pratico/",
         "/blog/como-preparar-anexos-para-envio-um-guia-pratico/",
         "/blog/como-preparar-aplicativos-web-gratuitos-um-guia-pratico/",
@@ -17443,6 +17947,7 @@
         "/blog/como-preparar-formularios-acessiveis-um-guia-pratico/",
         "/blog/como-preparar-formularios-com-limite-de-caracteres-um-guia-pratico/",
         "/blog/como-preparar-formularios-para-leitores-de-tela-um-guia-pratico/",
+        "/blog/como-preparar-formularios-preenchiveis-um-guia-pratico/",
         "/blog/como-preparar-fotografias-antigas-digitalizadas-um-guia-pratico/",
         "/blog/como-preparar-fotografias-de-eventos-para-compartilhar-um-guia-pratico/",
         "/blog/como-preparar-fotografias-de-imoveis-para-anuncios-um-guia-pratico/",
@@ -17462,11 +17967,13 @@
         "/blog/como-preparar-imagens-em-paginas-responsivas-um-guia-pratico/",
         "/blog/como-preparar-imagens-panoramicas-para-paginas-um-guia-pratico/",
         "/blog/como-preparar-imagens-para-apresentacoes-corporativas-um-guia-pratico/",
+        "/blog/como-preparar-imagens-para-blogs-e-portais-um-guia-pratico/",
         "/blog/como-preparar-informacoes-em-capturas-de-tela-um-guia-pratico/",
         "/blog/como-preparar-instrucoes-em-ferramentas-online-um-guia-pratico/",
         "/blog/como-preparar-interfaces-para-dispositivos-moveis-um-guia-pratico/",
         "/blog/como-preparar-legendas-em-materiais-audiovisuais-um-guia-pratico/",
         "/blog/como-preparar-legendas-para-redes-sociais-um-guia-pratico/",
+        "/blog/como-preparar-links-descritivos-em-sites-um-guia-pratico/",
         "/blog/como-preparar-links-encurtados-um-guia-pratico/",
         "/blog/como-preparar-links-internos-de-um-portal-um-guia-pratico/",
         "/blog/como-preparar-links-recebidos-em-mensagens-um-guia-pratico/",
@@ -17474,6 +17981,7 @@
         "/blog/como-preparar-materiais-de-projetos-encerrados-um-guia-pratico/",
         "/blog/como-preparar-mensagens-profissionais-um-guia-pratico/",
         "/blog/como-preparar-metadados-de-paginas-html-um-guia-pratico/",
+        "/blog/como-preparar-navegacao-por-teclado-em-sites-um-guia-pratico/",
         "/blog/como-preparar-organizacao-de-estudos-um-guia-pratico/",
         "/blog/como-preparar-organizacao-de-projetos-pessoais-um-guia-pratico/",
         "/blog/como-preparar-padronizacao-de-processos-um-guia-pratico/",
@@ -17498,10 +18006,13 @@
         "/blog/como-preparar-qr-codes-para-avaliacoes-de-clientes-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-para-compartilhar-contatos-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-para-documentos-publicos-um-guia-pratico/",
+        "/blog/como-preparar-qr-codes-para-eventos-presenciais-um-guia-pratico/",
         "/blog/como-preparar-rascunhos-de-artigos-um-guia-pratico/",
         "/blog/como-preparar-redimensionadores-de-imagens-um-guia-pratico/",
+        "/blog/como-preparar-reunioes-remotas-um-guia-pratico/",
         "/blog/como-preparar-textos-academicos-um-guia-pratico/",
         "/blog/como-preparar-textos-com-caracteres-especiais-um-guia-pratico/",
+        "/blog/como-preparar-textos-copiados-de-pdfs-um-guia-pratico/",
         "/blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/",
         "/blog/como-revisar-anexos-para-envio-checklist-de-qualidade/",
         "/blog/como-revisar-aplicativos-web-gratuitos-checklist-de-qualidade/",
@@ -17589,6 +18100,7 @@
         "/blog/como-revisar-formularios-acessiveis-checklist-de-qualidade/",
         "/blog/como-revisar-formularios-com-limite-de-caracteres-checklist-de-qualidade/",
         "/blog/como-revisar-formularios-para-leitores-de-tela-checklist-de-qualidade/",
+        "/blog/como-revisar-formularios-preenchiveis-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-antigas-digitalizadas-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-de-eventos-para-compartilhar-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-de-imoveis-para-anuncios-checklist-de-qualidade/",
@@ -17608,11 +18120,13 @@
         "/blog/como-revisar-imagens-em-paginas-responsivas-checklist-de-qualidade/",
         "/blog/como-revisar-imagens-panoramicas-para-paginas-checklist-de-qualidade/",
         "/blog/como-revisar-imagens-para-apresentacoes-corporativas-checklist-de-qualidade/",
+        "/blog/como-revisar-imagens-para-blogs-e-portais-checklist-de-qualidade/",
         "/blog/como-revisar-informacoes-em-capturas-de-tela-checklist-de-qualidade/",
         "/blog/como-revisar-instrucoes-em-ferramentas-online-checklist-de-qualidade/",
         "/blog/como-revisar-interfaces-para-dispositivos-moveis-checklist-de-qualidade/",
         "/blog/como-revisar-legendas-em-materiais-audiovisuais-checklist-de-qualidade/",
         "/blog/como-revisar-legendas-para-redes-sociais-checklist-de-qualidade/",
+        "/blog/como-revisar-links-descritivos-em-sites-checklist-de-qualidade/",
         "/blog/como-revisar-links-encurtados-checklist-de-qualidade/",
         "/blog/como-revisar-links-internos-de-um-portal-checklist-de-qualidade/",
         "/blog/como-revisar-links-recebidos-em-mensagens-checklist-de-qualidade/",
@@ -17620,6 +18134,7 @@
         "/blog/como-revisar-materiais-de-projetos-encerrados-checklist-de-qualidade/",
         "/blog/como-revisar-mensagens-profissionais-checklist-de-qualidade/",
         "/blog/como-revisar-metadados-de-paginas-html-checklist-de-qualidade/",
+        "/blog/como-revisar-navegacao-por-teclado-em-sites-checklist-de-qualidade/",
         "/blog/como-revisar-organizacao-de-estudos-checklist-de-qualidade/",
         "/blog/como-revisar-organizacao-de-projetos-pessoais-checklist-de-qualidade/",
         "/blog/como-revisar-padronizacao-de-processos-checklist-de-qualidade/",
@@ -17644,10 +18159,20 @@
         "/blog/como-revisar-qr-codes-para-avaliacoes-de-clientes-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-para-compartilhar-contatos-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-para-documentos-publicos-checklist-de-qualidade/",
+        "/blog/como-revisar-qr-codes-para-eventos-presenciais-checklist-de-qualidade/",
         "/blog/como-revisar-rascunhos-de-artigos-checklist-de-qualidade/",
         "/blog/como-revisar-redimensionadores-de-imagens-checklist-de-qualidade/",
+        "/blog/como-revisar-reunioes-remotas-checklist-de-qualidade/",
         "/blog/como-revisar-textos-academicos-checklist-de-qualidade/",
-        "/blog/como-revisar-textos-com-caracteres-especiais-checklist-de-qualidade/"
+        "/blog/como-revisar-textos-com-caracteres-especiais-checklist-de-qualidade/",
+        "/blog/como-revisar-textos-copiados-de-pdfs-checklist-de-qualidade/"
+      ]
+    },
+    {
+      "type": "duplicate-title",
+      "urls": [
+        "/blog/como-escolher-conteudo-para-navegacao-por-teclado-criterios-para-escolher-a-melhor-solucao/",
+        "/blog/como-escolher-navegacao-por-teclado-em-sites-criterios-para-escolher-a-melhor-solucao/"
       ]
     },
     {
@@ -17681,7 +18206,6 @@
       "type": "duplicate-description",
       "urls": [
         "/blog/como-escolher-mensagens-de-erro-em-formularios-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-navegacao-por-teclado-em-sites-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-textos-alternativos-em-imagens-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-titulos-e-hierarquia-de-paginas-criterios-para-escolher-a-melhor-solucao/"
       ]
@@ -17716,16 +18240,8 @@
     {
       "type": "duplicate-description",
       "urls": [
-        "/blog/como-escolher-qr-codes-para-eventos-presenciais-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-qr-codes-para-formularios-online-criterios-para-escolher-a-melhor-solucao/",
         "/blog/como-escolher-qr-codes-para-redes-wi-fi-criterios-para-escolher-a-melhor-solucao/"
-      ]
-    },
-    {
-      "type": "duplicate-description",
-      "urls": [
-        "/blog/como-escolher-reunioes-remotas-criterios-para-escolher-a-melhor-solucao/",
-        "/blog/como-escolher-tarefas-repetitivas-no-escritorio-criterios-para-escolher-a-melhor-solucao/"
       ]
     },
     {
@@ -18007,6 +18523,7 @@
         "/blog/como-melhorar-formularios-acessiveis-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-formularios-com-limite-de-caracteres-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-formularios-para-leitores-de-tela-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-formularios-preenchiveis-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-de-eventos-para-compartilhar-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-fotografias-de-imoveis-para-anuncios-erros-comuns-e-como-evita-los/",
@@ -18026,11 +18543,13 @@
         "/blog/como-melhorar-imagens-em-paginas-responsivas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-imagens-panoramicas-para-paginas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-imagens-para-apresentacoes-corporativas-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-imagens-para-blogs-e-portais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-informacoes-em-capturas-de-tela-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-instrucoes-em-ferramentas-online-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-interfaces-para-dispositivos-moveis-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-legendas-em-materiais-audiovisuais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-legendas-para-redes-sociais-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-links-descritivos-em-sites-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-links-encurtados-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-links-internos-de-um-portal-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-links-recebidos-em-mensagens-erros-comuns-e-como-evita-los/",
@@ -18038,6 +18557,7 @@
         "/blog/como-melhorar-materiais-de-projetos-encerrados-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-mensagens-profissionais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-metadados-de-paginas-html-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-navegacao-por-teclado-em-sites-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-organizacao-de-estudos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-organizacao-de-projetos-pessoais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-padronizacao-de-processos-erros-comuns-e-como-evita-los/",
@@ -18062,10 +18582,13 @@
         "/blog/como-melhorar-qr-codes-para-avaliacoes-de-clientes-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-para-compartilhar-contatos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-qr-codes-para-documentos-publicos-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-qr-codes-para-eventos-presenciais-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-rascunhos-de-artigos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-redimensionadores-de-imagens-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-reunioes-remotas-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-textos-academicos-erros-comuns-e-como-evita-los/",
         "/blog/como-melhorar-textos-com-caracteres-especiais-erros-comuns-e-como-evita-los/",
+        "/blog/como-melhorar-textos-copiados-de-pdfs-erros-comuns-e-como-evita-los/",
         "/blog/como-organizar-anexos-de-remetentes-desconhecidos-passo-a-passo/",
         "/blog/como-organizar-anexos-para-envio-passo-a-passo/",
         "/blog/como-organizar-aplicativos-web-gratuitos-passo-a-passo/",
@@ -18153,6 +18676,7 @@
         "/blog/como-organizar-formularios-acessiveis-passo-a-passo/",
         "/blog/como-organizar-formularios-com-limite-de-caracteres-passo-a-passo/",
         "/blog/como-organizar-formularios-para-leitores-de-tela-passo-a-passo/",
+        "/blog/como-organizar-formularios-preenchiveis-passo-a-passo/",
         "/blog/como-organizar-fotografias-antigas-digitalizadas-passo-a-passo/",
         "/blog/como-organizar-fotografias-de-eventos-para-compartilhar-passo-a-passo/",
         "/blog/como-organizar-fotografias-de-imoveis-para-anuncios-passo-a-passo/",
@@ -18172,11 +18696,13 @@
         "/blog/como-organizar-imagens-em-paginas-responsivas-passo-a-passo/",
         "/blog/como-organizar-imagens-panoramicas-para-paginas-passo-a-passo/",
         "/blog/como-organizar-imagens-para-apresentacoes-corporativas-passo-a-passo/",
+        "/blog/como-organizar-imagens-para-blogs-e-portais-passo-a-passo/",
         "/blog/como-organizar-informacoes-em-capturas-de-tela-passo-a-passo/",
         "/blog/como-organizar-instrucoes-em-ferramentas-online-passo-a-passo/",
         "/blog/como-organizar-interfaces-para-dispositivos-moveis-passo-a-passo/",
         "/blog/como-organizar-legendas-em-materiais-audiovisuais-passo-a-passo/",
         "/blog/como-organizar-legendas-para-redes-sociais-passo-a-passo/",
+        "/blog/como-organizar-links-descritivos-em-sites-passo-a-passo/",
         "/blog/como-organizar-links-encurtados-passo-a-passo/",
         "/blog/como-organizar-links-internos-de-um-portal-passo-a-passo/",
         "/blog/como-organizar-links-recebidos-em-mensagens-passo-a-passo/",
@@ -18184,6 +18710,7 @@
         "/blog/como-organizar-materiais-de-projetos-encerrados-passo-a-passo/",
         "/blog/como-organizar-mensagens-profissionais-passo-a-passo/",
         "/blog/como-organizar-metadados-de-paginas-html-passo-a-passo/",
+        "/blog/como-organizar-navegacao-por-teclado-em-sites-passo-a-passo/",
         "/blog/como-organizar-organizacao-de-estudos-passo-a-passo/",
         "/blog/como-organizar-organizacao-de-projetos-pessoais-passo-a-passo/",
         "/blog/como-organizar-padronizacao-de-processos-passo-a-passo/",
@@ -18208,10 +18735,13 @@
         "/blog/como-organizar-qr-codes-para-avaliacoes-de-clientes-passo-a-passo/",
         "/blog/como-organizar-qr-codes-para-compartilhar-contatos-passo-a-passo/",
         "/blog/como-organizar-qr-codes-para-documentos-publicos-passo-a-passo/",
+        "/blog/como-organizar-qr-codes-para-eventos-presenciais-passo-a-passo/",
         "/blog/como-organizar-rascunhos-de-artigos-passo-a-passo/",
         "/blog/como-organizar-redimensionadores-de-imagens-passo-a-passo/",
+        "/blog/como-organizar-reunioes-remotas-passo-a-passo/",
         "/blog/como-organizar-textos-academicos-passo-a-passo/",
         "/blog/como-organizar-textos-com-caracteres-especiais-passo-a-passo/",
+        "/blog/como-organizar-textos-copiados-de-pdfs-passo-a-passo/",
         "/blog/como-preparar-anexos-de-remetentes-desconhecidos-um-guia-pratico/",
         "/blog/como-preparar-anexos-para-envio-um-guia-pratico/",
         "/blog/como-preparar-aplicativos-web-gratuitos-um-guia-pratico/",
@@ -18299,6 +18829,7 @@
         "/blog/como-preparar-formularios-acessiveis-um-guia-pratico/",
         "/blog/como-preparar-formularios-com-limite-de-caracteres-um-guia-pratico/",
         "/blog/como-preparar-formularios-para-leitores-de-tela-um-guia-pratico/",
+        "/blog/como-preparar-formularios-preenchiveis-um-guia-pratico/",
         "/blog/como-preparar-fotografias-antigas-digitalizadas-um-guia-pratico/",
         "/blog/como-preparar-fotografias-de-eventos-para-compartilhar-um-guia-pratico/",
         "/blog/como-preparar-fotografias-de-imoveis-para-anuncios-um-guia-pratico/",
@@ -18318,11 +18849,13 @@
         "/blog/como-preparar-imagens-em-paginas-responsivas-um-guia-pratico/",
         "/blog/como-preparar-imagens-panoramicas-para-paginas-um-guia-pratico/",
         "/blog/como-preparar-imagens-para-apresentacoes-corporativas-um-guia-pratico/",
+        "/blog/como-preparar-imagens-para-blogs-e-portais-um-guia-pratico/",
         "/blog/como-preparar-informacoes-em-capturas-de-tela-um-guia-pratico/",
         "/blog/como-preparar-instrucoes-em-ferramentas-online-um-guia-pratico/",
         "/blog/como-preparar-interfaces-para-dispositivos-moveis-um-guia-pratico/",
         "/blog/como-preparar-legendas-em-materiais-audiovisuais-um-guia-pratico/",
         "/blog/como-preparar-legendas-para-redes-sociais-um-guia-pratico/",
+        "/blog/como-preparar-links-descritivos-em-sites-um-guia-pratico/",
         "/blog/como-preparar-links-encurtados-um-guia-pratico/",
         "/blog/como-preparar-links-internos-de-um-portal-um-guia-pratico/",
         "/blog/como-preparar-links-recebidos-em-mensagens-um-guia-pratico/",
@@ -18330,6 +18863,7 @@
         "/blog/como-preparar-materiais-de-projetos-encerrados-um-guia-pratico/",
         "/blog/como-preparar-mensagens-profissionais-um-guia-pratico/",
         "/blog/como-preparar-metadados-de-paginas-html-um-guia-pratico/",
+        "/blog/como-preparar-navegacao-por-teclado-em-sites-um-guia-pratico/",
         "/blog/como-preparar-organizacao-de-estudos-um-guia-pratico/",
         "/blog/como-preparar-organizacao-de-projetos-pessoais-um-guia-pratico/",
         "/blog/como-preparar-padronizacao-de-processos-um-guia-pratico/",
@@ -18354,10 +18888,13 @@
         "/blog/como-preparar-qr-codes-para-avaliacoes-de-clientes-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-para-compartilhar-contatos-um-guia-pratico/",
         "/blog/como-preparar-qr-codes-para-documentos-publicos-um-guia-pratico/",
+        "/blog/como-preparar-qr-codes-para-eventos-presenciais-um-guia-pratico/",
         "/blog/como-preparar-rascunhos-de-artigos-um-guia-pratico/",
         "/blog/como-preparar-redimensionadores-de-imagens-um-guia-pratico/",
+        "/blog/como-preparar-reunioes-remotas-um-guia-pratico/",
         "/blog/como-preparar-textos-academicos-um-guia-pratico/",
         "/blog/como-preparar-textos-com-caracteres-especiais-um-guia-pratico/",
+        "/blog/como-preparar-textos-copiados-de-pdfs-um-guia-pratico/",
         "/blog/como-revisar-anexos-de-remetentes-desconhecidos-checklist-de-qualidade/",
         "/blog/como-revisar-anexos-para-envio-checklist-de-qualidade/",
         "/blog/como-revisar-aplicativos-web-gratuitos-checklist-de-qualidade/",
@@ -18445,6 +18982,7 @@
         "/blog/como-revisar-formularios-acessiveis-checklist-de-qualidade/",
         "/blog/como-revisar-formularios-com-limite-de-caracteres-checklist-de-qualidade/",
         "/blog/como-revisar-formularios-para-leitores-de-tela-checklist-de-qualidade/",
+        "/blog/como-revisar-formularios-preenchiveis-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-antigas-digitalizadas-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-de-eventos-para-compartilhar-checklist-de-qualidade/",
         "/blog/como-revisar-fotografias-de-imoveis-para-anuncios-checklist-de-qualidade/",
@@ -18464,11 +19002,13 @@
         "/blog/como-revisar-imagens-em-paginas-responsivas-checklist-de-qualidade/",
         "/blog/como-revisar-imagens-panoramicas-para-paginas-checklist-de-qualidade/",
         "/blog/como-revisar-imagens-para-apresentacoes-corporativas-checklist-de-qualidade/",
+        "/blog/como-revisar-imagens-para-blogs-e-portais-checklist-de-qualidade/",
         "/blog/como-revisar-informacoes-em-capturas-de-tela-checklist-de-qualidade/",
         "/blog/como-revisar-instrucoes-em-ferramentas-online-checklist-de-qualidade/",
         "/blog/como-revisar-interfaces-para-dispositivos-moveis-checklist-de-qualidade/",
         "/blog/como-revisar-legendas-em-materiais-audiovisuais-checklist-de-qualidade/",
         "/blog/como-revisar-legendas-para-redes-sociais-checklist-de-qualidade/",
+        "/blog/como-revisar-links-descritivos-em-sites-checklist-de-qualidade/",
         "/blog/como-revisar-links-encurtados-checklist-de-qualidade/",
         "/blog/como-revisar-links-internos-de-um-portal-checklist-de-qualidade/",
         "/blog/como-revisar-links-recebidos-em-mensagens-checklist-de-qualidade/",
@@ -18476,6 +19016,7 @@
         "/blog/como-revisar-materiais-de-projetos-encerrados-checklist-de-qualidade/",
         "/blog/como-revisar-mensagens-profissionais-checklist-de-qualidade/",
         "/blog/como-revisar-metadados-de-paginas-html-checklist-de-qualidade/",
+        "/blog/como-revisar-navegacao-por-teclado-em-sites-checklist-de-qualidade/",
         "/blog/como-revisar-organizacao-de-estudos-checklist-de-qualidade/",
         "/blog/como-revisar-organizacao-de-projetos-pessoais-checklist-de-qualidade/",
         "/blog/como-revisar-padronizacao-de-processos-checklist-de-qualidade/",
@@ -18500,10 +19041,13 @@
         "/blog/como-revisar-qr-codes-para-avaliacoes-de-clientes-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-para-compartilhar-contatos-checklist-de-qualidade/",
         "/blog/como-revisar-qr-codes-para-documentos-publicos-checklist-de-qualidade/",
+        "/blog/como-revisar-qr-codes-para-eventos-presenciais-checklist-de-qualidade/",
         "/blog/como-revisar-rascunhos-de-artigos-checklist-de-qualidade/",
         "/blog/como-revisar-redimensionadores-de-imagens-checklist-de-qualidade/",
+        "/blog/como-revisar-reunioes-remotas-checklist-de-qualidade/",
         "/blog/como-revisar-textos-academicos-checklist-de-qualidade/",
-        "/blog/como-revisar-textos-com-caracteres-especiais-checklist-de-qualidade/"
+        "/blog/como-revisar-textos-com-caracteres-especiais-checklist-de-qualidade/",
+        "/blog/como-revisar-textos-copiados-de-pdfs-checklist-de-qualidade/"
       ]
     }
   ],
@@ -22005,18 +22549,18 @@
     },
     {
       "url": "/blog/ces-2027-data-local-o-que-esperar/",
-      "title": "CES 2027: data, local e o que esperar da maior feira de tecnologia | AntroLab",
-      "h1": "CES 2027: data, local e o que esperar da maior feira de tecnologia",
-      "description": "A CES 2027 acontece de 6 a 9 de janeiro em Las Vegas. Veja o que já está confirmado sobre datas, local, áreas de tecnologia e programação.",
+      "title": "CES 2027 começa em 4 dias: datas, keynotes e horários | AntroLab",
+      "h1": "CES 2027 começa em 4 dias: datas, keynotes e horários",
+      "description": "CES 2027 vai de 6 a 9 de janeiro em Las Vegas, com coletivas em 4 e 5. Veja keynotes confirmados, temas esperados e horários de Brasília para acompanhar.",
       "canonical": "https://antrolab.com.br/blog/ces-2027-data-local-o-que-esperar/",
       "robots": "index,follow,max-image-preview:large",
-      "words": 704,
+      "words": 1351,
       "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "6f84d249"
+      "bodyFingerprint": "ab07cb20"
     },
     {
       "url": "/blog/chatgpt-como-usar-celular-computador-guia-iniciante/",
@@ -23685,18 +24229,18 @@
     },
     {
       "url": "/blog/como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher formulários preenchíveis: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher formulários preenchíveis: critérios para escolher a melhor solução",
-      "description": "Escolha um formato que o destinatário consiga preencher e salvar.",
+      "title": "Formulário preenchível em PDF: campos e acessibilidade | AntroLab",
+      "h1": "Formulário preenchível em PDF: campos e acessibilidade",
+      "description": "Crie formulário preenchível em PDF com campos certos, ordem de tabulação, rótulos acessíveis, cópia salva e assinatura, sem travar quem preenche.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 149,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1327,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 12,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "9014fa4f"
+      "inSitemap": true,
+      "bodyFingerprint": "f3838262"
     },
     {
       "url": "/blog/como-escolher-fotografias-antigas-digitalizadas-criterios-para-escolher-a-melhor-solucao/",
@@ -23985,18 +24529,18 @@
     },
     {
       "url": "/blog/como-escolher-imagens-para-blogs-e-portais-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher imagens para blogs e portais: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher imagens para blogs e portais: critérios para escolher a melhor solução",
-      "description": "Compare uma fotografia e uma captura de tela conforme a dúvida do leitor.",
+      "title": "Imagens para blog: tamanho, formato e alt certo | AntroLab",
+      "h1": "Imagens para blog: tamanho, formato e alt certo",
+      "description": "Escolha imagens para blog e portal no tamanho certo, em WebP, JPEG, PNG ou SVG, com compressão leve, alt descritivo e direitos de uso conferidos.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-para-blogs-e-portais-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 156,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1334,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 12,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "5d125ca4"
+      "inSitemap": true,
+      "bodyFingerprint": "4121cce2"
     },
     {
       "url": "/blog/como-escolher-imagens-para-campanhas-de-e-mail-criterios-para-escolher-a-melhor-solucao/",
@@ -24135,18 +24679,18 @@
     },
     {
       "url": "/blog/como-escolher-links-descritivos-em-sites-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher links descritivos em sites: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher links descritivos em sites: critérios para escolher a melhor solução",
-      "description": "Prefira baixar tabela de preços a uma chamada genérica para clicar.",
+      "title": "Link descritivo: texto que explica o destino | AntroLab",
+      "h1": "Link descritivo: texto que explica o destino",
+      "description": "Troque clique aqui por link descritivo: texto que diz o destino, formato e tamanho do arquivo, sem depender de contexto e legível em lista de links.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-links-descritivos-em-sites-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 153,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1184,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "68eb1de7"
+      "inSitemap": true,
+      "bodyFingerprint": "3f16c2a1"
     },
     {
       "url": "/blog/como-escolher-links-encurtados-criterios-para-escolher-a-melhor-solucao/",
@@ -24300,18 +24844,18 @@
     },
     {
       "url": "/blog/como-escolher-navegacao-por-teclado-em-sites-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher navegação por teclado em sites: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher navegação por teclado em sites: critérios para escolher a melhor solução",
-      "description": "Compare duas versões executando a tarefa com teclado, texto ampliado ou outra forma de acesso relevante para o público. Observe onde se perde o contexto....",
+      "title": "Navegação por teclado: foco visível e ordem lógica | AntroLab",
+      "h1": "Navegação por teclado: foco visível e ordem lógica",
+      "description": "Site navegável por teclado: Tab alcança tudo, foco sempre visível, ordem lógica, sem armadilha, menu e modal que abrem e fecham sem mouse.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-navegacao-por-teclado-em-sites-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 154,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1217,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "e0ee1747"
+      "inSitemap": true,
+      "bodyFingerprint": "c4552ced"
     },
     {
       "url": "/blog/como-escolher-nomes-de-arquivos-em-equipes-criterios-para-escolher-a-melhor-solucao/",
@@ -24885,18 +25429,18 @@
     },
     {
       "url": "/blog/como-escolher-qr-codes-para-eventos-presenciais-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher QR Codes para eventos presenciais: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher QR Codes para eventos presenciais: critérios para escolher a melhor solução",
-      "description": "Compare a facilidade de acesso hoje e o custo de corrigir o destino depois da distribuição. Uma peça impressa é mais trabalhosa de substituir que uma...",
+      "title": "QR Code em evento presencial: uso, tamanho e teste | AntroLab",
+      "h1": "QR Code em evento presencial: uso, tamanho e teste",
+      "description": "QR Code em evento sem fila travada: código de informação separado do ingresso, tamanho pela distância, destino certo em cada fase e teste no local.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-para-eventos-presenciais-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 157,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1204,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "7594ba25"
+      "inSitemap": true,
+      "bodyFingerprint": "78681697"
     },
     {
       "url": "/blog/como-escolher-qr-codes-para-formularios-online-criterios-para-escolher-a-melhor-solucao/",
@@ -25020,18 +25564,18 @@
     },
     {
       "url": "/blog/como-escolher-reunioes-remotas-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher reuniões remotas: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher reuniões remotas: critérios para escolher a melhor solução",
-      "description": "Experimente a opção durante um ciclo real. Compare o esforço de manter os registros com o tempo que eles economizam quando você retoma a tarefa. Considere...",
+      "title": "Reunião remota produtiva: pauta, papéis e registro | AntroLab",
+      "h1": "Reunião remota produtiva: pauta, papéis e registro",
+      "description": "Reunião remota sem enrolação: pauta com pergunta, papéis definidos, tempo por item, legendas, gravação com aviso e decisões com responsável e prazo.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-reunioes-remotas-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 144,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1173,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "4c0c6d2a"
+      "inSitemap": true,
+      "bodyFingerprint": "f7e774c6"
     },
     {
       "url": "/blog/como-escolher-revisoes-de-documentos-em-equipe-criterios-para-escolher-a-melhor-solucao/",
@@ -25200,18 +25744,18 @@
     },
     {
       "url": "/blog/como-escolher-textos-copiados-de-pdfs-criterios-para-escolher-a-melhor-solucao/",
-      "title": "Como escolher textos copiados de PDFs: critérios para escolher a melhor solução | AntroLab",
-      "h1": "Como escolher textos copiados de PDFs: critérios para escolher a melhor solução",
-      "description": "Compare a saída no aplicativo em que o texto será usado. Observe sinais, quebras e palavras próximas ao limite, pois esses detalhes podem mudar a...",
+      "title": "Texto copiado de PDF quebrado: como arrumar | AntroLab",
+      "h1": "Texto copiado de PDF quebrado: como arrumar",
+      "description": "Copiou texto de PDF e veio quebrado, com colunas misturadas ou símbolos? Veja o diagnóstico, OCR para escaneado, exportação e a limpeza sem perder sentido.",
       "canonical": "https://antrolab.com.br/blog/como-escolher-textos-copiados-de-pdfs-criterios-para-escolher-a-melhor-solucao/",
-      "robots": "noindex,follow",
-      "words": 147,
-      "images": 0,
+      "robots": "index,follow,max-image-preview:large",
+      "words": 1189,
+      "images": 1,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 6,
       "brokenInternalLinks": [],
-      "inSitemap": false,
-      "bodyFingerprint": "b3fd9566"
+      "inSitemap": true,
+      "bodyFingerprint": "479b6863"
     },
     {
       "url": "/blog/como-escolher-textos-longos-para-revisao-criterios-para-escolher-a-melhor-solucao/",
@@ -26775,18 +27319,18 @@
     },
     {
       "url": "/blog/como-melhorar-formularios-preenchiveis-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar formulários preenchíveis: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar formulários preenchíveis: erros comuns e como evitá-los",
-      "description": "Campos com o mesmo nome em um PDF podem repetir o valor em páginas diferentes.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-formularios-preenchiveis-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 148,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "8c94d1e1"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-fotografias-antigas-digitalizadas-erros-comuns-e-como-evita-los/",
@@ -27075,18 +27619,18 @@
     },
     {
       "url": "/blog/como-melhorar-imagens-para-blogs-e-portais-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar imagens para blogs e portais: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar imagens para blogs e portais: erros comuns e como evitá-los",
-      "description": "Uma capa decorativa muito pesada pode atrasar a leitura da primeira instrução.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-imagens-para-blogs-e-portais-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 150,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-para-blogs-e-portais-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "296c9387"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-imagens-para-campanhas-de-e-mail-erros-comuns-e-como-evita-los/",
@@ -27225,18 +27769,18 @@
     },
     {
       "url": "/blog/como-melhorar-links-descritivos-em-sites-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar links descritivos em sites: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar links descritivos em sites: erros comuns e como evitá-los",
-      "description": "Vários links chamados aqui ficam indistinguíveis em uma lista de navegação.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-links-descritivos-em-sites-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 149,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-links-descritivos-em-sites-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "e52340d2"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-links-encurtados-erros-comuns-e-como-evita-los/",
@@ -27390,18 +27934,18 @@
     },
     {
       "url": "/blog/como-melhorar-navegacao-por-teclado-em-sites-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar navegação por teclado em sites: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar navegação por teclado em sites: erros comuns e como evitá-los",
-      "description": "Um indicador de foco invisível impede saber qual controle será acionado.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-navegacao-por-teclado-em-sites-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 150,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-navegacao-por-teclado-em-sites-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "7c436e3c"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-nomes-de-arquivos-em-equipes-erros-comuns-e-como-evita-los/",
@@ -27975,18 +28519,18 @@
     },
     {
       "url": "/blog/como-melhorar-qr-codes-para-eventos-presenciais-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar QR Codes para eventos presenciais: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar QR Codes para eventos presenciais: erros comuns e como evitá-los",
-      "description": "Expor um ingresso individual pode permitir que outra pessoa apresente a mesma credencial.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-qr-codes-para-eventos-presenciais-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 152,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-para-eventos-presenciais-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "7cc0ca9"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-qr-codes-para-formularios-online-erros-comuns-e-como-evita-los/",
@@ -28110,18 +28654,18 @@
     },
     {
       "url": "/blog/como-melhorar-reunioes-remotas-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar reuniões remotas: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar reuniões remotas: erros comuns e como evitá-los",
-      "description": "Uma gravação longa pode esconder decisões que precisavam de registro curto.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-reunioes-remotas-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 144,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-reunioes-remotas-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "8d4e113"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-revisoes-de-documentos-em-equipe-erros-comuns-e-como-evita-los/",
@@ -28305,18 +28849,18 @@
     },
     {
       "url": "/blog/como-melhorar-textos-copiados-de-pdfs-erros-comuns-e-como-evita-los/",
-      "title": "Como melhorar textos copiados de PDFs: erros comuns e como evitá-los | AntroLab",
-      "h1": "Como melhorar textos copiados de PDFs: erros comuns e como evitá-los",
-      "description": "O texto copiado de duas colunas pode intercalar linhas de parágrafos diferentes.",
-      "canonical": "https://antrolab.com.br/blog/como-melhorar-textos-copiados-de-pdfs-erros-comuns-e-como-evita-los/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 138,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-textos-copiados-de-pdfs-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "f5ffe7a8"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-melhorar-textos-longos-para-revisao-erros-comuns-e-como-evita-los/",
@@ -29790,18 +30334,18 @@
     },
     {
       "url": "/blog/como-organizar-formularios-preenchiveis-passo-a-passo/",
-      "title": "Como organizar formulários preenchíveis: passo a passo | AntroLab",
-      "h1": "Como organizar formulários preenchíveis: passo a passo",
-      "description": "Use nomes distintos para campos que recebem informações diferentes.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-formularios-preenchiveis-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 139,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "604c9f5d"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-fotografias-antigas-digitalizadas-passo-a-passo/",
@@ -30090,18 +30634,18 @@
     },
     {
       "url": "/blog/como-organizar-imagens-para-blogs-e-portais-passo-a-passo/",
-      "title": "Como organizar imagens para blogs e portais: passo a passo | AntroLab",
-      "h1": "Como organizar imagens para blogs e portais: passo a passo",
-      "description": "Guarde autoria, crédito e legenda junto ao arquivo. Identifique o original e derive dele as versões de uso.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-imagens-para-blogs-e-portais-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 150,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-para-blogs-e-portais-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "3c5411e2"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-imagens-para-campanhas-de-e-mail-passo-a-passo/",
@@ -30240,18 +30784,18 @@
     },
     {
       "url": "/blog/como-organizar-links-descritivos-em-sites-passo-a-passo/",
-      "title": "Como organizar links descritivos em sites: passo a passo | AntroLab",
-      "h1": "Como organizar links descritivos em sites: passo a passo",
-      "description": "Uniformize os rótulos que levam ao mesmo recurso. Mantenha a mesma ação com o mesmo nome ao longo do percurso.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-links-descritivos-em-sites-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 149,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-links-descritivos-em-sites-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "76ac2e9"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-links-encurtados-passo-a-passo/",
@@ -30405,18 +30949,18 @@
     },
     {
       "url": "/blog/como-organizar-navegacao-por-teclado-em-sites-passo-a-passo/",
-      "title": "Como organizar navegação por teclado em sites: passo a passo | AntroLab",
-      "h1": "Como organizar navegação por teclado em sites: passo a passo",
-      "description": "Agrupe links repetidos e ofereça acesso ao conteúdo principal. Mantenha a mesma ação com o mesmo nome ao longo do percurso.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-navegacao-por-teclado-em-sites-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 152,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-navegacao-por-teclado-em-sites-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "2d7e7cb1"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-nomes-de-arquivos-em-equipes-passo-a-passo/",
@@ -30990,18 +31534,18 @@
     },
     {
       "url": "/blog/como-organizar-qr-codes-para-eventos-presenciais-passo-a-passo/",
-      "title": "Como organizar QR Codes para eventos presenciais: passo a passo | AntroLab",
-      "h1": "Como organizar QR Codes para eventos presenciais: passo a passo",
-      "description": "Identifique códigos públicos e credenciais individuais separadamente.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-qr-codes-para-eventos-presenciais-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 148,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-para-eventos-presenciais-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "d69d9f8f"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-qr-codes-para-formularios-online-passo-a-passo/",
@@ -31125,18 +31669,18 @@
     },
     {
       "url": "/blog/como-organizar-reunioes-remotas-passo-a-passo/",
-      "title": "Como organizar reuniões remotas: passo a passo | AntroLab",
-      "h1": "Como organizar reuniões remotas: passo a passo",
-      "description": "Registre cada decisão com responsável e prazo. Registre a próxima ação e a pessoa que pode executá-la.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-reunioes-remotas-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 135,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-reunioes-remotas-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "ac5ff7bf"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-revisoes-de-documentos-em-equipe-passo-a-passo/",
@@ -31305,18 +31849,18 @@
     },
     {
       "url": "/blog/como-organizar-textos-copiados-de-pdfs-passo-a-passo/",
-      "title": "Como organizar textos copiados de PDFs: passo a passo | AntroLab",
-      "h1": "Como organizar textos copiados de PDFs: passo a passo",
-      "description": "Como organizar textos copiados de PDFs. Separe colunas e notas antes de reorganizar o texto.",
-      "canonical": "https://antrolab.com.br/blog/como-organizar-textos-copiados-de-pdfs-passo-a-passo/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 141,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-textos-copiados-de-pdfs-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "9edc3166"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-organizar-textos-longos-para-revisao-passo-a-passo/",
@@ -32790,18 +33334,18 @@
     },
     {
       "url": "/blog/como-preparar-formularios-preenchiveis-um-guia-pratico/",
-      "title": "Como preparar formulários preenchíveis: um guia prático | AntroLab",
-      "h1": "Como preparar formulários preenchíveis: um guia prático",
-      "description": "Como preparar formulários preenchíveis. Identifique quais dados serão preenchidos e em que ordem.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-formularios-preenchiveis-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 133,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "9e54c1b4"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-fotografias-antigas-digitalizadas-um-guia-pratico/",
@@ -33090,18 +33634,18 @@
     },
     {
       "url": "/blog/como-preparar-imagens-para-blogs-e-portais-um-guia-pratico/",
-      "title": "Como preparar imagens para blogs e portais: um guia prático | AntroLab",
-      "h1": "Como preparar imagens para blogs e portais: um guia prático",
-      "description": "Defina o que a imagem acrescenta à explicação do artigo. Prepare uma prova com o enquadramento e o tamanho de destino.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-imagens-para-blogs-e-portais-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 143,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-para-blogs-e-portais-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "d434a64d"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-imagens-para-campanhas-de-e-mail-um-guia-pratico/",
@@ -33240,18 +33784,18 @@
     },
     {
       "url": "/blog/como-preparar-links-descritivos-em-sites-um-guia-pratico/",
-      "title": "Como preparar links descritivos em sites: um guia prático | AntroLab",
-      "h1": "Como preparar links descritivos em sites: um guia prático",
-      "description": "Identifique o destino ou a ação no texto do próprio link. Escolha uma tarefa completa, por exemplo localizar uma instrução e acionar seu controle.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-links-descritivos-em-sites-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 138,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-links-descritivos-em-sites-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "baf22422"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-links-encurtados-um-guia-pratico/",
@@ -33405,18 +33949,18 @@
     },
     {
       "url": "/blog/como-preparar-navegacao-por-teclado-em-sites-um-guia-pratico/",
-      "title": "Como preparar navegação por teclado em sites: um guia prático | AntroLab",
-      "h1": "Como preparar navegação por teclado em sites: um guia prático",
-      "description": "Defina o percurso entre menu, conteúdo e ação principal. Escolha uma tarefa completa, por exemplo localizar uma instrução e acionar seu controle.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-navegacao-por-teclado-em-sites-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 141,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-navegacao-por-teclado-em-sites-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "f57fba7c"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-nomes-de-arquivos-em-equipes-um-guia-pratico/",
@@ -33990,18 +34534,18 @@
     },
     {
       "url": "/blog/como-preparar-qr-codes-para-eventos-presenciais-um-guia-pratico/",
-      "title": "Como preparar QR Codes para eventos presenciais: um guia prático | AntroLab",
-      "h1": "Como preparar QR Codes para eventos presenciais: um guia prático",
-      "description": "Prepare o destino antes de distribuir o código ou link. Percorra a ação até o fim com as mesmas permissões de quem vai receber o material. Separe o QR...",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-qr-codes-para-eventos-presenciais-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 142,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-para-eventos-presenciais-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "1f81ae87"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-qr-codes-para-formularios-online-um-guia-pratico/",
@@ -34125,18 +34669,18 @@
     },
     {
       "url": "/blog/como-preparar-reunioes-remotas-um-guia-pratico/",
-      "title": "Como preparar reuniões remotas: um guia prático | AntroLab",
-      "h1": "Como preparar reuniões remotas: um guia prático",
-      "description": "Envie pauta, objetivo e documentos com antecedência. Escolha um ciclo curto que você possa acompanhar do início ao fim.",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-reunioes-remotas-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 131,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-reunioes-remotas-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "67d7821d"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-revisoes-de-documentos-em-equipe-um-guia-pratico/",
@@ -34305,18 +34849,18 @@
     },
     {
       "url": "/blog/como-preparar-textos-copiados-de-pdfs-um-guia-pratico/",
-      "title": "Como preparar textos copiados de PDFs: um guia prático | AntroLab",
-      "h1": "Como preparar textos copiados de PDFs: um guia prático",
-      "description": "Monte uma amostra que inclua um nome acentuado, uma lista e uma quebra de parágrafo. Preserve o original para comparar o que mudou. Separe uma palavra...",
-      "canonical": "https://antrolab.com.br/blog/como-preparar-textos-copiados-de-pdfs-um-guia-pratico/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 133,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-textos-copiados-de-pdfs-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "1fea0bd7"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-preparar-textos-longos-para-revisao-um-guia-pratico/",
@@ -35835,18 +36379,18 @@
     },
     {
       "url": "/blog/como-revisar-formularios-preenchiveis-checklist-de-qualidade/",
-      "title": "Como revisar formulários preenchíveis: checklist de qualidade | AntroLab",
-      "h1": "Como revisar formulários preenchíveis: checklist de qualidade",
-      "description": "Feche a cópia preenchida e reabra para conferir as respostas. Examine uma página inicial, uma intermediária e a última.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-formularios-preenchiveis-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 143,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-formularios-preenchiveis-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "946236a8"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-fotografias-antigas-digitalizadas-checklist-de-qualidade/",
@@ -36135,18 +36679,18 @@
     },
     {
       "url": "/blog/como-revisar-imagens-para-blogs-e-portais-checklist-de-qualidade/",
-      "title": "Como revisar imagens para blogs e portais: checklist de qualidade | AntroLab",
-      "h1": "Como revisar imagens para blogs e portais: checklist de qualidade",
-      "description": "Abra a página no celular e confira legenda, corte e tamanho. Examine primeiro a imagem inteira e depois amplie as regiões importantes.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-imagens-para-blogs-e-portais-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 147,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-imagens-para-blogs-e-portais-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "dbe37344"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-imagens-para-campanhas-de-e-mail-checklist-de-qualidade/",
@@ -36285,18 +36829,18 @@
     },
     {
       "url": "/blog/como-revisar-links-descritivos-em-sites-checklist-de-qualidade/",
-      "title": "Como revisar links descritivos em sites: checklist de qualidade | AntroLab",
-      "h1": "Como revisar links descritivos em sites: checklist de qualidade",
-      "description": "Leia os links isoladamente e tente prever o destino de cada um. Comece fora do componente e tente entrar, agir e sair.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-links-descritivos-em-sites-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 148,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-links-descritivos-em-sites-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "e4fc9fb9"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-links-encurtados-checklist-de-qualidade/",
@@ -36450,18 +36994,18 @@
     },
     {
       "url": "/blog/como-revisar-navegacao-por-teclado-em-sites-checklist-de-qualidade/",
-      "title": "Como revisar navegação por teclado em sites: checklist de qualidade | AntroLab",
-      "h1": "Como revisar navegação por teclado em sites: checklist de qualidade",
-      "description": "Abra um menu, selecione um item e volte sem usar o mouse. Comece fora do componente e tente entrar, agir e sair.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-navegacao-por-teclado-em-sites-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 150,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-navegacao-por-teclado-em-sites-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "e98192bc"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-nomes-de-arquivos-em-equipes-checklist-de-qualidade/",
@@ -37035,18 +37579,18 @@
     },
     {
       "url": "/blog/como-revisar-qr-codes-para-eventos-presenciais-checklist-de-qualidade/",
-      "title": "Como revisar QR Codes para eventos presenciais: checklist de qualidade | AntroLab",
-      "h1": "Como revisar QR Codes para eventos presenciais: checklist de qualidade",
-      "description": "Percorra o trajeto do participante e teste o código em cada ponto.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-qr-codes-para-eventos-presenciais-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 146,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-qr-codes-para-eventos-presenciais-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "f7deffa3"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-qr-codes-para-formularios-online-checklist-de-qualidade/",
@@ -37170,18 +37714,18 @@
     },
     {
       "url": "/blog/como-revisar-reunioes-remotas-checklist-de-qualidade/",
-      "title": "Como revisar reuniões remotas: checklist de qualidade | AntroLab",
-      "h1": "Como revisar reuniões remotas: checklist de qualidade",
-      "description": "Antes de encerrar, confirme as próximas ações com os participantes.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-reunioes-remotas-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 133,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-reunioes-remotas-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "40dded86"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-revisoes-de-documentos-em-equipe-checklist-de-qualidade/",
@@ -37350,18 +37894,18 @@
     },
     {
       "url": "/blog/como-revisar-textos-copiados-de-pdfs-checklist-de-qualidade/",
-      "title": "Como revisar textos copiados de PDFs: checklist de qualidade | AntroLab",
-      "h1": "Como revisar textos copiados de PDFs: checklist de qualidade",
-      "description": "Compare nomes, valores e palavras hifenizadas com a página original.",
-      "canonical": "https://antrolab.com.br/blog/como-revisar-textos-copiados-de-pdfs-checklist-de-qualidade/",
-      "robots": "index,follow,max-image-preview:large",
-      "words": 139,
-      "images": 1,
+      "title": "Conteúdo consolidado | AntroLab",
+      "h1": "Conteúdo consolidado",
+      "description": "",
+      "canonical": "https://antrolab.com.br/blog/como-escolher-textos-copiados-de-pdfs-criterios-para-escolher-a-melhor-solucao/",
+      "robots": "noindex,follow",
+      "words": 0,
+      "images": 0,
       "missingAlt": 0,
-      "internalBlogLinks": 3,
+      "internalBlogLinks": 0,
       "brokenInternalLinks": [],
-      "inSitemap": true,
-      "bodyFingerprint": "96031993"
+      "inSitemap": false,
+      "bodyFingerprint": "811c9dc5"
     },
     {
       "url": "/blog/como-revisar-textos-longos-para-revisao-checklist-de-qualidade/",
@@ -40005,18 +40549,18 @@
     },
     {
       "url": "/blog/lancamentos-de-jogos-janeiro-2027-calendario/",
-      "title": "Lançamentos de jogos em janeiro de 2027: calendário completo por data | AntroLab",
-      "h1": "Lançamentos de jogos em janeiro de 2027: calendário completo por data",
-      "description": "Calendário de janeiro de 2027: Armatus, Forza Horizon 6 no PS5, Metroid Ravenous, Nioh 3 e mais. Veja datas, Game Pass e como organizar a lista.",
+      "title": "Lançamentos de jogos em janeiro de 2027: calendário | AntroLab",
+      "h1": "Lançamentos de jogos em janeiro de 2027: calendário",
+      "description": "Calendário de janeiro de 2027 revisado em 2/1: Armatus, ANANTA, Stranger Than Heaven, Forza no PS5, Metroid Ravenous e Until Dawn 2, com datas e plataformas.",
       "canonical": "https://antrolab.com.br/blog/lancamentos-de-jogos-janeiro-2027-calendario/",
       "robots": "index,follow,max-image-preview:large",
-      "words": 1299,
+      "words": 1482,
       "images": 1,
       "missingAlt": 0,
       "internalBlogLinks": 6,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "6e2c6ab0"
+      "bodyFingerprint": "54008aa"
     },
     {
       "url": "/blog/lazy-loading-imagens/",
@@ -40035,18 +40579,18 @@
     },
     {
       "url": "/blog/league-of-legends-temporada-2027-ranqueada-relampago-guia/",
-      "title": "League of Legends 2027: Ranqueada Relâmpago em 6 de janeiro | AntroLab",
-      "h1": "League of Legends 2027: Ranqueada Relâmpago em 6 de janeiro",
-      "description": "League of Legends começa 2027 com a Ranqueada Relâmpago: todo mundo no Ferro IV e PdL alto. Veja datas, skins Atemporais e como se preparar.",
+      "title": "LoL 2027: Ranqueada Relâmpago, patch 27.01 e reset | AntroLab",
+      "h1": "LoL 2027: Ranqueada Relâmpago, patch 27.01 e reset",
+      "description": "A temporada 2027 do LoL chega com patch 27.01 e Ranqueada Relâmpago: reset para Ferro IV, PdL maior no início e skins Vitoriosas Atemporais. Veja o guia.",
       "canonical": "https://antrolab.com.br/blog/league-of-legends-temporada-2027-ranqueada-relampago-guia/",
       "robots": "index,follow,max-image-preview:large",
-      "words": 1612,
+      "words": 1310,
       "images": 1,
       "missingAlt": 0,
       "internalBlogLinks": 6,
       "brokenInternalLinks": [],
       "inSitemap": true,
-      "bodyFingerprint": "1a93b289"
+      "bodyFingerprint": "9deabe6a"
     },
     {
       "url": "/blog/lg-oled-c5-vs-samsung-s90f/",
